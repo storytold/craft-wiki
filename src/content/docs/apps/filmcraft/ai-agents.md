@@ -56,7 +56,7 @@ The web version can't run `filmcraft-cli`, so the setups above don't reach it. S
 ```js
 await filmcraft.commands(); // every command FilmCraft has
 await filmcraft.request("ui.playback", { action: "play" });
-const shot = await filmcraft.screenshot(); // the canvas as a PNG, as base64
+const shot = await filmcraft.screenshot(); // the window as a PNG: shot.data is base64
 ```
 
 `await filmcraft.inspect()` describes the window.
@@ -67,7 +67,7 @@ A few things to know:
 - **Where it lives.** `window.filmcraft` belongs to the page that runs FilmCraft. If FilmCraft is in a frame, run the script in that frame.
 - **Opening files.** `await filmcraft.importFiles(files)` imports `File` objects: one `File`, a `FileList` or an array of them. `await filmcraft.openProject(file)` opens a `.fcproj` file.
 - **Reading results.** Files FilmCraft writes, such as an export, are kept in the page. `filmcraft.files()` lists them, with their sizes, and `await filmcraft.readFile("/exports/out.mp4")` returns a file's bytes.
-- **Keep the tab visible.** FilmCraft answers each call on its next frame, and a browser can pause frames in a hidden tab. A call that isn't answered within 30 seconds fails, but FilmCraft may still run it later.
+- **Keep the tab visible.** FilmCraft answers each call on its next frame, and a browser can pause frames in a hidden tab. A call that isn't answered within 30 seconds fails, but FilmCraft may still run it later. `inspect()` has no such limit and waits as long as it takes, so give it a timeout of your own.
 - **Any script can use it.** Any script running on the page can use `window.filmcraft`, the same as the page's own scripts.
 
 ## Good to know
