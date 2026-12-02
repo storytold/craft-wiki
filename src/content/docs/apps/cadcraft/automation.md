@@ -117,13 +117,13 @@ The web version can't run `cadcraft-cli`, so the setups above don't reach it. Si
 ```js
 await cadcraft.commands(); // every command CADCraft has
 const drawing = await cadcraft.docInspect(); // counts, extents, layers, styles and the selection
-const shot = await cadcraft.screenshot(); // the canvas as a PNG, as base64
+const shot = await cadcraft.screenshot(); // the window as a PNG: shot.data is base64
 ```
 
 A few things to know:
 
 - **Wait for it to load.** Until CADCraft has started, `window.cadcraft` doesn't exist. Wait until it does before calling anything.
 - **Where it lives.** `window.cadcraft` belongs to the page that runs CADCraft. If CADCraft is in a frame, run the script in that frame.
-- **Files.** The API doesn't open drawings or hand over what CADCraft saves. A page that frames CADCraft does that with messages.
+- **Files.** The API doesn't open drawings or hand over what CADCraft saves. A page that hosts CADCraft can do that, either as the same-origin parent of a frame whose address has `?host=parent` (it uses messages) or with `data-host="page"` on CADCraft's canvas (it uses page events). Without one of those, CADCraft downloads files as usual and ignores open requests.
 - **Keep the tab visible.** CADCraft answers each call on its next frame, and a browser can pause frames in a hidden tab. A call that isn't answered within 30 seconds fails, and CADCraft drops it unrun if it hadn't started it.
 - **Any script can use it.** Any script running on the page can use `window.cadcraft`, the same as the page's own scripts.
