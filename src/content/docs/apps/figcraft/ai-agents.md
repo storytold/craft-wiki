@@ -87,12 +87,12 @@ These flags don't go with `--attach`. To limit an assistant working in the app, 
 
 ## Use it in the web version
 
-The web version can't run `figcraft-cli`, so the setups above don't reach it. Since version 0.12, it gives the page a JavaScript API instead, `window.figcraft`, with the same commands. An assistant that can run JavaScript in your browser tab can use it, for example one in a browser extension that runs its script in the page itself. The API is off until you ask for it: add `control` to the web page's address, as `?control`, or `&control` if the address already has a `?`.
+The web version can't run `figcraft-cli`, so the setups above don't reach it. Since version 0.12, it gives the page a JavaScript API instead, `window.figcraft`, with the same commands. An assistant that can run JavaScript in your browser tab can use it, for example one in a browser extension that runs its script in the page itself. The API is off until you ask for it: add `control` to the web page's address, as `?control`, or `&control` if the address already has a `?`. If the address has a `#`, put `control` before the `#`, because FigCraft doesn't read anything after it.
 
 ```js
 await figcraft.commands(); // every command FigCraft has
 await figcraft.execute("node.create", { type: "frame", name: "Home", width: 390, height: 844 });
-const shot = await figcraft.screenshot(); // the canvas as a PNG, as base64
+const shot = await figcraft.screenshot(); // the window as a PNG: shot.data is base64
 ```
 
 `await figcraft.inspect()` describes the document.
