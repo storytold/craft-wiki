@@ -89,7 +89,7 @@ These folder limits only work in the background. They can't be used with `--conn
 
 ## Use it in the web version
 
-The web version can't run `deckcraft-cli`, so the setups above don't reach it. Since version 0.17, it gives the page a JavaScript API instead, `window.deckcraft`, with the same commands. An assistant that can run JavaScript in your browser tab, such as one in a browser extension, can use it. There's nothing to switch on: the API is there as soon as DeckCraft has started.
+The web version can't run `deckcraft-cli`, so the setups above don't reach it. Since version 0.17, it gives the page a JavaScript API instead, `window.deckcraft`, with the same commands. An assistant that can run JavaScript in your browser tab, such as one in a browser extension that runs its script in the page itself, can use it. There's nothing to switch on: the API is there as soon as DeckCraft has started.
 
 ```js
 const deck = await deckcraft.docInspect();   // a summary of the open presentation
