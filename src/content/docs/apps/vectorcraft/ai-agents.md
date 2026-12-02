@@ -224,7 +224,7 @@ The server offers five ready-made prompts that your assistant may show as comman
 
 ## Use it in the web version
 
-The web version can't run `vectorcraft-cli`, so the setups above don't reach it. Since version 0.14, it gives the page a JavaScript API instead, `window.vectorcraft`, with the same commands. An assistant that can run JavaScript in your browser tab, such as one in a browser extension, can use it. There's nothing to switch on: the API is there as soon as VectorCraft has started.
+The web version can't run `vectorcraft-cli`, so the setups above don't reach it. Since version 0.14, it gives the page a JavaScript API instead, `window.vectorcraft`, with the same commands. An assistant that can run JavaScript in your browser tab, such as one in a browser extension that runs its script in the page itself, can use it. There's nothing to switch on: the API is there as soon as VectorCraft has started.
 
 ```js
 await vectorcraft.commands();                                                     // every command VectorCraft has
@@ -237,7 +237,7 @@ const shot = await vectorcraft.screenshot();                                    
 A few things to know:
 
 - **Wait for it to load.** Until VectorCraft has started, `window.vectorcraft` doesn't exist. Wait until it does before calling anything.
-- **Opening a file.** Pass the file's name and its bytes, as a `Uint8Array`: `await vectorcraft.openFile("logo.svg", bytes)`. VectorCraft opens it as if you had dropped it on the page.
+- **Opening a file.** Pass the file's name and its bytes, as a `Uint8Array`: `await vectorcraft.openFile("logo.svg", bytes)`. VectorCraft opens it as if you had dropped it on the page. `openFile` returns as soon as the file is queued, not when it has opened, so wait until the new document shows up in `docInspect()` before you send commands that change it.
 - **Saving.** Saves and exports download as usual. Call `vectorcraft.captureDownloads(true)` first to keep them in the page instead. `vectorcraft.files()` then lists them, with their sizes, and `await vectorcraft.readFile("logo.png")` returns a file's bytes. The page keeps the 16 most recent.
 - **Keep the tab visible.** VectorCraft answers each call on its next frame. In a hidden tab, calls can wait until they fail after 30 seconds.
 - **Any script can use it.** Any script running on the page can use `window.vectorcraft`, the same as the page's own scripts.
