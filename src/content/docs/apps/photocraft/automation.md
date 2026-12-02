@@ -32,6 +32,7 @@ Run `photocraft-cli --help` to see every subcommand, and `photocraft-cli <subcom
 | `droplet` | Run a PhotoCraft droplet on files or folders |
 | `commands` | List every command and its settings |
 | `mcp` | Start the MCP server for an AI assistant |
+| `serve` | Keep one PhotoCraft session open and take commands as JSON lines |
 
 For example, to sharpen a PSD, add a Curves adjustment layer and save a PNG:
 
@@ -43,6 +44,24 @@ photocraft-cli run wave.psd \
 ```
 
 To find a command's name and settings, run `photocraft-cli commands`.
+
+## Keep one session open for many edits
+
+`run` starts PhotoCraft for every call. For a script or an agent that makes many edits in a row, `photocraft-cli serve` is faster: it keeps one session open, with no window, and reads one JSON request per line on standard input. Give it the same read and write folders as `mcp`:
+
+```bash
+photocraft-cli serve --automation-read-root /path/to/project --automation-write-root /path/to/project
+```
+
+Then send requests, one per line. Paths are relative to those folders:
+
+```json
+{"id": 1, "method": "doc.open", "params": {"path": "wave.psd"}}
+{"id": 2, "method": "engine.execute", "params": {"command": "filter.sharpen.smartSharpen", "params": {"amount": 80}}}
+{"id": 3, "method": "doc.save", "params": {"path": "wave-final.png"}}
+```
+
+Each request gets one reply line with the same `id`. `serve` can also listen on `127.0.0.1` with `--port <port>`, and add GPU acceleration with `--gpu`. The [headless server section of the control protocol](https://github.com/storytold/photocraft/blob/main/docs/control-protocol.md#headless-server) lists every method, the reply format and how a TCP connection signs in.
 
 ## Connect an AI assistant
 
@@ -82,3 +101,4 @@ To stop agents from connecting to the app, turn off **Allow agent control** in *
 
 - [MCP conventions](https://github.com/storytold/photocraft/blob/main/docs/mcp.md): every tool the MCP server offers.
 - [Command-line interface](https://github.com/storytold/photocraft/blob/main/book/src/automation/cli.md): the subcommands and their options.
+- [Headless server](https://github.com/storytold/photocraft/blob/main/docs/control-protocol.md#headless-server): every `serve` method and its settings.
