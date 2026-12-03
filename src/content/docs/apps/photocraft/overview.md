@@ -44,6 +44,7 @@ PhotoCraft works offline. It doesn't need an account.
 - [Workflows](/apps/photocraft/workflows/): adjustments, selections, masks, text, filters and export.
 - [File formats](/apps/photocraft/file-formats/): what PhotoCraft opens, saves and exports.
 - [Automation and AI agents](/apps/photocraft/automation/): the command-line tool and the MCP server.
+- [Variables, data sets and preflight](/apps/photocraft/variables-and-data-sets/): templated variations from CSV data sets, automation roots and memory preflight.
 - [Troubleshooting](/apps/photocraft/troubleshooting/): fix common problems.
 
 [PhotoCraft on GitHub](https://github.com/storytold/photocraft) · [Product page](https://getartcraft.com/apps/photocraft)
