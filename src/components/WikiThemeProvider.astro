@@ -1,9 +1,21 @@
 <script is:inline>
+  // The colour scheme follows the system unless the reader picked one (stored as `wiki-theme`). The
+  // `color-scheme` meta tells the browser which scheme its own UI (scroll bars, form controls) takes:
+  // `light dark` follows the system, `light` or `dark` pin the reader's choice.
   (() => {
-  let wikiTheme = 'dark';
+  let stored = null;
   try {
-    if (localStorage.getItem('wiki-theme') === 'light') wikiTheme = 'light';
+    const value = localStorage.getItem('wiki-theme');
+    if (value === 'light' || value === 'dark') stored = value;
   } catch { /* Private browsing can block storage. */ }
-  document.documentElement.dataset.theme = wikiTheme;
+  const system = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+  document.documentElement.dataset.theme = stored ?? system;
+  let meta = document.querySelector('meta[name="color-scheme"]');
+  if (!meta) {
+    meta = document.createElement('meta');
+    meta.name = 'color-scheme';
+    document.head.append(meta);
+  }
+  meta.content = stored ?? 'light dark';
   })();
 </script>

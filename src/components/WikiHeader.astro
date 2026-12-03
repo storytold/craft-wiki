@@ -35,11 +35,30 @@
       themeToggle.setAttribute('title', `Switch to ${nextTheme} theme`);
     };
 
+    const systemScheme = window.matchMedia('(prefers-color-scheme: light)');
+    const colorSchemeMeta = () => document.querySelector('meta[name="color-scheme"]');
+
+    // With no stored choice the page follows the system scheme as it changes.
+    systemScheme.addEventListener('change', () => {
+      let stored = null;
+      try { stored = localStorage.getItem('wiki-theme'); } catch { /* Private browsing can block storage. */ }
+      if (stored === 'light' || stored === 'dark') return;
+      requestedTheme = systemScheme.matches ? 'light' : 'dark';
+      root.dataset.theme = requestedTheme;
+      updateThemeLabel();
+    });
+
     themeToggle.addEventListener('click', () => {
       requestedTheme = requestedTheme === 'light' ? 'dark' : 'light';
       const applyTheme = () => {
         root.dataset.theme = requestedTheme;
-        try { localStorage.setItem('wiki-theme', requestedTheme); } catch { /* Private browsing can block storage. */ }
+        // Choosing the system's own scheme goes back to following the system; the other one is stored.
+        const followsSystem = requestedTheme === (systemScheme.matches ? 'light' : 'dark');
+        try {
+          if (followsSystem) localStorage.removeItem('wiki-theme');
+          else localStorage.setItem('wiki-theme', requestedTheme);
+        } catch { /* Private browsing can block storage. */ }
+        colorSchemeMeta()?.setAttribute('content', followsSystem ? 'light dark' : requestedTheme);
         updateThemeLabel();
       };
 
