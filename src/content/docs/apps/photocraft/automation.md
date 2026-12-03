@@ -61,7 +61,7 @@ Then send requests, one per line. Paths are relative to those folders:
 {"id": 3, "method": "doc.save", "params": {"path": "wave-final.png"}}
 ```
 
-Each request gets one reply line with the same `id`. `serve` can also listen on `127.0.0.1` with `--port <port>`, and add GPU acceleration with `--gpu`. The [headless server section of the control protocol](https://github.com/storytold/photocraft/blob/main/docs/control-protocol.md#headless-server) lists every method, the reply format and how a TCP connection signs in.
+Each request gets one reply line with the same `id`. `serve` can also listen on `127.0.0.1` with `--port <port>`, and add GPU acceleration with `--gpu`. Without `--port`, it also listens there when the `PHOTOCRAFT_CONTROL_PORT` environment variable is set, so leave that unset to use standard input as above. The [headless server section of the control protocol](https://github.com/storytold/photocraft/blob/main/docs/control-protocol.md#headless-server) lists every method, the reply format and how a TCP connection signs in.
 
 ## Connect an AI assistant
 
