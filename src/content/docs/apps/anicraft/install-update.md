@@ -63,10 +63,14 @@ AniCraft stores your preferences, custom shortcuts, and documents outside the ap
 
 ## Build from source
 
-To compile AniCraft locally from source, ensure you have Rust 1.85+ installed:
+To compile AniCraft locally from source, install **Rust 1.95 or newer** (`rustup update`). Both the `main` development branch and the `v0.3.0` release declare `rust-version = "1.95"` in `Cargo.toml`.
 
 ```bash
-git clone https://github.com/storytold/AniCraft.git
-cd AniCraft
-cargo run --release
+git clone https://github.com/storytold/anicraft.git
+cd anicraft
+cargo run --release --locked
 ```
+
+This clones the `main` development branch. To build a tagged release instead, check out its tag before running Cargo (for example, `git checkout v0.3.0`, which also requires Rust 1.95 or newer).
+
+On Linux, install the desktop and ALSA development packages before building (for example, `libxkbcommon-dev`, `libwayland-dev`, `libx11-dev`, `libxrandr-dev`, `libxi-dev`, `libgl1-mesa-dev`, `libgtk-3-dev`, `libasound2-dev`, and `pkg-config` on Debian or Ubuntu; `alsa-lib-devel` on Fedora; `alsa-lib` on Arch Linux and FreeBSD for audio). To build without sound output, run `cargo run --release --locked --no-default-features --features gpu-stage`. See AniCraft's [development guide](https://github.com/storytold/anicraft/blob/main/docs/development.md) for optional font bundling (`CRAFT_FONTS_DIR`) and test options.
