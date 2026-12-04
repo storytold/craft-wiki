@@ -15,6 +15,8 @@ Install the desktop app for the assistant you chose and sign in. [Claude Desktop
 
 Create a dedicated folder such as `Projects/Craft` on a drive with room for downloads and builds. Your assistant will use this folder to check out and build the app.
 
+The starter prompt below also has your assistant create a short instructions file, `AGENTS.md`, at the top of this folder. It sits outside every app's repository and is never committed. Each new chat in the folder starts from the same checklist, and you can add to it as you learn from reviews.
+
 **Claude Code**
 
 - In the upper left, open **Code**, then select **+ New** in the sidebar.
@@ -30,7 +32,7 @@ Create a dedicated folder such as `Projects/Craft` on a drive with room for down
 Send it this message with the link: “Help me contribute to a Craft App. Use this page as a guide and follow the app's contribution rules.” Add the app name and issue link if you have them. You can also paste the starter prompt below directly into your chat.
 
 ```text
-Help me make my first contribution to the Craft Apps. Use the app and issue I give you. If I haven't chosen an app or issue, help me find one small change to start with.
+Help me make my first contribution to the Craft Apps. Use the app and issue I give you. If I haven't named one, start by asking me: “Do you have an app or feature in mind, or should I find a good first fix for you?” Then help me pick one small change.
 
 Find the app and read its repository's README and AGENTS.md, if present. Use its build instructions for my operating system. Take the contribution rules from the current upstream standards below. Read the shared agent rules first, then open the relevant standard as you reach each step.
 
@@ -46,6 +48,14 @@ Sources, assets, and fixtures you can use:
 https://github.com/storytold/craft-contrib/blob/main/standards/clean-room.md
 Opening a pull request (PR) and following up during review:
 https://github.com/storytold/craft-contrib/blob/main/standards/pull-requests.md
+
+Before step 1, check this workspace folder for an AGENTS.md at its top level. If there isn't one, create it there, outside any repository. Beside it, add a CLAUDE.md containing only @AGENTS.md, so Claude Code reads the same file. Never commit either file. Follow AGENTS.md in every session, and add lessons from reviews to it when I agree. Start it with this checklist for every change:
+- Before building or copying the app's data types by hand, read their documentation and the helpers beside them. Reuse the app's own logic for the same job.
+- When a change touches saved files, IDs, or anything another part of the app reads, test it through the app's own open, edit, save and reopen path. Include older project files when the repository has them.
+- Compare values as the program reads them, not as raw JSON or text.
+- When a change opens, writes, renames or locks files, or handles paths, run its tests on every operating system it affects. If you can't, say so in the PR.
+- Before showing me the changes, review the final diff as a skeptical reviewer would.
+- Keep a short note for each PR with its state and next step. Check GitHub again before acting on the note.
 
 1. Pick up the work
 Check the issue comments, recent commits, and existing PRs for overlap. Follow the claims standard to claim the issue or ask to take over an existing PR. When building on someone else's work, preserve their authorship and give credit as the standard describes. Draft any GitHub comments for me to review before posting.
