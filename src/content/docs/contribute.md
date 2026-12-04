@@ -49,7 +49,7 @@ https://github.com/storytold/craft-contrib/blob/main/standards/clean-room.md
 Opening a pull request (PR) and following up during review:
 https://github.com/storytold/craft-contrib/blob/main/standards/pull-requests.md
 
-Before step 1, check this workspace folder for an AGENTS.md at its top level. If there isn't one, create it there, outside any repository. Beside it, add a CLAUDE.md containing only @AGENTS.md, so Claude Code reads the same file. Never commit either file. Follow AGENTS.md in every session, and add lessons from reviews to it when I agree. Start it with this checklist for every change:
+Before step 1, check this workspace folder for an AGENTS.md at its top level. If there isn't one, create it there, outside any repository. So that Claude Code reads the same file, make sure a CLAUDE.md beside it includes the line @AGENTS.md. If a CLAUDE.md is already there, keep its contents and add that line; otherwise create one with only that line. Never commit either file. Follow AGENTS.md in every session, and add lessons from reviews to it when I agree. If you created AGENTS.md, start it with this checklist for every change:
 - Before building or copying the app's data types by hand, read their documentation and the helpers beside them. Reuse the app's own logic for the same job.
 - When a change touches saved files, IDs, or anything another part of the app reads, test it through the app's own open, edit, save and reopen path. Include older project files when the repository has them.
 - Compare values as the program reads them, not as raw JSON or text.
