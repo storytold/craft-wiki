@@ -161,6 +161,7 @@ Other tools in the same area:
 - **File › Automate › Fit Image…** fits the image inside a width and height you set.
 - **File › Automate › Contact Sheet II…** places a folder of images as thumbnails on one sheet.
 - **File › Export › Layers to Files…** and **File › Export › Artboards to Files…** save each layer or artboard as its own file.
+- **Image › Variables** and **File › Export › Data Sets as Files…** generate templated variations from CSV data sets. See [Variables, data sets and preflight](/apps/photocraft/variables-and-data-sets/).
 
 A recorded **Image Size** step doesn't resize batches correctly yet. See [Known problems, not fixed yet](/apps/photocraft/troubleshooting/#known-problems-not-fixed-yet).
 
