@@ -15,7 +15,7 @@ Install the desktop app for the assistant you chose and sign in. [Claude Desktop
 
 Create a dedicated folder such as `Projects/Craft` on a drive with room for downloads and builds. Your assistant will use this folder to check out and build the app.
 
-The starter prompt below also has your assistant create a short instructions file, `AGENTS.md`, at the top of this folder. It sits outside every app's repository and is never committed. Each new chat in the folder starts from the same checklist, and you can add to it as you learn from reviews.
+The starter prompt below also has your assistant create a short instructions file, `AGENTS.md`, at the top of this folder. It sits outside every app's repository and is never committed. Each new chat in the folder starts from the same checklist, and you can add to it as you learn from reviews. Start new chats from this workspace folder, as set up below, not from inside an app's own folder: Codex reads `AGENTS.md` only from the folder a chat opens in and the repository below it.
 
 **Claude Code**
 
@@ -49,7 +49,7 @@ https://github.com/storytold/craft-contrib/blob/main/standards/clean-room.md
 Opening a pull request (PR) and following up during review:
 https://github.com/storytold/craft-contrib/blob/main/standards/pull-requests.md
 
-Before step 1, check this workspace folder for an AGENTS.md at its top level. If there isn't one, create it there, outside any repository. So that Claude Code reads the same file, make sure a CLAUDE.md beside it includes the line @AGENTS.md. If a CLAUDE.md is already there, keep its contents and add that line; otherwise create one with only that line. Never commit either file. Follow AGENTS.md in every session, and add lessons from reviews to it when I agree. If you created AGENTS.md, start it with this checklist for every change:
+Before step 1, check this workspace folder for an AGENTS.md at its top level. If there isn't one, create it there, outside any repository. So that Claude Code reads the same file, make sure a CLAUDE.md beside it includes the line @AGENTS.md. If a CLAUDE.md is already there, keep its contents and add that line; otherwise create one with only that line. Never commit either file. Follow AGENTS.md in every session, and add lessons from reviews to it when I agree. If a session starts inside an app checkout instead of this workspace folder, read the workspace AGENTS.md before doing anything else. If you created AGENTS.md, start it with this checklist for every change:
 - Before building or copying the app's data types by hand, read their documentation and the helpers beside them. Reuse the app's own logic for the same job.
 - When a change touches saved files, IDs, or anything another part of the app reads, test it through the app's own open, edit, save and reopen path. Include older project files when the repository has them.
 - Compare values as the program reads them, not as raw JSON or text.
