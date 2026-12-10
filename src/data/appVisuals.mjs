@@ -16,6 +16,7 @@ export const appVisuals = {
   stencilcraft: { name: 'StencilCraft', type: 'CUT PREPARATION', caption: 'Vinyl, stencil & laser cut studio', hero: 'hero.webp', color: '#702387', inkLight: '#5c1870', inkDark: '#cf98e0' },
   wordcraft: { name: 'WordCraft', type: 'WORD PROCESSING', caption: 'Word processing', hero: 'hero.webp', color: '#4c6ef5', inkLight: '#253e99', inkDark: '#8da2fb' },
   soundcraft: { name: 'SoundCraft', type: 'DIGITAL AUDIO', caption: 'Digital audio workstation', hero: 'mix.webp', color: '#14a9c4', inkLight: '#0b6f82', inkDark: '#52d1ea' },
+  loopcraft: { name: 'LoopCraft', type: 'MUSIC PRODUCTION', caption: 'Pattern-based music workstation', hero: 'hero.webp', color: '#8a4dea', inkLight: '#5b21b6', inkDark: '#c4a5fa' },
   deckcraft: { name: 'DeckCraft', type: 'PRESENTATIONS', caption: 'Presentations & slide shows', hero: 'editor.webp', color: '#f26b1d', inkLight: '#ad4306', inkDark: '#ff9657' },
   cadcraft: { name: 'CADCraft', type: 'CAD & DRAFTING', caption: 'Computer-aided design & drafting', hero: 'layout.webp', color: '#14a3c7', inkLight: '#09596d', inkDark: '#4cc7e6' },
   gridcraft: { name: 'GridCraft', type: 'SPREADSHEETS', caption: 'Spreadsheets & data analysis', hero: 'hero-sales.webp', color: '#1f9d55', inkLight: '#136938', inkDark: '#5ee089' },
@@ -28,7 +29,7 @@ export const appVisuals = {
 export const homeAppOrder = [
   'artcraft-studio', 'photocraft', 'vectorcraft', 'lightcraft', 'designcraft',
   'figcraft', 'texturecraft', 'materialcraft', 'stencilcraft', 'filmcraft', 'effectcraft', 'anicraft',
-  'soundcraft', 'cadcraft', 'wordcraft', 'gridcraft', 'deckcraft', 'pdfcraft',
+  'soundcraft', 'loopcraft', 'cadcraft', 'wordcraft', 'gridcraft', 'deckcraft', 'pdfcraft',
   'craft-anything', 'solidcraft', 'mailcraft',
 ];
 
