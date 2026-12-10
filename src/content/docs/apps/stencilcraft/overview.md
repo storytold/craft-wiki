@@ -36,6 +36,7 @@ It imports SVG, SVGZ, DXF, PDF, EPS, AI and raster images (for tracing), and exp
 
 - [Getting started](/apps/stencilcraft/getting-started/): install StencilCraft, open a starter project, preview kerf and export your first cut file.
 - [Install and update](/apps/stencilcraft/install-update/): install Developer Builds through ArtCraft Launcher, download packages by hand, or build from source.
+- [Create a rosette and decorative label](/apps/stencilcraft/create-geometric-and-label-artwork/): two step-by-step artwork exercises.
 - [Workflows](/apps/stencilcraft/workflows/): kerf compensation, tiling, path tools, exports, the CLI and AI assistants.
 - [Troubleshooting](/apps/stencilcraft/troubleshooting/): fix common problems and check current limitations.
 
