@@ -98,6 +98,7 @@ The SolidCraft guide has a page for most of these.
 Every action in SolidCraft is a command, so scripts and AI assistants can run them too.
 
 - From the command line: `solidcraft-cli run bracket.json --out bracket.step` builds a JSON design and exports it without the app.
+  To try this with a known input, download the [v0.58.0 bracket example](https://github.com/tangency-labs/solidcraft/blob/v0.58.0/examples/bracket.json) as `bracket.json` and run the command from that folder. Open the STEP file and measure the two mounting holes. Their expected diameter is 8 mm and their centres are 30 mm apart. In a copy of the JSON, move the second centre from `[25, -45]` to `[25, -40]`, export to a different filename, and check for 25 mm between centres. The independent [SolidCraft Guide walkthrough](https://solidcraftguide.com/solidcraft-mounting-bracket-example) shows where those dimensions come from and how to distinguish centre spacing from the gap between hole edges.
 - From an AI assistant: `solidcraft-cli mcp` starts a Model Context Protocol (MCP) server with tools for creating CAD models and changing parameters.
 
 There are two ways to connect:
