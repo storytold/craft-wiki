@@ -59,6 +59,9 @@ Exports and bounces run in the background so you can keep working while LoopCraf
 
 LoopCraft's command-line tool, `loopcraft-cli`, includes an [MCP](https://modelcontextprotocol.io) server (`loopcraft-cli mcp`) so Claude and other AI assistants can inspect project state, sequence drums, write notes, arrange clips, tweak mixer effects, run scripts and render audio.
 
+- **Windows and macOS Developer Builds**: nightly archives do not bundle the CLI yet, so [build `loopcraft-cli` from source](/apps/loopcraft/install-update/#build-from-source) first.
+- **Linux nightly packages**: `.deb`, `.rpm` and Arch nightly packages install the binary as `loopcraft-nightly-cli` — use `loopcraft-nightly-cli` in place of `loopcraft-cli` below.
+
 Add it to Claude Code:
 
 ```bash

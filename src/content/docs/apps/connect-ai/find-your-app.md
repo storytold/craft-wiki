@@ -27,7 +27,7 @@ Find your app in this table. Some apps need a folder as well; replace `<folder>`
 | FilmCraft | `filmcraft-cli` | `mcp` | [AI agents](/apps/filmcraft/ai-agents/) |
 | GridCraft | `gridcraft-cli` | `mcp` | [AI agents](/apps/gridcraft/ai-agents/) |
 | LightCraft | `lightcraft-cli` | `mcp` `<folder of photos>` | [AI agents](/apps/lightcraft/ai-agents/) |
-| LoopCraft | `loopcraft-cli` | `mcp` | [Workflows](/apps/loopcraft/workflows/#use-it-with-an-ai-assistant) |
+| LoopCraft | `loopcraft-cli` (or `loopcraft-nightly-cli` on nightly Linux packages) | `mcp` | [Workflows](/apps/loopcraft/workflows/#use-it-with-an-ai-assistant) |
 | MailCraft | `mailcraft-cli` | `mcp` `--sample` to try it | [Workflows](/apps/mailcraft/workflows/#ai-agents-mcp) |
 | MaterialCraft | `materialcraft-cli` | `mcp` `--read-root` `<folder>` `--write-root` `<folder>` | [Workflows](/apps/materialcraft/workflows/#use-it-with-an-ai-assistant) |
 | PdfCraft | `pdfcraft-cli` | `mcp` `--root` `<folder>` | [AI agents](/apps/pdfcraft/ai-agents/) |

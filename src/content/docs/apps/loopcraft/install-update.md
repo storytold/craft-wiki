@@ -36,7 +36,7 @@ Download `loopcraft-<ver>-macos-aarch64-nightly.zip` (Apple silicon), unzip it a
 | AppImage                | `loopcraft-<ver>-linux-x86_64.AppImage`         | Runs on most distributions; no install needed |
 | Flatpak                 | `loopcraft-<ver>-linux-x86_64.flatpak`          | Install with `flatpak install --user <file>`  |
 | Debian, Ubuntu          | `loopcraft-<ver>-linux-x86_64.deb`              | Install with `sudo apt install ./<file>`      |
-| Fedora, RHEL, openSUSE  | `loopcraft-<ver>-linux-x86_64.rpm`              | Install with `sudo dnf install ./<file>`      |
+| Fedora, RHEL, openSUSE  | `loopcraft-<ver>-linux-x86_64.rpm`              | Fedora/RHEL: `sudo dnf install ./<file>`; openSUSE: `sudo zypper install ./<file>` |
 | Arch Linux              | `loopcraft-<ver>-linux-x86_64.pkg.tar.zst`      | Install with `sudo pacman -U <file>`          |
 | Tarball                 | `loopcraft-<ver>-linux-x86_64-nightly.tar.gz`   | Unpack anywhere                               |
 
@@ -64,6 +64,12 @@ To build the headless CLI and MCP server as well:
 cargo build --release --locked -p loopcraft-cli
 ```
 
+Cargo writes the executable to `target/release/loopcraft-cli` (`target\release\loopcraft-cli.exe` on Windows). Run it by that path, copy it into a folder on your `PATH`, or install it onto Cargo's `PATH` (`~/.cargo/bin`) with:
+
+```bash
+cargo install --locked --path apps/loopcraft-cli
+```
+
 To include full non-Latin script support (Japanese, Chinese, Korean, Arabic, Hebrew, Thai and more), clone [craft-fonts](https://github.com/storytold/craft-fonts) and set `CRAFT_FONTS_DIR` to its absolute path when building. Published desktop builds already include these fonts.
 
 ## Update
@@ -72,13 +78,14 @@ LoopCraft does not check for updates itself.
 
 - **ArtCraft Launcher**: notifies you when a new build is out and updates LoopCraft in place.
 - **`.deb`, `.rpm`, Arch package, FreeBSD `.pkg`**: install the newer package over the existing one.
-- **AppImage, Flatpak, tarball, macOS or Windows nightly zip**: download the new build and replace the old one.
+- **Flatpak**: download the newer `.flatpak` bundle and reinstall it with `flatpak install --user <file>` (or run `flatpak update` if installed from a configured remote).
+- **AppImage, tarball, macOS or Windows nightly zip**: download the new build and replace the old one.
 
 ## Uninstall
 
 - **Windows**: delete the unpacked portable zip folder (or uninstall from **Settings › Apps** if installed via an installer).
 - **macOS**: move **LoopCraft Nightly** (or **LoopCraft**) from **Applications** to the Trash.
-- **Linux**: remove the package with your package manager, run `flatpak uninstall ai.storyteller.loopcraft` for the Flatpak, or delete the AppImage or unpacked tarball.
+- **Linux**: remove the package with your package manager, run `flatpak uninstall ai.storyteller.loopcraft.nightly` (or `ai.storyteller.loopcraft` for stable builds) for the Flatpak, or delete the AppImage or unpacked tarball.
 - **FreeBSD**: run `sudo pkg delete loopcraft` (or delete the unpacked tarball).
 
-Your `.loopproj` projects and saved audio files are not removed.
+Your `.loopproj` projects and saved audio files are not removed when you uninstall. Files saved inside an unpacked portable folder (such as the Windows nightly zip or a Linux/FreeBSD tarball) are deleted with that folder, so move them out before you delete it.
