@@ -3,7 +3,7 @@ export const apps = [
   ['vectorcraft', 'VectorCraft'], ['filmcraft', 'FilmCraft'], ['lightcraft', 'LightCraft'],
   ['pdfcraft', 'PdfCraft'], ['effectcraft', 'EffectCraft'], ['anicraft', 'AniCraft'], ['designcraft', 'DesignCraft'],
   ['figcraft', 'FigCraft'], ['texturecraft', 'TextureCraft'], ['materialcraft', 'MaterialCraft'],
-  ['stencilcraft', 'StencilCraft'], ['soundcraft', 'SoundCraft'], ['wordcraft', 'WordCraft'], ['deckcraft', 'DeckCraft'],
+  ['stencilcraft', 'StencilCraft'], ['soundcraft', 'SoundCraft'], ['loopcraft', 'LoopCraft'], ['wordcraft', 'WordCraft'], ['deckcraft', 'DeckCraft'],
   ['cadcraft', 'CADCraft'], ['gridcraft', 'GridCraft'], ['craft-anything', 'Craft Anything'],
 ];
 
@@ -12,7 +12,7 @@ export const appCategories = [
   ['AI and generative media', ['artcraft-studio']],
   ['Graphics and design', ['photocraft', 'vectorcraft', 'lightcraft', 'designcraft', 'figcraft', 'texturecraft', 'materialcraft', 'stencilcraft']],
   ['Video and effects', ['filmcraft', 'effectcraft', 'anicraft']],
-  ['Audio', ['soundcraft']],
+  ['Audio', ['soundcraft', 'loopcraft']],
   ['CAD and drafting', ['cadcraft']],
   ['Office', ['wordcraft', 'gridcraft', 'deckcraft', 'pdfcraft']],
   ['Developer tools', ['craft-anything']],
