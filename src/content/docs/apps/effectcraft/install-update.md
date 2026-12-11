@@ -34,9 +34,11 @@ It also offers a desktop shortcut. Later versions install into the same folder. 
 
 ### macOS
 
-Download `effectcraft-<ver>-macos-universal.dmg`, open it, and drag **EffectCraft** to Applications. It runs on Apple silicon and Intel Macs.
+In **Apple menu → About This Mac**, check the chip or processor. For split downloads, choose `aarch64` for Apple silicon or `x86_64` for Intel in place of `<arch>`. If the release lists a `universal` installer, it works on either Mac.
 
-The command-line tool is `effectcraft-cli-<ver>-macos-universal.zip`.
+Download `effectcraft-<ver>-macos-<arch>.dmg`, open it, and drag **EffectCraft** to Applications.
+
+The command-line tool is `effectcraft-cli-<ver>-macos-<arch>.zip`.
 
 ### Linux
 

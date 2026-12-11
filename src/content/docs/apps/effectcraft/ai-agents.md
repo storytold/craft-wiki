@@ -16,7 +16,7 @@ EffectCraft is built so that AI assistants can use it as well as people. Any ass
 Assistants talk to EffectCraft through its command-line tool, `effectcraft-cli`:
 
 - **Windows**: `effectcraft-cli.exe` is next to `effectcraft.exe` in the install folder, `%LOCALAPPDATA%\Programs\ArtCraft\EffectCraft` by default. It isn't on your `PATH`, so use its full path.
-- **macOS**: download `effectcraft-cli-<ver>-macos-universal.zip` from the [release page](https://github.com/storytold/effectcraft/releases/latest).
+- **macOS**: download `effectcraft-cli-<ver>-macos-aarch64.zip` (Apple silicon) or `effectcraft-cli-<ver>-macos-x86_64.zip` (Intel) from the [release page](https://github.com/storytold/effectcraft/releases/latest).
 - **Linux `.deb` and `.rpm`**: it's installed as `/usr/bin/effectcraft-cli`.
 - **Windows portable `.zip`**: `effectcraft-cli.exe` is in the same folder as `effectcraft.exe`.
 - **Linux `.tar.gz`**: it's in the `bin` folder inside the archive.

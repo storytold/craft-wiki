@@ -16,7 +16,7 @@ WordCraft is built so that AI assistants can use it as well as people. Any assis
 Assistants talk to WordCraft through its command-line tool, `wordcraft-cli`:
 
 - **Windows**: `wordcraft-cli.exe` is next to `wordcraft.exe` in the install folder or portable zip.
-- **macOS**: download `wordcraft-cli-<ver>-macos-universal.zip` from the [release page](https://github.com/storytold/wordcraft/releases/latest).
+- **macOS**: download `wordcraft-cli-<ver>-macos-aarch64.zip` (Apple silicon) or `wordcraft-cli-<ver>-macos-x86_64.zip` (Intel) from the [release page](https://github.com/storytold/wordcraft/releases/latest).
 - **Linux `.deb`, `.rpm`, tarball, and FreeBSD**: it's installed alongside the app.
 - **Flatpak**: run it as `flatpak run --command=wordcraft-cli ai.storyteller.wordcraft`.
 - **AppImage**: use the tarball instead, which includes it.

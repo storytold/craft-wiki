@@ -33,9 +33,11 @@ The `.msi` installer installs StencilCraft and adds it to the Start menu. The po
 
 ### macOS
 
-Download `stencilcraft-<ver>-macos-universal.dmg`, open it, and drag **StencilCraft** to **Applications**. It runs natively on Apple silicon and Intel Macs.
+In **Apple menu → About This Mac**, check the chip or processor. For split downloads, choose `aarch64` for Apple silicon or `x86_64` for Intel in place of `<arch>`. If the release lists a `universal` installer, it works on either Mac.
 
-The command-line tool is `stencilcraft-cli-<ver>-macos-universal.zip`.
+Download `stencilcraft-<ver>-macos-<arch>.dmg`, open it, and drag **StencilCraft** to **Applications**.
+
+The command-line tool is `stencilcraft-cli-<ver>-macos-<arch>.zip`.
 
 ### Linux
 
