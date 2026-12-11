@@ -31,7 +31,9 @@ The portable zip needs no installing. It keeps its settings in your user profile
 
 ### macOS
 
-Download `soundcraft-<ver>-macos-universal.dmg`, open it, and drag **SoundCraft** to Applications. It runs on Apple silicon and Intel Macs with macOS 11 (Big Sur) or later, and is signed and notarized by Apple.
+In **Apple menu → About This Mac**, check the chip or processor. For split downloads, choose `aarch64` for Apple silicon or `x86_64` for Intel in place of `<arch>`. If the release lists a `universal` installer, it works on either Mac.
+
+Download `soundcraft-<ver>-macos-<arch>.dmg`, open it, and drag **SoundCraft** to Applications. The app runs on macOS 11 (Big Sur) or later, and is signed and notarized by Apple.
 
 The first time you record, macOS asks whether SoundCraft may use the microphone. Allow it, or recording can't hear your input.
 

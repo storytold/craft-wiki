@@ -213,7 +213,7 @@ To write your own script that runs VectorCraft's commands on the open documents,
 |---|---|
 | Windows (MSI) | `%LOCALAPPDATA%\Programs\ArtCraft\VectorCraft\vectorcraft-cli.exe` for the default install. The installer does not add it to `PATH`. |
 | Linux (deb, rpm) | `/usr/bin/vectorcraft-cli` |
-| macOS | The separate `vectorcraft-cli-<version>-macos-universal.zip` release download. The `.app` holds only the desktop app. |
+| macOS | The separate `vectorcraft-cli-<version>-macos-aarch64.zip` (Apple silicon) or `vectorcraft-cli-<version>-macos-x86_64.zip` (Intel) release download. The `.app` holds only the desktop app. |
 
 | Command | What it does |
 |---|---|

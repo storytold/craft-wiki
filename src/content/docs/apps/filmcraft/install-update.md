@@ -27,9 +27,11 @@ The installers and programs are code-signed.
 
 ### macOS
 
-Download `filmcraft-<ver>-macos-universal.dmg`, open it, and drag **FilmCraft** to Applications. It runs on Apple silicon and Intel Macs, and is signed and notarized by Apple.
+In **Apple menu → About This Mac**, check the chip or processor. For split downloads, choose `aarch64` for Apple silicon or `x86_64` for Intel in place of `<arch>`. If the release lists a `universal` installer, it works on either Mac.
 
-The command-line tool, `filmcraft-cli`, is a separate download on a Mac: `filmcraft-cli-<ver>-macos-universal.zip`. You only need it for [AI agents](/apps/filmcraft/ai-agents/) and scripting.
+Download `filmcraft-<ver>-macos-<arch>.dmg`, open it, and drag **FilmCraft** to Applications. The app is signed and notarized.
+
+The command-line tool, `filmcraft-cli`, is a separate download on a Mac: `filmcraft-cli-<ver>-macos-<arch>.zip`. You only need it for [AI agents](/apps/filmcraft/ai-agents/) and scripting.
 
 ### Linux
 

@@ -29,9 +29,11 @@ The installer installs MaterialCraft for everyone on the computer, into `Program
 
 ### macOS
 
-Download `materialcraft-<ver>-macos-universal.dmg`, open it, and drag **MaterialCraft** to Applications. It runs on Apple silicon and Intel Macs.
+In **Apple menu → About This Mac**, check the chip or processor. For split downloads, choose `aarch64` for Apple silicon or `x86_64` for Intel in place of `<arch>`. If the release lists a `universal` installer, it works on either Mac.
 
-The command-line tool is `materialcraft-cli-<ver>-macos-universal.zip`.
+Download `materialcraft-<ver>-macos-<arch>.dmg`, open it, and drag **MaterialCraft** to Applications.
+
+The command-line tool is `materialcraft-cli-<ver>-macos-<arch>.zip`.
 
 ### Linux
 
