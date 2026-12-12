@@ -6,7 +6,7 @@ const apps = [
   ['VectorCraft', 'vectorcraft'], ['FilmCraft', 'filmcraft'], ['LightCraft', 'lightcraft'],
   ['PdfCraft', 'pdfcraft'], ['EffectCraft', 'effectcraft'], ['AniCraft', 'anicraft'], ['DesignCraft', 'designcraft'],
   ['FigCraft', 'figcraft'], ['TextureCraft', 'texturecraft'], ['MaterialCraft', 'materialcraft'],
-  ['StencilCraft', 'stencilcraft'], ['WordCraft', 'wordcraft'], ['SoundCraft', 'soundcraft'], ['LoopCraft', 'loopcraft'], ['DeckCraft', 'deckcraft'],
+  ['StencilCraft', 'stencilcraft'], ['FontCraft', 'fontcraft'], ['WordCraft', 'wordcraft'], ['SoundCraft', 'soundcraft'], ['LoopCraft', 'loopcraft'], ['DeckCraft', 'deckcraft'],
   ['CADCraft', 'cadcraft'], ['GridCraft', 'gridcraft'], ['Craft Anything', 'craft-anything'],
   ['SolidCraft', 'solidcraft'], ['MailCraft', 'mailcraft'], ['Connect an AI assistant', 'connect-ai'],
 ];

@@ -83,6 +83,8 @@ Use Markdown headings, links, lists, images, and code blocks for the content. Im
 
 Starlight uses the `docsLoader()` and `docsSchema()` in `src/content.config.ts` to load and validate content. A malformed frontmatter field or unsupported schema value can fail the build. Check the Astro build output when adding metadata or MDX components.
 
+The FontCraft icon is the original project artwork from [FontCraft’s 256 px icon](https://github.com/storytold/fontcraft/blob/e79716c44316fc7d86aa5e9fb37d5970b200bafd/assets/app-icon/hicolor/256x256/apps/ai.storyteller.fontcraft.png), used under the [MIT license](public/assets/apps/fontcraft-LICENSE-MIT.txt).
+
 ### Adding or reorganizing an app
 
 The navigation and home page have a small amount of explicit configuration. To add an app:
