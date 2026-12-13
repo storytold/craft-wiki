@@ -1,9 +1,9 @@
 ---
 title: Contribute to the Craft Apps
-description: Set up a project folder and use a coding assistant to get started on your first Craft Apps pull request.
+description: Use a coding assistant to review a small FilmCraft pull request or get started on your own Craft Apps contribution.
 ---
 
-You don't need to know how to code to submit fixes. This guide will get you started.
+You don't need to know how to code to submit fixes. Before adding your own feature, try [reviewing a small FilmCraft change](#try-a-filmcraft-code-review-first) with your AI. You'll learn what makes a change easy to test and help another contributor get feedback.
 
 ## 1. Set up your coding assistant
 
@@ -27,12 +27,32 @@ The starter prompt below also has your assistant create a short instructions fil
 - Select **Codex** in the desktop app. Click **+** beside **Projects**, keep **Local** selected, then click **Next**.
 - Name the project, add your workspace folder under **Source folders**, and click **Create project**. [Codex local project guide](https://learn.chatgpt.com/training/codex-lab/index.html?step=project)
 
+### Try a FilmCraft code review first
+
+A pull request (PR) is a proposed change. Pick a [recent FilmCraft PR](https://github.com/storytold/filmcraft/pulls?q=is%3Apr+is%3Aopen+draft%3Afalse+sort%3Acreated-desc) that you can check in a few steps, like a button that should work after you resize a panel. Or paste this into your assistant and let it find one.
+
+```text
+Walk me through my first FilmCraft code review, one step at a time.
+
+Find a recent open PR at https://github.com/storytold/filmcraft/pulls that needs a first review. Choose a small, non-draft change with a clear expected result. Skip conflicts and PRs waiting on the author. Show me the link, explain what should change in plain language and ask if I'd like to try it.
+
+Read the repository rules, linked issue, discussion and latest changes. Show me which lines change the behavior and why. Help me compare the PR with the current app on my system using a sample project. Ask what I observed. Try one edge case with me and check whether the tests cover it. If we can't run the app, explain what we can check by reading the code.
+
+Recheck the latest commit and existing feedback. Draft a short review for me to edit. Say what we checked, what happened and what remains untested. For a bug, link the relevant lines and include steps to reproduce it and the expected result. Don't invent a problem or repeat an existing comment.
+
+Show me where to leave the review on GitHub. Wait for my permission before posting anything. Don't change code, claim the issue or merge the PR.
+```
+
+You can skip the review or come back to it later. When you're ready to work on your own idea, continue below.
+
 ## 2. Give your AI a link to this webpage
 
-Send it this message with the link: “Help me contribute to a Craft App. Use this page as a guide and follow the app's contribution rules.” Add the app name and issue link if you have them. You can also paste the starter prompt below directly into your chat.
+For your own contribution, send your assistant this message with the link: “Help me contribute to a Craft App. Use this page as a guide and follow the app's contribution rules.” Add the app name and issue link if you have them. You can also paste the starter prompt below directly into your chat.
 
 ```text
 Help me make my first contribution to the Craft Apps. Use the app and issue I give you. If I haven't named one, start by asking me: “Do you have an app or feature in mind, or should I find a good first fix for you?” Then help me pick one small change.
+
+Before starting my own feature, offer to walk me through a recent, easy FilmCraft code review. If I agree, follow the “Try a FilmCraft code review first” prompt at https://craft.wiki/contribute/#try-a-filmcraft-code-review-first. If I skip it or have already done one, go straight to my contribution. Keep my original idea handy so we can return to it after the review.
 
 Find the app and read its repository's README and AGENTS.md, if present. Use its build instructions for my operating system. Take the contribution rules from the current upstream standards below. Read the shared agent rules first, then open the relevant standard as you reach each step.
 
