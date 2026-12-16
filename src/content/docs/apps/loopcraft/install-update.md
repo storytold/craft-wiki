@@ -27,7 +27,7 @@ Download `loopcraft-<ver>-windows-x86_64-nightly.zip`, unpack it and run `loopcr
 
 ### macOS
 
-Download `loopcraft-<ver>-macos-aarch64-nightly.zip` (Apple silicon), unzip it and move **LoopCraft Nightly** to **Applications**.
+Download `loopcraft-<ver>-macos-aarch64-nightly.zip` for Apple silicon or `loopcraft-<ver>-macos-x86_64-nightly.zip` for Intel when both builds are listed. Unzip it and move **LoopCraft Nightly** to **Applications**.
 
 ### Linux
 

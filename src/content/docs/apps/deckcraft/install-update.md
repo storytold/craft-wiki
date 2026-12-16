@@ -27,7 +27,9 @@ The installer's first page asks who to install DeckCraft for. **Only for me** is
 
 ### macOS
 
-Download `deckcraft-<ver>-macos-universal.dmg`, open it, and drag **DeckCraft** to Applications. It runs on Apple silicon and Intel Macs, macOS 11 or later.
+In **Apple menu → About This Mac**, check the chip or processor. For split downloads, choose `aarch64` for Apple silicon or `x86_64` for Intel in place of `<arch>`. If the release lists a `universal` installer, it works on either Mac.
+
+Download `deckcraft-<ver>-macos-<arch>.dmg`, open it, and drag **DeckCraft** to Applications. Requires macOS 11 or later.
 
 ### Linux
 

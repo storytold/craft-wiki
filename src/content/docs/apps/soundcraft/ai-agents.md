@@ -16,7 +16,7 @@ SoundCraft is built so that AI assistants can use it as well as people. Everythi
 Assistants talk to SoundCraft through its command-line tool, `soundcraft-cli`:
 
 - **Windows**: `soundcraft-cli.exe` is next to `soundcraft.exe` in the install folder or portable zip.
-- **macOS**: download `soundcraft-cli-<ver>-macos-universal.zip` from the [release page](https://github.com/storytold/soundcraft/releases/latest). The app itself doesn't include it.
+- **macOS**: download `soundcraft-cli-<ver>-macos-aarch64.zip` (Apple silicon) or `soundcraft-cli-<ver>-macos-x86_64.zip` (Intel) from the [release page](https://github.com/storytold/soundcraft/releases/latest). The app itself doesn't include it.
 - **Linux `.deb`, `.rpm`, Arch package, tarball, and FreeBSD**: it's installed alongside the app.
 - **Flatpak**: run it as `flatpak run --command=soundcraft-cli ai.storyteller.soundcraft`.
 - **AppImage**: use the tarball instead, which includes it.

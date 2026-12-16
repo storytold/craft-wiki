@@ -19,7 +19,7 @@ Assistants talk to GridCraft through its command-line tool, `gridcraft-cli`:
 - **Linux `.deb`, `.rpm`, Arch package, tarball, and FreeBSD**: it's installed alongside the app.
 - **Flatpak**: run it as `flatpak run --command=gridcraft-cli ai.storyteller.gridcraft`.
 - **AppImage**: use the tarball instead, which includes it.
-- **macOS**: the app doesn't include it. Look for `gridcraft-cli-<ver>-macos-universal.zip` on the [release page](https://github.com/storytold/gridcraft/releases); not every release has one.
+- **macOS**: the app doesn't include it. Look for `gridcraft-cli-<ver>-macos-aarch64.zip` (Apple silicon) or `gridcraft-cli-<ver>-macos-x86_64.zip` (Intel) on the [release page](https://github.com/storytold/gridcraft/releases); not every release has one.
 
 Every assistant below starts GridCraft with the same command: `gridcraft-cli mcp`. If the assistant can't find `gridcraft-cli`, use its full path, for example `C:\Users\you\AppData\Local\Programs\ArtCraft\GridCraft\gridcraft-cli.exe`. Desktop apps often need the full path even when your terminal doesn't.
 

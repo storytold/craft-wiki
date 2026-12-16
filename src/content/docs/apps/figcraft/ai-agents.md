@@ -16,7 +16,7 @@ Every menu item, tool and drag in FigCraft runs a command, and AI assistants can
 Assistants talk to FigCraft through its command-line tool, `figcraft-cli`:
 
 - **Windows**: `figcraft-cli.exe` is next to `figcraft.exe` in the install folder or portable zip.
-- **macOS**: download `figcraft-cli-<ver>-macos-universal.zip` from the [release page](https://github.com/storytold/figcraft/releases/latest).
+- **macOS**: download `figcraft-cli-<ver>-macos-aarch64.zip` (Apple silicon) or `figcraft-cli-<ver>-macos-x86_64.zip` (Intel) from the [release page](https://github.com/storytold/figcraft/releases/latest).
 - **Linux `.deb`, `.rpm`, `.pkg.tar.zst`, tarball, and FreeBSD**: it's installed alongside the app.
 - **AppImage**: run it as `/path/to/FigCraft.AppImage cli`, so `figcraft-cli mcp` becomes `/path/to/FigCraft.AppImage cli mcp`.
 - **Flatpak**: run it as `flatpak run --command=figcraft-cli ai.storyteller.figcraft`.

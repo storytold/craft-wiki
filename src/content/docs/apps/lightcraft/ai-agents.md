@@ -11,7 +11,7 @@ Everything you can do in LightCraft's menus, sliders and tools is a command. An 
 [Connect an AI assistant](/apps/connect-ai/overview/) walks you through it step by step.
 :::
 
-The MCP server is part of `lightcraft-cli`, LightCraft's command-line tool. The Windows installer and the Linux `.deb` and `.rpm` packages include it (on Linux it is `/usr/bin/lightcraft-cli`). On a Mac it is a separate download, `lightcraft-cli-<ver>-macos-universal.zip`, on the [release page](https://github.com/storytold/lightcraft/releases/latest). Use the CLI from the same release as the app.
+The MCP server is part of `lightcraft-cli`, LightCraft's command-line tool. The Windows installer and the Linux `.deb` and `.rpm` packages include it (on Linux it is `/usr/bin/lightcraft-cli`). On a Mac it is a separate download, `lightcraft-cli-<ver>-macos-aarch64.zip` (Apple silicon) or `lightcraft-cli-<ver>-macos-x86_64.zip` (Intel), on the [release page](https://github.com/storytold/lightcraft/releases/latest). Use the CLI from the same release as the app.
 
 ## Without a window
 

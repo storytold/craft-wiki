@@ -27,10 +27,12 @@ Installers and programs are code-signed. The installer sets Craft Anything up fo
 
 ### macOS
 
+In **Apple menu → About This Mac**, check the chip or processor. For split downloads, choose `aarch64` for Apple silicon or `x86_64` for Intel in place of `<arch>`. If the release lists a `universal` installer, it works on either Mac.
+
 | Build | File |
 |---|---|
-| App, universal (Apple silicon and Intel) | `craft-anything-<ver>-macos-universal.dmg` |
-| Command-line tool only, universal | `craft-anything-cli-<ver>-macos-universal.zip` |
+| App | `craft-anything-<ver>-macos-<arch>.dmg` |
+| Command-line tool only | `craft-anything-cli-<ver>-macos-<arch>.zip` |
 
 Both are signed and notarized, and need macOS 11 (Big Sur) or later. The app includes the command-line tool, so you only need the zip to use the command line without the app.
 
