@@ -6,10 +6,10 @@ Craft Wiki is the documentation site for ArtCraft Studio and the Craft Apps, pub
 
 1. Contributors edit Markdown files in this repository, either directly or through the visual editor.
 2. Astro and Starlight turn those files into a static site in `dist/`. The build also bundles the Sveltia editor into the site.
-3. A push to `main` runs a GitHub Actions workflow that calls a Cloudflare deploy hook.
-4. Cloudflare Workers Builds checks out the repository, runs the build, and deploys the generated files as static assets. The Worker serves the public site and editor and handles Discord sign-in; it does not need a database.
+3. A push to `main` starts a Cloudflare Workers Builds run through Cloudflare's GitHub connection.
+4. Workers Builds checks out the repository, runs the build, and deploys the generated files as static assets. The Worker serves the public site and editor and handles Discord sign-in; it does not need a database.
 
-The [Cloudflare hook workflow](.github/workflows/deploy.yml) succeeding means Cloudflare accepted the hook request. Check the Worker's build history separately to confirm that the build and deployment succeeded.
+The **Workers Builds: craft-wiki** check on a `main` commit shows the result. There is no deploy workflow in GitHub Actions.
 
 ## Repository layout
 
@@ -31,7 +31,6 @@ public/admin/config.yml       GitHub backend and app collections
 scripts/prepare-cms.mjs       Copies the installed CMS bundle into public assets
 wrangler.jsonc                Cloudflare Worker configuration
 worker/index.js               Discord sign-in and the editor's GitHub route
-.github/workflows/deploy.yml   GitHub Actions deploy-hook trigger
 ```
 
 `dist/`, `.astro/`, `node_modules/`, and `public/admin/vendor/` are generated and are not committed. The editor bundle is installed from the pinned npm dependency and copied into `public/admin/vendor/` by the build; the deployed editor does not depend on a CMS CDN.
@@ -181,15 +180,13 @@ The current site uses **Cloudflare Workers static assets** with a small Worker f
 
 The Worker name in Cloudflare must match the name in `wrangler.jsonc`. `craft.wiki` must be configured as a custom domain on the Worker in Cloudflare. The repository does not create or manage the Cloudflare account, domain, or Git connection.
 
-For the current hook-based deployment, the repository Actions variable `CLOUDFLARE_DEPLOY_HOOK` contains the Cloudflare build hook URL. `.github/workflows/deploy.yml` calls it on pushes to `main`; it can also be run using **Actions → Trigger Cloudflare deploy → Run workflow**. It needs no repository checkout or GitHub write permissions. If the hook changes, update the variable in **GitHub repository → Settings → Secrets and variables → Actions → Variables**.
-
-If Cloudflare's own Git integration also triggers production builds on every push, the hook workflow can cause an additional build. Choose the trigger arrangement that matches the Cloudflare project settings.
+Cloudflare's GitHub connection starts a production build on every push to `main`. To rebuild without a new commit, use the Worker's build history in Cloudflare.
 
 ### Troubleshooting deployments
 
-- If the workflow fails immediately, check that `CLOUDFLARE_DEPLOY_HOOK` exists and that the hook is active.
-- If the hook succeeds but the site is unchanged, inspect **Workers & Pages → craft-wiki → Deployments → View Build History**. Confirm the build used the intended `main` commit and completed successfully.
-- If the old site remains visible, check the Worker/domain routing and the currently deployed version. The GitHub Actions result alone does not confirm which Cloudflare version is live.
+- If a push to `main` has no **Workers Builds: craft-wiki** check, look for a newer commit first: when several commits land close together, some may not get a check of their own. Otherwise, check that the Worker is still connected to this repository in Cloudflare.
+- If the check fails, or passes but the site is unchanged, inspect **Workers & Pages → craft-wiki → Deployments → View Build History**. Confirm the build used the intended `main` commit and completed successfully.
+- If the old site remains visible, check the Worker/domain routing and the currently deployed version. The check result alone does not confirm which Cloudflare version is live.
 - If `/admin/` fails to load, check that the build copied `public/admin/vendor/` and that `dist/admin/index.html`, `dist/admin/config.yml`, and the CMS bundle exist.
 - If editor sign-in fails, check the token type and scope, and any organization approval. Maintainers need repository write access; contributors instead need permission to create a fork. If saving fails after a successful login, check branch protection, fork synchronization, and the build history.
 
