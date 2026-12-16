@@ -77,6 +77,18 @@ The assistant can then also take screenshots of the window, and click and type i
 The folder limits above don't apply in this mode: the app you started has no such limits yet. Only connect assistants you trust to a running app.
 :::
 
+## Use it in the web version
+
+The web version can't run `soundcraft-cli`, so the setups above don't reach it. Since version 0.21, it gives the page a JavaScript API instead, `window.soundcraft`, with the same commands. An assistant that can run JavaScript in your browser tab, such as one in a browser extension, can use it:
+
+```js
+await soundcraft.commands();                                     // every command SoundCraft has
+await soundcraft.execute("track.new", { kind: "audio", name: "Vocals" });
+const shot = await soundcraft.screenshot();                      // shot.png_base64 is a PNG, as base64
+```
+
+`docInspect()` describes the session and `uiInspect()` the window. The API runs commands and reads state; it has no calls for opening or saving files. `window.soundcraft` appears once SoundCraft has started, so wait for it before calling. SoundCraft answers each call as it draws, so keep its tab visible while the assistant works: in a hidden tab, calls can be slow or fail. Any script running on the page can use `window.soundcraft`, the same as the page's own scripts.
+
 ## Scripts without an assistant
 
 `soundcraft-cli` also runs commands on its own, for example to batch-process sessions:
