@@ -41,7 +41,7 @@ On the **References** tab:
 
 - **Table of Contents**: built from your headings. Update it after you change them.
 - **Footnotes** and **endnotes**.
-- **Citations and bibliography**: in APA, MLA, Chicago or IEEE style. If you keep your sources in Zotero, use the **Citations** tab instead: see [Citations](/apps/wordcraft/citations/).
+- **Citations and bibliography**: in APA, MLA, Chicago or IEEE style. If you keep your sources in a reference library, use the **Citations** tab instead: see [Citations](/apps/wordcraft/citations/).
 - **Captions**, a **table of figures**, **cross-references** and an **index**.
 
 ![The References tab with a table of contents with page numbers on one page and a table, numbered list and link on the next](/assets/uploads/wordcraft/references.webp)

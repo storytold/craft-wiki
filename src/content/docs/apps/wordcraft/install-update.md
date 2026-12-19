@@ -58,7 +58,7 @@ Download `wordcraft-<ver>-freebsd-x86_64.tar.gz` (or `freebsd-aarch64` for ARM64
 
 ### In a browser
 
-`wordcraft-web-<ver>.zip` is the web version. Unpack it onto any web server and open it in a modern browser. The web version checks English spelling only, and can't connect to Zotero.
+`wordcraft-web-<ver>.zip` is the web version. Unpack it onto any web server and open it in a modern browser. The web version checks English spelling only, and can't connect to a [citation provider](/apps/wordcraft/citations/).
 
 ## Update
 
