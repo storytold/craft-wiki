@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-WordCraft's ribbon groups its tools into tabs: **Home**, **Insert**, **Draw**, **Design**, **Layout**, **References**, **Mailings**, **Review**, **View**, **Developer**, **Zotero** and **Help**. Other tabs appear when you select something they apply to, such as **Table Design** for a table. If you can't find a command, type its name into **Search commands and help**.
+WordCraft's ribbon groups its tools into tabs: **Home**, **Insert**, **Draw**, **Design**, **Layout**, **References**, **Mailings**, **Review**, **View**, **Developer**, **Citations** and **Help**. Other tabs appear when you select something they apply to, such as **Table Design** for a table. If you can't find a command, type its name into **Search commands and help**.
 
 ## Format with styles
 
@@ -41,7 +41,7 @@ On the **References** tab:
 
 - **Table of Contents**: built from your headings. Update it after you change them.
 - **Footnotes** and **endnotes**.
-- **Citations and bibliography**: in APA, MLA, Chicago or IEEE style. If you keep your sources in Zotero, see [Zotero](/apps/wordcraft/zotero/).
+- **Citations and bibliography**: in APA, MLA, Chicago or IEEE style. If you keep your sources in Zotero, use the **Citations** tab instead: see [Citations](/apps/wordcraft/citations/).
 - **Captions**, a **table of figures**, **cross-references** and an **index**.
 
 ![The References tab with a table of contents with page numbers on one page and a table, numbered list and link on the next](/assets/uploads/wordcraft/references.webp)

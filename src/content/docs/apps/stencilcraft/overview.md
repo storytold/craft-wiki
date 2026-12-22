@@ -11,7 +11,9 @@ StencilCraft is a desktop studio for preparing vinyl, stencil and laser cut jobs
 StencilCraft is in active development and does not have a stable release yet. Developer Builds (nightlies) are available through ArtCraft Launcher and GitHub Releases, or you can build from source. Expect missing pieces, keep copies of your work, and report bugs on [GitHub](https://github.com/storytold/stencilcraft/issues) or [Discord](https://discord.gg/artcraft).
 :::
 
-![The StencilCraft window showing a botanical stencil layout in dark mode, with the shape toolbar on the left, the canvas and kerf preview in the middle, and the inspector on the right](/assets/uploads/stencilcraft/hero.webp)
+![Three flowers and six diamonds in the dark StencilCraft workspace. The right dock shows Geometry, Operations and Transform.](/assets/uploads/stencilcraft/hero.webp)
+
+[Try your first SVG export](/apps/stencilcraft/getting-started/#open-the-botanical-stencil), no cutter required.
 
 ## What it does
 
@@ -29,13 +31,14 @@ It imports SVG, SVGZ, DXF, PDF, EPS, AI and raster images (for tracing), and exp
 
 ## What you need
 
-- Windows (64-bit, ARM64 or 32-bit), macOS (Apple silicon or Intel), Linux, or FreeBSD 15.1 or later.
+- Windows (x86-64 nightly), macOS (Apple silicon or Intel), Linux, or FreeBSD 15.1 or later.
 - No account or internet connection required to run.
 
 ## Guides
 
 - [Getting started](/apps/stencilcraft/getting-started/): install StencilCraft, open a starter project, preview kerf and export your first cut file.
 - [Install and update](/apps/stencilcraft/install-update/): install Developer Builds through ArtCraft Launcher, download packages by hand, or build from source.
+- [Create a rosette and decorative label](/apps/stencilcraft/create-geometric-and-label-artwork/): two step-by-step artwork exercises.
 - [Workflows](/apps/stencilcraft/workflows/): kerf compensation, tiling, path tools, exports, the CLI and AI assistants.
 - [Troubleshooting](/apps/stencilcraft/troubleshooting/): fix common problems and check current limitations.
 

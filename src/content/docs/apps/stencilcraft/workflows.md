@@ -9,10 +9,19 @@ On a Mac, use **⌘** in place of **Ctrl** in keyboard shortcuts.
 
 ## Design and Make
 
-StencilCraft splits work into two stages:
+Use **Design** to edit the artwork and **Make** to check the sheet and output. On the canvas, a shape can be visible without being assigned to a machine operation. Expand the rows in **Operations** to see what each pass contains.
 
-- **Design**: import vectors or raster images, draw and arrange shapes, run Pathfinder booleans, replicate patterns, edit paths and preview kerf offsets.
-- **Make**: review cut operations and run a live dry-run of the machine command stream before exporting or sending a job to a cutter.
+For SVG or DXF without selecting a cutter, use **Design only** in **Make**. The [first project](/apps/stencilcraft/getting-started/#open-the-botanical-stencil) walks through an SVG export.
+
+## Preview a cutter job
+
+If you have the [CLI](/apps/stencilcraft/install-update/#build-from-source) on your PATH, you can preview the machine commands without sending a job:
+
+```sh
+stencilcraft-cli cut --in "my-stencil.stencilcraft"
+```
+
+Replace the example filename with your project. With no `--device` option this is a dry run. Check the selected model and the passes before proceeding.
 
 ## Kerf compensation
 
@@ -22,7 +31,7 @@ Cutters and lasers remove a thin strip of material (the kerf) along every path. 
 - **Round** joins roll smoothly around outside corners.
 - **Bevel** joins clip sharp outside corners cleanly.
 
-Toggle **Kerf preview** in the desktop app to inspect the compensated geometry before exporting, or apply kerf headlessly with `stencilcraft-cli run --apply-kerf <mm>`.
+Choose **Preview Kerf** in the desktop app to inspect the compensated geometry before exporting, or apply kerf headlessly with `stencilcraft-cli run --apply-kerf <mm>`.
 
 ## Sheet tiling
 

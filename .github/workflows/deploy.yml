@@ -1,8 +1,6 @@
 name: Trigger Cloudflare deploy
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions: {}
@@ -18,10 +16,18 @@ jobs:
           egress-policy: audit
       - name: Trigger Cloudflare build
         env:
-          DEPLOY_HOOK: ${{ vars.CLOUDFLARE_DEPLOY_HOOK }}
+          DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
         run: |
           if [ -z "$DEPLOY_HOOK" ]; then
             echo "CLOUDFLARE_DEPLOY_HOOK is not configured" >&2
             exit 1
           fi
-          curl --fail --silent --show-error --request POST "$DEPLOY_HOOK"
+          status=$(curl --silent --output /dev/null --write-out '%{http_code}' \
+            --connect-timeout 10 --max-time 30 --request POST "$DEPLOY_HOOK") || {
+            echo "Could not reach the Cloudflare deploy hook" >&2
+            exit 1
+          }
+          if [[ "$status" != 2?? ]]; then
+            echo "Cloudflare deploy hook returned HTTP $status" >&2
+            exit 1
+          fi

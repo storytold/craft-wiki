@@ -1,43 +1,27 @@
 ---
-title: Default formatting for new documents
-description: Make new WordCraft documents start with your own font, styles and theme, and reset them.
+title: Default formatting reference
+description: How WordCraft's Normal template works, how to reset it, where it is kept, and commands for AI assistants.
 parent: workflows
 sidebar:
-  order: 1
+  order: 2
 ---
 
-Every new blank document in WordCraft starts from the **Normal template**. Out of the box it uses WordCraft's built-in formatting. Change it once with **Set As Default** and every new blank document after that starts with your font, styles and theme, including after you restart WordCraft.
+Every new blank document in WordCraft starts from the **Normal template**, which holds your default font, styles, theme and page setup. This page covers how the template works. To choose your own defaults, follow [Set up your default new document](/apps/wordcraft/default-new-document/).
 
-Documents you open are never changed. A `.docx`, `.doc`, `.rtf` or `.odt` file keeps its own formatting.
+Until you save a default, WordCraft uses its built-in formatting. The template never holds text, headers, footers or pictures. Documents you open are never changed: a `.docx`, `.doc`, `.rtf` or `.odt` file keeps its own formatting.
 
-## Set your default font
+## Reset to the built-in formatting
 
-1. Open the **Font** dialog: on the **Home** tab, click the small arrow in the corner of the **Font** group.
-2. Choose the font, size and other settings you want.
-3. Click **Set As Default**.
-4. Choose **All documents based on the Normal template?** and click **OK**.
+1. Choose **File › Options › Advanced**.
+2. Under **Default formatting**, click **Reset…**.
 
-If you choose **This document only?** instead, the formatting applies to the open document and the template stays as it was. Click **Cancel** to go back to the Font dialog with your changes still in it.
+   ![The Default formatting section of the Advanced options, with the Reset button outlined](/assets/uploads/wordcraft/default-reset-option.webp)
 
-## Make a changed style the default
+3. Click **Reset** to confirm. Your saved defaults can't be recovered.
 
-To change one style, such as **Normal** or **Heading 1**, for all new documents:
+   ![The Reset Default Formatting question, warning that saved defaults can't be recovered, with Reset and Cancel buttons](/assets/uploads/wordcraft/default-reset-confirm.webp)
 
-1. Right-click the style in the **Styles** gallery on the **Home** tab, or in the **Styles** pane, and choose **Modify…**.
-2. Make your changes.
-3. Tick **New documents based on this template**, then click **OK**.
-
-The open document and the template change together. **Undo** reverses the change in the open document, but the template keeps it: to change your defaults back, set them again or reset them.
-
-## Make a style set and theme the default
-
-1. On the **Design** tab, pick a theme, style set and paragraph spacing.
-2. In the **Document Formatting** group, click **Set as Default**.
-3. Click **OK** to use the current style set and theme for all new documents.
-
-## Go back to WordCraft's built-in formatting
-
-Choose **File › Options › Advanced** and, under **Default formatting**, click **Reset…**. New documents then use WordCraft's built-in formatting again. Your saved defaults can't be recovered, so WordCraft asks before it resets them.
+New documents then use WordCraft's built-in formatting again. Documents you already have aren't changed.
 
 ## Where the template is kept
 
@@ -49,9 +33,19 @@ The template is a Word template file called `Normal.dotx` in WordCraft's setting
 | macOS | `~/Library/Application Support/WordCraft` |
 | Linux and BSD | `$XDG_CONFIG_HOME/wordcraft`, which is `~/.config/wordcraft` unless you've set `XDG_CONFIG_HOME` |
 
+The file doesn't exist until you save your first default. WordCraft only uses a `Normal.dotx` it created itself, so putting your own document there under that name has no effect.
+
 In the web version, the template is saved in your browser's storage for the site. Clearing the site's data removes it.
 
-If the file is damaged, new documents use the built-in formatting and WordCraft shows a message. The next **Set As Default** replaces the damaged file. If WordCraft can't read the file at all, for example because of its permissions, **Set As Default** stops with a message and leaves the file as it is, so your saved defaults aren't lost.
+## If the template is damaged
+
+If the file is damaged, new documents use the built-in formatting and WordCraft shows a message in the status bar. The next **Set As Default** replaces the damaged file.
+
+![The status bar message: The Normal template couldn't be read, so this document uses WordCraft's built-in formatting](/assets/uploads/wordcraft/default-template-damaged.webp)
+
+If WordCraft can't read the file at all, for example because of its permissions, **Set As Default** stops with a message and leaves the file as it is, so your saved defaults aren't lost.
+
+## After a WordCraft update
 
 Once you've saved font, paragraph or style defaults, the template keeps WordCraft's built-in styles as they were at that save. Styles changed in later WordCraft updates don't reach your new documents until you reset the template. A template that holds only page setup doesn't do this.
 

@@ -1,17 +1,21 @@
 ---
-title: Zotero
-description: Add citations and a bibliography from your Zotero library in WordCraft.
+title: Citations
+description: Add citations and a bibliography from your reference library with the Citations tab in WordCraft.
 sidebar:
   order: 5
 ---
 
-WordCraft works with the [Zotero](https://www.zotero.org) desktop app: you get Zotero's own citation dialog, all of its citation styles, and a bibliography that updates itself. There's nothing to install in Zotero. It only needs to be running.
+The **Citations** tab adds citations from your reference library. It works with the [Zotero](https://www.zotero.org) desktop app, the only choice under **Provider** for now: you get Zotero's own citation dialog, all of its citation styles, and a bibliography that updates itself. There's nothing to install in Zotero. It only needs to be running.
+
+In versions before 0.20.0, this tab is called **Zotero**.
+
+To cite without Zotero, use **Insert Citation** on the **References** tab. See [Add references](/apps/wordcraft/workflows/#add-references).
 
 ## Add a citation
 
 1. Open Zotero.
 2. In WordCraft, put the cursor where the citation should go.
-3. On the **Zotero** tab, click **Add/Edit Citation**.
+3. On the **Citations** tab, click **Add/Edit Citation**.
 4. Zotero's citation dialog opens. Search for the source, pick it, and press **Enter**.
 
 The first time, Zotero asks you to choose a citation style for the document.

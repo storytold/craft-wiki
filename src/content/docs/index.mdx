@@ -7,8 +7,11 @@ next: false
 
 import WikiAppCard from '../../components/WikiAppCard.astro';
 import WikiAppShowcase from '../../components/WikiAppShowcase.astro';
+import WikiConnections from '../../components/WikiConnections.astro';
+import WikiSnow from '../../components/WikiSnow.astro';
 
 <div className="wiki-home">
+  <WikiSnow surface="home" />
   <section className="wiki-hero" aria-labelledby="_top">
     <div className="wiki-hero-body">
       <div className="wiki-hero-copy">
@@ -18,15 +21,15 @@ import WikiAppShowcase from '../../components/WikiAppShowcase.astro';
       <WikiAppShowcase />
     </div>
   </section>
-  <div className="wiki-section-heading" id="apps"><div><p className="wiki-eyebrow">THE CRAFT APPS</p><h2>Find your app</h2></div><span>20 APPS</span></div>
+  <div className="wiki-section-heading" id="apps"><div><p className="wiki-eyebrow">THE CRAFT APPS</p><h2>Find your app</h2></div><span>21 APPS</span></div>
 
   <div className="app-categories">
     <section className="app-category">
-      <div className="app-category-heading"><h3>AI and generative media</h3><span className="app-category-count">1 APP</span></div>
-      <div className="app-grid"><WikiAppCard slug="artcraft-studio" /></div>
+      <div className="app-category-heading"><h3>AI and generative media</h3><span className="app-category-count">1 APP · 1 GUIDE</span></div>
+      <div className="app-grid"><WikiAppCard slug="artcraft-studio" /><WikiConnections /></div>
     </section>
     <section className="app-category">
-      <div className="app-category-heading"><h3>Graphics and design</h3><span className="app-category-count">8 APPS</span></div>
+      <div className="app-category-heading"><h3>Graphics and design</h3><span className="app-category-count">9 APPS</span></div>
       <div className="app-grid">
         <WikiAppCard slug="photocraft" />
         <WikiAppCard slug="vectorcraft" />
@@ -36,6 +39,7 @@ import WikiAppShowcase from '../../components/WikiAppShowcase.astro';
         <WikiAppCard slug="texturecraft" />
         <WikiAppCard slug="materialcraft" />
         <WikiAppCard slug="stencilcraft" />
+        <WikiAppCard slug="fontcraft" />
       </div>
     </section>
     <section className="app-category">

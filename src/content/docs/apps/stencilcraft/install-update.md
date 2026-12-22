@@ -15,52 +15,28 @@ StencilCraft has not cut a stable release yet. Signed nightly **Developer Builds
 
 Download it from its [latest release](https://github.com/storytold/craft-launcher/releases/latest), switch to **Developer Builds** (nightlies), and press **Install** on StencilCraft's card.
 
-## By hand
+## Download a nightly
 
-All builds are listed on StencilCraft's [GitHub Releases](https://github.com/storytold/stencilcraft/releases) page. In the file names below, `<ver>` is the release or nightly version tag. `SHA256SUMS.txt` lists a SHA-256 checksum for every file.
+Choose a build on [GitHub Releases](https://github.com/storytold/stencilcraft/releases). The files available can vary by build.
 
-Desktop packages include the command-line tool, `stencilcraft-cli`, alongside the app. On macOS, `stencilcraft-cli` is a separate download.
+| Platform | What to download |
+| --- | --- |
+| Windows (64-bit Intel or AMD) | Choose the Windows x86-64 ZIP. Extract it and run `stencilcraft.exe`. |
+| macOS | Choose the Apple silicon (`aarch64`) or Intel (`x86_64`) ZIP. Unzip it and drag **StencilCraft** to **Applications**. |
+| Linux | Look for your architecture (`x86_64` or `aarch64`) and a package for your distribution, such as a Flatpak, `.deb`, or `.rpm`. |
+| FreeBSD 15.1 or later | Choose the native `.pkg` or tarball for `x86_64` or `aarch64`. |
 
-### Windows
-
-| Your PC                         | Installer                               | Portable                                         |
-|---------------------------------|-----------------------------------------|--------------------------------------------------|
-| Most PCs (64-bit Intel or AMD)  | `stencilcraft-<ver>-windows-x64.msi`    | `stencilcraft-<ver>-windows-x64-portable.zip`    |
-| ARM PCs, such as Snapdragon     | `stencilcraft-<ver>-windows-arm64.msi`  | `stencilcraft-<ver>-windows-arm64-portable.zip`  |
-| 32-bit Windows                  | `stencilcraft-<ver>-windows-x86.msi`    | `stencilcraft-<ver>-windows-x86-portable.zip`    |
-
-The `.msi` installer installs StencilCraft and adds it to the Start menu. The portable `.zip` needs no installation: unpack it and run `stencilcraft.exe`.
-
-### macOS
-
-In **Apple menu → About This Mac**, check the chip or processor. For split downloads, choose `aarch64` for Apple silicon or `x86_64` for Intel in place of `<arch>`. If the release lists a `universal` installer, it works on either Mac.
-
-Download `stencilcraft-<ver>-macos-<arch>.dmg`, open it, and drag **StencilCraft** to **Applications**.
-
-The command-line tool is `stencilcraft-cli-<ver>-macos-<arch>.zip`.
-
-### Linux
-
-| Format                  | File                                            | Notes                                         |
-|-------------------------|-------------------------------------------------|-----------------------------------------------|
-| AppImage                | `stencilcraft-<ver>-linux-x86_64.AppImage`      | Runs on most distributions; no install needed |
-| Flatpak                 | `stencilcraft-<ver>-linux-x86_64.flatpak`       | Install with `flatpak install --user <file>`  |
-| Debian, Ubuntu          | `stencilcraft-<ver>-linux-x86_64.deb`           | Install with `sudo apt install ./<file>`      |
-| Fedora, RHEL, openSUSE  | `stencilcraft-<ver>-linux-x86_64.rpm`           | Install with `sudo dnf install ./<file>`      |
-| Arch Linux              | `stencilcraft-<ver>-linux-x86_64.pkg.tar.zst`   | Install with `sudo pacman -U <file>`          |
-| Tarball                 | `stencilcraft-<ver>-linux-x86_64.tar.gz`        | Unpack anywhere                               |
-
-ARM64 builds (`aarch64` in place of `x86_64`) are also published, along with RISC-V (`riscv64`) packages.
-
-### FreeBSD
-
-FreeBSD 15.1 or later is required. FreeBSD 14.x is not supported.
-
-Download `stencilcraft-<ver>-freebsd-x86_64.tar.gz` (or `freebsd-aarch64` for ARM64) and unpack it.
+Check your download against `SHA256SUMS.txt` when the release provides it.
 
 ## Build from source
 
-StencilCraft builds with Rust 1.95 or newer:
+StencilCraft builds with Rust 1.95 or newer. The Linux desktop build also needs graphics and D-Bus development headers. On Debian or Ubuntu, install them before building the editor.
+
+```bash
+sudo apt install pkg-config libxkbcommon-dev libwayland-dev libx11-dev libxrandr-dev libxi-dev libgl1-mesa-dev libdbus-1-dev
+```
+
+Clone the repository and run the editor.
 
 ```bash
 git clone https://github.com/storytold/stencilcraft.git
@@ -74,17 +50,21 @@ To build the headless CLI as well:
 cargo build --release --locked -p stencilcraft-cli
 ```
 
+The binary is in `target/release/` under the repository directory. Run it from there or add that directory to your shell’s `PATH`. On Windows the executable is `stencilcraft-cli.exe`.
+
 ## Update
 
-StencilCraft does not check for updates itself.
+Use the same installation method when updating.
+
+For a source build, run `git pull --ff-only` on a clean `main` branch, then repeat the editor or CLI build above.
 
 - **ArtCraft Launcher**: notifies you when a new build is out and updates StencilCraft in place.
-- **Installer, DMG, `.deb`, `.rpm`, Arch package**: install the newer package over the existing one.
+- **macOS app, `.deb`, `.rpm`, Arch package**: install the newer package over the existing one.
 - **AppImage, Flatpak, tarball, portable zip**: download the new build and replace the old one.
 
 ## Uninstall
 
-- **Windows**: open **Settings › Apps**, find StencilCraft and choose **Uninstall**. For the portable zip, delete its folder.
+- **Windows**: delete the extracted nightly folder.
 - **macOS**: move **StencilCraft** from **Applications** to the Trash.
 - **Linux**: remove the package with your package manager, run `flatpak uninstall ai.storyteller.stencilcraft` for the Flatpak, or delete the AppImage or unpacked tarball.
 
