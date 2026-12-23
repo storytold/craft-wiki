@@ -79,7 +79,7 @@ The folder limits above don't apply in this mode: the app you started has no suc
 
 ## Use it in the web version
 
-The web version can't run `soundcraft-cli`, so the setups above don't reach it. Since version 0.21, it gives the page a JavaScript API instead, `window.soundcraft`, with the same commands. An assistant that can run JavaScript in your browser tab, such as one in a browser extension, can use it:
+The web version can't run `soundcraft-cli`, so the setups above don't reach it. Since version 0.21, it gives the page a JavaScript API instead, `window.soundcraft`, with the same commands. An assistant that can run JavaScript in your browser tab, such as one in a browser extension that runs its script in the page itself, can use it:
 
 ```js
 await soundcraft.commands();                                     // every command SoundCraft has

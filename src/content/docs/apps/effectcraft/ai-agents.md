@@ -70,6 +70,20 @@ For example:
 - "Add a Gaussian Blur to the title and animate it from 20 to 0."
 - "Render the Intro composition as ProRes with alpha."
 
+## Use it in the web version
+
+The web version can't run `effectcraft-cli`, so the setups above don't reach it. Instead, it gives the page a JavaScript API, `window.effectcraft`, with the same commands. An assistant that can run JavaScript in your browser tab, such as one in a browser extension that runs its script in the page itself, can use it:
+
+```js
+await effectcraft.commands();                                        // every command EffectCraft has
+await effectcraft.execute("layer.newSolid", { color: "#ff8800" });
+const shot = await effectcraft.screenshot();                         // shot.png is a PNG, as base64
+```
+
+`inspect()` describes the window and `renderFrame()` returns a rendered frame. To bring in your own media, use `addFile()` with a file or its web address, and use `readFile()` to get a file's bytes back.
+
+`window.effectcraft` appears before EffectCraft has finished starting, and calls made too early fail, so try again after a moment. Keep its tab visible while the assistant works: in a hidden tab, calls can be slow or fail. Any script running on the page can use `window.effectcraft`, the same as the page's own scripts.
+
 ## Use it without an assistant
 
 `effectcraft-cli` also works on its own. Run `effectcraft-cli --help` to see what it can do. For example, to render a composition from a saved project:
