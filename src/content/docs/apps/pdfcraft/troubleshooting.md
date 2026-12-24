@@ -81,6 +81,16 @@ If a PDF is secured, a notice above the page says so: its security settings limi
 
 If a page stays blank or blurry, or shows wrong or overlapping characters, report it. Attach [the log](#find-the-log) and, if you can share it, the PDF. Say which page and what you see.
 
+## Thai text: what doesn't work yet
+
+PdfCraft shows, finds, copies and exports Thai text correctly, and you can type Thai in comments, text boxes, form fields, headers and footers, and watermarks. These parts don't handle Thai yet:
+
+- **Word count…** gives far too many words, and **Whole words only** in Find still matches inside longer words: both look for spaces between words, and Thai doesn't use them ([#10954](https://github.com/storytold/pdfcraft/issues/10954)). The character counts are right. Search for Thai with **Whole words only** turned off.
+- **Scan & OCR** offers English only, so a scanned Thai page comes out as unreadable text ([#9188](https://github.com/storytold/pdfcraft/issues/9188)).
+- **Edit text** on existing Thai text drops tone marks that sit above a vowel, re-wraps the paragraph, and types at the end of the paragraph instead of where you clicked ([#10957](https://github.com/storytold/pdfcraft/issues/10957)). Press **Escape** to leave without changes. To change the wording, edit the original document and make the PDF again, or add new text with **Fill & Sign › Add text**.
+- Dynamic stamps, such as **APPROVED**, write a Thai name as `?????????`, and the date can run past the stamp's edge ([#10955](https://github.com/storytold/pdfcraft/issues/10955)). The name comes from **Name on new comments** in **Edit › Preferences…**, which starts as your computer's sign-in name. Change it to Latin letters before you place one.
+- In the Thai interface, some buttons cut their labels short, such as **Post**, **Combine** and **Add signature**, and a few labels are still in English ([#10956](https://github.com/storytold/pdfcraft/issues/10956)).
+
 ## Known problems, not fixed yet
 
 - A white window that then closes, on some PCs ([#6500](https://github.com/storytold/pdfcraft/issues/6500)).
