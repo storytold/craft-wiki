@@ -47,6 +47,17 @@ The full, dated picture is in the repository's [status table](https://github.com
 - [Workflows](/apps/boxcraft/workflows/): installs, the console, snapshots and clones, networking, import and export, the CLI and AI assistants.
 - [Troubleshooting](/apps/boxcraft/troubleshooting/): fix guests that don't start, input that seems stuck, and check current limitations.
 
+Task guides, one job per page:
+
+- [Create a machine](/apps/boxcraft/create-a-machine/)
+- [Download an installer](/apps/boxcraft/download-an-installer/)
+- [Change a machine's settings](/apps/boxcraft/change-machine-settings/)
+- [Organize the library](/apps/boxcraft/organize-the-library/)
+- [Use the console](/apps/boxcraft/use-the-console/)
+- [Take and restore snapshots](/apps/boxcraft/take-and-restore-snapshots/)
+- [Forward ports to a guest](/apps/boxcraft/forward-ports-to-a-guest/)
+- [Share folders and the clipboard](/apps/boxcraft/share-folders-and-clipboard/)
+
 [BoxCraft on GitHub](https://github.com/storytold/boxcraft)
 
 BoxCraft is an independent project. It is not affiliated with Oracle or Broadcom, and bundles no guest tools or operating system installers.
