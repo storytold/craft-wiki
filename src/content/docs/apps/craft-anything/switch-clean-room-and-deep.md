@@ -70,11 +70,11 @@ The **Target** card in the **Inspector** shows the current mode in its **Mode** 
 On the command line, `--deep` and `--clean-room` set the mode for one run, whatever Settings say. Put them before the command:
 
 ```bash
-craft-anything-cli --deep triage <file>
-craft-anything-cli --clean-room rebuild https://example.com "Recreate this website"
+craft-anything-cli --deep triage <file>         # reads inside the file
+craft-anything-cli --clean-room triage <file>   # refused: Clean room never looks inside
 ```
 
-A tool that reads inside a file stops in Clean room with a message that names `--deep` as the fix. [Study a file from the command line](/apps/craft-anything/study-a-file-from-the-command-line/) has the details.
+A tool that reads inside a file stops in Clean room with a message that names `--deep` as the fix. [Study a file from the command line](/apps/craft-anything/study-a-file-from-the-command-line/) has the details, and [says how to start the program](/apps/craft-anything/study-a-file-from-the-command-line/#start-the-program) from the Flatpak or the AppImage.
 
 ## Related
 

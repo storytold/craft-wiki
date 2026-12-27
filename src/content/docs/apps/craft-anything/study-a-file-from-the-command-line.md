@@ -11,17 +11,24 @@ parent: workflows
 
 `craft-anything-cli` runs the same tools as the app without opening a window. This guide takes a first look at a file, runs single tools on it, keeps the evidence in a project folder, records an open question and writes a report. None of it needs an AI.
 
-The examples use a small sample program named `thermostat` in the current folder. [Workflows](/apps/craft-anything/workflows/#from-the-command-line) covers the commands that build, and [Troubleshooting](/apps/craft-anything/troubleshooting/) says where the program is on each system.
+The examples use a small sample program named `thermostat` in the current folder. It is not part of Craft Anything: put the path of your own file wherever a command says `thermostat`. [Workflows](/apps/craft-anything/workflows/#from-the-command-line) covers the commands that build, and [Troubleshooting](/apps/craft-anything/troubleshooting/) says where the program is on each system.
 
 ## Start the program
 
-Most installs put `craft-anything-cli` on your path. With the Flatpak, start it like this:
+The examples start the program as `craft-anything-cli`. Two kinds of install start it another way, so replace `craft-anything-cli` at the start of each command:
+
+| Install | Write this in place of `craft-anything-cli` |
+|---|---|
+| Flatpak | `flatpak run --command=craft-anything-cli ai.storyteller.craft-anything` |
+| AppImage | `<AppImage> --cli`, unless you made a link to the AppImage named `craft-anything-cli` |
+
+For example, with the Flatpak:
 
 ```bash
-flatpak run --command=craft-anything-cli ai.storyteller.craft-anything --help
+flatpak run --command=craft-anything-cli ai.storyteller.craft-anything --deep --format text triage thermostat
 ```
 
-The Flatpak can read your home folder but not write to it, so keep project folders and reports in a folder the Flatpak may write to, such as `Documents/Craft Anything`.
+The Flatpak can read your home folder but not write to it. Commands that write a project folder, a report or an evidence file need a folder the Flatpak may write to, such as `Documents/Craft Anything`: change to that folder first and give the file you study by its full path.
 
 ## Options that go before the command
 
@@ -93,7 +100,7 @@ A tool's options can also be given as one JSON object with `--json '{...}'`, fro
 
 ## Keep the evidence in a project folder
 
-Without `--project`, a command does not see the evidence of the command before it. With it, each command adds its evidence to the same folder:
+These commands create `thermostat.cany` in the current folder, so run them in a folder you can write to. Without `--project`, a command does not see the evidence of the command before it. With it, each command adds its evidence to the same folder:
 
 ```bash
 craft-anything-cli --deep --project thermostat.cany triage thermostat
@@ -144,6 +151,14 @@ craft-anything-cli --project thermostat.cany core-evidence-export --path /tmp/th
 ```
 
 `--path` must be a full path. Add `--overwrite` to replace a file that is already there.
+
+On the other computer, copy the file over and load it into a project. The project is created if it is missing:
+
+```bash
+craft-anything-cli --project thermostat.cany core-evidence-import --path /tmp/thermostat-evidence.json
+```
+
+The reply says how many records were imported, which were rejected and how many open questions were added.
 
 ## Related
 

@@ -159,6 +159,8 @@ SHOTS_COMMAND="$SHOTS_WORK/start.sh"
 SHOTS_FLATPAK_ARGS=(--unshare=network "--nofilesystem=xdg-documents/Craft Anything" --nofilesystem=xdg-data/ArtCraft/versions)
 shots_launch   # no file on the command line: Clean room would not open it
 for _ in $(seq 100); do [[ "$(x count)" -ge 1 ]] && break; sleep 0.3; done
+# No window means the app did not start: stop before any picture is replaced.
+[[ "$(x count)" -ge 1 ]] || { echo "error: Craft Anything opened no window; see $SHOTS_WORK/app.log" >&2; exit 1; }
 sleep 3
 x fit 1440 900
 sleep 2
