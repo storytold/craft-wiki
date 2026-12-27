@@ -92,10 +92,24 @@ shots_launch() {
     echo "error: $SHOTS_FLATPAK exited during start; see $SHOTS_WORK/app.log" >&2; exit 1
   fi
   local i; for i in $(seq 300); do
-    (exec 3<>"/dev/tcp/127.0.0.1/$SHOTS_PORT") 2>/dev/null && { sleep "${SHOTS_SETTLE:-2}"; return 0; }
+    if (exec 3<>"/dev/tcp/127.0.0.1/$SHOTS_PORT") 2>/dev/null; then
+      shots_own_listener || { echo "error: port $SHOTS_PORT is held by another program, not $SHOTS_FLATPAK; nothing was sent to it" >&2; exit 1; }
+      sleep "${SHOTS_SETTLE:-2}"; return 0
+    fi
     sleep 0.2
   done
   echo "error: $SHOTS_FLATPAK did not open control port $SHOTS_PORT; see $SHOTS_WORK/app.log" >&2; exit 1
+}
+
+# The port was chosen before the app started, so another program could have taken it since. The token
+# is only sent once the listener is known to be a process on this run's private display.
+shots_own_listener() {
+  command -v ss >/dev/null || return 0   # without ss the check cannot run; the port was free a moment ago
+  local pid
+  for pid in $(ss -Hltnp "sport = :$SHOTS_PORT" 2>/dev/null | grep -o 'pid=[0-9]*' | cut -d= -f2); do
+    grep -qzx "DISPLAY=$SHOTS_DISPLAY" "/proc/$pid/environ" 2>/dev/null && return 0
+  done
+  return 1
 }
 
 # shots_ctl <request json…> | shots_ctl --script file.jsonl: sends control requests, prints the replies.
