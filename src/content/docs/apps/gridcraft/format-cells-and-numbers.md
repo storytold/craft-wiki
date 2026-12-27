@@ -87,7 +87,7 @@ A cell style sets font, fill, border and number format in one step. Use styles f
 - To copy formatting, select a cell that looks right, click **Format Painter** (the brush button next to **Paste**), then select the cells to format. Double-click **Format Painter** to keep it on for several selections.
 - To remove formatting and keep the values, select the cells and choose **Clear › Clear Formats** on the **Home** tab. **Clear** is the eraser button near the right end of the tab.
 
-## Fix a cell that shows ######
+## Fix a cell that shows `######`
 
 A cell shows `######` when its column is too narrow for the formatted number. Select the column and choose **Format › AutoFit Column Width** on the **Home** tab, or choose **Format › Column Width…** to set a width yourself. You can also drag the right edge of the column's heading.
 

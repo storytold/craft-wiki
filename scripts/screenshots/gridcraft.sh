@@ -12,11 +12,14 @@ SHOTS_SIZE=1440x900
 shots_init gridcraft ai.storyteller.gridcraft
 command -v python3 >/dev/null || { echo "error: python3 is not installed" >&2; exit 1; }
 
-# The control channel always wants a token: choose one, so it need not be read from the profile.
-token="$(od -An -N32 -tx1 /dev/urandom | tr -d ' \n')"
-printf '%s' "$token" >"$SHOTS_TOKEN"
-SHOTS_FLATPAK_ARGS=(--env=GRIDCRAFT_CONTROL_TOKEN="$token" --nosocket=cups)
+# The control channel always wants a token: choose one. It reaches the app as an environment
+# variable that flatpak reads from a file descriptor, so its value is on no command line, and
+# shots_ctl reads it from $SHOTS_TOKEN.
+(umask 077; od -An -N32 -tx1 /dev/urandom | tr -d ' \n' >"$SHOTS_TOKEN")
+exec 9< <(printf 'GRIDCRAFT_CONTROL_TOKEN=%s\0' "$(<"$SHOTS_TOKEN")")
+SHOTS_FLATPAK_ARGS=(--env-fd=9 --nosocket=cups)
 shots_launch --control "$SHOTS_PORT"
+exec 9<&-
 
 ctl() { shots_ctl "$@" >/dev/null; }
 run() { ctl "{\"method\":\"$1\",\"params\":${2:-{\}}}"; }          # run <method> [params json]
@@ -42,10 +45,11 @@ snap() {
 # alone: closes every window but the active one.
 new_book() { run file.new; sleep 0.4; alone; zoom 130; }
 alone() {
-  local w
-  for w in $(shots_ctl '{"method":"window.list"}' | node -e '
+  local w windows
+  windows="$(shots_ctl '{"method":"window.list"}')"     # its own line, so a failed request stops the script
+  for w in $(node -e '
       const r = JSON.parse(require("fs").readFileSync(0, "utf8")).result;
-      console.log(r.filter((w) => !w.active).map((w) => w.window).join(" "));'); do
+      console.log(r.filter((w) => !w.active).map((w) => w.window).join(" "));' <<<"$windows"); do
     run window.close "{\"window\":$w,\"force\":true}"
   done
 }
@@ -69,7 +73,8 @@ x.XSync(ctypes.c_void_p(d), 0)
 EOF
 
 # A notice at start (software rendering, for one) would be in every picture: close it.
-if shots_ctl '{"method":"ui.inspect"}' | grep -q '"message":{'; then run ui.key '{"key":"Enter"}'; fi
+state="$(shots_ctl '{"method":"ui.inspect"}')"
+if grep -q '"message":{' <<<"$state"; then run ui.key '{"key":"Enter"}'; fi
 exec_cmd view.theme '{"mode":"light"}'
 
 # The list most guides work on: ten orders.
