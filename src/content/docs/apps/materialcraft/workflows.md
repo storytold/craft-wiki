@@ -7,6 +7,19 @@ sidebar:
 
 On a Mac, use **⌘** in place of **Ctrl** in the shortcuts below.
 
+## Guides
+
+Step-by-step guides for single tasks, with screenshots:
+
+- [Build your first material graph](/apps/materialcraft/build-a-material-graph/)
+- [Add noises and patterns from the Library](/apps/materialcraft/add-noises-and-patterns/)
+- [Blend nodes with a mask](/apps/materialcraft/blend-with-a-mask/)
+- [Make height, normal and roughness maps](/apps/materialcraft/make-height-normal-and-roughness-maps/)
+- [Preview a material in the 3D View](/apps/materialcraft/preview-in-the-3d-view/)
+- [Export texture maps](/apps/materialcraft/export-texture-maps/)
+- [Expose parameters and save presets](/apps/materialcraft/expose-parameters-and-presets/)
+- [Reuse nodes as a graph instance](/apps/materialcraft/reuse-nodes-as-a-graph-instance/)
+
 ## The panels
 
 | Panel | What it's for |
