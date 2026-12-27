@@ -6,10 +6,7 @@ source "$(dirname "$0")/lib.sh"
 SHOTS_SIZE=1440x900
 shots_init photocraft ai.storyteller.photocraft
 
-# The app must not see personal folders (lib.sh adds the same flags; kept here on purpose).
-SHOTS_FLATPAK_ARGS=(--nofilesystem=host --nofilesystem=home --nofilesystem=xdg-documents
-  --nofilesystem=xdg-pictures --nofilesystem=xdg-download --nofilesystem=xdg-music
-  --nofilesystem=xdg-videos --nofilesystem=xdg-desktop)
+# lib.sh starts the app without access to personal folders.
 # PhotoCraft only writes inside its automation roots.
 shots_launch --control "$SHOTS_PORT" --control-token-file "$SHOTS_TOKEN" \
   --automation-read-root "$SHOTS_WORK" --automation-write-root "$SHOTS_WORK"

@@ -77,7 +77,7 @@ A layer with a mode other than **Normal** shows the mode's name at the right of 
 | Compare | **Difference**, **Exclusion**, **Subtract**, **Divide** | Compare two layers, or invert colors through a layer |
 | Color | **Hue**, **Saturation**, **Color**, **Luminosity** | Change only the color of what is below, or only its brightness |
 
-In the picture, the **Sun glow** layer is a soft orange circle. With **Screen** it lightens the sky and the water without hiding them.
+In the picture, the **Sun glow** layer is a soft orange circle. With **Screen** it lightens the sky without hiding it. The **Water** layer is above the group and covers the lower part of the glow.
 
 ## Clip a layer to the layer below
 
