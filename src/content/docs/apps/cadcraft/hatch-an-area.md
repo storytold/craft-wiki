@@ -14,13 +14,24 @@ A hatch fills a closed area with a line pattern, a solid color or a gradient. Th
 
 The hatch is drawn on the current layer, so make a layer for hatching and set it current first. See [Organize a drawing with layers](/apps/cadcraft/organize-with-layers/).
 
+## Draw the gasket
+
+Type these four commands, next to the plate or in a new metric drawing:
+
+```text
+rectang 190,20 240,60
+circle 215,40 10
+circle 198,40 3
+circle 232,40 3
+```
+
 ## Hatch an area
 
 1. Choose **Draw › Hatch...**, click **Hatch** in the **Hatch** group of **Tool Sets**, or type `hatch` or `h`. The **Hatch and Gradient** dialog opens.
 2. On the **Pattern** tab, click a pattern. **SOLID** fills the area completely.
 3. Set the pattern's **Angle** and **Scale**.
 4. Click **Add: Pick points**. The dialog closes so you can reach the drawing.
-5. Click inside the area to fill. The command line reports what it found, such as `4 loop(s)`: the outline and the three holes.
+5. Click inside the area to fill, between the rectangle and the holes. The command line reports what it found, such as `4 loop(s)`: the outline and the three holes.
 6. Click inside more areas if you want, then press **Enter** to return to the dialog. **Boundaries picked** now shows how many areas you chose.
 7. Click **OK**.
 

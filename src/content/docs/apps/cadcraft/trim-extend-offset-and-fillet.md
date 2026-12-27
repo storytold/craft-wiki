@@ -67,7 +67,9 @@ Like Trim, Extend uses every object as a boundary in Quick mode, and has **Bound
 2. Type `r`, then the radius, for example `8`.
 3. Click the two lines that meet at the corner, each near the corner.
 
-CADCraft draws an arc of that radius and shortens both lines to meet it. The radius is kept, so the next `fillet` only needs the two clicks.
+4. Type `fillet` again and click the two lines that meet at the inner corner of the notch.
+
+CADCraft draws an arc of that radius and shortens both lines to meet it. The radius is kept, so the second `fillet` only needs the two clicks. On the plate, the first corner is the lower left one, and the chamfer below goes on the lower right one.
 
 Two of the other options are **Polyline**, to round the corners of a polyline in one step, and **Trim**, to choose whether the lines are shortened.
 

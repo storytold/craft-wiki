@@ -14,6 +14,8 @@ This guide draws the outline of a 120 × 80 mm plate with typed coordinates, the
 
 ## Type the points of a shape
 
+New drawings use inches. The plate is in millimeters, so start a metric drawing first: on the **Start** tab, choose **New (metric)**.
+
 Every prompt that asks for a point accepts typed coordinates. Press **Enter** after each line.
 
 1. Type `line`. The command line asks **Specify first point**.

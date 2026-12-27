@@ -51,6 +51,15 @@ Use **Search for layer** at the top right to find a layer by name, and **All Use
 
 New objects go on the current layer. To change it, open the list at the top of the **Layers** palette and click a layer. Then draw as usual.
 
+To finish the plate's geometry on its layers:
+
+1. Make `HOLES` the current layer. Type `circle 105,15 d 10`, `circle 15,65 d 10` and `circle 75,65 d 10` for three more holes, and `circle 55,40 14` for the center bore.
+2. Make `CENTER` the current layer. Type `line 35,40 75,40` and press **Enter** twice, then `line 55,20 55,60` and **Enter** twice, for the center lines of the bore.
+3. Type `ltscale 0.3` so that the dashes of the center lines are short enough to show at this size.
+4. Make `OUTLINE` the current layer again.
+
+The first hole and the outline were drawn before the layers existed, so they are still on layer `0`. Move them as described next: the hole to `HOLES`, and the lines and arcs of the outline to `OUTLINE`.
+
 The row of buttons above the list has **Layer Properties**, **Make Object's Layer Current**, **Match Layer**, **Previous Layer**, **Isolate**, **Turn Off Layer**, **Freeze Layer**, **Lock Layer** and **Unlock Layer**. Apart from the first, the same commands are in **Format › Layer Tools**.
 
 ## Move objects to another layer

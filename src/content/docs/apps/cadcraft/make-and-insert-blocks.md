@@ -14,13 +14,15 @@ A block is a set of objects saved under a name. Each copy you place is a block r
 
 ## Make a block
 
-1. Draw the objects. For the bolt, type `polygon 6 15,15 i 4` for a hexagon and `circle 15,15 2`.
+1. Make layer `0` the current layer, and draw the objects. For the bolt, type `polygon 6 15,15 i 4` for a hexagon and `circle 15,15 2`.
 2. Choose **Draw › Block › Make...**, click **Create Block** in the **Block** group of **Tool Sets**, or type `block`.
 3. At **Enter block name**, type a name such as `BOLT`.
 4. At **Specify insertion base point**, click or type the point the block is placed by. Here it is the center, `15,15`.
 5. At **Select objects**, click each object, then press **Enter**.
 
 The command line confirms with `Block "BOLT" defined with 2 object(s).` The objects you selected are replaced by a reference to the new block, in the same place.
+
+The reference is on the layer that was current, here `0`. To put it with the holes, select it and choose `HOLES` next to **Layer** in the **Properties** palette. Then make `HOLES` the current layer, so that the bolts you insert next go on it too.
 
 :::tip
 Draw a block's objects on layer `0`. In this example they then take the color of the layer each reference is on, so the bolts on the `HOLES` layer are cyan.

@@ -18,7 +18,7 @@ You draw at full size in model space. A layout is a sheet of paper, and a viewpo
 2. To rename the layout, type `layout`, then `r`. Press **Enter** to accept the current layout, and type the new name.
 3. Choose **File › Page Setup Manager...**, or right-click the tab and choose **Page Setup Manager...**.
 4. Select the layout in the **Layouts** list.
-5. Choose a **Paper size** and an **Orientation**, **Portrait** or **Landscape**. Set **Paper units** to **Millimeters** or **Inches**.
+5. Choose a **Paper size** and an **Orientation**, **Portrait** or **Landscape**. Set **Paper units** to **Millimeters** or **Inches**. For this example, choose an A4 size, **Landscape** and **Millimeters**: the viewport corners below are in millimeters on that sheet.
 6. Close the dialog. The sheet in the drawing area changes to the new size.
 
 `Layout1` and `Layout2` in a new drawing use ANSI A paper and have no viewport. **Insert › Layout › New Layout** asks for a name and adds a layout. In a metric drawing, that layout uses ISO A4 paper and already has one viewport. The **+** next to the tabs also adds a layout.

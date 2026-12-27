@@ -25,7 +25,9 @@ Make a layer for dimensions first and set it current, so that you can hide or re
 
 The command line reports the value, such as `Dimension text = 90`.
 
-To dimension a whole object in one step, press **Enter** at the first prompt, then click a line.
+The plate's lower corners were rounded and beveled, so its bottom line is shorter than the plate. For the overall width, type the corner points instead of clicking: `0,0`, then `120,0`, then a point below the plate such as `60,-14`. The height works the same way with `0,0`, `0,80` and `-14,40`.
+
+To dimension the full length of a line in one step, press **Enter** at the first prompt, then click the line.
 
 To write your own text, type `t` before you place the dimension line, then the text. Type `<>` where the measured value should go, such as `<> REF`. The prompt also offers **Mtext**, **Angle**, **Horizontal**, **Vertical** and **Rotated**.
 

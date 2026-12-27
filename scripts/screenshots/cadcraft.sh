@@ -19,7 +19,9 @@ SHOTS_TOKEN=''
 call() {
   local params="${2:-}" out
   [[ -n "$params" ]] || params='{}'
-  out="$(shots_ctl '{"method":"'"$1"'","params":'"$params"',"token":"'"$TOKEN"'"}')" || { echo "error: $1 $params: $out" >&2; exit 1; }
+  # The request goes through a file in the owner-only folder, so the token is never a program argument.
+  printf '%s\n' '{"method":"'"$1"'","params":'"$params"',"token":"'"$TOKEN"'"}' >"$SHOTS_WORK/run/request.jsonl"
+  out="$(shots_ctl --script "$SHOTS_WORK/run/request.jsonl")" || { echo "error: $1 $params: $out" >&2; exit 1; }
   if [[ "$out" == *'"error":"'* ]]; then echo "error: $1 $params: $out" >&2; exit 1; fi
 }
 run() { local params="${2:-}"; [[ -n "$params" ]] || params='{}'; call engine.execute '{"command":"'"$1"'","params":'"$params"'}'; }
@@ -70,7 +72,6 @@ run erase
 
 # --- Layers -------------------------------------------------------------------------------------
 run linetype '{"load":"CENTER"}'
-run ltscale '{"scale":0.3}'
 run layer.new '{"name":"OUTLINE","color":"white","lineweight":0.5}'
 run layer.new '{"name":"HOLES","color":"cyan"}'
 run layer.new '{"name":"CENTER","color":"red","linetype":"CENTER"}'
@@ -81,14 +82,10 @@ run selectall
 run properties.set '{"layer":"OUTLINE"}'
 run select '{"at":[20,15]}'
 run properties.set '{"layer":"HOLES"}'
-run copy '{"from":[15,15],"to":[105,15]}'
-run select '{"at":[20,15]}'
-run copy '{"from":[15,15],"to":[15,65]}'
-run select '{"at":[20,15]}'
-run copy '{"from":[15,15],"to":[75,65]}'
 run select '{"clear":true}'
 run layer.current '{"name":"HOLES"}'
-typed "circle 55,40 14"
+typed "circle 105,15 d 10" "circle 15,65 d 10" "circle 75,65 d 10" "circle 55,40 14"
+typed "ltscale 0.3"
 run layer.current '{"name":"CENTER"}'
 typed "line 35,40 75,40" "" "line 55,20 55,60" ""
 run layer.current '{"name":"OUTLINE"}'
