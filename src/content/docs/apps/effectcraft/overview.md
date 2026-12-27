@@ -42,6 +42,14 @@ It exports through the Render Queue, and also as Lottie (.json or .lottie) for t
 - [Getting started](/apps/effectcraft/getting-started/): make, animate and render your first composition.
 - [Install and update](/apps/effectcraft/install-update/): download EffectCraft for your system.
 - [Workflows](/apps/effectcraft/workflows/): footage, keyframes, effects, rendering, Lottie and plug-ins.
+  - [Create a composition and add layers](/apps/effectcraft/create-a-composition/)
+  - [Animate with keyframes and easing](/apps/effectcraft/animate-with-keyframes/)
+  - [Draw and animate shape layers](/apps/effectcraft/draw-shape-layers/)
+  - [Animate text](/apps/effectcraft/animate-text/)
+  - [Use masks and track mattes](/apps/effectcraft/masks-and-track-mattes/)
+  - [Apply and adjust effects](/apps/effectcraft/apply-effects/)
+  - [Parent and pre-compose layers](/apps/effectcraft/parent-and-precompose-layers/)
+  - [Render a video](/apps/effectcraft/render-a-video/)
 - [After Effects projects](/apps/effectcraft/after-effects/): bring projects over from After Effects, and back.
 - [AI agents](/apps/effectcraft/ai-agents/): let an AI assistant build and render compositions.
 - [Troubleshooting](/apps/effectcraft/troubleshooting/): fix common problems.
