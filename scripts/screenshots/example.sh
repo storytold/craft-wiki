@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # A template for an app's screenshot script. Copy it to <app>.sh, replace the app slug, the
-# Flatpak id and the steps, and run it: scripts/screenshots/<app>.sh
+# Flatpak id and the steps, and run it: bash scripts/screenshots/<app>.sh
 source "$(dirname "$0")/lib.sh"
 shots_init photocraft ai.storyteller.photocraft
 
