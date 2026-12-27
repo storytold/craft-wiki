@@ -17,8 +17,8 @@ DeckCraft is in alpha. Most features are in place, but some presentations from o
 
 - **Slides**: slide masters and layouts with placeholders, themes with color and font schemes, sections, speaker notes, headers and footers, and custom slide sizes.
 - **Shapes and drawing**: preset shapes with adjust handles, connectors that stay attached, freeform drawing, merging shapes, gradient, picture and pattern fills, shadows, glow, soft edges and reflections.
-- **Text**: font and paragraph formatting, bullets and numbering, columns, WordArt, links, and spelling checked as you type.
-- **Content**: pictures with cropping, tables, charts, SmartArt, icons, equations, audio and video.
+- **Text**: font and paragraph formatting, bullets and numbering, columns, decorative text, links, and spelling checked as you type.
+- **Content**: pictures with cropping, tables, charts, diagrams, icons, equations, audio and video.
 - **Transitions and animations**: slide transitions including Morph, and entrance, emphasis, exit and motion path animations.
 - **Slide shows**: full screen, Presenter View with your notes and the next slide, a pen and laser pointer, and rehearsed timings. See [Slide shows](/apps/deckcraft/slide-shows/).
 - **Review**: comments, spelling, a thesaurus, an accessibility checker, and comparing two versions.

@@ -26,7 +26,7 @@ PRIVATE=(--nofilesystem=host:reset --nofilesystem=host --nofilesystem=home --nof
 # The CLI in the same sandbox and with the same fresh profile as the app; always on the scratch library.
 cli() {
   flatpak run "${PRIVATE[@]}" "${SHOTS_FLATPAK_ARGS[@]}" --command=sh "$SHOTS_FLATPAK" -c \
-    "export XDG_CONFIG_HOME='$SHOTS_WORK/profile/config' XDG_DATA_HOME='$SHOTS_WORK/profile/data' XDG_STATE_HOME='$SHOTS_WORK/profile/state' XDG_CACHE_HOME='$SHOTS_WORK/profile/cache'; exec boxcraft-cli --library '$LIBRARY' \"\$@\"" sh "$@"
+    'p=$1 lib=$2; shift 2; export XDG_CONFIG_HOME="$p/config" XDG_DATA_HOME="$p/data" XDG_STATE_HOME="$p/state" XDG_CACHE_HOME="$p/cache"; exec boxcraft-cli --library "$lib" "$@"' sh "$SHOTS_WORK/profile" "$LIBRARY" "$@"
 }
 uuid() { node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const j=JSON.parse(s);console.log(j.id||j.uuid||(j.machine&&(j.machine.id||j.machine.uuid)))})'; }
 
@@ -167,7 +167,7 @@ shot configuration
 # This script never starts a guest. The console, snapshot tree and shared folder pictures are the
 # BoxCraft project's own (docs/*.png in its repository, taken with its test guests under /var/tmp/demo).
 # With BOXCRAFT_REPO set to a checkout they are converted again; otherwise the committed copies stay.
-if [[ -d "${BOXCRAFT_REPO:-}/docs" ]]; then
+if [[ -n "${BOXCRAFT_REPO:-}" && -d "$BOXCRAFT_REPO/docs" ]]; then
   for pair in guest-ubuntu:console-menu paused:console-paused snapshot-tree:snapshot-tree shared-folders:shared-folders; do
     cwebp -quiet -q 85 "$BOXCRAFT_REPO/docs/${pair%%:*}.png" -o "$SHOTS_OUT/${pair##*:}.webp"
     echo "wrote public/assets/uploads/$SHOTS_APP/${pair##*:}.webp (the project's ${pair%%:*}.png)"

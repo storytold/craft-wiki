@@ -11,7 +11,7 @@ parent: workflows
 
 `craft-anything-cli` runs the same tools as the app without opening a window. This guide takes a first look at a file, runs single tools on it, keeps the evidence in a project folder, records an open question and writes a report. None of it needs an AI.
 
-The examples use a small sample program named `thermostat` in the current folder. It is not part of Craft Anything: put the path of your own file wherever a command says `thermostat`. [Workflows](/apps/craft-anything/workflows/#from-the-command-line) covers the commands that build, and [Troubleshooting](/apps/craft-anything/troubleshooting/) says where the program is on each system.
+The examples use a small sample program named `thermostat` in the current folder. It is not part of Craft Anything: put the path of your own file wherever a command says `thermostat`, in quotes if it contains a space (`"My Files/program"`). [Workflows](/apps/craft-anything/workflows/#from-the-command-line) covers the commands that build, and [Troubleshooting](/apps/craft-anything/troubleshooting/) says where the program is on each system.
 
 ## Start the program
 

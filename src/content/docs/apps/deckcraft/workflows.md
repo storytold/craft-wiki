@@ -45,7 +45,7 @@ On the **Insert** tab:
 - **Shapes**: preset shapes with yellow handles to adjust them, lines and connectors that stay attached when you move shapes. Select two or more shapes to combine them with **Shape Format › Merge Shapes**.
 - **Pictures**: add pictures (PNG, JPEG, GIF, WebP, BMP or TIFF), then crop them and adjust them on the **Picture Format** tab.
 - **Table** and **Chart**: on the **Chart Design** tab, **Edit Data** changes a chart's numbers and **Change Chart Type** its kind.
-- **SmartArt**, **Icons**, **WordArt**, **Equation** and **Symbol**.
+- **Diagram**, **Icons**, **Decorative Text**, **Equation** and **Symbol**.
 - **Video** and **Audio**: they play in the slide show. Select one for the **Playback** tab.
 
 Select a shape and click **Format Pane** on the **Shape Format** tab for its fill, line, shadow, glow, soft edges and reflection. **Selection Pane** lists everything on the slide, so you can pick, hide or rename it.
@@ -108,7 +108,7 @@ On the **View** tab: **Normal**, **Outline View**, **Slide Sorter**, **Notes Pag
 
 - **File › Export › Create PDF Document** makes a PDF of the slides. **Create Handouts** puts several slides on each page.
 - **File › Export › Change File Type** saves as .pptx, .deckcraft, an outline (.txt or .rtf), or the current slide as a PNG or JPEG picture.
-- The **Export** button in the Quick Access Toolbar at the top left also makes PNG pictures of every slide, notes pages as a PDF, or an **Animated GIF** of the whole deck. The dialog lets you choose a **Size**, from Small (640 px wide) to Extra Large (1920 px wide) or a **Custom width**. You can include hidden slides, and for PNG pictures leave the background out with **Transparent background**. For a GIF, also set the slide range under **From slide** and **To slide**, the **Seconds per slide**, and whether it should **Loop forever**.
+- The **Export** button in the Quick Access Toolbar at the top left also makes PNG pictures of every slide, notes pages as a PDF, or an **Animated GIF** of the whole deck. You can include hidden slides, and for PNG pictures leave the background out with **Transparent background**. For a GIF, choose a **Size**, from Small (640 px wide) to Extra Large (1920 px wide) or a **Custom width**, and set the slide range under **From slide** and **To slide**, the **Seconds per slide**, and whether it should **Loop forever**.
 - **File › Print** (**Ctrl+P**) prints slides, notes pages or handouts. See [Print](#print).
 
 Converting between formats can lose some formatting. To share a presentation that must look the same everywhere, export a PDF.

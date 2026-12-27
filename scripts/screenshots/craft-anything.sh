@@ -152,7 +152,8 @@ shot() { grab "$1"; shots_webp "$1"; }
 
 # --- start the app ------------------------------------------------------------------------------
 # lib.sh waits for a control port; this release has none, so a listener of our own answers.
-node -e 'require("net").createServer((s) => s.end()).listen(Number(process.argv[1]), "127.0.0.1")' "$SHOTS_PORT" &
+# DISPLAY: lib.sh accepts a listener on the port only from a process of this run's private display.
+DISPLAY="$SHOTS_DISPLAY" node -e 'require("net").createServer((s) => s.end()).listen(Number(process.argv[1]), "127.0.0.1")' "$SHOTS_PORT" &
 SHOTS_PIDS+=($!)
 SHOTS_COMMAND="$SHOTS_WORK/start.sh"
 # No network, and none of the folders the Flatpak is granted beyond lib.sh's list.

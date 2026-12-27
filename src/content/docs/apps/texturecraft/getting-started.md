@@ -42,7 +42,7 @@ texturecraft --empty
 
 Choose **File › New project...** (**Ctrl+N**, or **⌘N** on a Mac). In the **New project** window:
 
-1. Under **3D mesh**, pick a built-in mesh, or choose **Select...** to load your own model.
+1. Beside **3D mesh**, choose **Select...** and pick your model.
 2. Pick a **Project template**, or keep the default.
 3. Set the **Document resolution**: the size of the textures you paint, from 512 × 512 to 4096 × 4096. You can change it later.
 4. Leave **UV tiles (UDIM)** on **Automatic (from the mesh UVs)** unless you know your model needs it.
@@ -56,7 +56,7 @@ Smart materials and smart masks use mesh maps (ambient occlusion, curvature and 
 
 1. Choose **Mode › Bake Mesh Maps** (**F8**).
 2. Select the texture sets and the maps you want.
-3. Choose **Bake Selected Textures**.
+3. Choose **Bake** under the 3D view. The number on the button is how many maps will be baked.
 4. Choose **Return to Painting Mode** when it's done.
 
 ![Bake mode: the texture sets and the mesh map bakers checked on the left, the common parameters below them, and the bake and return-to-painting buttons under the 3D view of the portable TV](/assets/uploads/texturecraft/bake.webp)

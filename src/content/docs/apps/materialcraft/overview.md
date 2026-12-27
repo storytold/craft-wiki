@@ -8,7 +8,7 @@ sidebar:
 MaterialCraft is a node-based material designer. You build a material by connecting nodes in a graph, watch it update in a 2D view and on a 3D model, and export its maps (base color, normal, roughness, metallic, height and so on) for a game engine or a 3D app. It runs on Windows, macOS, Linux, FreeBSD and in a web browser. It is free and open source (MIT or Apache-2.0), and made by the ArtCraft team.
 
 :::caution[Early and changing fast]
-MaterialCraft is in active development. In version 0.2 its node library was rebuilt from basic building blocks, so the ready-made noises, patterns and sample materials of earlier versions are gone for now. Expect missing pieces, keep copies of your work, and tell us what breaks on [GitHub](https://github.com/storytold/materialcraft/issues) or [Discord](https://discord.gg/artcraft).
+MaterialCraft is in active development. Expect missing pieces, keep copies of your work, and tell us what breaks on [GitHub](https://github.com/storytold/materialcraft/issues) or [Discord](https://discord.gg/artcraft).
 :::
 
 ![The MaterialCraft window in version 0.1: the Explorer and Library panels on the left, a brick wall node graph with a thumbnail on every node in the middle, a 3D view of a brick-covered rounded cube and a 2D view of the brick texture below it, and the selected node's properties on the right](/assets/uploads/materialcraft/workspace.webp)
@@ -28,7 +28,7 @@ MaterialCraft is in active development. In version 0.2 its node library was rebu
 
 MaterialCraft saves your work as **.sbs** packages. A package can hold several graphs and the images they use.
 
-It exports maps as PNG, JPEG, TGA, TIFF, BMP, WebP, OpenEXR or Radiance HDR, at 8, 16 or 32 bits. **File › Export material...** also writes a portable **.mcmat** material, with the maps and the graph together.
+It exports maps as PNG, JPEG, TGA, BMP, WebP, OpenEXR or Radiance HDR, at 8, 16 or 32 bits. **File › Export material...** also writes a portable **.mcmat** material, with the maps and the graph together.
 
 :::note
 .sbs is also the format of another node-based material app. MaterialCraft opens those files, but many of their library nodes aren't in MaterialCraft yet. They open as placeholder nodes, and the **Console** lists what's missing.

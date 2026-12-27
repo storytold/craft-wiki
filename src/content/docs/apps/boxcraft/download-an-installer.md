@@ -36,10 +36,10 @@ Each row names the installer, its architecture, its size and the site it comes f
 ## Download and verify
 
 1. Choose **Download** on the row you want.
-2. Wait for the download. The page shows the bytes done, the percentage, the speed and the time left. **Cancel download** stops it.
-3. When the download ends, BoxCraft checks the file against the SHA-256 checksum pinned in the catalog. Only a file that matches keeps its name and opens setup.
+2. Wait for the download. The page shows the bytes done, the percentage, the speed and the time left. **Cancel download** stops it and removes the part already downloaded.
+3. When the download ends, BoxCraft checks the file against its SHA-256 checksum. For most entries the checksum is pinned in the catalog. KDE Linux Nightly is checked against the checksum list KDE publishes for that day's build, and GNOME OS Nightly publishes no checksum, so it is not checked. Only a file that passes keeps its name and opens setup.
 
-Downloads go to your system's Downloads folder, or to the library's **Media** folder when that is not available. A dropped connection resumes by itself, and a download you interrupted continues from where it stopped the next time you start it. A file that fails its checksum is fetched once more before the download is refused. Rolling nightly images that have no checksum index, such as GNOME OS Nightly, do not resume.
+Downloads go to your system's Downloads folder, or to the library's **Media** folder when that is not available. A dropped connection resumes by itself, and a download cut short by closing BoxCraft continues from where it stopped the next time you start it. A download you cancelled starts again from the beginning. A file that fails its checksum is fetched once more before the download is refused. Rolling nightly images that have no checksum index, such as GNOME OS Nightly, do not resume.
 
 ## Use the installer
 
@@ -49,11 +49,11 @@ From the review you can save the machine and decide later (**Create machine**, o
 
 | Choice | Use it when |
 | --- | --- |
-| **Guided setup** | The catalog image has a recipe. BoxCraft creates a disk and installs unattended after asking for a username, hostname and password. Recipes exist for recent Ubuntu, Debian, Fedora Server, Alpine, openSUSE Leap, Rocky Linux, AlmaLinux and FreeBSD images, and for Windows 11 from your own ISO. |
+| **Guided setup** | The catalog image has a recipe. BoxCraft creates a disk and installs unattended after asking for a username, hostname and password. Recipes exist for recent Ubuntu, Debian, Fedora Server, Alpine, openSUSE Leap, Rocky Linux, AlmaLinux and FreeBSD images, for Arch Linux (which downloads its packages during setup and asks you to agree first), and for Windows 11 from your own ISO. |
 | **Manual install** | Any other installer. It boots with a writable disk and you answer its questions. |
 | **Blank disk** | You want the disk now and will install later. |
 
-Guided setup needs a Linux `x86_64` host for x86-64 guests, or an Apple silicon Mac with QEMU for Arm64 guests, plus `xorriso` and OpenSSL on Linux. Where it is not available the choice says why.
+Guided setup needs a Linux `x86_64` host for x86-64 guests, or an Apple silicon Mac with QEMU and `xorriso` for Arm64 guests. On Linux it also needs `xorriso` and OpenSSL. Where it is not available the choice says why.
 
 :::note[In the Flatpak]
 The nightly Flatpak lists the catalog, but it does not include QEMU or `xorriso`, so it cannot install or start a guest. On a Linux `x86_64` computer, use the `.deb`, `.rpm` or AppImage with QEMU installed to go further than the download. On Linux ARM64 guests do not boot yet with any package. See [Install and update](/apps/boxcraft/install-update/#linux).

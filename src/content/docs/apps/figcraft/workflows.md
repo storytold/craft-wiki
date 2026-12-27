@@ -78,7 +78,7 @@ To hand variables to developers, open the **Variables** panel and click **Export
 - **P** is the **Pen** tool and **Shift+P** the **Pencil**. Double-click a shape or path to edit its points and handles.
 - **Shift+M** is the **Shape builder**: click or drag across the regions of overlapping shapes to merge them, or hold **Alt** to remove them.
 - **Object › Boolean groups** has **Union**, **Subtract**, **Intersect** and **Exclude**. The shapes inside stay editable.
-- **Object › Flatten** (**Ctrl+E**) and **Object › Outline stroke** turn layers into plain paths.
+- **Object › Flatten** (**Alt+Shift+F**) and **Object › Outline stroke** turn layers into plain paths.
 - The **Vector** menu has **Join selection** (**Ctrl+J**), **Smooth join selection** (**Ctrl+Shift+J**), **Delete and heal selection** (**Shift+Delete**), **Simplify vector**, **Reverse path direction** and **Offset path**.
 
 ## Zoom, grids and snapping

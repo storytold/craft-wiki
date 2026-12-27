@@ -29,7 +29,7 @@ A new machine uses NAT: the guest can reach the internet through your computer, 
 | **Bridged** | Your local network, through a bridge or switch your computer already has. BoxCraft never creates one. |
 | **Named network** | A virtual network defined for the library, with its own subnet. **Virtual networks…** on the same page manages them. |
 
-A line under the choices describes the selected mode. Not every mode exists on every host: Host-only and Internal are for disks QEMU runs, and a choice that is off says why. The mode takes effect the next time the machine starts from its disk. Sessions started from an ISO and guided setup are always offline.
+A line under the choices describes the selected mode. Not every mode exists on every host: Host-only and Internal are for disks QEMU runs, and a choice that is off says why. The mode takes effect the next time the machine starts from its disk. Sessions started from an ISO are always offline. Guided setup is offline too, unless a recipe has to download packages and you agree.
 
 **Network card** is **Intel e1000** by default. Choose **AMD PCnet** for DOS and other systems from before about 2001 that have no e1000 driver.
 

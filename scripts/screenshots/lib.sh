@@ -83,12 +83,13 @@ shots_launch() {
   while IFS= read -r granted; do
     [[ -n "$granted" ]] && private+=(--nofilesystem="${granted%%:*}")
   done < <(flatpak info --show-metadata "$SHOTS_FLATPAK" | sed -n 's/^filesystems=//p' | tr ';' '\n')
+  # TZ=UTC: a clock or a date in a picture must not show this computer's time zone.
   # A clean environment: nothing from your shell (API keys, tokens, your user name) reaches the app.
   # XDG_DATA_HOME and FLATPAK_USER_DIR stay, since flatpak itself finds a user installation through them.
   env -i HOME="$HOME" PATH="$PATH" XDG_RUNTIME_DIR="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}" \
     ${XDG_DATA_HOME:+XDG_DATA_HOME="$XDG_DATA_HOME"} ${FLATPAK_USER_DIR:+FLATPAK_USER_DIR="$FLATPAK_USER_DIR"} \
     DBUS_SESSION_BUS_ADDRESS="${DBUS_SESSION_BUS_ADDRESS:-unix:path=/run/user/$(id -u)/bus}" DISPLAY="$SHOTS_DISPLAY" WAYLAND_DISPLAY='' \
-    flatpak run --nosocket=wayland --env=DISPLAY="$SHOTS_DISPLAY" \
+    flatpak run --nosocket=wayland --env=DISPLAY="$SHOTS_DISPLAY" --env=TZ=UTC \
     "${private[@]}" "${extra[@]}" --command=sh "$SHOTS_FLATPAK" -c "$setup"'; exec "$0" "$@"' "$command" "$@" >"$SHOTS_WORK/app.log" 2>&1 &
   local launcher=$!
   SHOTS_PIDS+=("$launcher")

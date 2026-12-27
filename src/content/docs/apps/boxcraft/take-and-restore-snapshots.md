@@ -77,10 +77,10 @@ Nothing is saved while the guest runs, so a guest left on for days gets its next
 
 ## Know the limits
 
-- **A snapshot is not a backup.** Snapshots live inside the machine's disk file. Losing that file loses them too.
+- **A snapshot is not a backup.** Snapshots live inside the machine's disk file, so losing that file loses them too. On Windows each snapshot is a separate file beside the disk in the machine's folder, so losing the folder loses them.
 - A machine with a TPM cannot be snapshotted.
 - On Linux `x86_64`, a running or paused BIOS guest with one disk can be snapshotted with its memory, and restoring that snapshot into the running guest continues from the saved moment. A running UEFI guest refuses: power it off first.
-- A clone starts with no snapshots.
+- A clone starts with no snapshots, unless you tick **Include offline snapshot history** when you clone a disk QEMU runs.
 - A disk with snapshots cannot be grown. Delete its snapshots first.
 - Keep other disk tools away from a machine's disk while BoxCraft works on it.
 

@@ -48,7 +48,7 @@ The preview does not change your shapes. Turn it off again and the original path
 ## What the offset does
 
 - A closed outline in a cut operation grows by half the kerf on every side. A square of 50 × 50 mm with a kerf of 1 mm is exported as 51 × 51 mm.
-- A hole inside a shape moves the other way and becomes smaller by the same amount, so the opening that is cut has the size you drew.
+- A hole inside a shape moves the other way and becomes smaller by the same amount, so the opening that is cut has the size you drew. A hole too narrow to shrink, such as a slot thinner than the kerf, is cut on its drawn line and comes out wider than drawn.
 - Shapes in an engrave operation are exported unchanged, closed or not.
 - An open path, such as a single score line, is exported unchanged.
 - The offset is made when you export or tile. Your document keeps the paths as you drew them, so you can change the kerf at any time.

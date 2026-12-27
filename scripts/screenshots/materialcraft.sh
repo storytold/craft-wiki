@@ -46,7 +46,9 @@ frame_all() { ui ui.click '{"label":"Frame all (F)"}'; sleep 0.8; }
 shot() { # shot <name> [keep]: the whole window; "keep" leaves the pointer where it is (an open menu)
   [[ "${2:-}" == keep ]] || park
   settle
-  shots_ctl '{"method":"ui.screenshot"}' | node -e 'const r=JSON.parse(require("fs").readFileSync(0)).result;require("fs").writeFileSync(process.argv[1],Buffer.from(r.base64,"base64"))' "$SHOTS_WORK/$1.png"
+  shots_ctl '{"method":"ui.screenshot"}' | node -e 'const r=JSON.parse(require("fs").readFileSync(0)).result;require("fs").writeFileSync(process.argv[1],Buffer.from(r.base64,"base64"))' "$SHOTS_WORK/$1.full.png"
+  # Without the status bar (the bottom 22 pixels), which names this computer's processor thread count.
+  ffmpeg -loglevel error -y -i "$SHOTS_WORK/$1.full.png" -vf crop=iw:ih-22:0:0 "$SHOTS_WORK/$1.png"
   shots_webp "$1"
 }
 

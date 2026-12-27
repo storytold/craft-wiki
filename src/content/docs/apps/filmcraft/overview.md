@@ -11,12 +11,12 @@ FilmCraft is a non-linear video editor. If you have used a professional editor b
 FilmCraft is in alpha. Editing, trimming, color, effects, titles, captions, mixing and export work, but expect rough edges, especially with large camera files and on Windows and Linux, which get less testing than macOS. Keep a copy of important projects and media, and tell us what breaks on [GitHub](https://github.com/storytold/filmcraft/issues) or [Discord](https://discord.gg/artcraft). Bug reports with real footage help most.
 :::
 
-![FilmCraft in the Color workspace with an Apollo 11 documentary open. Effect Controls is on the left, the Program monitor in the middle shows the Saturn V launch with a title and a subtitle, the Lumetri Color panel is on the right, and the Project panel, a multi-track timeline and loudness meters run along the bottom](/assets/uploads/filmcraft/hero.webp)
+![FilmCraft in the Color workspace with an Apollo 11 documentary open. Effect Controls is on the left, the Program monitor in the middle shows the Saturn V launch with a title and a subtitle, the Color Grading panel is on the right, and the Project panel, a multi-track timeline and loudness meters run along the bottom](/assets/uploads/filmcraft/hero.webp)
 
 ## What it does
 
 - **Editing**: three-point editing with insert and overwrite, lift and extract, and ripple, roll, slip, slide, rate stretch and razor tools. Markers, nesting, multicam and unlimited undo.
-- **Color**: the **Lumetri Color** panel, with Basic Correction, Creative looks, Curves, color wheels, HSL Secondary and Vignette, plus waveform and vectorscope.
+- **Color**: the **Color Grading** panel, with Basic Correction, Creative looks, Curves, color wheels, HSL Secondary and Vignette, plus waveform and vectorscope.
 - **Effects and motion**: a library of video effects and transitions, position, scale, rotation and opacity on every clip, blend modes, and keyframes with value and velocity graphs.
 - **Audio**: clip effects such as EQ, filters, a limiter, reverb and noise reduction, the Audio Track Mixer and Audio Clip Mixer, automation, and loudness meters.
 - **Titles and captions**: type, shapes and graphics on the Program monitor, and caption tracks you can import and export as SRT, WebVTT or SCC, or burn into the picture.

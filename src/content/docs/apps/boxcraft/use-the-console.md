@@ -22,7 +22,7 @@ The console needs a running guest. The pictures of it on this page are the BoxCr
 
 BoxCraft never takes your input just because the guest finished booting: you always click first. Losing focus, pausing the guest or opening a menu releases input as well.
 
-An older guest with no tablet driver, such as DOS, holds the pointer after your first click: your own pointer disappears and the mouse moves the guest's pointer until you press **Ctrl+Alt**.
+An older guest with no tablet driver, such as DOS, holds the pointer after your first click: your own pointer disappears and the mouse moves the guest's pointer until you press **Ctrl+Alt**. On Windows, a guest with no Hyper-V mouse driver, such as FreeDOS, has no pointer at all: the first click shows **No pointer** in the status line, and the keyboard still works.
 
 ## Use the menus and the toolbar
 

@@ -16,7 +16,8 @@ shots_init anicraft ai.storyteller.anicraft
 
 # shots_launch waits for a control port, and a --screenshot run opens none: a listener of our own
 # answers on that port. It is stopped at exit with the other processes this script started.
-node -e 'require("net").createServer(s=>s.destroy()).listen(+process.argv[1],"127.0.0.1")' "$SHOTS_PORT" &
+# DISPLAY: lib.sh accepts a listener on the port only from a process of this run's private display.
+DISPLAY="$SHOTS_DISPLAY" node -e 'require("net").createServer(s=>s.destroy()).listen(+process.argv[1],"127.0.0.1")' "$SHOTS_PORT" &
 SHOTS_PIDS+=($!)
 sleep 0.5
 
