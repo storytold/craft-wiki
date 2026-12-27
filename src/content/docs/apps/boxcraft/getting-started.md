@@ -20,7 +20,7 @@ The manager opens without a hypervisor, but a guest needs one. The **This comput
 
 | Host | To boot a guest |
 | --- | --- |
-| Linux `x86_64` | An account that can access `/dev/kvm`, and QEMU for x86 (`qemu-system-x86_64`) with `qemu-img`. For UEFI guests, install OVMF if QEMU did not bring its own firmware. Guided setup also needs `xorriso` and OpenSSL. The Flatpak carries its own QEMU. |
+| Linux `x86_64` | An account that can access `/dev/kvm`, and QEMU for x86 (`qemu-system-x86_64`) with `qemu-img`. For UEFI guests, install OVMF if QEMU did not bring its own firmware. Guided setup also needs `xorriso` and OpenSSL. The current nightly Flatpak does not include QEMU and cannot start guests; use the `.deb`, `.rpm` or AppImage. |
 | Windows, 64-bit Intel/AMD | Hyper-V turned on, with its management tools, and an account allowed to manage local Hyper-V machines. BoxCraft never enables the feature or elevates itself. |
 | macOS 13 or later, Apple silicon | Nothing else for Arm64 guests. |
 

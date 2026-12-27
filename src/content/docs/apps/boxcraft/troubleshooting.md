@@ -10,7 +10,7 @@ sidebar:
 1. **Read the troubleshooting log.** Right-click the machine and choose **Troubleshooting log**, or press **Ctrl+L**. It records each start request and the messages the hypervisor printed when a start failed. **Copy log** puts the text on the clipboard.
 2. **Check the This computer panel** at the bottom left of the manager. It says whether virtualization is available and which QEMU was found.
 3. **Check what your host needs**:
-   - **Linux**: your account must be able to open `/dev/kvm` (on most distributions, membership of the `kvm` group), and `qemu-system-x86_64` and `qemu-img` must be installed. UEFI guests need OVMF firmware. The Flatpak carries its own QEMU.
+   - **Linux**: your account must be able to open `/dev/kvm` (on most distributions, membership of the `kvm` group), and `qemu-system-x86_64` and `qemu-img` must be installed. UEFI guests need OVMF firmware. The current nightly Flatpak does not include QEMU, so guests do not start from it: use the `.deb`, `.rpm` or AppImage with QEMU installed.
    - **Windows**: Hyper-V and its management tools must be turned on, and your account must be allowed to manage local Hyper-V machines. BoxCraft never enables the feature or elevates itself.
    - **macOS**: guests are supported on Apple silicon, on macOS 13 or later.
    - **Linux ARM64 and FreeBSD**: guests do not boot on these hosts yet.

@@ -35,7 +35,7 @@ Download `boxcraft-<ver>-macos-aarch64-nightly.zip` for Apple silicon or `boxcra
 
 | Format | File | Notes |
 | --- | --- | --- |
-| Flatpak | `boxcraft-<ver>-linux-x86_64.flatpak` | Install with `flatpak install --user <file>`. Carries its own QEMU |
+| Flatpak | `boxcraft-<ver>-linux-x86_64.flatpak` | Install with `flatpak install --user <file>`. The current nightly does not include QEMU, so it cannot start guests |
 | AppImage | `boxcraft-<ver>-linux-x86_64.AppImage` | Make executable (`chmod +x <file>`) and run |
 | Debian, Ubuntu | `boxcraft-<ver>-linux-x86_64.deb` | Install with `sudo apt install ./<file>` |
 | Fedora, RHEL, openSUSE | `boxcraft-<ver>-linux-x86_64.rpm` | Fedora/RHEL: `sudo dnf install ./<file>`; openSUSE: `sudo zypper install ./<file>` |
@@ -43,7 +43,7 @@ Download `boxcraft-<ver>-macos-aarch64-nightly.zip` for Apple silicon or `boxcra
 
 ARM64 builds (`aarch64` in place of `x86_64`) are published for Flatpak, AppImage, `.deb` and `.rpm`. On a Linux ARM64 host the library and the CLI work, but guests do not boot yet.
 
-The `.deb` and `.rpm` install the nightly as `boxcraft-nightly`, with `boxcraft-nightly-cli` and `boxcraft-nightly-server` beside it. They recommend your distribution's QEMU, `qemu-img`, OVMF, `xorriso` and `swtpm` packages, which guests need. In the Flatpak, run the command-line tool with:
+The `.deb` and `.rpm` install the nightly as `boxcraft-nightly`, with `boxcraft-nightly-cli` and `boxcraft-nightly-server` beside it. They recommend your distribution's QEMU, `qemu-img`, OVMF, `xorriso` and `swtpm` packages, which guests need. The nightly Flatpak has none of these inside its sandbox and cannot use the ones on your system: it opens the library and its settings, but to start a guest on Linux use the `.deb`, `.rpm` or AppImage with QEMU installed. In the Flatpak, run the command-line tool with:
 
 ```sh
 flatpak run --command=boxcraft-cli ai.storyteller.boxcraft.nightly
