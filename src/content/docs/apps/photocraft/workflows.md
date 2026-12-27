@@ -9,6 +9,18 @@ PhotoCraft's menus are **File**, **Edit**, **Image**, **Layer**, **Type**, **Sel
 
 In this guide, **Ctrl** is **⌘** on a Mac, and **Alt** is **Option**.
 
+## Guides
+
+Each guide covers one job in detail, with screenshots:
+
+- [Work with layers and blend modes](/apps/photocraft/work-with-layers-and-blend-modes/): add, arrange, group, clip and merge layers.
+- [Mask a layer](/apps/photocraft/mask-a-layer/): hide parts of a layer with a mask you can repaint.
+- [Make and refine a selection](/apps/photocraft/make-and-refine-a-selection/): pick an area, add to it, soften its edge and save it.
+- [Retouch a photo](/apps/photocraft/retouch-a-photo/): remove spots and unwanted objects.
+- [Correct tone and color](/apps/photocraft/correct-tone-and-color/): Curves, Hue/Saturation and adjustments for one layer.
+- [Crop and resize an image](/apps/photocraft/crop-and-resize-an-image/): crop, trim, rotate, and change the image or canvas size.
+- [Add and style text](/apps/photocraft/add-and-style-text/): format text, bend it and give it a shadow.
+
 ## Adjust colors without changing your pixels
 
 An adjustment layer sits above your image and changes how it looks. Your original pixels stay as they were, so you can change or remove the adjustment at any time.
