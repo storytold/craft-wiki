@@ -87,6 +87,8 @@ The same menu renames and colors the row, files it into a group with **Move to g
 
 Every instrument window has a **CHANNEL** bar with settings that every channel has, whatever its instrument. Cut groups are among them.
 
+This needs two hat channels. A new project has only **Hat**, so open the demo song with **File › Demo songs › First Light**, which has a closed **Hat** and an **Open Hat** channel. In your own project, click **+** under the rows, add a second **Drum Synth** and set its **Drum** box to the open hat.
+
 1. Click the name of the open hat channel to open its window, then click the **CHANNEL** bar.
 2. Set **Cut by** to **1**.
 3. Open the closed hat channel in the same way and set **Cut** to **1**.

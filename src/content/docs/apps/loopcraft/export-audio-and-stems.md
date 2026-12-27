@@ -29,7 +29,7 @@ The line at the bottom of the dialog gives the length of the export and an estim
 
 | Option | Choices | Notes |
 |---|---|---|
-| **Format** | **WAV**, **FLAC**, **MP3**, **OGG**, **MIDI** | WAV and FLAC keep the sound exactly. MP3 and OGG are smaller. MIDI holds the notes, not the sound. |
+| **Format** | **WAV**, **FLAC**, **MP3**, **OGG**, **MIDI** | WAV and FLAC are lossless: they store the rendered samples without lossy compression. MP3 and OGG are smaller, lossy copies. MIDI holds the notes, not the sound. |
 | **Range** | **Full song**, **Pattern**, **Loop region** | **Pattern** exports the selected pattern. For **Loop region**, set the loop on the ruler of the playlist first. |
 | **Files** | **One file**, **Mixer tracks**, **Channels**, **Playlist tracks** | The mix in one file, or a folder with a file per mixer track, channel or playlist track |
 | **Channels** | **Stereo**, **Mono**, **Left only**, **Right only** | |
@@ -81,7 +81,7 @@ loopcraft-cli render song.loopproj -o song.wav
 loopcraft-cli render song.loopproj --stems stems/
 ```
 
-See [Command-line workflows and scripts](/apps/loopcraft/workflows/#command-line-workflows-and-scripts) for the other commands.
+The Linux nightly packages (`.deb`, `.rpm` and Arch) install the tool as `loopcraft-nightly-cli`, so use that name in place of `loopcraft-cli`. The Windows and macOS Developer Builds do not include it yet: [build it from source](/apps/loopcraft/install-update/#build-from-source) first. See [Use it with an AI assistant](/apps/loopcraft/workflows/#use-it-with-an-ai-assistant) for these notes and [Command-line workflows and scripts](/apps/loopcraft/workflows/#command-line-workflows-and-scripts) for the other commands.
 
 ## Other ways to make audio
 

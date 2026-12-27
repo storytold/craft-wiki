@@ -15,7 +15,7 @@ LoopCraft is in active development and does not have a stable release yet. Devel
 
 ## What it does
 
-- **Channel rack and step sequencer**: program drums up to four bars per pattern with swing, step fills, per-step velocity, pan, pitch and shift, plus channel cut groups, arpeggiators, note echoes and layering.
+- **Channel rack and step sequencer**: program drums on a step grid, in patterns set to 1, 2, 4 or 8 bars or left to follow their notes, with swing, step fills, per-step velocity, pan, pitch and shift, plus channel cut groups, arpeggiators, note echoes and layering.
 - **Piano roll**: draw, paint, slice and select notes; stamp chords and scale runs; snap to scales; use slide notes, ghost notes, quantise, strum, chop, humanise and a velocity, pan and fine-pitch event lane.
 - **Playlist, automation and performance**: arrange pattern, audio and automation clips with tempo and time-signature changes, markers, slip editing, transient chopping, track freeze and a live **Performance mode** for launching clips and scenes.
 - **Instruments, effects and mixer**: seventeen built-in instruments (Sampler, Triple Osc, Drum Synth, Bass Line, Drum Machine, Drum Pads, Pluck, FM Synth, Super Saw, Wavetable, Additive, SoundFont 2 player, Slicer, Granular, String Ensemble, Noise & Tone and Piano), thirty-three effects with factory presets, CLAP and VST3 plugin hosting, a multi-track mixer with sends, sidechains and plugin delay compensation, and a non-destructive audio editor.
