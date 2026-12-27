@@ -95,6 +95,8 @@ The NoteCraft icon is the project's 128 px koala icon as published in [craft-lau
 - `craftctl.mjs` sends the JSON-line requests. Each app documents its methods, such as `ui.screenshot`, in `docs/control-protocol.md` in its repository.
 - `<app>.sh` holds one app's steps. Copy `example.sh` to start one, and run it with `scripts/screenshots/<app>.sh`.
 
+The app runs without access to your Documents, Pictures or any other personal folder. Even so, never take a picture of a file dialog, a file browser or a recent-files list, and never open a native file chooser from a script: load sample files by path through the control channel instead.
+
 It needs Linux with `flatpak`, `Xvfb`, `cwebp` and Node.js, and the app installed through ArtCraft Launcher. The virtual display has no graphics card, so an app may show a software-rendering notice on start; dismiss it in the script before the first picture.
 
 ### Adding or reorganizing an app

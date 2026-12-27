@@ -9,6 +9,9 @@
 #
 # The app is the installed Flatpak, run on a private virtual display (Xvfb), so nothing opens on
 # your desktop and the pictures do not depend on your theme, window size or monitor.
+# The app gets a fresh profile and no access to your folders, so no picture can show your files.
+# Never take a picture of a file dialog, a file browser or a recent-files list, and never open a
+# native file chooser: it would appear on the real desktop.
 # Needs: flatpak, Xvfb, cwebp, node. Only processes this script started are stopped at exit.
 set -euo pipefail
 
@@ -52,8 +55,13 @@ shots_launch() {
     mkdir -p "$SHOTS_WORK/profile"/{config,data,state,cache}
     setup="export XDG_CONFIG_HOME='$SHOTS_WORK/profile/config' XDG_DATA_HOME='$SHOTS_WORK/profile/data' XDG_STATE_HOME='$SHOTS_WORK/profile/state' XDG_CACHE_HOME='$SHOTS_WORK/profile/cache'"
   fi
+  # The app must never see, list or show the person's own files: take away every folder the Flatpak
+  # was granted. Its own data folder, where $SHOTS_WORK lives, stays. Do not remove this.
+  local private=(--nofilesystem=host --nofilesystem=home --nofilesystem=xdg-documents --nofilesystem=xdg-pictures
+    --nofilesystem=xdg-download --nofilesystem=xdg-music --nofilesystem=xdg-videos --nofilesystem=xdg-desktop
+    --nofilesystem=xdg-public-share --nofilesystem=xdg-templates)
   DISPLAY="$SHOTS_DISPLAY" WAYLAND_DISPLAY='' flatpak run --nosocket=wayland --env=DISPLAY="$SHOTS_DISPLAY" \
-    "${extra[@]}" --command=sh "$SHOTS_FLATPAK" -c "$setup"'; exec "$0" "$@"' "$command" "$@" >"$SHOTS_WORK/app.log" 2>&1 &
+    "${private[@]}" "${extra[@]}" --command=sh "$SHOTS_FLATPAK" -c "$setup"'; exec "$0" "$@"' "$command" "$@" >"$SHOTS_WORK/app.log" 2>&1 &
   SHOTS_PIDS+=($!)
   local i; for i in $(seq 300); do
     (exec 3<>"/dev/tcp/127.0.0.1/$SHOTS_PORT") 2>/dev/null && { sleep "${SHOTS_SETTLE:-2}"; return 0; }
