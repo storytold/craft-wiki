@@ -36,13 +36,13 @@ Each copy is an independent shape in the same operation as the original. Changin
 ## Fill a page with copies
 
 1. Set the page to the size of your material. The page size is in the status bar, for example `200.0 × 140.0 mm`.
-2. Move the shape to the top left corner of the area you want to fill, and select it.
+2. Put the shape where one of the copies should be, and select it. The other copies line up with it.
 3. Type the gap between parts in **Spacing**.
 4. Choose **Fill Page**, or press **Ctrl+Shift+F**.
 
 ![A page filled with four rows of six five-pointed stars, all selected. The Replicate panel shows Spacing 4 mm and the Duplicate, Mirror, Rows and columns and Rotate copies sections, and the status bar shows page filled and 24 shapes.](/assets/uploads/stencilcraft/replicate-fill-page.webp)
 
-StencilCraft places a copy in every cell of a grid that starts at the selection. A cell is the size of the selection plus the spacing. Only cells that lie completely on the page get a copy, so no part hangs over the edge. The status bar shows `page filled` and the new number of shapes.
+StencilCraft lays a grid over the whole page, lined up with the selection, and places a copy in every cell: to the left, to the right, above and below. A cell is the size of the selection plus the spacing. Only cells that lie completely on the page get a copy, so no part hangs over the edge. To fill only part of a page, delete the copies you do not need afterwards. The status bar shows `page filled` and the new number of shapes.
 
 If the page would need more than 10,000 copies, nothing is added. Use a larger spacing or a larger shape.
 

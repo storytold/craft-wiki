@@ -14,7 +14,7 @@ StencilCraft does not need a connected machine to produce a cut file. In this gu
 
 ## Check what will be exported
 
-An export contains the shapes that are assigned to an operation, such as **cut** or **engrave**. A shape that is on the canvas but in no operation is drawn in grey and is left out.
+A cut file contains the shapes that are assigned to an operation, such as **cut** or **engrave**. A shape that is on the canvas but in no operation is drawn in grey and is left out of the SVG and DXF exports in **Make** and of **Export As SVG…**. **Export Artwork SVG…** is the exception: it includes shapes that are in no operation.
 
 1. In **Operations**, expand each row and check that it lists the shapes you expect.
 2. Hide what must not be cut. Select it and choose **Object › Hide › Selection** (**Ctrl+3**). Hidden shapes are left out of every export. **Object › Show All** (**Ctrl+Alt+3**) brings them back.
@@ -58,7 +58,7 @@ Choose a machine in the list only when you want to prepare a job for that machin
 
 **File › Export › G-code (Grbl)…** writes a `.gcode` file with the default cut profile. The file uses millimetres and absolute coordinates, and it starts with the laser off.
 
-To set the feed rate, the power or the number of passes, export from the command line:
+To set the feed rate, the power or the number of passes, export from the command line. If you installed the Flatpak, `stencilcraft-cli` is not on your `PATH`: write `flatpak run --command=stencilcraft-cli ai.storyteller.stencilcraft` in its place. [Install and update](/apps/stencilcraft/install-update/) lists the other ways to get the tool.
 
 ```bash
 stencilcraft-cli run --in sign.stencilcraft --feed 900 --power 600 --passes 2 --preview --export sign.gcode

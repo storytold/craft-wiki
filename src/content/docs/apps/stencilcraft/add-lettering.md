@@ -58,7 +58,7 @@ The **Type** menu also has **Bold**, **Italic** and **Change Case** with **UPPER
 
 Choose **Straight** under **Flow** to make the line straight again.
 
-To run text along the outline of a shape instead, select the text and the shape together and choose **Type › Type on a Path**. The command is available only when a text and at least one more shape are selected.
+To run text along the outline of a shape instead, select the text and the shape together and choose **Type › Type on a Path**. The command is available only when a text and at least one more shape are selected, and it works on one horizontal line of text. For text with several lines or with the **Vertical** direction, the command is refused with the message that text on a path works on one horizontal line.
 
 ## Prepare the text for cutting
 

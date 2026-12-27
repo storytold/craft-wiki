@@ -84,7 +84,7 @@ For a picture with a few flat colours, the **Trace by Colour** section makes one
 
 ## Trace from the command line
 
-The command-line tool traces without the window:
+The command-line tool traces without the window. If you installed the Flatpak, `stencilcraft-cli` is not on your `PATH`: write `flatpak run --command=stencilcraft-cli ai.storyteller.stencilcraft` in its place. [Install and update](/apps/stencilcraft/install-update/) lists the other ways to get the tool.
 
 ```bash
 stencilcraft-cli trace --in leaf.png --out leaf.stencilcraft --threshold 50 --despeckle 4

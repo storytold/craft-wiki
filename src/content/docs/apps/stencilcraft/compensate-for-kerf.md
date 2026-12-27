@@ -39,7 +39,7 @@ With the preview off, the canvas shows your paths in the colour of their operati
 
 ![A rounded rectangle, a star and a circle drawn in red on a 30 by 20 mm page at high zoom. The Properties panel shows Kerf 0.000 mm and Preview kerf compensation is not ticked.](/assets/uploads/stencilcraft/kerf-off.webp)
 
-With the preview on, the canvas shows the compensated outlines in blue. Each closed outline is moved outward by half the kerf width, so the part that remains after the cut has the size you drew.
+With the preview on, the canvas shows the compensated outlines in blue. Each closed outline in a cut operation is moved outward by half the kerf width, so the part that remains after the cut has the size you drew.
 
 ![The same three shapes with Kerf set to 0.3 and Preview Kerf on. The outlines are blue and slightly larger than before, and the status bar shows kerf 0.300 mm.](/assets/uploads/stencilcraft/kerf-preview.webp)
 
@@ -47,7 +47,9 @@ The preview does not change your shapes. Turn it off again and the original path
 
 ## What the offset does
 
-- A closed outline grows by half the kerf on every side. A square of 50 × 50 mm with a kerf of 1 mm is exported as 51 × 51 mm.
+- A closed outline in a cut operation grows by half the kerf on every side. A square of 50 × 50 mm with a kerf of 1 mm is exported as 51 × 51 mm.
+- A hole inside a shape moves the other way and becomes smaller by the same amount, so the opening that is cut has the size you drew.
+- Shapes in an engrave operation are exported unchanged, closed or not.
 - An open path, such as a single score line, is exported unchanged.
 - The offset is made when you export or tile. Your document keeps the paths as you drew them, so you can change the kerf at any time.
 
@@ -67,7 +69,7 @@ If the program that sends the job to your machine also compensates for kerf or t
 
 ## Choose the corner style from the command line
 
-The desktop app offsets corners with a miter join. The [command-line tool](/apps/stencilcraft/workflows/#command-line-workflows) lets you choose the join:
+The desktop app offsets corners with a miter join. The [command-line tool](/apps/stencilcraft/workflows/#command-line-workflows) lets you choose the join. If you installed the Flatpak, `stencilcraft-cli` is not on your `PATH`: write `flatpak run --command=stencilcraft-cli ai.storyteller.stencilcraft` in its place. [Install and update](/apps/stencilcraft/install-update/) lists the other ways to get the tool.
 
 ```bash
 stencilcraft-cli run --in sign.stencilcraft --apply-kerf 0.3 --kerf-join round --export sign.svg
@@ -75,11 +77,11 @@ stencilcraft-cli run --in sign.stencilcraft --apply-kerf 0.3 --kerf-join round -
 
 | Option | Meaning |
 | --- | --- |
-| `--apply-kerf <mm>` | Use this kerf width for the export instead of the one stored in the document |
+| `--apply-kerf <mm>` | Use this kerf width for the export instead of the document's kerf width |
 | `--kerf-join miter\|round\|bevel` | Keep outside corners sharp, round them, or clip them |
 | `--kerf-limit <n>` | The miter limit; the default is 4 |
 
-Without `--apply-kerf`, the command uses the kerf width saved in the document. The command prints the width it used, for example `(kerf 0.300 mm)`.
+Without `--apply-kerf`, the command uses the kerf width saved in the document. A cut operation that stores a kerf width of its own keeps that width in both cases; `--apply-kerf` replaces only the document's width. The command prints the width it used, for example `(kerf 0.300 mm)`.
 
 ## Related guides
 

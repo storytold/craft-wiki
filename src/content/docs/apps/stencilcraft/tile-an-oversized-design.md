@@ -52,7 +52,7 @@ With registration marks on, each sheet carries brackets at its corners and guide
 
 ## Look at all sheets before you cut
 
-The command-line tool can draw every sheet of a tiling on one page, so you can check the split before you use any material:
+The command-line tool can draw every sheet of a tiling on one page, so you can check the split before you use any material. If you installed the Flatpak, `stencilcraft-cli` is not on your `PATH`: write `flatpak run --command=stencilcraft-cli ai.storyteller.stencilcraft` in its place. [Install and update](/apps/stencilcraft/install-update/) lists the other ways to get the tool.
 
 ```bash
 stencilcraft-cli tile-preview --in poster.stencilcraft --sheet 210x297 --overlap 10 --marks --out preview.svg
@@ -60,9 +60,10 @@ stencilcraft-cli tile-preview --in poster.stencilcraft --sheet 210x297 --overlap
 
 The command prints how many sheets it drew. Open `preview.svg` in an SVG viewer or in [VectorCraft](/apps/vectorcraft/overview/).
 
-To write the sheets themselves from a script, use `run` with `--tile-sheet`:
+To write the sheets themselves from a script, use `run` with `--tile-sheet`. The command does not create the output folder, so make it first:
 
 ```bash
+mkdir -p out
 stencilcraft-cli run --in poster.stencilcraft --tile-sheet 210x297 --overlap 10 --tile-marks --tile-prefix out/sheet --export out/poster.svg
 ```
 
@@ -79,7 +80,7 @@ stencilcraft-cli run --in poster.stencilcraft --tile-sheet 210x297 --overlap 10 
 ## Cut and assemble
 
 1. Cut the sheets in order and number each piece on its backing as it comes off the machine.
-2. Lay the pieces out in rows. Sheets are numbered row by row.
+2. Lay the pieces out in rows. Sheets are numbered row by row. A sheet with no shapes on it is not written, and the numbers of the following sheets close up. If your design has empty areas, two files with neighbouring numbers are then not always neighbours on the material, so check what each sheet shows before you place it.
 3. Line up the registration marks of neighbouring pieces, then fix the pieces in place.
 
 Alignment is done by hand. Check the first two pieces against each other before you cut the rest.
