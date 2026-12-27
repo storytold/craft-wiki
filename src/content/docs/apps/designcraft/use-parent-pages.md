@@ -36,7 +36,7 @@ A page number on a parent is a marker. Each page that uses the parent shows its 
 2. Choose the **Type Tool** (**T**) and drag a small text frame where the number belongs, for example under the bottom margin of the left page.
 3. With the cursor in the frame, choose **Type › Insert Special Character › Markers › Current Page Number** (**Ctrl+Alt+Shift+N**). On the parent, the marker shows as the parent's prefix, **A**.
 4. Type any text that goes with the number, such as the name of the publication.
-5. Do the same on the right page. For a number at the outer edge, align the paragraph to the right with **Ctrl+Shift+R**.
+5. If the parent has a right page, which it does when **Facing Pages** is on, do the same there. For a number at the outer edge, align the paragraph to the right with **Ctrl+Shift+R**.
 6. Double-click a page thumbnail to leave the parent.
 
 Every page now shows its number. On your document pages, objects that come from a parent have a dotted outline in place of a solid one, so you can tell them from the page's own objects.

@@ -7,12 +7,12 @@ source "$(dirname "$0")/lib.sh"
 SHOTS_SIZE="${SHOTS_SIZE:-1600x1000}"
 shots_init designcraft ai.storyteller.designcraft
 SHOTS_TOKEN=''   # DesignCraft's --control port takes no token
-# The sandbox must not see the personal folders (they are then empty inside it).
-SHOTS_FLATPAK_ARGS=(--nofilesystem=host --nofilesystem=home --nofilesystem=xdg-documents --nofilesystem=xdg-pictures
-  --nofilesystem=xdg-download --nofilesystem=xdg-music --nofilesystem=xdg-videos --nofilesystem=xdg-desktop)
-
 # A picture to place: page 1 of the sample document, rendered by the app's CLI without a window.
-flatpak run --nosocket=x11 --nosocket=wayland --nosocket=fallback-x11 "${SHOTS_FLATPAK_ARGS[@]}" \
+# Like shots_launch, it runs with a clean environment and no folder grants (host:reset drops them all).
+env -i HOME="$HOME" PATH="$PATH" XDG_RUNTIME_DIR="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}" \
+  DBUS_SESSION_BUS_ADDRESS="${DBUS_SESSION_BUS_ADDRESS:-unix:path=/run/user/$(id -u)/bus}" \
+  flatpak run --nosocket=x11 --nosocket=wayland --nosocket=fallback-x11 --nofilesystem=host:reset \
+  --no-talk-name=org.freedesktop.Flatpak \
   --command=designcraft-cli "$SHOTS_FLATPAK" run --sample --scale 1 --export "$SHOTS_WORK/spring-cover.png" >/dev/null 2>&1
 
 shots_launch --control "$SHOTS_PORT" --sample
@@ -46,7 +46,8 @@ for (const raw of readFileSync(file, 'utf8').split('\n')) {
   let m;
   if ((m = line.match(/^sleep (\d+)$/))) { await new Promise((r) => setTimeout(r, +m[1])); continue; }
   if ((m = line.match(/^shot (\S+)$/))) {
-    await call('ui.set', { status: '' });            // no stale status-bar message in a picture
+    const cleared = await call('ui.set', { status: '' });   // no stale status-bar message in a picture
+    if (!cleared.ok) { console.error(`shot ${m[1]}: could not clear the status bar: ${cleared.error}`); process.exit(1); }
     await new Promise((r) => setTimeout(r, 700));
     const r = await call('ui.screenshot', { path: `${work}/${m[1]}.png` });
     if (!r.ok) { console.error(`shot ${m[1]}: ${r.error}`); process.exit(1); }
