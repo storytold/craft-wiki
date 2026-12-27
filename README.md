@@ -85,6 +85,8 @@ Starlight uses the `docsLoader()` and `docsSchema()` in `src/content.config.ts` 
 
 The FontCraft icon is the original project artwork from [FontCraft’s 256 px icon](https://github.com/storytold/fontcraft/blob/e79716c44316fc7d86aa5e9fb37d5970b200bafd/assets/app-icon/hicolor/256x256/apps/ai.storyteller.fontcraft.png), used under the [MIT license](public/assets/apps/fontcraft-LICENSE-MIT.txt).
 
+The NoteCraft icon is the project's 128 px koala icon as published in [craft-launcher-assets](https://github.com/storytold/craft-launcher-assets/blob/8e0b1115f85f0116ad5d02f8ffc30f8c0f1325c7/app-icons/ATTRIBUTION.md), used under the [MIT license](public/assets/apps/notecraft-LICENSE-MIT.txt) AlienTech Software granted for it.
+
 ### Adding or reorganizing an app
 
 The navigation and home page have a small amount of explicit configuration. To add an app:

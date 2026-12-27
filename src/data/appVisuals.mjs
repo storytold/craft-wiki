@@ -22,8 +22,10 @@ export const appVisuals = {
   cadcraft: { name: 'CADCraft', type: 'CAD & DRAFTING', caption: 'Computer-aided design & drafting', hero: 'layout.webp', color: '#14a3c7', inkLight: '#09596d', inkDark: '#4cc7e6' },
   gridcraft: { name: 'GridCraft', type: 'SPREADSHEETS', caption: 'Spreadsheets & data analysis', hero: 'hero-sales.webp', color: '#1f9d55', inkLight: '#136938', inkDark: '#5ee089' },
   'craft-anything': { name: 'Craft Anything', type: 'DEVELOPER TOOLS', caption: 'Software exploration & creation', hero: 'workbench.png', color: '#4e7bfb', inkLight: '#1659c4', inkDark: '#74aaff' },
+  boxcraft: { name: 'BoxCraft', type: 'VIRTUAL MACHINES', caption: 'Virtual machine manager', hero: 'hero.webp', color: '#0069f5', inkLight: '#004ab8', inkDark: '#7ab2ff' },
   solidcraft: { name: 'SolidCraft', type: 'THIRD-PARTY APP', caption: 'Independent parametric 3D CAD', hero: 'hero.webp', icon: 'png', color: '#a5adc0', inkLight: '#5c6372' },
   mailcraft: { name: 'MailCraft', type: 'THIRD-PARTY APP', caption: 'Mail, calendar, contacts & tasks', hero: 'hero.webp', icon: 'png', color: '#a5adc0', inkLight: '#5c6372' },
+  notecraft: { name: 'NoteCraft', type: 'THIRD-PARTY APP', caption: 'Notes, notebooks & canvas pages', hero: 'hero.webp', icon: 'png', color: '#a5adc0', inkLight: '#5c6372' },
 };
 
 // The lineup is numbered in the order the cards appear on the wiki home page.
@@ -31,7 +33,7 @@ export const homeAppOrder = [
   'artcraft-studio', 'photocraft', 'vectorcraft', 'lightcraft', 'designcraft',
   'figcraft', 'texturecraft', 'materialcraft', 'stencilcraft', 'fontcraft', 'filmcraft', 'effectcraft', 'anicraft',
   'soundcraft', 'loopcraft', 'cadcraft', 'wordcraft', 'gridcraft', 'deckcraft', 'pdfcraft',
-  'craft-anything', 'solidcraft', 'mailcraft',
+  'craft-anything', 'boxcraft', 'solidcraft', 'mailcraft', 'notecraft',
 ];
 
 export function wordmark(name) {
