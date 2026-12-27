@@ -21,7 +21,7 @@ Each track header in the **Edit** window has two small menus. The upper one is t
 1. Click the view menu of the track.
 2. Choose what to look at: **volume**, **pan** or **mute**.
 
-The clips dim, and the automation is drawn over them as a line with a breakpoint at every change. Choose **waveform** in the same menu to go back to the clips.
+The clips dim, and the automation is drawn over them as a line with a breakpoint at every change. To go back to the clips, choose **waveform** in the same menu on an audio track, or **notes** on a MIDI or instrument track.
 
 ## Draw and move breakpoints
 

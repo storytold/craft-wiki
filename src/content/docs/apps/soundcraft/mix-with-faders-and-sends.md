@@ -64,11 +64,12 @@ To open the window again later, click the small level bar at the right end of th
 
 ## Make a new effect bus
 
-1. Click an empty send slot and choose **new bus...**. SoundCraft creates a bus, such as **Bus 2**, and points the send at it.
-2. Choose **Track › New...**, pick **Aux Input**, and click **Create**.
-3. On the new aux strip, click the first menu under **I/O**, which reads **no input**, and choose the bus under **Bus**.
-4. Add the effect to one of the aux input's insert slots.
-5. Send more tracks to the same bus from their own send slots.
+1. Click an empty send slot and choose **new bus...**. SoundCraft creates a bus, such as **Bus 2**, points the send at it and opens the send's window.
+2. The new send starts at **-inf**, so nothing reaches the bus yet. Drag the fader in the send's window up, then close the window.
+3. Choose **Track › New...**, pick **Aux Input**, and click **Create**.
+4. On the new aux strip, click the first menu under **I/O**, which reads **no input**, and choose the bus under **Bus**.
+5. Add the effect to one of the aux input's insert slots.
+6. Send more tracks to the same bus from their own send slots, and raise each send's fader in the same way.
 
 You hear a bus only through a track that takes it as its input.
 

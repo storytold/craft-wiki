@@ -10,9 +10,7 @@ SHOTS_SIZE=1440x900
 source "$(dirname "$0")/lib.sh"
 shots_init soundcraft ai.storyteller.soundcraft
 SHOTS_TOKEN=''   # SoundCraft's --control channel takes no token
-# lib.sh hides the personal folders too; repeated here so this script is safe with an older lib.sh.
-SHOTS_FLATPAK_ARGS=(--nofilesystem=host --nofilesystem=home --nofilesystem=xdg-documents --nofilesystem=xdg-pictures
-  --nofilesystem=xdg-download --nofilesystem=xdg-music --nofilesystem=xdg-videos --nofilesystem=xdg-desktop)
+# lib.sh takes every folder away from the sandbox, so the app cannot see or show personal files.
 # --no-audio: the pictures need no sound, and the app must not open the desktop's audio device.
 shots_launch --demo --no-audio --control "$SHOTS_PORT"
 
