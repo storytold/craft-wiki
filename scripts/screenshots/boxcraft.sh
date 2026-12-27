@@ -17,8 +17,9 @@ shots_init boxcraft ai.storyteller.boxcraft.nightly
 LIBRARY="$SHOTS_WORK/lab/library.json"   # a new, empty library; the default one is never opened
 mkdir -p "$SHOTS_WORK/lab"
 # No KVM device, no network: on top of lib.sh's own list, which takes away every personal folder.
-SHOTS_FLATPAK_ARGS=(--nodevice=kvm --unshare=network)
-PRIVATE=(--nofilesystem=host --nofilesystem=home --nofilesystem=xdg-documents --nofilesystem=xdg-pictures
+# TZ=UTC: a machine's page shows when it was created, and must not show this computer's time zone.
+SHOTS_FLATPAK_ARGS=(--nodevice=kvm --unshare=network --env=TZ=UTC)
+PRIVATE=(--nofilesystem=host:reset --nofilesystem=host --nofilesystem=home --nofilesystem=xdg-documents --nofilesystem=xdg-pictures
   --nofilesystem=xdg-download --nofilesystem=xdg-music --nofilesystem=xdg-videos --nofilesystem=xdg-desktop
   --nofilesystem=xdg-public-share --nofilesystem=xdg-templates
   --nofilesystem=/media --nofilesystem=/run/media --nofilesystem=/mnt --no-talk-name=org.freedesktop.Flatpak)
@@ -41,10 +42,10 @@ cli forward "$WEB" --rule tcp:2222:22 --rule tcp:8080:80 >/dev/null
 
 # --- input and pictures, on the private display only ---------------------------------------------
 cat >"$SHOTS_WORK/xin.py" <<'PY'
-# xin.py DISPLAY op…   ops: fit W H | click X Y | rclick X Y | move X Y | scroll N | key [mod+]Keysym | type TEXT | wait S
+# xin.py DISPLAY op…   ops: check W H | fit W H | click X Y | rclick X Y | move X Y | scroll N | key [mod+]Keysym | type TEXT | wait S
 import ctypes, sys, time
 display = sys.argv[1].encode()
-assert display not in (b":0", b":1") and display.startswith(b":"), "private display only"
+assert display.startswith(b":") and display[1:].isdigit(), "a local display number, as lib.sh's Xvfb reports it"
 X = ctypes.CDLL("libX11.so.6"); T = ctypes.CDLL("libXtst.so.6")
 X.XOpenDisplay.restype = ctypes.c_void_p; X.XStringToKeysym.restype = ctypes.c_ulong
 X.XDefaultRootWindow.restype = ctypes.c_ulong
@@ -69,7 +70,13 @@ a = sys.argv[2:]; i = 0
 focus()
 while i < len(a):
     op = a[i]; i += 1
-    if op == "fit":
+    if op == "check":   # the app's window must be there, at the expected size, before a picture is taken
+        w = top(); assert w, "no window on the display: the app is not running"
+        root = ctypes.c_ulong(); x = ctypes.c_int(); y = ctypes.c_int(); bw = ctypes.c_uint(); dp = ctypes.c_uint()
+        ww = ctypes.c_uint(); wh = ctypes.c_uint()
+        X.XGetGeometry(d, w, ctypes.byref(root), ctypes.byref(x), ctypes.byref(y), ctypes.byref(ww), ctypes.byref(wh), ctypes.byref(bw), ctypes.byref(dp))
+        assert (ww.value, wh.value) == (int(a[i]), int(a[i + 1])), "the window is %dx%d" % (ww.value, wh.value); i += 2
+    elif op == "fit":
         w = top(); X.XMoveResizeWindow(d, w, 0, 0, int(a[i]), int(a[i + 1])); i += 2
     elif op in ("click", "rclick", "move"):
         T.XTestFakeMotionEvent(d, 0, int(a[i]), int(a[i + 1]), 0); i += 2; X.XFlush(d); time.sleep(0.15)
@@ -92,7 +99,8 @@ xin() { python3 -I "$SHOTS_WORK/xin.py" "$SHOTS_DISPLAY" "$@"; }
 # The "This computer" panel (bottom left) reports the sandbox of this script, which has no KVM, so
 # it is painted over with the sidebar's colour instead of showing a misleading error.
 shot() {
-  xin move 1380 880
+  kill -0 "$APP_PID" 2>/dev/null || { echo "error: BoxCraft exited; see $SHOTS_WORK/app.log" >&2; exit 1; }
+  xin move 1380 880 check 1440 900
   sleep 0.8
   ffmpeg -loglevel error -y -f x11grab -draw_mouse 0 -video_size "$SHOTS_SIZE" -i "$SHOTS_DISPLAY" -frames:v 1 \
     -vf "drawbox=x=0:y=712:w=260:h=188:color=0x535353:t=fill" "$SHOTS_WORK/$1.png"
@@ -100,11 +108,10 @@ shot() {
 }
 
 # --- start the app ---------------------------------------------------------------------------------
-# lib.sh waits for a control port and BoxCraft has none: a listener of our own answers that wait.
-node -e 'require("net").createServer(s=>s.end()).listen(+process.argv[1],"127.0.0.1")' "$SHOTS_PORT" &
-SHOTS_PIDS+=($!)
+SHOTS_NO_CONTROL=1   # BoxCraft has no control port
 SHOTS_SETTLE=6
 shots_launch --library "$LIBRARY"
+APP_PID="${SHOTS_PIDS[-1]}"
 xin fit 1440 900 wait 2
 
 # Positions below are window pixels at 1440 x 900. Each group ends back in the manager.

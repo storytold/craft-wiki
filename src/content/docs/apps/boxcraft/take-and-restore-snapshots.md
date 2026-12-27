@@ -37,7 +37,7 @@ Snapshots are listed as a tree. Each snapshot sits below the one it was taken fr
 
 ## Restore a snapshot
 
-1. Shut the guest down.
+1. Shut the guest down. This is the path for every snapshot taken while the machine was powered off: a running guest refuses to restore one.
 2. Open the **Snapshots** page and select the snapshot, with the pointer or the arrow keys.
 3. Choose **Restore**.
 
@@ -46,6 +46,8 @@ Restoring discards every disk change made since the chosen snapshot, including f
 :::
 
 After a restore, **Current state** sits below the restored snapshot.
+
+A snapshot that includes memory, taken from a running BIOS guest on Linux `x86_64`, can be restored either way. Restored into the running guest, without shutting it down, it replaces disk, memory and devices and the guest continues from the saved moment. Restored while the guest is powered off, only its disk comes back, as if power had been cut at that moment, and the guest then boots normally.
 
 ## Rename, describe or delete a snapshot
 
@@ -82,7 +84,7 @@ Nothing is saved while the guest runs, so a guest left on for days gets its next
 - A disk with snapshots cannot be grown. Delete its snapshots first.
 - Keep other disk tools away from a machine's disk while BoxCraft works on it.
 
-The command line does the same: `boxcraft-cli snapshot UUID create "Before upgrade"`, `list`, `restore NAME --confirm`, `delete NAME --confirm` and `rename NAME --to NEW`, and `boxcraft-cli auto-snapshot UUID --keep 3`.
+The command line does the same: `boxcraft-cli snapshot UUID create "Before upgrade"`, `list`, `restore NAME --confirm`, `delete NAME --confirm` and `rename NAME --to NEW`, and `boxcraft-cli auto-snapshot UUID --keep 3`. The command is named `boxcraft-nightly-cli` in the nightly `.deb` and `.rpm` and needs a `flatpak run` prefix in the Flatpak: see [Use the command line](/apps/boxcraft/workflows/#use-the-command-line).
 
 ## Related guides
 

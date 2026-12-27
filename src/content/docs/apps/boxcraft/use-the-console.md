@@ -79,7 +79,7 @@ The power controls stay reachable even when the guest hangs.
 
 - **Manager**, or **Ctrl+M**, goes back to the machine list. The guest keeps running and its page shows a live preview. **Show console** returns to it.
 - A machine that runs from a disk QEMU manages can keep running when you close BoxCraft: choose **Keep running** when asked, and **Reconnect** after you open BoxCraft again. This works on Linux, and on a Mac for a QEMU disk.
-- **Start in background** (**Ctrl+B** in the manager) starts a disk machine with no console at all.
+- **Start in background** (**Ctrl+B** in the manager) starts a disk machine with no console at all, on Linux and on an Apple silicon Mac. The machine shows **In background**, and a guest QEMU runs offers **Reconnect** to open its console. It is not offered on Windows, where a guest runs only while its console is open, or for a machine that boots only an ISO. Where it is off, the choice says why.
 - A session started with **Start from ISO** lives in the window. Closing BoxCraft ends it and loses its changes.
 
 ## Related guides

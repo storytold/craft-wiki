@@ -55,7 +55,7 @@ Some pages have a button that leads to a page of its own, such as **Port forward
 
 ![The Configuration page of a machine listing its name, guest OS, group, notes, favorite and clipboard settings, each with a one-line explanation](/assets/uploads/boxcraft/configuration.webp)
 
-Use this page to check a machine before you start it, or to compare two machines. `boxcraft-cli config UUID --explain` prints the same text.
+Use this page to check a machine before you start it, or to compare two machines. `boxcraft-cli config UUID --explain` prints the same text. The command is named `boxcraft-nightly-cli` in the nightly `.deb` and `.rpm` and needs a `flatpak run` prefix in the Flatpak: see [Use the command line](/apps/boxcraft/workflows/#use-the-command-line).
 
 ## What a disk locks
 

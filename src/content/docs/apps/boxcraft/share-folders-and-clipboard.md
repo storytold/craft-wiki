@@ -33,11 +33,13 @@ BoxCraft does not mount anything in the guest. Under each folder the page shows 
 
 1. Choose **Copy command** under the folder.
 2. Start the machine from its disk.
-3. Run the command inside the guest. For a QEMU disk and the tag `docs` it is:
+3. Run the command inside the guest. For a QEMU disk and a read-only folder with the tag `docs` it is:
 
 ```sh
 sudo mkdir -p /mnt/docs && sudo mount -t 9p -o trans=virtio,version=9p2000.L,ro docs /mnt/docs
 ```
+
+For a folder with **Read-only** cleared, the command the page shows ends its options with `rw` in place of `ro`. Always copy the command from the page, since it matches the folder's access and the machine's disk.
 
 The guest's kernel needs 9p over virtio (the `9p` and `9pnet_virtio` modules). On a Mac, a disk run by Apple Virtualization serves folders over virtiofs instead, and the page shows that command.
 

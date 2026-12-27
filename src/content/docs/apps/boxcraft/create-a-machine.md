@@ -59,7 +59,7 @@ Select the new machine. Its page shows what it has: under **Storage**, the **Opt
 Once the machine has a disk, **Start VM** boots it. Double-clicking the machine in the list does the same.
 
 :::note[Starting a guest needs QEMU]
-On Linux, BoxCraft starts guests with QEMU and KVM. The Flatpak of the 27 December 2026 Developer Build, as ArtCraft Launcher installs it, was checked for this guide and has no QEMU or `xorriso` inside. It manages the library, but **Create disk…** fails with a message that `qemu-img` cannot be started, and it cannot run guided setup or start a guest. Use the `.deb` or `.rpm`, which recommend your distribution's QEMU packages, for that. See [Install and update](/apps/boxcraft/install-update/).
+On Linux, BoxCraft starts guests with QEMU and KVM. The nightly Flatpak does not include QEMU, `qemu-img` or `xorriso`: it opens the library and its settings, but **Create disk…** fails with a message that `qemu-img` cannot be started, and it cannot run guided setup or start a guest. On a Linux `x86_64` computer, use the `.deb`, `.rpm` or AppImage with QEMU installed. On Linux ARM64 guests do not boot yet with any package. See [Install and update](/apps/boxcraft/install-update/#linux).
 :::
 
 ## Related guides

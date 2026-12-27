@@ -35,14 +35,15 @@ A line under the choices describes the selected mode. Not every mode exists on e
 
 ## Add a port forwarding rule
 
-A rule connects a port on your computer to a port in the guest. This example forwards port 2222 on your computer to the guest's SSH port, 22.
+A rule connects a port on your computer to a port in the guest. This example forwards port 2222 on your computer to the guest's SSH port, 22, and port 8080 to the guest's web server on port 80.
 
 1. Power the machine off.
 2. Select it and choose **Port forwarding…** on its page, in the **Machine** menu, in its right-click menu or in **Settings › Network**.
 3. Choose **Add rule**.
 4. Pick **TCP** or **UDP**. SSH and web servers use TCP.
 5. Type the port on your computer in the first field (`2222`) and the guest's port in the second (`22`).
-6. Choose **Save rules**.
+6. Choose **Add rule** again for the web server: **TCP**, `8080` and `80`.
+7. Choose **Save rules**.
 
 ![The Port forwarding page of a machine with two TCP rules: 127.0.0.1 port 2222 to guest port 22, and 127.0.0.1 port 8080 to guest port 80. Below them are Add rule, the count 2 of 32 rules, Save rules and Cancel](/assets/uploads/boxcraft/port-forwarding.webp)
 
@@ -75,7 +76,7 @@ Rules listen on your computer's loopback address only, so other computers on you
 - **The disk's engine does not support it.** Port forwarding works for disks QEMU runs: on Linux `x86_64`, and for a QEMU disk on an Apple silicon Mac. A disk run by Apple Virtualization or Hyper-V keeps its rules inactive and says why.
 - **Nothing listens in the guest.** Check that the service is running in the guest and that the guest's own firewall allows it.
 
-From the command line, `boxcraft-cli forward UUID --rule tcp:2222:22 --rule tcp:8080:80` replaces the whole list, `boxcraft-cli forward UUID` shows it and `--clear` removes every rule.
+From the command line, `boxcraft-cli forward UUID --rule tcp:2222:22 --rule tcp:8080:80` replaces the whole list, `boxcraft-cli forward UUID` shows it and `--clear` removes every rule. The command is named `boxcraft-nightly-cli` in the nightly `.deb` and `.rpm` and needs a `flatpak run` prefix in the Flatpak: see [Use the command line](/apps/boxcraft/workflows/#use-the-command-line).
 
 ## Related guides
 

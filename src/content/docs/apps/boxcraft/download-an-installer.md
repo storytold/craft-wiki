@@ -56,7 +56,7 @@ From the review you can save the machine and decide later (**Create machine**, o
 Guided setup needs a Linux `x86_64` host for x86-64 guests, or an Apple silicon Mac with QEMU for Arm64 guests, plus `xorriso` and OpenSSL on Linux. Where it is not available the choice says why.
 
 :::note[In the Flatpak]
-The Flatpak of the 27 December 2026 Developer Build, as ArtCraft Launcher installs it, lists the catalog, but it was checked for this guide and has no QEMU or `xorriso` inside, so it cannot install or start a guest. Use the `.deb` or `.rpm`, which recommend your distribution's QEMU packages, to go further than the download.
+The nightly Flatpak lists the catalog, but it does not include QEMU or `xorriso`, so it cannot install or start a guest. On a Linux `x86_64` computer, use the `.deb`, `.rpm` or AppImage with QEMU installed to go further than the download. On Linux ARM64 guests do not boot yet with any package. See [Install and update](/apps/boxcraft/install-update/#linux).
 :::
 
 Use installers you trust. A verified checksum shows that the file is the one the catalog pinned, not that the system inside is safe for your purpose.
