@@ -14,10 +14,16 @@ shots_init wordcraft ai.storyteller.wordcraft
 shots_launch --sample --control "$SHOTS_PORT" --control-token-file "$SHOTS_TOKEN"
 
 # The app must not see the person's folders (lib.sh takes them away): stop if it does.
-app_pid="$(pgrep -u "$(id -u)" -x wordcraft | while read -r p; do
-  grep -qzx "DISPLAY=$SHOTS_DISPLAY" "/proc/$p/environ" 2>/dev/null && echo "$p"; done | head -1)"
-[[ -n "$app_pid" && "$(ls -A "/proc/$app_pid/root$HOME/Documents" 2>/dev/null | wc -l)" == 0 ]] ||
-  { echo "error: the app can see the Documents folder; not taking pictures" >&2; exit 1; }
+app_pid=''
+for p in $(pgrep -u "$(id -u)" -x wordcraft || true); do
+  if grep -qzx "DISPLAY=$SHOTS_DISPLAY" "/proc/$p/environ" 2>/dev/null; then app_pid="$p"; break; fi
+done
+[[ -n "$app_pid" ]] || { echo "error: WordCraft is not running on the private display" >&2; exit 1; }
+for folder in Documents Pictures Downloads Desktop Music Videos; do
+  if [[ -n "$(ls -A "/proc/$app_pid/root$HOME/$folder" 2>/dev/null)" ]]; then
+    echo "error: the app can see the $folder folder; not taking pictures" >&2; exit 1
+  fi
+done
 
 # run <command id> [params json]: one command, as a ribbon button would run it.
 run() { shots_ctl '{"method":"engine.execute","params":{"command":"'"$1"'","params":'"${2:-{\}}"'}}' >/dev/null; }
