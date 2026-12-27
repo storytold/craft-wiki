@@ -9,7 +9,6 @@
 // {"sleep": 500} waits that many milliseconds. Exits 1 at the first reply that is not ok.
 import net from 'node:net';
 import { readFileSync } from 'node:fs';
-import { createInterface } from 'node:readline';
 
 export function parseArgs(argv) {
   const out = { host: '127.0.0.1', requests: [], timeout: 30000 };
@@ -29,11 +28,22 @@ export function parseScript(text) {
   return text.split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#')).map((l) => JSON.parse(l));
 }
 
+// Yields the socket's lines, split on \n only: readline also splits on U+2028, which a reply may hold.
+export async function* splitLines(stream) {
+  let rest = '';
+  for await (const chunk of stream.setEncoding('utf8')) {
+    const parts = (rest + chunk).split('\n');
+    rest = parts.pop();
+    yield* parts;
+  }
+  if (rest) yield rest;
+}
+
 async function main() {
   const opts = parseArgs(process.argv.slice(2));
   const socket = net.connect(opts.port, opts.host);
   await new Promise((resolve, reject) => socket.once('connect', resolve).once('error', reject));
-  const lines = createInterface({ input: socket })[Symbol.asyncIterator]();
+  const lines = splitLines(socket);
   let n = 0;
   const call = async (request) => {
     const id = request.id ?? `w${++n}`;

@@ -30,19 +30,21 @@ shots_init() {
   SHOTS_OUT="$SHOTS_ROOT/public/assets/uploads/$SHOTS_APP"
   SHOTS_TOKEN="$SHOTS_WORK/control.token"
   rm -rf "$SHOTS_WORK"; mkdir -p "$SHOTS_WORK" "$SHOTS_OUT"
-  # A free display number and a free loopback port, so two scripts can run at once.
-  local n=90; while [[ -e "/tmp/.X11-unix/X$n" ]]; do n=$((n + 1)); done
-  SHOTS_DISPLAY=":$n"
+  # Xvfb picks a free display number itself (-displayfd), so two scripts started together never share one.
   SHOTS_PORT="$(node -e 'const s=require("net").createServer().listen(0,"127.0.0.1",()=>{console.log(s.address().port);s.close()})')"
-  Xvfb "$SHOTS_DISPLAY" -screen 0 "${SHOTS_SIZE}x24" -nolisten tcp >"$SHOTS_WORK/xvfb.log" 2>&1 &
+  local fifo="$SHOTS_WORK/display.fifo" n
+  mkfifo "$fifo"
+  Xvfb -displayfd 3 -screen 0 "${SHOTS_SIZE}x24" -nolisten tcp 3>"$fifo" >"$SHOTS_WORK/xvfb.log" 2>&1 &
   SHOTS_PIDS+=($!)
   trap shots_cleanup EXIT
-  local i; for i in $(seq 50); do [[ -e "/tmp/.X11-unix/X$n" ]] && return 0; sleep 0.1; done
-  echo "error: Xvfb did not start" >&2; exit 1
+  read -r -t 10 n <"$fifo" || { echo "error: Xvfb did not start; see $SHOTS_WORK/xvfb.log" >&2; exit 1; }
+  rm -f "$fifo"
+  SHOTS_DISPLAY=":$n"
 }
 
 # shots_launch [app arguments…]: starts the Flatpak on the virtual display and waits for its control port.
-# SHOTS_COMMAND picks another program of the Flatpak; SHOTS_FLATPAK_ARGS adds flatpak options (an array).
+# SHOTS_COMMAND picks another program of the Flatpak; SHOTS_FLATPAK_ARGS adds flatpak options (an array),
+# such as --env=NAME=value for a variable the app needs; SHOTS_NO_CONTROL=1 skips the wait for a control port.
 shots_launch() {
   local extra=("${SHOTS_FLATPAK_ARGS[@]:-}")
   [[ -z "${extra[0]:-}" ]] && extra=()
@@ -59,10 +61,22 @@ shots_launch() {
   # was granted. Its own data folder, where $SHOTS_WORK lives, stays. Do not remove this.
   local private=(--nofilesystem=host --nofilesystem=home --nofilesystem=xdg-documents --nofilesystem=xdg-pictures
     --nofilesystem=xdg-download --nofilesystem=xdg-music --nofilesystem=xdg-videos --nofilesystem=xdg-desktop
-    --nofilesystem=xdg-public-share --nofilesystem=xdg-templates)
-  DISPLAY="$SHOTS_DISPLAY" WAYLAND_DISPLAY='' flatpak run --nosocket=wayland --env=DISPLAY="$SHOTS_DISPLAY" \
+    --nofilesystem=xdg-public-share --nofilesystem=xdg-templates
+    --nofilesystem=/media --nofilesystem=/run/media --nofilesystem=/mnt
+    --no-talk-name=org.freedesktop.Flatpak)   # the app may not start programs on the host either
+  # Also every folder this Flatpak's own metadata grants, such as a sub-folder of Documents.
+  local granted
+  while IFS= read -r granted; do
+    [[ -n "$granted" ]] && private+=(--nofilesystem="${granted%%:*}")
+  done < <(flatpak info --show-metadata "$SHOTS_FLATPAK" | sed -n 's/^filesystems=//p' | tr ';' '\n')
+  # A clean environment: nothing from your shell (API keys, tokens, your user name) reaches the app.
+  env -i HOME="$HOME" PATH="$PATH" XDG_RUNTIME_DIR="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}" \
+    DBUS_SESSION_BUS_ADDRESS="${DBUS_SESSION_BUS_ADDRESS:-unix:path=/run/user/$(id -u)/bus}" DISPLAY="$SHOTS_DISPLAY" WAYLAND_DISPLAY='' \
+    flatpak run --nosocket=wayland --env=DISPLAY="$SHOTS_DISPLAY" \
     "${private[@]}" "${extra[@]}" --command=sh "$SHOTS_FLATPAK" -c "$setup"'; exec "$0" "$@"' "$command" "$@" >"$SHOTS_WORK/app.log" 2>&1 &
   SHOTS_PIDS+=($!)
+  # SHOTS_NO_CONTROL=1: the app has no control port (the script grabs the display itself); just let it settle.
+  if [[ -n "${SHOTS_NO_CONTROL:-}" ]]; then sleep "${SHOTS_SETTLE:-5}"; return 0; fi
   local i; for i in $(seq 300); do
     (exec 3<>"/dev/tcp/127.0.0.1/$SHOTS_PORT") 2>/dev/null && { sleep "${SHOTS_SETTLE:-2}"; return 0; }
     sleep 0.2

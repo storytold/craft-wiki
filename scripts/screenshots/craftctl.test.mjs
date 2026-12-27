@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseArgs, parseScript } from './craftctl.mjs';
+import { Readable } from 'node:stream';
+import { parseArgs, parseScript, splitLines } from './craftctl.mjs';
 
 test('a script skips blank lines and comments and keeps sleeps', () => {
   assert.deepEqual(parseScript('# open\n\n{"method":"ui.key","params":{"key":"F"}}\n{"sleep":200}\n'), [
@@ -14,4 +15,10 @@ test('arguments need a valid port and collect requests in order', () => {
   assert.equal(opts.port, 4000);
   assert.equal(opts.tokenFile, 't');
   assert.deepEqual(opts.requests.map((r) => r.method), ['a', 'b']);
+});
+
+test('replies split on newlines only, across chunks and around U+2028', async () => {
+  const lines = [];
+  for await (const line of splitLines(Readable.from(['{"a":"x\u2028y"}\n{"b"', ':1}\n']))) lines.push(JSON.parse(line));
+  assert.deepEqual(lines, [{ a: 'x\u2028y' }, { b: 1 }]);
 });
