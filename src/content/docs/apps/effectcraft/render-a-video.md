@@ -75,7 +75,7 @@ Below the **Format:** entries, the menu has **Channels** and, for formats that u
 
 ### Keep transparency
 
-A video with transparency can be laid over other footage in an editor. Use one of the **with Alpha** modules. H.264, HEVC and AV1 cannot store transparency.
+A video with transparency can be laid over other footage in an editor. Use one of the **with Alpha** modules. A layer that fills the frame, such as a background solid, makes every pixel opaque, so turn off its **Video** switch in the Timeline before you render the transparent version. To get both versions from one queue, uncheck the transparent item's **Render** box and render the opaque item first. Then hide the background, check the transparent item and render again. H.264, HEVC and AV1 cannot store transparency.
 
 ## Render
 

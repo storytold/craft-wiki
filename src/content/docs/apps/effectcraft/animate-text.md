@@ -52,6 +52,8 @@ A preset is not a black box. It adds an ordinary animator to the layer, named af
 
 An animator has two parts. Its properties say what changes, for example "opacity 0, 90 pixels lower". Its selector says which characters that change applies to. Animating the selector moves the effect across the text.
 
+Start with a text layer that has no animators. A preset you applied earlier keeps running under your own animator: **Jitter**, for example, would go on moving the characters. Either add a new text layer, or select the layer and choose **Animation › Remove All Text Animators**.
+
 1. Twirl the text layer open, then **Text**.
 2. Click **Animate:** on the **Text** row and choose **Opacity**. The same list is in **Animation › Animate Text**. **Animator 1** appears under **Animators**, with **Range Selector 1** and an **Opacity** property.
 3. Set the animator's **Opacity** to 0. The whole line disappears, because the selector covers all of it.

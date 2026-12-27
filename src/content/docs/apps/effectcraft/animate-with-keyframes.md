@@ -30,6 +30,17 @@ The Composition panel draws the layer's path as a line with a dot for each frame
 
 ![The Planet layer selected in the Timeline with two Position keyframes and three Scale keyframes, all eased. The current time is 0:00:00:27, and the Composition panel shows the orange circle partway along its motion path, a dotted horizontal line](/assets/uploads/effectcraft/keyframes-timeline.webp)
 
+## Add the pulse
+
+The circle grows and shrinks once after it arrives. That takes three keyframes on **Scale**.
+
+1. With the layer selected, press **S** to show **Scale**.
+2. Go to 0:00:01:15, the time of the second Position keyframe, and click the stopwatch beside **Scale**. It records 100%.
+3. Go to 0:00:02:00 and set **Scale** to 130%.
+4. Go to 0:00:02:15 and set **Scale** back to 100%.
+
+Press **U** to see **Position** and **Scale** together, as in the picture above.
+
 ## Move between keyframes
 
 To the left of an animated property, the Timeline shows two arrows with a diamond between them. The arrows jump to the previous and next keyframe of that property. The diamond adds a keyframe at the current time without changing the value, or removes the one that is there.

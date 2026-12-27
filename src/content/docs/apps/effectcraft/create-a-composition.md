@@ -53,6 +53,18 @@ Every layer command is in **Layer › New**. A new layer goes to the top of the 
 
 The solids you make are kept in a **Solids** folder in the Project panel.
 
+### Build the example
+
+The other guides use these five layers. Make them in this order, so they stack as in the picture below.
+
+1. Choose **Layer › New › Solid...**, pick a dark blue color, and name the layer `Background`.
+2. Choose **Edit › Deselect All** (**Ctrl+Shift+A**), then draw a circle in the upper right of the frame with the **Ellipse Tool** and an orange fill. Rename the new shape layer `Planet`. [Draw and animate shape layers](/apps/effectcraft/draw-shape-layers/) explains the tool.
+3. Choose **Layer › New › Text** and type `ORBIT`. Make it large and white in the Properties panel, and place it below the center of the frame.
+4. Choose **Layer › New › Null Object** and rename it `Controller`.
+5. Choose **Layer › New › Adjustment Layer** and rename it `Color Grade`.
+
+To rename a layer, select it and press **Enter**.
+
 ![The Launch Title composition with five layers in the Timeline, from top to bottom Color Grade, Controller, ORBIT, Planet and Background. The Composition panel shows the white word ORBIT and an orange circle on a dark blue background, and the Properties panel shows the selected ORBIT layer's transform, font, size and paragraph settings](/assets/uploads/effectcraft/create-composition-layers.webp)
 
 ## Read a layer's row in the Timeline

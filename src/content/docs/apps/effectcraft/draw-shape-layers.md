@@ -16,7 +16,7 @@ On a Mac, use **⌘** in place of **Ctrl**, and **Option** in place of **Alt**.
 
 ## Draw a shape
 
-1. Click nothing in the Timeline, so no layer is selected. Then the tool makes a new shape layer.
+1. Choose **Edit › Deselect All** (**Ctrl+Shift+A**), so no layer is selected. Then the tool makes a new shape layer.
 2. Right-click the shape tool in the toolbar and pick **Rectangle Tool**, **Rounded Rectangle Tool**, **Ellipse Tool**, **Polygon Tool** or **Star Tool**.
 3. Set the **Fill** and **Stroke** colors and the stroke width, which appear in the toolbar while a shape tool is active.
 4. Drag in the Composition panel.
@@ -76,10 +76,11 @@ Trim Paths shows only part of a path. Animating it makes a line draw itself.
 
 ## Make a row of copies with Repeater
 
-1. Draw one small shape, for example a dot with the **Ellipse Tool**.
-2. Click **Add:** beside **Contents** and choose **Repeater**.
-3. Twirl **Repeater 1** open and set **Copies**.
-4. Twirl its **Transform** open and set **Position** to the step between one copy and the next, for example 100 across and 0 down.
+1. Choose **Edit › Deselect All** (**Ctrl+Shift+A**). With a shape layer still selected, the tool would add the dot to that layer instead of making a new one.
+2. Draw one small shape, for example a dot with the **Ellipse Tool**.
+3. Twirl the new layer open, click **Add:** beside **Contents** and choose **Repeater**.
+4. Twirl **Repeater 1** open and set **Copies**.
+5. Twirl its **Transform** open and set **Position** to the step between one copy and the next, for example 100 across and 0 down.
 
 Each copy is moved, scaled and rotated by the Repeater's **Transform** once more than the copy before it. **Start Opacity** and **End Opacity** fade across the row: the dots in the picture above go from 100 to 10. **Offset** shifts where the row starts, and **Composite** sets whether later copies are drawn **Below** or **Above** earlier ones.
 
