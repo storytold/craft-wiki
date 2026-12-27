@@ -18,8 +18,14 @@ shots_launch --library "$SHOTS_WORK/library" --control "$SHOTS_PORT" --no-update
 # lc_run <command> [params json]: runs an app command.
 lc_run() { shots_ctl '{"method":"engine.execute","params":{"command":"'"$1"'","params":'"${2:-null}"'}}' >/dev/null; }
 lc_click() { shots_ctl '{"method":"ui.clickWidget","params":{"id":"'"$1"'"}}' >/dev/null; }
-# lc_has <widget id>: true when the widget is on screen.
-lc_has() { shots_ctl '{"method":"ui.widgets","params":{"filter":"'"$1"'"}}' | grep -q '"id":"'"$1"; }
+# lc_has <widget id>: true when the widget is on screen. A query that fails stops the script: it
+# must never count as "not on screen", because lc_shot relies on this to keep paths out of pictures.
+lc_has() {
+  local reply
+  reply="$(shots_ctl '{"method":"ui.widgets","params":{"filter":"'"$1"'"}}')" && [[ "$reply" == *'"ok":true'* ]] \
+    || { echo "error: could not ask LightCraft for widget $1" >&2; exit 1; }
+  [[ "$reply" == *'"id":"'"$1"* ]]
+}
 # lc_state <javascript over r = ui.inspect's result>: prints the expression's value.
 lc_state() {
   shots_ctl '{"method":"ui.inspect"}' | node -e 'const r=JSON.parse(require("fs").readFileSync(0)).result; console.log('"$1"')'

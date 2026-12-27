@@ -29,7 +29,7 @@ The **Preset** menu fills in the window for a common job. You can change anythin
 | --- | --- | --- | --- |
 | **JPEG (Small)** | JPEG, quality 85 | Long edge 2048 px | sRGB |
 | **JPEG (Large)** | JPEG, quality 92 | Full size | sRGB |
-| **Original + Settings** | Original files | Unchanged | |
+| **Original + Settings** | Original files | Unchanged | Copies each file as it is, with its edits in an XMP sidecar beside it |
 | **DNG** | DNG | | |
 | **Instagram Feed** | JPEG, quality 85 | Long edge 1080 px | sRGB, sharpening for screen |
 | **Instagram Story / Reel** | JPEG, quality 85 | Long edge 1920 px | sRGB, sharpening for screen |
@@ -37,6 +37,8 @@ The **Preset** menu fills in the window for a common job. You can change anythin
 | **Full Resolution Master** | JPEG, quality 95 | Full size | Display P3 |
 
 **File › Export with Preset** lists the same presets, plus **Export Custom…**.
+
+**Original + Settings** and the **Original files** format do not make a picture with your edits in it. They copy the original file unchanged and write the edits to an XMP sidecar, a small file next to it. Use them to hand a photo to another raw developer or to archive it. For a picture that looks the way it does in LightCraft, choose a rendered format such as **JPEG** or **TIFF**.
 
 ## Choose the format and size
 
@@ -62,7 +64,7 @@ The **Preset** menu fills in the window for a common job. You can change anythin
 | Setting | Effect |
 | --- | --- |
 | **Metadata** | **All**, **No camera**, **Copyright** or **None** |
-| **Remove location info** | Leaves the GPS position out of the files |
+| **Remove location info** | Leaves the GPS position out of the files. An original file is copied unchanged, so with **Original files** LightCraft refuses to export a photo whose file holds a location, instead of leaving it in. Export a rendered format for those photos. |
 | **Watermark** | Adds a watermark to each exported photo |
 
 ## Name the files and choose where they go

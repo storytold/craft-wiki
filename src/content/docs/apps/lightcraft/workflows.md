@@ -11,7 +11,7 @@ To see every keyboard shortcut, choose **Help › Keyboard Shortcuts** (**Ctrl+/
 
 ## Guides
 
-Each guide covers one job step by step, with screenshots.
+Each guide covers one job step by step, most of them with screenshots.
 
 - [Import photos](/apps/lightcraft/import-photos/)
 - [Rate, flag and filter photos](/apps/lightcraft/rate-flag-and-filter-photos/)
