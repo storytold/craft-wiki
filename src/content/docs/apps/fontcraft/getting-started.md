@@ -10,7 +10,7 @@ description: Add a folder, preview a family, and choose whether to activate a lo
 1. Open **Library**.
 2. Choose **Add Folder…**, or drop a folder onto the window. FontCraft scans the folder and watches it for changes. It does not move or copy the files when you add the folder.
 3. Browse the folder in the sidebar or use **Search**. Press **Cmd+F** on macOS or **Ctrl+F** elsewhere to focus the search field.
-4. Select a family to see its styles and information. Try different text and sizes in the sample toolbar, or use **Tester** in the details pane.
+4. Select a family to see its styles and information. Try different text and sizes in the sample toolbar, or use the **Test** tab in the details pane.
 5. To use a style in other programs, turn on its activation switch in **Styles**. A font that's already installed doesn't need activation.
 
 ## Try a font from Browse
