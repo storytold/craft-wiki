@@ -31,3 +31,10 @@ test('only a reply that confirms success counts as one', () => {
   assert.equal(succeeded({ id: 'w1', result: {}, error: 'no' }), false);
   assert.equal(succeeded(null), false);
 });
+
+test('an option without its value, or a timeout that is not a positive number, is refused', () => {
+  assert.throws(() => parseArgs(['--port', '4000', '--token-file']), /--token-file needs a value/);
+  assert.throws(() => parseArgs(['--port', '4000', '--token-file', '--script', 'x']), /--token-file needs a value/);
+  assert.throws(() => parseArgs(['--port', '4000', '--timeout', 'soon']), /--timeout/);
+  assert.throws(() => parseArgs(['--port', '4000', '--timeout', '0']), /--timeout/);
+});

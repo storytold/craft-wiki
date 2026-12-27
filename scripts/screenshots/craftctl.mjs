@@ -14,15 +14,20 @@ import { fileURLToPath } from 'node:url';
 
 export function parseArgs(argv) {
   const out = { host: '127.0.0.1', requests: [], timeout: 30000 };
+  const value = (i, name) => {
+    if (i >= argv.length || argv[i].startsWith('--')) throw new Error(`${name} needs a value`);
+    return argv[i];
+  };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
-    if (a === '--port') out.port = Number(argv[++i]);
-    else if (a === '--token-file') out.tokenFile = argv[++i];
-    else if (a === '--timeout') out.timeout = Number(argv[++i]);
-    else if (a === '--script') out.requests.push(...parseScript(readFileSync(argv[++i], 'utf8')));
+    if (a === '--port') out.port = Number(value(++i, a));
+    else if (a === '--token-file') out.tokenFile = value(++i, a);
+    else if (a === '--timeout') out.timeout = Number(value(++i, a));
+    else if (a === '--script') out.requests.push(...parseScript(readFileSync(value(++i, a), 'utf8')));
     else out.requests.push(JSON.parse(a));
   }
   if (!Number.isInteger(out.port) || out.port < 1 || out.port > 65535) throw new Error('--port <1-65535> is required');
+  if (!Number.isFinite(out.timeout) || out.timeout <= 0) throw new Error('--timeout needs a number of milliseconds above 0');
   return out;
 }
 
