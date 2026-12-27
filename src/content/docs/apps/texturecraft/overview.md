@@ -41,6 +41,13 @@ Textures export as PNG, JPEG, TGA, TIFF, BMP, WebP, EXR or HDR, at 8, 16 or 32 b
 - [Getting started](/apps/texturecraft/getting-started/): paint your first model and export its textures.
 - [Install and update](/apps/texturecraft/install-update/): download TextureCraft for your system.
 - [Workflows](/apps/texturecraft/workflows/): layers, masks, baking, exporting and rendering.
+  - [Start a project from a mesh](/apps/texturecraft/start-a-project/)
+  - [Bake mesh maps](/apps/texturecraft/bake-mesh-maps/)
+  - [Add materials and smart materials](/apps/texturecraft/add-materials/)
+  - [Build a layer stack](/apps/texturecraft/build-a-layer-stack/)
+  - [Mask a layer](/apps/texturecraft/mask-a-layer/)
+  - [Paint with brushes](/apps/texturecraft/paint-with-brushes/)
+  - [Export textures](/apps/texturecraft/export-textures/)
 - [AI agents](/apps/texturecraft/ai-agents/): let an AI assistant paint, bake and export for you.
 - [Troubleshooting](/apps/texturecraft/troubleshooting/): fix common problems.
 
