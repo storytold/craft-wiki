@@ -93,11 +93,11 @@ The NoteCraft icon is the project's 128 px koala icon as published in [craft-lau
 
 - `lib.sh` starts an app's installed Flatpak on a private virtual display with a fresh profile, so nothing opens on your desktop and no picture shows your recent files or settings. It then drives the app through its control channel (`--control <port>`) and converts each PNG to WebP under `public/assets/uploads/<app>/`.
 - `craftctl.mjs` sends the JSON-line requests. Each app documents its methods, such as `ui.screenshot`, in `docs/control-protocol.md` in its repository.
-- `<app>.sh` holds one app's steps. Copy `example.sh` to start one, and run it with `scripts/screenshots/<app>.sh`.
+- `<app>.sh` holds one app's steps. Copy `example.sh` to start one, and run it with `bash scripts/screenshots/<app>.sh`.
 
 The app runs without access to your Documents, Pictures or any other personal folder. Even so, never take a picture of a file dialog, a file browser or a recent-files list, and never open a native file chooser from a script: load sample files by path through the control channel instead.
 
-It needs Linux with `flatpak`, `Xvfb`, `cwebp` and Node.js, and the app installed through ArtCraft Launcher. The virtual display has no graphics card, so an app may show a software-rendering notice on start; dismiss it in the script before the first picture.
+It needs Linux with `flatpak`, `Xvfb`, `cwebp` and Node.js, and the app installed through ArtCraft Launcher. Some apps' scripts need more, and say so at their top: `ffmpeg` to grab the private display for an app that has no screenshot method of its own, `jq`, or `python3` with the system's libX11 and libXtst to click in an app that has no pointer method. The virtual display has no graphics card, so an app may show a software-rendering notice on start; dismiss it in the script before the first picture.
 
 ### Adding or reorganizing an app
 
