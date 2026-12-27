@@ -6,9 +6,11 @@
 //   node craftctl.mjs --port 47878 --token-file <file> --script steps.jsonl
 //
 // A script holds one request per line. Blank lines and lines starting with # are skipped, and
-// {"sleep": 500} waits that many milliseconds. Exits 1 at the first reply that is not ok.
+// {"sleep": 500} waits that many milliseconds. Exits 1 at the first reply that does not confirm
+// success: a reply must hold "ok": true, or a "result" with no "error" for apps that send no "ok".
 import net from 'node:net';
-import { readFileSync } from 'node:fs';
+import { readFileSync, realpathSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 
 export function parseArgs(argv) {
   const out = { host: '127.0.0.1', requests: [], timeout: 30000 };
@@ -28,6 +30,12 @@ export function parseScript(text) {
   return text.split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#')).map((l) => JSON.parse(l));
 }
 
+// A reply confirms success with "ok": true, or, from an app that sends no "ok", a "result" and no "error".
+export function succeeded(reply) {
+  if (reply === null || typeof reply !== 'object' || reply.error) return false;
+  return reply.ok === true || (reply.ok === undefined && 'result' in reply);
+}
+
 // Yields the socket's lines, split on \n only: readline also splits on U+2028, which a reply may hold.
 export async function* splitLines(stream) {
   let rest = '';
@@ -42,7 +50,11 @@ export async function* splitLines(stream) {
 async function main() {
   const opts = parseArgs(process.argv.slice(2));
   const socket = net.connect(opts.port, opts.host);
-  await new Promise((resolve, reject) => socket.once('connect', resolve).once('error', reject));
+  await new Promise((resolve, reject) => {
+    // --timeout covers the connection too: a listener that never accepts would hang it.
+    const timer = setTimeout(() => { socket.destroy(); reject(new Error(`timed out connecting to port ${opts.port}`)); }, opts.timeout);
+    socket.once('connect', () => { clearTimeout(timer); resolve(); }).once('error', (error) => { clearTimeout(timer); reject(error); });
+  });
   const lines = splitLines(socket);
   let n = 0;
   const call = async (request) => {
@@ -65,11 +77,13 @@ async function main() {
     if (typeof request.sleep === 'number') { await new Promise((r) => setTimeout(r, request.sleep)); continue; }
     const reply = await call(request);
     console.log(JSON.stringify(reply));
-    if (reply.ok === false || reply.error) { console.error(`${request.method} failed`); process.exit(1); }
+    if (!succeeded(reply)) { console.error(`${request.method} failed`); process.exit(1); }
   }
   socket.end();
 }
 
-if (process.argv[1] && import.meta.url.endsWith(process.argv[1].split('/').pop())) {
+// Runs only as a program, also when started through a symlink of another name: compare real paths.
+const isMain = () => { try { return realpathSync(process.argv[1]) === fileURLToPath(import.meta.url); } catch { return false; } };
+if (isMain()) {
   main().catch((error) => { console.error(error.message); process.exit(1); });
 }

@@ -93,7 +93,7 @@ The NoteCraft icon is the project's 128 px koala icon as published in [craft-lau
 
 - `lib.sh` starts an app's installed Flatpak on a private virtual display with a fresh profile, so nothing opens on your desktop and no picture shows your recent files or settings. It then drives the app through its control channel (`--control <port>`) and converts each PNG to WebP under `public/assets/uploads/<app>/`.
 - `craftctl.mjs` sends the JSON-line requests. Each app documents its methods, such as `ui.screenshot`, in `docs/control-protocol.md` in its repository.
-- `<app>.sh` holds one app's steps. Copy `example.sh` to start one, and run it with `scripts/screenshots/<app>.sh`.
+- `<app>.sh` holds one app's steps. Copy `example.sh` to start one, and run it with `bash scripts/screenshots/<app>.sh`.
 
 The app runs without access to your Documents, Pictures or any other personal folder. Even so, never take a picture of a file dialog, a file browser or a recent-files list, and never open a native file chooser from a script: load sample files by path through the control channel instead.
 
