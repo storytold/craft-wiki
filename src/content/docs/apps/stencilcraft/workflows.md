@@ -7,6 +7,20 @@ sidebar:
 
 On a Mac, use **⌘** in place of **Ctrl** in keyboard shortcuts.
 
+## Guides
+
+Each guide covers one job, step by step, with screenshots.
+
+- [Combine and offset shapes](/apps/stencilcraft/combine-and-offset-shapes/): weld or subtract overlapping shapes and add offset outlines.
+- [Replicate copies](/apps/stencilcraft/replicate-copies/): copy a shape into rows, mirrors, rings or a full page.
+- [Add lettering](/apps/stencilcraft/add-lettering/): place text, style it and curve it.
+- [Import and trace artwork](/apps/stencilcraft/import-and-trace-artwork/): import vector files and turn a picture into cut paths.
+- [Compensate for kerf](/apps/stencilcraft/compensate-for-kerf/): set a kerf width, preview the offset and export with it applied.
+- [Tile an oversized design](/apps/stencilcraft/tile-an-oversized-design/): split a large design into SVG sheets.
+- [Add weed lines and bridges](/apps/stencilcraft/add-weed-lines-and-bridges/): make vinyl easier to weed and keep stencil islands in place.
+- [Export cut files](/apps/stencilcraft/export-cut-files/): check the sheet in Make and export SVG, DXF or G-code.
+- [Create a rosette and decorative label](/apps/stencilcraft/create-geometric-and-label-artwork/): two drawing exercises.
+
 ## Design and Make
 
 Use **Design** to edit the artwork and **Make** to check the sheet and output. On the canvas, a shape can be visible without being assigned to a machine operation. Expand the rows in **Operations** to see what each pass contains.
