@@ -6,12 +6,9 @@
 # - the sidebar's Local and Folders sections (folder trees) are hidden, and nothing is ever imported,
 #   because an imported folder is listed in the sidebar with its whole path;
 # - the Export window is switched to "Same folder as original photo", which hides its folder field;
-# - the Import Photos window is shown in "Add in place", which shows no destination path, and lists
-#   only six gradient pictures this script made with ffmpeg. It is cancelled, never confirmed;
+# - the Import Photos window is never opened: the guide describes it in text only;
 # - lc_shot refuses to take a picture when any of this does not hold.
-# Needs ffmpeg besides what lib.sh needs.
 source "$(dirname "$0")/lib.sh"
-command -v ffmpeg >/dev/null || { echo "error: ffmpeg is not installed" >&2; exit 1; }
 SHOTS_SIZE=1440x900
 shots_init lightcraft ai.storyteller.lightcraft
 SHOTS_TOKEN=''   # LightCraft's --control channel takes no token
@@ -44,7 +41,7 @@ lc_shot() {
   ok="$(lc_state 'r.fileDialogs.length===0 && r.ui.localRoots.length===0 && r.memory.catalog.count===24 && r.import===null')"
   [[ "$ok" == true ]] || { echo "error: refusing to take $1: the library is not the untouched demo library" >&2; exit 1; }
   local id
-  for id in sidebarSection:local sidebarSection:folders field:exportFolder button:importDest; do
+  for id in sidebarSection:local sidebarSection:folders field:exportFolder button:importAdd; do
     if lc_has "$id"; then echo "error: refusing to take $1: $id is on screen" >&2; exit 1; fi
   done
   rm -f "$SHOTS_WORK/$1.png"
@@ -126,19 +123,4 @@ lc_run library.select '{"ids":[6,19,12]}'
 lc_run dialog.export
 lc_click button:exportDestinationMode-1
 lc_shot export-window
-shots_ctl '{"method":"ui.dialog.cancel"}' >/dev/null
-
-# --- Import photos: the Import Photos window on six generated pictures. Last, and cancelled.
-mkdir -p "$SHOTS_WORK/card"
-for i in 1 2 3 4 5 6; do
-  ffmpeg -loglevel error -y -f lavfi \
-    -i "gradients=s=1800x1200:c0=0x$(printf %02x $((40 * i)))3060:c1=0xf0$(printf %02x $((30 * i)))40:c2=0x20a0$(printf %02x $((35 * i))):n=3:seed=$i:speed=0.01" \
-    -frames:v 1 -q:v 3 "$SHOTS_WORK/card/sample-000$i.jpg"
-done
-shots_ctl '{"method":"ui.dropFiles","params":{"paths":["'"$SHOTS_WORK/card"'"]}}' >/dev/null
-for _ in $(seq 40); do lc_has button:importAdd && break; sleep 0.3; done
-lc_click button:importAdd
-lc_click field:importKeywords
-shots_ctl '{"method":"ui.text","params":{"text":"gradient, test card"}}' >/dev/null
-lc_shot import-review
 shots_ctl '{"method":"ui.dialog.cancel"}' >/dev/null

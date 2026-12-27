@@ -6,7 +6,6 @@ sidebar:
 type: guide
 category: Organize
 summary: Review a batch, choose Add in place, Copy or Move, and tag it as it comes in.
-cover: /assets/uploads/lightcraft/import-review.webp
 parent: workflows
 ---
 
@@ -31,8 +30,6 @@ The top of the window shows a thumbnail for each photo LightCraft found, with a 
 1. Clear the checkbox on any photo you want to leave out. **Check All** and **Uncheck All** change every photo at once.
 2. Drag **Thumbnail size** if you need bigger thumbnails to tell similar shots apart.
 3. Check **Source**. It names the folder the photos come from.
-
-![The Import Photos window with six checked thumbnails of colored gradients named sample-0001.jpg to sample-0006.jpg. Below them, Source reads Folder "card" (and its subfolders), Transfer is set to Add in place, Album and Preset are None, the Keywords field holds "gradient, test card", and the button at the bottom right reads Import 6 Photos](/assets/uploads/lightcraft/import-review.webp)
 
 ## Choose how the files are transferred
 
