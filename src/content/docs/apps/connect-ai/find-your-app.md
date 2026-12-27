@@ -88,7 +88,7 @@ Keep this path to hand for Step 2.
 This step is optional, but it catches most problems early.
 
 1. Open a terminal. On Windows, open the Start menu and type **PowerShell**. On macOS, open **Terminal** from **Applications › Utilities**.
-2. Type the full path, a space, and `mcp`, then press **Enter**. On Windows, put `& ` before the path if you pasted it with quotes:
+2. Type the full path, a space, and `mcp`, followed by any other arguments the table lists for your app, then press **Enter**. On Windows, put `& ` before the path if you pasted it with quotes:
 
    ```powershell
    & "C:\Users\sam\AppData\Local\Programs\ArtCraft\WordCraft\wordcraft-cli.exe" mcp

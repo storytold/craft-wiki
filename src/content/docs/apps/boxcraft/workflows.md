@@ -129,6 +129,8 @@ Replace `UUID` with the ID that `create` returns. `boxcraft-cli --help` lists ev
 }
 ```
 
+With the Flatpak, use `flatpak` as the command and put `run`, `--command=boxcraft-cli` and `ai.storyteller.boxcraft.nightly` before `mcp` in the arguments. The Flatpak sees only its own data folder and files you have picked in it, so choose the two folders inside `~/.var/app/ai.storyteller.boxcraft.nightly/`.
+
 By default the assistant can only read: host capabilities, machines, status, snapshots, logs and the catalog. Each further permission is a separate flag:
 
 | Flag | Allows |

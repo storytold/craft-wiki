@@ -11,7 +11,7 @@ NoteCraft is an independent open-source application maintained by AlienTech Soft
 
 ## Install NoteCraft
 
-Install NoteCraft with [ArtCraft Launcher](https://github.com/storytold/craft-launcher/releases/latest) by pressing **Install** on its card, or download an installer by hand: see [Install and update](/apps/notecraft/install-update/). To look first, [try it in your browser](https://notecraft.cloud/).
+Install NoteCraft with [ArtCraft Launcher](https://github.com/storytold/craft-launcher/releases/latest) by pressing **Install** on its card, or download an installer by hand: see [Install and update](/apps/notecraft/install-update/). To look first, [try it in your browser](https://notecraft.cloud/). The browser version keeps notebooks only while the tab is open: reloading or closing it discards them, so use an installed copy for notes you want to keep.
 
 ## Open the Welcome notebook
 

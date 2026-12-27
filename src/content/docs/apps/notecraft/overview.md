@@ -13,7 +13,7 @@ NoteCraft is an open-source note-taking app written in Rust. Notebooks, sections
 
 ![NoteCraft with the Home tab of the ribbon open, a tree of notebooks and sections on the left, and a page with a checklist, a numbered list, a table and an equation](/assets/uploads/notecraft/hero.webp)
 
-[Try NoteCraft in your browser](https://notecraft.cloud/), no install required.
+[Try NoteCraft in your browser](https://notecraft.cloud/), no install required. Notes made there are discarded when you reload or close the tab.
 
 ## Features
 

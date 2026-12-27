@@ -56,7 +56,7 @@ The source is never changed, and each import creates a new notebook. Sections th
 From the command line:
 
 ```sh
-notecraft-cli import onenote --dry-run     # show what would be imported
+notecraft-cli import onenote <folder> --dry-run     # show what would be imported
 notecraft-cli import onenote <folder>
 notecraft-cli import obsidian <vault>
 ```
@@ -110,6 +110,6 @@ notecraft-cli search "quarterly"
 ```
 
 - `notecraft-cli mcp --notebooks <folder>` uses another notebooks folder.
-- `notecraft-cli mcp --connect <port>` drives a running window, so the assistant sees what you see. Start the window with `notecraft --control 0` to open the port.
+- `notecraft-cli mcp --connect <port>` drives a running window, so the assistant sees what you see. Start the window with `notecraft --control 0` to open a free port. It prints nothing: the port number is the end of the name of the `control-key.local-PORT` file it writes.
 
 The tools cover the notebook tree, search, reading and writing pages, making notebooks and pages, and running any command by id. Deleting is not a tool of its own. See [Connect an AI assistant](/apps/connect-ai/overview/) for client setup, and the [MCP reference](https://github.com/AlienTechSoftware/notecraft/blob/main/docs/mcp.md) for details.
