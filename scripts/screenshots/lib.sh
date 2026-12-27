@@ -59,7 +59,8 @@ shots_launch() {
   # was granted. Its own data folder, where $SHOTS_WORK lives, stays. Do not remove this.
   local private=(--nofilesystem=host --nofilesystem=home --nofilesystem=xdg-documents --nofilesystem=xdg-pictures
     --nofilesystem=xdg-download --nofilesystem=xdg-music --nofilesystem=xdg-videos --nofilesystem=xdg-desktop
-    --nofilesystem=xdg-public-share --nofilesystem=xdg-templates)
+    --nofilesystem=xdg-public-share --nofilesystem=xdg-templates
+    --nofilesystem=/media --nofilesystem=/run/media --nofilesystem=/mnt)
   DISPLAY="$SHOTS_DISPLAY" WAYLAND_DISPLAY='' flatpak run --nosocket=wayland --env=DISPLAY="$SHOTS_DISPLAY" \
     "${private[@]}" "${extra[@]}" --command=sh "$SHOTS_FLATPAK" -c "$setup"'; exec "$0" "$@"' "$command" "$@" >"$SHOTS_WORK/app.log" 2>&1 &
   SHOTS_PIDS+=($!)
