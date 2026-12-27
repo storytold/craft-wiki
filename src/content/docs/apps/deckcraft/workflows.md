@@ -7,6 +7,19 @@ sidebar:
 
 DeckCraft's ribbon groups its tools into tabs: **Home**, **Insert**, **Draw**, **Design**, **Transitions**, **Animations**, **Slide Show**, **Record**, **Review** and **View**. More tabs appear when you select something, such as **Shape Format**, **Picture Format** or **Table Design**. If you can't find a command, press **Ctrl+Shift+P** (**⇧⌘P** on a Mac) and type its name.
 
+## Guides
+
+Step-by-step guides for single tasks, with pictures:
+
+- [Build slides from layouts](/apps/deckcraft/build-slides-from-layouts/)
+- [Edit the slide master](/apps/deckcraft/edit-the-slide-master/)
+- [Add shapes and text](/apps/deckcraft/add-shapes-and-text/)
+- [Add a table](/apps/deckcraft/add-a-table/)
+- [Add a chart](/apps/deckcraft/add-a-chart/)
+- [Add transitions and animations](/apps/deckcraft/add-transitions-and-animations/)
+- [Write speaker notes and use Presenter View](/apps/deckcraft/speaker-notes-and-presenter-view/)
+- [Export a PDF, pictures or a GIF](/apps/deckcraft/export-pdf-pictures-gif/)
+
 ## Organize slides
 
 - **Home › New Slide** adds a slide; its arrow picks a layout. **Layout** changes the current slide's layout, and **Reset** puts its placeholders back.
