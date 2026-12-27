@@ -43,7 +43,8 @@ shots_init() {
 }
 
 # shots_launch [app arguments…]: starts the Flatpak on the virtual display and waits for its control port.
-# SHOTS_COMMAND picks another program of the Flatpak; SHOTS_FLATPAK_ARGS adds flatpak options (an array).
+# SHOTS_COMMAND picks another program of the Flatpak; SHOTS_FLATPAK_ARGS adds flatpak options (an array),
+# such as --env=NAME=value for a variable the app needs; SHOTS_NO_CONTROL=1 skips the wait for a control port.
 shots_launch() {
   local extra=("${SHOTS_FLATPAK_ARGS[@]:-}")
   [[ -z "${extra[0]:-}" ]] && extra=()
@@ -63,9 +64,19 @@ shots_launch() {
     --nofilesystem=xdg-public-share --nofilesystem=xdg-templates
     --nofilesystem=/media --nofilesystem=/run/media --nofilesystem=/mnt
     --no-talk-name=org.freedesktop.Flatpak)   # the app may not start programs on the host either
-  DISPLAY="$SHOTS_DISPLAY" WAYLAND_DISPLAY='' flatpak run --nosocket=wayland --env=DISPLAY="$SHOTS_DISPLAY" \
+  # Also every folder this Flatpak's own metadata grants, such as a sub-folder of Documents.
+  local granted
+  while IFS= read -r granted; do
+    [[ -n "$granted" ]] && private+=(--nofilesystem="${granted%%:*}")
+  done < <(flatpak info --show-metadata "$SHOTS_FLATPAK" | sed -n 's/^filesystems=//p' | tr ';' '\n')
+  # A clean environment: nothing from your shell (API keys, tokens, your user name) reaches the app.
+  env -i HOME="$HOME" PATH="$PATH" XDG_RUNTIME_DIR="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}" \
+    DBUS_SESSION_BUS_ADDRESS="${DBUS_SESSION_BUS_ADDRESS:-unix:path=/run/user/$(id -u)/bus}" DISPLAY="$SHOTS_DISPLAY" WAYLAND_DISPLAY='' \
+    flatpak run --nosocket=wayland --env=DISPLAY="$SHOTS_DISPLAY" \
     "${private[@]}" "${extra[@]}" --command=sh "$SHOTS_FLATPAK" -c "$setup"'; exec "$0" "$@"' "$command" "$@" >"$SHOTS_WORK/app.log" 2>&1 &
   SHOTS_PIDS+=($!)
+  # SHOTS_NO_CONTROL=1: the app has no control port (the script grabs the display itself); just let it settle.
+  if [[ -n "${SHOTS_NO_CONTROL:-}" ]]; then sleep "${SHOTS_SETTLE:-5}"; return 0; fi
   local i; for i in $(seq 300); do
     (exec 3<>"/dev/tcp/127.0.0.1/$SHOTS_PORT") 2>/dev/null && { sleep "${SHOTS_SETTLE:-2}"; return 0; }
     sleep 0.2
