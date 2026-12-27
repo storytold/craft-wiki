@@ -42,4 +42,15 @@ PdfCraft opens and saves **PDF** files. When you save over a file, PdfCraft adds
 - [AI agents](/apps/pdfcraft/ai-agents/): let an AI assistant work with your PDFs.
 - [Troubleshooting](/apps/pdfcraft/troubleshooting/): fix common problems.
 
+Task guides, one job per page:
+
+- [Find text and move around a PDF](/apps/pdfcraft/find-text-and-move-around/)
+- [Comment on a PDF](/apps/pdfcraft/comment-on-a-pdf/)
+- [Add headers, footers and page numbers](/apps/pdfcraft/add-headers-footers-and-page-numbers/)
+- [Add a watermark](/apps/pdfcraft/add-a-watermark/)
+- [Protect a PDF with a password](/apps/pdfcraft/protect-a-pdf-with-a-password/)
+- [Redact text from a PDF](/apps/pdfcraft/redact-text/)
+- [Make a PDF smaller](/apps/pdfcraft/make-a-pdf-smaller/)
+- [Export pages as images or text](/apps/pdfcraft/export-pages-as-images-or-text/)
+
 [PdfCraft on GitHub](https://github.com/storytold/pdfcraft) · [Product page](https://getartcraft.com/apps/pdfcraft)
