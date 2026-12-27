@@ -35,6 +35,8 @@ The **Baking Visualization** panel over the 3D view chooses what is drawn while 
 1. In **Texture Sets**, tick the sets to bake. All of them are ticked at first.
 2. In **Mesh Map Bakers**, tick the maps you want. **Check All** ticks or clears every map.
 
+The ticked maps belong to the texture set that is selected in **Texture Sets**: each set keeps its own. Ticking **Height** for Crate does not tick it for Lid. Select each set in turn, or open the menu at the right of **Check All** and choose **Apply Checked to All Texture Sets**.
+
 A new project has these seven maps ticked: **Normal**, **World Space Normal**, **ID**, **Ambient Occlusion**, **Curvature**, **Position** and **Thickness**. **Height**, **Bent Normals** and **Opacity** are off until you tick them.
 
 | Map | What it records |

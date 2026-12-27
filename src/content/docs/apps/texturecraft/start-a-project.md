@@ -61,11 +61,11 @@ Keep **Default (OpenPBR)** unless the engine you export to needs one of the othe
 | Setting | What it does |
 | --- | --- |
 | **Normal map format** | The green channel convention of normal maps: **OpenGL** (Y+) or **DirectX** (Y-). Normal maps you import and export follow it. |
-| **Use UV Tile workflow** | Turn it on for a mesh whose UVs span several UV tiles (UDIMs). Then choose **Keep UV tiles together per material** or **Use a separate texture set for each tile**. You can turn UV tiles on or off later in **Texture Set Settings**. |
+| **Use UV Tile workflow** | Turn it on for a mesh whose UVs span several UV tiles (UDIMs). The tiles of a material then stay together in one texture set (**Keep UV tiles together per material**), and strokes paint across tiles. **Use a separate texture set for each tile** is shown but cannot be chosen in 0.7.4. You can turn UV tiles on or off later in **Texture Set Settings**. |
 | **Import cameras** | Keeps the cameras stored in the mesh file. It is on by default. |
 | **Rebuild mesh UVs** | Makes a new UV layout even when the mesh already has UVs. |
 | **Import baked maps** | **Add** takes normal maps and other baked maps you made in another app, for all materials. Name each file after its texture set: the normal map of a texture set called Body is `Body_normal`. **Clear** empties the list. |
-| **Physical size** | **Use the mesh file's unit scale** is the default. **Custom unit scale** lets you type how many centimeters one unit is. |
+| **Physical size** | TextureCraft uses the unit scale stored in the mesh file (**Use the mesh file's unit scale**). **Custom unit scale** and **Scale material fills in real-world units** are shown but cannot be chosen in 0.7.4. |
 
 The small circled **i** at the end of each row shows a short explanation when you point at it.
 

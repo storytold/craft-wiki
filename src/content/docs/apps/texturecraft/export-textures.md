@@ -35,6 +35,8 @@ Choose **File › Export Textures** (**Ctrl+Shift+E**). The window has three tab
 | **Normal map format** | **From template / project** keeps the format of the project. Choose OpenGL or DirectX to override it |
 | **Color space** | The color space of the color maps. Normal, roughness, metallic and other data maps always stay linear |
 
+These settings are the **Global settings**. To give one texture set its own, select that set in the list on the left: it can then override the **Output template**, **File type**, **Size** and **Padding**, and an override wins over the global setting. A set with overrides is marked with `*`. **Clear all overrides**, in the menu beside **General Export Parameters**, goes back to the global settings.
+
 The file types are BMP, JPEG, JNG, PGM, PNG, Targa, TIFF, HDR, EXR, WebP and PSD. With PSD, the maps of a texture set become the layers of one file.
 
 The line at the bottom of the window says how many textures are selected.
@@ -79,6 +81,8 @@ If a texture set uses UV tiles, each tile gets its own file.
 1. Choose **Export**. TextureCraft writes the selected textures and shows its progress in the **Console** on the **List of exports** tab.
 2. Choose **Open output directory** to see the files.
 
+In the web version there is no output directory: the exported textures download as one zip file.
+
 The other buttons at the bottom:
 
 | Button | What it does |
@@ -93,11 +97,11 @@ Three check boxes on the **Settings** tab add files beside the textures:
 
 | Option | What it writes |
 | --- | --- |
-| **Export USD asset** | A `.usd` file named after the mesh. It holds the whole mesh, with a material for each texture set that reads the exported textures |
+| **Export USD asset** | A `.usd` file named after the mesh. It holds the whole mesh, with a material for each texture set that reads the exported textures. Maps written as PSD are not bound to the material, and the export shows a warning |
 | **Export MaterialX** | An OpenPBR `.mtlx` file for each texture set, which names the exported maps |
 | **Export shader settings** | A JSON file with the settings of each shader |
 
-To export the model with its textures in one step, use **File › Export Mesh** instead.
+To export the model itself, choose **File › Export Mesh**.
 
 ## Export without the window
 
