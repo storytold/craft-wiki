@@ -13,7 +13,11 @@ parent: workflows
 Redaction removes content from a PDF and leaves a filled box in its place. It works in two stages: first you mark what should go, then you apply the marks. Nothing is removed until you apply. This guide marks a name and every email address in a document, reviews the marks, applies them and saves.
 
 :::caution
-Applied redactions can't be undone after you save, so work on a copy. PdfCraft is in alpha: check the result before you share a sensitive document. See the notes under [Protect and redact](/apps/pdfcraft/workflows/#protect-and-redact).
+Applied redactions can't be undone after you save, so work on a copy. Check the result before you share the file. See the notes under [Protect and redact](/apps/pdfcraft/workflows/#protect-and-redact).
+:::
+
+:::danger
+PdfCraft is in alpha. For now, use another tool to redact sensitive documents before you share them.
 :::
 
 ## Mark every match of a word or phrase
@@ -63,7 +67,9 @@ Go through every page before you apply. A pattern can miss an unusual way of wri
 Redaction works on the pages. The same words can also be in places you don't see on a page. When PdfCraft finds the redacted text in a bookmark title, the notice says so.
 
 - **Protect a PDF › Remove hidden information** lists what the file holds besides its pages, with a count for each: metadata, file attachments, comments and markups, form fields, hidden text, hidden layers, bookmarks, links and scripts, and private data of other applications. Tick what to remove and press **Remove**.
-- **Redact a PDF › Sanitize document** removes all of those at once.
+- **Redact a PDF › Sanitize document** clears all of those at once.
+
+Neither command deletes what a form field shows. Form fields are flattened: the field goes, and its value stays visible on the page. If the PDF is a filled-in form, read the pages again before you share it, and redact any value that should not be seen.
 
 Save again afterward, then open the saved file and search it for the redacted words with **Ctrl+F**.
 

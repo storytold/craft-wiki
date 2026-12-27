@@ -11,8 +11,10 @@ source "$(dirname "$0")/lib.sh"
 command -v ffmpeg >/dev/null || { echo "error: ffmpeg is not installed" >&2; exit 1; }
 shots_init pdfcraft ai.storyteller.pdfcraft
 
-# The CLI runs in the same sandbox as the app: no personal folder (the list is lib.sh's).
-PRIVATE=(--nofilesystem=host --nofilesystem=home --nofilesystem=xdg-documents --nofilesystem=xdg-pictures
+# The CLI runs with no personal folder either. host:reset (Flatpak 1.10.7 or later) drops every
+# folder the app or an override grants, named or not; the rest is lib.sh's list. The Flatpak's own
+# data folder, where $SHOTS_WORK lives, stays.
+PRIVATE=(--nofilesystem=host:reset --no-talk-name=org.freedesktop.Flatpak --nofilesystem=host --nofilesystem=home --nofilesystem=xdg-documents --nofilesystem=xdg-pictures
   --nofilesystem=xdg-download --nofilesystem=xdg-music --nofilesystem=xdg-videos --nofilesystem=xdg-desktop
   --nofilesystem=xdg-public-share --nofilesystem=xdg-templates
   --nofilesystem=/media --nofilesystem=/run/media --nofilesystem=/mnt)
