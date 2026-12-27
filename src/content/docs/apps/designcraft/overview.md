@@ -39,6 +39,13 @@ It exports PDF (including PDF/X-4 and PDF/A-2b), PNG, EPUB, HTML, PowerPoint (.p
 - [Getting started](/apps/designcraft/getting-started/): make and export your first layout.
 - [Install and update](/apps/designcraft/install-update/): download DesignCraft for your system.
 - [Workflows](/apps/designcraft/workflows/): pages, text, styles, pictures, color and export.
+  - [Set up a document](/apps/designcraft/set-up-a-document/)
+  - [Use parent pages](/apps/designcraft/use-parent-pages/)
+  - [Thread text across frames](/apps/designcraft/thread-text-across-frames/)
+  - [Format text with styles](/apps/designcraft/format-text-with-styles/)
+  - [Add a table](/apps/designcraft/add-a-table/)
+  - [Place and fit pictures](/apps/designcraft/place-and-fit-pictures/)
+  - [Check and export a PDF](/apps/designcraft/check-and-export-a-pdf/)
 - [InDesign files](/apps/designcraft/indesign-files/): open InDesign work and send it back.
 - [AI agents](/apps/designcraft/ai-agents/): let an AI assistant lay out documents.
 - [Troubleshooting](/apps/designcraft/troubleshooting/): fix common problems.
