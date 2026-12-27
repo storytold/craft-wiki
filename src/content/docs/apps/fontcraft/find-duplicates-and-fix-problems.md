@@ -78,7 +78,9 @@ Unlike deleting duplicates, this can be undone.
 
 Only fonts in your library's folders can be moved. System fonts and the font store's fonts stay where they are, and the command is unavailable for a selection that holds nothing else. A file the system can't move to the Trash stays where it is, and FontCraft lists it with the reason.
 
-To put the files back, choose **Edit → Undo Move to Trash**, or **Undo** in the notice. FontCraft records each move, so this works in a later session too, as long as the files are still in the Trash.
+To put the files back, choose **Edit → Undo Move to Trash**, or **Undo** in the notice. Each Undo takes back the most recent move. FontCraft records the last 20 moves, so this works in a later session too, as long as the files are still in the Trash. Files of an older move have to be put back from the Trash by hand.
+
+Undo is offered only for files FontCraft can still reach in the Trash. macOS keeps apps without Full Disk Access out of the Trash folder, so there the notice may have no **Undo**, or say that Undo can put back only some of the files. Put the others back from the Trash yourself.
 
 ## Clean other apps' font caches
 

@@ -36,8 +36,8 @@ You can also drop a folder onto the window. What a dropped folder does depends o
 Importing copies font files into the import folder, so the originals can stay on a download folder or a removable drive.
 
 1. Choose **File → Import Fonts…** and pick the font files, or drop font files onto the window.
-2. If some of the fonts are already in the library, FontCraft asks what to do with them. See [Fonts already in the library](#fonts-already-in-the-library).
-3. Read the report. It says how many fonts were imported and into which folder, and counts the files that were skipped, already in the library, unreadable, or not fonts at all.
+2. If some of the fonts are already in the library, FontCraft asks what to do with them, unless you turned the question off in **Settings → Import**; it then uses the answer saved there. See [Fonts already in the library](#fonts-already-in-the-library).
+3. Read the report. It shows after every import while **Show a report after importing** is on, and only when something went wrong while it is off. It says how many fonts were imported and into which folder, and counts the files that were skipped, already in the library, unreadable, or not fonts at all.
 
 To import into a particular library folder instead, drop the font files onto that folder in the sidebar. To put the imported fonts straight into a collection or a tag, drop the files onto that collection or tag.
 

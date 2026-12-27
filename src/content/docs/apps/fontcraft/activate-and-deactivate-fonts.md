@@ -80,7 +80,7 @@ Families with such a problem are listed under **Needs Attention** in the sidebar
 
 - Choose **Fonts → Deactivate All Now**, or **Deactivate All Now** in **Settings → Activation**. This deactivates every font FontCraft activated.
 - To do this every time, turn on **Settings → Activation → Deactivate all fonts when the app quits**.
-- Without opening the window, run `fontcraft --deactivate-all`, for example from an uninstall script.
+- Without opening the window, run FontCraft with `--deactivate-all`, for example from an uninstall script. From a source checkout, that is `cargo run --locked --release -p fontcraft -- --deactivate-all`. Quit FontCraft first: the command fails while the app is running. It exits with a non-zero status when the fonts could not be deactivated, so check the status in a script.
 
 Removing a folder from the library, moving fonts to the Trash and deleting duplicate files all deactivate the affected fonts first.
 
