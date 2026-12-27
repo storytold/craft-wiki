@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { Readable } from 'node:stream';
-import { parseArgs, parseScript, splitLines } from './craftctl.mjs';
+import { parseArgs, parseScript, splitLines, succeeded } from './craftctl.mjs';
 
 test('a script skips blank lines and comments and keeps sleeps', () => {
   assert.deepEqual(parseScript('# open\n\n{"method":"ui.key","params":{"key":"F"}}\n{"sleep":200}\n'), [
@@ -21,4 +21,13 @@ test('replies split on newlines only, across chunks and around U+2028', async ()
   const lines = [];
   for await (const line of splitLines(Readable.from(['{"a":"x\u2028y"}\n{"b"', ':1}\n']))) lines.push(JSON.parse(line));
   assert.deepEqual(lines, [{ a: 'x\u2028y' }, { b: 1 }]);
+});
+
+test('only a reply that confirms success counts as one', () => {
+  assert.equal(succeeded({ id: 'w1', ok: true }), true);
+  assert.equal(succeeded({ id: 'w1', result: {} }), true);
+  assert.equal(succeeded({ id: 'w1' }), false);
+  assert.equal(succeeded({ id: 'w1', ok: false }), false);
+  assert.equal(succeeded({ id: 'w1', result: {}, error: 'no' }), false);
+  assert.equal(succeeded(null), false);
 });
