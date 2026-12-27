@@ -41,6 +41,14 @@ Spelling, grammar and everything else work offline. Your documents stay on your 
 - [Getting started](/apps/wordcraft/getting-started/): write and save your first document.
 - [Install and update](/apps/wordcraft/install-update/): download WordCraft for your system.
 - [Workflows](/apps/wordcraft/workflows/): styles, tables, references, review, mail merge and more.
+- Task guides, one job per page:
+  - [Use and change styles](/apps/wordcraft/use-and-change-styles/)
+  - [Build a table](/apps/wordcraft/build-a-table/)
+  - [Add a picture and wrap text around it](/apps/wordcraft/add-a-picture-and-wrap-text/)
+  - [Set up pages, headers and footers](/apps/wordcraft/set-up-pages-headers-and-footers/)
+  - [Add a table of contents](/apps/wordcraft/add-a-table-of-contents/)
+  - [Track changes and comments](/apps/wordcraft/track-changes-and-comments/)
+  - [Send a mail merge](/apps/wordcraft/send-a-mail-merge/)
 - [Keyboard shortcuts](/apps/wordcraft/keyboard-shortcuts/): the everyday shortcuts, and how to change them.
 - [Languages and spelling](/apps/wordcraft/languages/): check spelling in other languages.
 - [Citations](/apps/wordcraft/citations/): add citations from your Zotero library.
