@@ -1,0 +1,90 @@
+#!/usr/bin/env bash
+# Shared helpers for the per-app screenshot scripts in this folder. Source it:
+#
+#   source "$(dirname "$0")/lib.sh"
+#   shots_init photocraft ai.storyteller.photocraft     # app slug, Flatpak id
+#   shots_launch --control "$SHOTS_PORT" --control-token-file "$SHOTS_TOKEN"
+#   shots_ctl '{"method":"ui.screenshot","params":{"path":"'"$SHOTS_WORK"'/hero.png"}}'
+#   shots_webp hero                                      # -> public/assets/uploads/photocraft/hero.webp
+#
+# The app is the installed Flatpak, run on a private virtual display (Xvfb), so nothing opens on
+# your desktop and the pictures do not depend on your theme, window size or monitor.
+# Needs: flatpak, Xvfb, cwebp, node. Only processes this script started are stopped at exit.
+set -euo pipefail
+
+SHOTS_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+SHOTS_SIZE="${SHOTS_SIZE:-1600x1000}"   # the virtual screen; apps open maximised on it or at their own size
+SHOTS_PIDS=()
+
+shots_init() {
+  SHOTS_APP="$1"; SHOTS_FLATPAK="$2"
+  for tool in flatpak Xvfb cwebp node; do
+    command -v "$tool" >/dev/null || { echo "error: $tool is not installed" >&2; exit 1; }
+  done
+  flatpak info "$SHOTS_FLATPAK" >/dev/null 2>&1 || { echo "error: install $SHOTS_FLATPAK first (ArtCraft Launcher)" >&2; exit 1; }
+  # A folder the sandbox can read and write: the Flatpak's own data folder.
+  SHOTS_WORK="$HOME/.var/app/$SHOTS_FLATPAK/data/wiki-screenshots"
+  SHOTS_OUT="$SHOTS_ROOT/public/assets/uploads/$SHOTS_APP"
+  SHOTS_TOKEN="$SHOTS_WORK/control.token"
+  rm -rf "$SHOTS_WORK"; mkdir -p "$SHOTS_WORK" "$SHOTS_OUT"
+  # A free display number and a free loopback port, so two scripts can run at once.
+  local n=90; while [[ -e "/tmp/.X11-unix/X$n" ]]; do n=$((n + 1)); done
+  SHOTS_DISPLAY=":$n"
+  SHOTS_PORT="$(node -e 'const s=require("net").createServer().listen(0,"127.0.0.1",()=>{console.log(s.address().port);s.close()})')"
+  Xvfb "$SHOTS_DISPLAY" -screen 0 "${SHOTS_SIZE}x24" -nolisten tcp >"$SHOTS_WORK/xvfb.log" 2>&1 &
+  SHOTS_PIDS+=($!)
+  trap shots_cleanup EXIT
+  local i; for i in $(seq 50); do [[ -e "/tmp/.X11-unix/X$n" ]] && return 0; sleep 0.1; done
+  echo "error: Xvfb did not start" >&2; exit 1
+}
+
+# shots_launch [app arguments…]: starts the Flatpak on the virtual display and waits for its control port.
+# SHOTS_COMMAND picks another program of the Flatpak; SHOTS_FLATPAK_ARGS adds flatpak options (an array).
+shots_launch() {
+  local extra=("${SHOTS_FLATPAK_ARGS[@]:-}")
+  [[ -z "${extra[0]:-}" ]] && extra=()
+  # A fresh profile under $SHOTS_WORK: the pictures never show your recent files or settings, and
+  # the run never changes them. SHOTS_KEEP_PROFILE=1 uses your own profile instead. Flatpak resets
+  # the XDG variables itself, so they are set by a shell inside the sandbox.
+  local command="${SHOTS_COMMAND:-$(flatpak info --show-metadata "$SHOTS_FLATPAK" | sed -n 's/^command=//p' | head -1)}"
+  local setup=':'
+  if [[ -z "${SHOTS_KEEP_PROFILE:-}" ]]; then
+    mkdir -p "$SHOTS_WORK/profile"/{config,data,state,cache}
+    setup="export XDG_CONFIG_HOME='$SHOTS_WORK/profile/config' XDG_DATA_HOME='$SHOTS_WORK/profile/data' XDG_STATE_HOME='$SHOTS_WORK/profile/state' XDG_CACHE_HOME='$SHOTS_WORK/profile/cache'"
+  fi
+  DISPLAY="$SHOTS_DISPLAY" WAYLAND_DISPLAY='' flatpak run --nosocket=wayland --env=DISPLAY="$SHOTS_DISPLAY" \
+    "${extra[@]}" --command=sh "$SHOTS_FLATPAK" -c "$setup"'; exec "$0" "$@"' "$command" "$@" >"$SHOTS_WORK/app.log" 2>&1 &
+  SHOTS_PIDS+=($!)
+  local i; for i in $(seq 300); do
+    (exec 3<>"/dev/tcp/127.0.0.1/$SHOTS_PORT") 2>/dev/null && { sleep "${SHOTS_SETTLE:-2}"; return 0; }
+    sleep 0.2
+  done
+  echo "error: $SHOTS_FLATPAK did not open control port $SHOTS_PORT; see $SHOTS_WORK/app.log" >&2; exit 1
+}
+
+# shots_ctl <request json…> | shots_ctl --script file.jsonl: sends control requests, prints the replies.
+# Set SHOTS_TOKEN='' for an app whose control channel takes no token.
+shots_ctl() {
+  node "$SHOTS_ROOT/scripts/screenshots/craftctl.mjs" --port "$SHOTS_PORT" ${SHOTS_TOKEN:+--token-file "$SHOTS_TOKEN"} "$@"
+}
+
+# shots_webp <name> [width]: converts $SHOTS_WORK/<name>.png to public/assets/uploads/<app>/<name>.webp,
+# scaled down to at most <width> pixels wide (default 1600).
+shots_webp() {
+  local name="$1" width="${2:-1600}" png="$SHOTS_WORK/$1.png"
+  [[ -s "$png" ]] || { echo "error: $png was not written" >&2; exit 1; }
+  local actual; actual="$(node -e 'const b=require("fs").readFileSync(process.argv[1]);console.log(b.readUInt32BE(16))' "$png")"
+  if (( actual > width )); then cwebp -quiet -q 85 -resize "$width" 0 "$png" -o "$SHOTS_OUT/$name.webp"
+  else cwebp -quiet -q 85 "$png" -o "$SHOTS_OUT/$name.webp"; fi
+  echo "wrote public/assets/uploads/$SHOTS_APP/$name.webp"
+}
+
+shots_cleanup() {
+  # `flatpak run` leaves the sandboxed app behind when its launcher is killed, so stop every process
+  # on this script's private display. A window the person has open is on another display.
+  local pid
+  for pid in $(pgrep -u "$(id -u)"); do
+    grep -qzx "DISPLAY=$SHOTS_DISPLAY" "/proc/$pid/environ" 2>/dev/null && kill "$pid" 2>/dev/null || true
+  done
+  for pid in "${SHOTS_PIDS[@]:-}"; do [[ -n "$pid" ]] && kill "$pid" 2>/dev/null || true; done
+}
