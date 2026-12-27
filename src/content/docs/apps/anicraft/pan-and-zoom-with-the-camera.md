@@ -48,7 +48,7 @@ For exact values, use **Properties › Camera**:
 
 The camera animates like any object.
 
-1. Click a later frame on the **Camera** layer and press **F6** to add a keyframe.
+1. Click a later frame on the **Camera** layer, at least two frames after its first keyframe, and press **F6** to add a keyframe.
 2. Change the camera on that keyframe: pan, zoom or turn it.
 3. Click a frame between the two keyframes and choose **Insert › Create Classic Tween** or **Insert › Create Motion Tween**.
 4. Press **Enter** to play.
@@ -71,7 +71,7 @@ Once the scene has a camera, each layer can have a depth: how far behind the sta
 
 1. Choose **Window › Layer Depth**. The panel lists the layers by depth, nearest first.
 2. Drag a layer's handle along its track (left is nearer, right is farther), or type its depth.
-3. Pan the camera, or turn on the preview, to see the layers move at different rates.
+3. Turn on **View › Preview Through Camera**, then play or scrub a camera that pans or zooms. The layers move at different rates. With the preview off, or with the camera at rest, every layer looks as you drew it.
 
 | Depth | Result |
 |---|---|

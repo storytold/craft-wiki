@@ -27,7 +27,7 @@ A shape tween works on plain shapes, not on symbol instances. For symbols, use a
 ## Create a shape tween
 
 1. Draw a shape on a keyframe. Do not convert it to a symbol.
-2. Click a later frame on the same layer and press **F7** to make a blank keyframe.
+2. Click a later frame on the same layer, at least two frames after the first keyframe (frame 15, for example), so that there are frames in between. Press **F7** to make a blank keyframe.
 3. Draw a different shape on the blank keyframe.
 4. Click a frame between the two keyframes and choose **Insert › Create Shape Tween**. You can also use the right-click menu on the frames, or the tween menu in the timeline header.
 5. Press **Enter** to play the morph.

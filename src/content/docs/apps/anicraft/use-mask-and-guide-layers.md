@@ -10,7 +10,7 @@ cover: /assets/uploads/anicraft/soft-mask.webp
 parent: workflows
 ---
 
-Some layers do a special job. A mask layer shows the layers under it only where the mask has fills. A guide layer holds reference artwork that never appears in the movie. A motion guide is a guide layer with a path that a classic tween follows. This guide shows how to set up each one.
+Some layers do a special job. A mask layer shows the layers under it only where the mask reveals them: by default, where the mask has fills. A guide layer holds reference artwork that never appears in the movie. A motion guide is a guide layer with a path that a classic tween follows. This guide shows how to set up each one.
 
 ## Make a mask
 
@@ -29,7 +29,7 @@ The layer below becomes masked: it is indented under the mask layer, which gets 
 
 ## How masks behave
 
-- Only the fills of the mask count. Strokes are ignored, and with the default mask type the colour and opacity of the fills are ignored too.
+- With the default **Shape** mask type, only the fills of the mask count. Strokes are ignored, and so are the colour and opacity of the fills. The **Alpha** and **Luminance** types work differently: see [Soften a mask](#soften-a-mask).
 - The mask always applies, on the stage and in every export. You do not need to lock layers to preview it.
 - Hidden parts of the masked artwork cannot be picked on the stage.
 - The mask layer can have keyframes and tweens like any other layer. Use them for a moving spotlight or a wipe.
