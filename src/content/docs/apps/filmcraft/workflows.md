@@ -5,7 +5,19 @@ sidebar:
   order: 3
 ---
 
-FilmCraft's **Edit** tab is made of panels: the **Project** panel, the **Source** and **Program** monitors, the **Timeline**, **Effect Controls**, **Lumetri Color**, the mixers and more. Open any panel from the **Window** menu, and drag a panel's tab to dock it somewhere else.
+FilmCraft's **Edit** tab is made of panels: the **Project** panel, the **Source** and **Program** monitors, the **Timeline**, **Effect Controls**, **Color Grading**, the mixers and more. Open any panel from the **Window** menu, and drag a panel's tab to dock it somewhere else.
+
+## Guides
+
+Step-by-step guides for the most common jobs:
+
+- [Import and organize media](/apps/filmcraft/organize-media/)
+- [Cut and trim clips](/apps/filmcraft/cut-and-trim-clips/)
+- [Add transitions](/apps/filmcraft/add-transitions/)
+- [Add titles and text](/apps/filmcraft/add-titles/)
+- [Correct color](/apps/filmcraft/correct-color/)
+- [Set audio levels](/apps/filmcraft/set-audio-levels/)
+- [Export a video](/apps/filmcraft/export-video/)
 
 ## Workspaces
 
@@ -55,7 +67,7 @@ To change any shortcut, choose **Edit › Keyboard Shortcuts…** (**Ctrl+Alt+K*
 
 ## Color
 
-Switch to the **Color** workspace. Select a clip on the timeline, then use the **Lumetri Color** panel. Its sections each have an on/off switch:
+Switch to the **Color** workspace. Select a clip on the timeline, then use the **Color Grading** panel. Its sections each have an on/off switch:
 
 - **Basic Correction**: white balance (temperature and tint), exposure, contrast, highlights, shadows, whites, blacks and saturation.
 - **Creative**: built-in looks with an intensity control, plus faded film, sharpen and vibrance.
@@ -64,7 +76,7 @@ Switch to the **Color** workspace. Select a clip on the timeline, then use the *
 - **HSL Secondary**: pick out one color range and correct only that.
 - **Vignette**: darken or lighten the edges of the frame.
 
-The **Lumetri Scopes** panel shows a waveform and a vectorscope of the graded picture.
+The **Video Scopes** panel shows a waveform and a vectorscope of the graded picture.
 
 ![The Color workspace on a scene from Charade: the waveform and vectorscope on the left, the Program monitor in the middle, and the timeline and loudness meters below](/assets/uploads/filmcraft/color.webp)
 
