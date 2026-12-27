@@ -118,15 +118,17 @@ shots_ctl() {
   node "$SHOTS_ROOT/scripts/screenshots/craftctl.mjs" --port "$SHOTS_PORT" ${SHOTS_TOKEN:+--token-file "$SHOTS_TOKEN"} "$@"
 }
 
-# shots_webp <name> [width]: converts $SHOTS_WORK/<name>.png to public/assets/uploads/<app>/<name>.webp,
-# scaled down to at most <width> pixels wide (default 1600).
+# shots_webp <name> [width]: converts $SHOTS_WORK/<name>.png to <name>.webp, scaled down to at most
+# <width> pixels wide (default 1600). The pictures are staged in $SHOTS_WORK/publish and moved to
+# public/assets/uploads/<app>/ together when the script ends without an error, so a run that fails
+# half way never leaves a mix of new and old pictures.
 shots_webp() {
   local name="$1" width="${2:-1600}" png="$SHOTS_WORK/$1.png"
   [[ -s "$png" ]] || { echo "error: $png was not written" >&2; exit 1; }
   local actual; actual="$(node -e 'const b=require("fs").readFileSync(process.argv[1]);console.log(b.readUInt32BE(16))' "$png")"
-  if (( actual > width )); then cwebp -quiet -q 85 -resize "$width" 0 "$png" -o "$SHOTS_OUT/$name.webp"
-  else cwebp -quiet -q 85 "$png" -o "$SHOTS_OUT/$name.webp"; fi
-  echo "wrote public/assets/uploads/$SHOTS_APP/$name.webp"
+  mkdir -p "$SHOTS_WORK/publish"
+  if (( actual > width )); then cwebp -quiet -q 85 -resize "$width" 0 "$png" -o "$SHOTS_WORK/publish/$name.webp"
+  else cwebp -quiet -q 85 "$png" -o "$SHOTS_WORK/publish/$name.webp"; fi
 }
 
 shots_cleanup() {
@@ -140,6 +142,12 @@ shots_cleanup() {
     done
   fi
   for pid in "${SHOTS_PIDS[@]:-}"; do [[ -n "$pid" ]] && kill "$pid" 2>/dev/null || true; done
+  if [[ $status -eq 0 && -d "${SHOTS_WORK:-}/publish" ]]; then
+    local picture
+    for picture in "$SHOTS_WORK"/publish/*.webp; do
+      [[ -e "$picture" ]] && mv -f -- "$picture" "$SHOTS_OUT/" && echo "wrote public/assets/uploads/$SHOTS_APP/${picture##*/}"
+    done
+  fi
   if [[ $status -eq 0 && -z "${SHOTS_KEEP_WORK:-}" && "${SHOTS_WORK:-}" == */wiki-screenshots/run.* ]]; then
     rm -rf -- "$SHOTS_WORK"
   fi
