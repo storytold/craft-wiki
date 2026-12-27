@@ -10,20 +10,24 @@ shots_init figcraft ai.storyteller.figcraft
 
 # FigCraft takes the token from its environment, and each connection's first request carries it as
 # a top-level "token" (docs/control-protocol.md), so craftctl's `auth` request is not used.
-TOKEN="$(head -c 24 /dev/urandom | od -An -tx1 | tr -d ' \n')"
+# The token never goes into a command line, where other accounts could read it: flatpak gets it on
+# a file descriptor (--env-fd), jq from the environment, and craftctl from a request file only you can read.
+export FC_TOKEN; FC_TOKEN="$(head -c 24 /dev/urandom | od -An -tx1 | tr -d ' \n')"
 SHOTS_TOKEN=''
-SHOTS_FLATPAK_ARGS=(--env=FIGCRAFT_CONTROL_TOKEN="$TOKEN")
+SHOTS_FLATPAK_ARGS=(--env-fd=3)
 shots_launch --control "$SHOTS_PORT" --fresh \
-  --automation-read-root "$SHOTS_WORK" --automation-write-root "$SHOTS_WORK"
+  --automation-read-root "$SHOTS_WORK" --automation-write-root "$SHOTS_WORK" \
+  3< <(printf 'FIGCRAFT_CONTROL_TOKEN=%s\0' "$FC_TOKEN")
+REQUESTS="$SHOTS_WORK/requests.jsonl"; (umask 077; : >"$REQUESTS")
 
 # fc <request json>…: sends requests with the token. $W in a string stands for the work folder.
 fc() {
-  local args=() r
+  local r
   for r in "$@"; do
-    args+=("$(jq -c --arg t "$TOKEN" --arg w "$SHOTS_WORK" \
-      'if has("sleep") then . else (. + {token: $t}) | walk(if type == "string" then gsub("\\$W"; $w) else . end) end' <<<"$r")")
-  done
-  shots_ctl "${args[@]}"
+    jq -c --arg w "$SHOTS_WORK" \
+      'if has("sleep") then . else (. + {token: $ENV.FC_TOKEN}) | walk(if type == "string" then gsub("\\$W"; $w) else . end) end' <<<"$r"
+  done >"$REQUESTS"
+  shots_ctl --script "$REQUESTS"
 }
 # run <command id> [params json]: one engine command.
 run() { local p="${2:-}"; fc '{"method":"engine.execute","params":{"command":"'"$1"'","params":'"${p:-{\}}"'}}' >/dev/null; }
