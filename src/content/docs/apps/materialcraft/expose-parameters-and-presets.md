@@ -46,6 +46,16 @@ The **…** menu has these items:
 | **Reset to default** | Puts the parameter back to its default value and removes what drives it |
 | **Empty function**, **Constant value** | Drive the parameter with a function instead. See [Write a function](/apps/materialcraft/workflows/#write-a-function). |
 
+## Expose a second parameter
+
+The rest of this guide uses a second input, **Relief strength**, which sets how deep the tiles look. Make it the same way:
+
+1. Select the **Normal** node.
+2. Click the **…** button of **Intensity** and choose **Expose as new graph input**.
+3. Type `relief_strength` in **Identifier** and `Relief strength` in **Label**.
+4. Set **Min** to 0 and **Max** to 8, so the slider covers a useful range.
+5. Choose **OK**.
+
 ## Change the inputs of the graph
 
 1. Click the graph in the **Explorer**. **Properties** shows the graph's own settings.

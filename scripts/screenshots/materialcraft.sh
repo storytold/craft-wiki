@@ -9,8 +9,11 @@ shots_init materialcraft ai.storyteller.materialcraft
 # MaterialCraft takes its control token from the environment (64 hexadecimal characters), not from a flag.
 token="$(openssl rand -hex 32)"
 (umask 077; printf '%s' "$token" > "$SHOTS_TOKEN")
-SHOTS_FLATPAK_ARGS=(--env=MATERIALCRAFT_CONTROL_TOKEN="$token")
+# It is handed over on a file descriptor, so it never shows in a process's arguments.
+exec 9< <(printf 'MATERIALCRAFT_CONTROL_TOKEN=%s\0' "$token")
+SHOTS_FLATPAK_ARGS=(--env-fd=9)
 shots_launch --control "$SHOTS_PORT"
+exec 9<&-
 
 json() { node -pe 'const r=JSON.parse(require("fs").readFileSync(0)).result;'"$1"; }
 ui() { shots_ctl "{\"method\":\"$1\",\"params\":${2:-{\}}}" >/dev/null; }
@@ -25,10 +28,14 @@ click() { ui ui.click "{\"x\":$1,\"y\":$2}"; sleep 0.8; }
 key() { ui ui.key "{\"key\":\"$1\"}"; sleep 0.4; }
 park() { ui ui.move '{"x":700,"y":50}'; }                          # the pointer, away from anything with a tooltip
 click_node() { local at; at="$(shots_ctl '{"method":"ui.inspect","params":{"limit":1}}' | json "(n=>Math.round(n.rect[0]+n.rect[2]/2)+' '+Math.round(n.rect[1]+n.rect[3]/2))(r.nodes.find(n=>n.id==$1))")"; click ${at% *} ${at#* }; }
-settle() { # waits until the graph has finished computing
-  local i; for i in $(seq 240); do
-    [[ "$(shots_ctl '{"method":"ui.inspect","params":{"limit":1}}' | json 'r.cooking')" == false ]] && break; sleep 0.5
-  done; sleep "${1:-1.5}"
+settle() { # waits until the graph has finished computing; stops the script if it never does
+  local i cooking
+  for i in $(seq 240); do
+    cooking="$(shots_ctl '{"method":"ui.inspect","params":{"limit":1}}' | json 'r.cooking')" || { echo "error: could not inspect the app" >&2; exit 1; }
+    [[ "$cooking" == false ]] && { sleep "${1:-1.5}"; return 0; }
+    sleep 0.5
+  done
+  echo "error: the graph was still computing after two minutes" >&2; exit 1
 }
 # layout <left column> <Explorer share of it> <middle share of the rest> <Graph share of the middle>; the defaults are 0.15 0.36 0.8 0.52
 layout() { ui ui.set "{\"dock\":{\"layout\":{\"root\":{\"Split\":{\"size\":{\"Ratio\":$1},\"first\":{\"Split\":{\"size\":{\"Ratio\":$2}}},\"second\":{\"Split\":{\"size\":{\"Ratio\":$3},\"first\":{\"Split\":{\"size\":{\"Ratio\":$4}}}}}}}}}}"; sleep 1; }

@@ -54,7 +54,7 @@ The Glazed_tiles graph uses these nodes:
 | **Normal** | Node search | The **Normal** output |
 | **Levels** | Node search | The **Roughness** output |
 
-When a new node takes over an output, select the **Uniform color** node that fed it before and press **Delete**. The Metallic and Ambientocclusion outputs keep their flat colors in this material.
+When a new node takes over the Normal, Roughness or Height output, select the **Uniform color** node that fed it before and press **Delete**. Keep the Uniform color node that fed Basecolor: it becomes the background of the color Blend. The Metallic and Ambientocclusion outputs keep their flat colors in this material.
 
 [Blend nodes with a mask](/apps/materialcraft/blend-with-a-mask/) and [Make height, normal and roughness maps](/apps/materialcraft/make-height-normal-and-roughness-maps/) explain these connections.
 
