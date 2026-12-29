@@ -46,6 +46,6 @@ NoteCraft is in alpha. It runs and it is tested, but it is not finished, and the
 - [NoteCraft on GitHub](https://github.com/AlienTechSoftware/notecraft)
 - [How-to guides](https://github.com/AlienTechSoftware/notecraft/tree/main/docs/how-to)
 - [Issue tracker](https://github.com/AlienTechSoftware/notecraft/issues)
-- [NoteCraft Discord](https://discord.gg/KZfCj8SDr)
+- [NoteCraft Discord](https://discord.gg/63P7scMPyt)
 
 NoteCraft is free and open source (MIT or Apache-2.0). It is not affiliated with Microsoft.

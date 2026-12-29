@@ -55,5 +55,5 @@ The full list is in [docs/gaps.md](https://github.com/AlienTechSoftware/notecraf
 
 ## Still stuck?
 
-- Ask in the [NoteCraft Discord](https://discord.gg/KZfCj8SDr).
+- Ask in the [NoteCraft Discord](https://discord.gg/63P7scMPyt).
 - [Report a bug on GitHub](https://github.com/AlienTechSoftware/notecraft/issues). Include your operating system, the NoteCraft version and `notecraft.log`.
