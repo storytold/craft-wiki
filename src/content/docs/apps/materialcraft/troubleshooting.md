@@ -23,7 +23,7 @@ The 3D View shows the graph's **Output** nodes that have a usage, such as base c
 
 ## Previews look soft or blocky
 
-While you edit, previews are computed at a smaller size to stay fast. Choose a larger size, or **Full size**, in **Tools › Preview size**. Exports always use the resolution you pick in **File › Export outputs...**.
+While you edit, previews are computed at a smaller size to stay fast. Choose a larger size, or **Full size**, in **Tools › Preview size**. Exports always use the graph's size.
 
 ## A node's thumbnail is out of date
 

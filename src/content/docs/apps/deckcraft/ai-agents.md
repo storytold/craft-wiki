@@ -16,7 +16,7 @@ Every button in DeckCraft runs a command, and AI assistants can run the same com
 Assistants talk to DeckCraft through its command-line tool, `deckcraft-cli`:
 
 - **Windows**: `deckcraft-cli.exe` is next to `deckcraft.exe` in the install folder or portable zip.
-- **macOS**: download `deckcraft-cli-<ver>-macos-universal.zip` from the [release page](https://github.com/storytold/deckcraft/releases/latest).
+- **macOS**: download `deckcraft-cli-<ver>-macos-aarch64.zip` (Apple silicon) or `deckcraft-cli-<ver>-macos-x86_64.zip` (Intel) from the [release page](https://github.com/storytold/deckcraft/releases/latest).
 - **Linux `.deb`, `.rpm`, `.pkg.tar.zst`, tarball, and FreeBSD**: it's installed alongside the app.
 - **Flatpak**: run it as `flatpak run --command=deckcraft-cli ai.storyteller.deckcraft`.
 - **AppImage**: use the tarball instead, which includes it.

@@ -21,7 +21,7 @@ Assistants interact with AniCraft through its command-line tool, `anicraft-cli`:
 |-------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------|
 | Windows installer                                     | `%LOCALAPPDATA%\Programs\ArtCraft\AniCraft\anicraft-cli.exe` (or `C:\Program Files\ArtCraft\AniCraft\`)            |
 | Windows portable zip                                  | Next to `anicraft.exe` in the extracted folder                                                                      |
-| macOS                                                 | Download `anicraft-cli-<ver>-macos-universal.zip` from the [release page](https://github.com/storytold/AniCraft/releases/latest) |
+| macOS                                                 | Download `anicraft-cli-<ver>-macos-aarch64.zip` (Apple silicon) or `anicraft-cli-<ver>-macos-x86_64.zip` (Intel) from the [release page](https://github.com/storytold/AniCraft/releases/latest) |
 | Linux `.deb`, `.rpm`, Flatpak, AppImage, and FreeBSD | Installed alongside the app (e.g. `/usr/bin/anicraft-cli`)                                                          |
 
 On macOS, extract the downloaded zip file and move `anicraft-cli` into a directory on your `PATH` (such as `/usr/local/bin` or `~/.local/bin`), or specify its absolute path when invoking it.

@@ -36,4 +36,15 @@ AniCraft is in active early development. It is fully functional for creating vec
 - [AI agents](/apps/anicraft/ai-agents/): drive AniCraft through Claude Code, Cursor, or MCP.
 - [Troubleshooting](/apps/anicraft/troubleshooting/): solve common issues and get help.
 
+Task guides, one job per page:
+
+- [Ease a tween](/apps/anicraft/ease-a-tween/): ease presets, custom curves and saved eases.
+- [Morph shapes with a shape tween](/apps/anicraft/morph-shapes-with-a-shape-tween/): shape tweens and shape hints.
+- [Animate along a motion path](/apps/anicraft/animate-along-a-motion-path/): motion tweens, motion paths and the Motion Editor.
+- [Use mask and guide layers](/apps/anicraft/use-mask-and-guide-layers/): masks, soft masks, guide layers and motion guides.
+- [Pan and zoom with the camera](/apps/anicraft/pan-and-zoom-with-the-camera/): the camera layer, layer depth and preview.
+- [Rig a character with bones](/apps/anicraft/rig-a-character-with-bones/): armatures, poses, springs and bones inside a shape.
+- [Add sound to an animation](/apps/anicraft/add-sound-to-an-animation/): import, sync, effects and the volume envelope.
+- [Export and publish your animation](/apps/anicraft/export-and-publish/): every export format and Publish Settings.
+
 [AniCraft on GitHub](https://github.com/storytold/AniCraft) · [Product page](https://getartcraft.com/apps/anicraft)

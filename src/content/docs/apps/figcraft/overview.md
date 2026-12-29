@@ -42,6 +42,14 @@ FigCraft works offline. There's no account and no telemetry. Your files only lea
 - [Getting started](/apps/figcraft/getting-started/): make and save your first design.
 - [Install and update](/apps/figcraft/install-update/): download FigCraft for your system.
 - [Workflows](/apps/figcraft/workflows/): auto layout, components, prototypes, Dev Mode, boards and export.
+  - [Set up frames and layout grids](/apps/figcraft/set-up-frames-and-layout-grids/)
+  - [Build a layout with auto layout](/apps/figcraft/build-a-layout-with-auto-layout/)
+  - [Create components and variants](/apps/figcraft/create-components-and-variants/)
+  - [Use styles and variables](/apps/figcraft/use-styles-and-variables/)
+  - [Draw and combine vector shapes](/apps/figcraft/draw-and-combine-vector-shapes/)
+  - [Add and format text](/apps/figcraft/add-and-format-text/)
+  - [Link screens into a prototype](/apps/figcraft/link-screens-into-a-prototype/)
+  - [Export layers and frames](/apps/figcraft/export-layers-and-frames/)
 - [Live sessions](/apps/figcraft/live-sessions/): share a file and edit it with others.
 - [AI agents](/apps/figcraft/ai-agents/): let an AI assistant design with FigCraft.
 - [Troubleshooting](/apps/figcraft/troubleshooting/): fix common problems.

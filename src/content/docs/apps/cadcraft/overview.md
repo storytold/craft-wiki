@@ -43,6 +43,13 @@ Your drawings stay on your computer. CADCraft needs no account.
 - [Getting started](/apps/cadcraft/getting-started/): draw and save your first drawing.
 - [Install and update](/apps/cadcraft/install-update/): download CADCraft for your system.
 - [Workflows](/apps/cadcraft/workflows/): precise drawing, layers, dimensions, hatches, blocks and layouts.
+  - [Draw with coordinates and object snaps](/apps/cadcraft/draw-with-coordinates-and-snaps/)
+  - [Trim, extend, offset and fillet](/apps/cadcraft/trim-extend-offset-and-fillet/)
+  - [Organize a drawing with layers](/apps/cadcraft/organize-with-layers/)
+  - [Make and insert blocks](/apps/cadcraft/make-and-insert-blocks/)
+  - [Add dimensions](/apps/cadcraft/add-dimensions/)
+  - [Hatch an area](/apps/cadcraft/hatch-an-area/)
+  - [Set up a layout with a viewport](/apps/cadcraft/set-up-a-layout/)
 - [DWG and DXF files](/apps/cadcraft/files/): open, save and export drawings.
 - [Scripts, LISP and AI agents](/apps/cadcraft/automation/): automate CADCraft.
 - [Troubleshooting](/apps/cadcraft/troubleshooting/): fix common problems.

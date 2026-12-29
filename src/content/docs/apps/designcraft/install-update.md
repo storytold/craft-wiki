@@ -31,7 +31,9 @@ The installers and programs are code-signed.
 
 ### macOS
 
-Download `designcraft-<ver>-macos-universal.dmg`, open it, and drag **DesignCraft** to Applications. It runs on Apple silicon and Intel Macs, and is signed and notarized by Apple.
+In **Apple menu → About This Mac**, check the chip or processor. For split downloads, choose `aarch64` for Apple silicon or `x86_64` for Intel in place of `<arch>`. If the release lists a `universal` installer, it works on either Mac.
+
+Download `designcraft-<ver>-macos-<arch>.dmg`, open it, and drag **DesignCraft** to Applications. The app is signed and notarized.
 
 ### Linux
 

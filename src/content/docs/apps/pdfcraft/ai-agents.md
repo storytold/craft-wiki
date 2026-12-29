@@ -16,7 +16,7 @@ AI assistants that support the [Model Context Protocol](https://modelcontextprot
 Assistants talk to PdfCraft through its command-line tool, `pdfcraft-cli`:
 
 - **Windows**: `pdfcraft-cli.exe` is next to `pdfcraft.exe` in the install folder or portable zip.
-- **macOS**: download `pdfcraft-cli-<ver>-macos-universal.zip` from the [release page](https://github.com/storytold/pdfcraft/releases/latest).
+- **macOS**: download `pdfcraft-cli-<ver>-macos-aarch64.zip` (Apple silicon) or `pdfcraft-cli-<ver>-macos-x86_64.zip` (Intel) from the [release page](https://github.com/storytold/pdfcraft/releases/latest).
 - **Linux `.deb`, `.rpm`, `.pkg.tar.zst`, tarball, and FreeBSD**: it's installed alongside the app. On Linux, `pdfcraft-cli-<ver>-linux-x86_64.tar.gz` (or `aarch64`) has the command-line tool on its own, for servers.
 - **Flatpak**: run it as `flatpak run --command=pdfcraft-cli ai.storyteller.pdfcraft`.
 - **AppImage**: use the tarball instead, which includes it.

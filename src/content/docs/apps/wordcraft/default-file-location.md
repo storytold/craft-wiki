@@ -3,7 +3,7 @@ title: Default folder for opening and saving
 description: Choose the folder WordCraft's Open and Save As dialogs start in.
 parent: workflows
 sidebar:
-  order: 2
+  order: 3
 ---
 
 You can choose a folder for WordCraft's **Open** and **Save As** dialogs to start in, such as your documents folder or a shared project folder. This is available in the desktop app. The web version uses your browser's own file picker.

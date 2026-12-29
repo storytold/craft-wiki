@@ -7,6 +7,16 @@ sidebar:
 
 GridCraft's ribbon groups its tools into tabs: **Home**, **Insert**, **Draw**, **Page Layout**, **Formulas**, **Data**, **Review**, **View** and **Automate**. More tabs, such as **Table Design** and **Chart Design**, appear when you select a table or a chart. If you can't find a command, click the search icon at the top right of the window, or choose **Automate › Command Palette**, and type its name.
 
+## Guides
+
+Step-by-step guides with screenshots, one task each:
+
+- Enter and format: [Enter data and formulas](/apps/gridcraft/enter-data-and-formulas/), [Format cells and numbers](/apps/gridcraft/format-cells-and-numbers/), [Highlight values with conditional formatting](/apps/gridcraft/highlight-values-with-conditional-formatting/)
+- Analyze data: [Sort and filter a list](/apps/gridcraft/sort-and-filter-a-list/), [Create a chart](/apps/gridcraft/create-a-chart/), [Summarize data with a pivot table](/apps/gridcraft/summarize-data-with-a-pivot-table/)
+- Files and printing: [Import and export CSV files](/apps/gridcraft/import-and-export-csv/), [Set up a sheet for printing](/apps/gridcraft/set-up-a-sheet-for-printing/)
+
+The rest of this page is a short tour of every tab.
+
 ## Write formulas
 
 A formula starts with `=`. While you type one, click or drag across cells to add their references.

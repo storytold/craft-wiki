@@ -7,11 +7,24 @@ sidebar:
 
 On a Mac, use **⌘** in place of **Ctrl** in the shortcuts below.
 
+## Guides
+
+Step-by-step guides for single tasks, with screenshots:
+
+- [Build your first material graph](/apps/materialcraft/build-a-material-graph/)
+- [Add noises and patterns from the Library](/apps/materialcraft/add-noises-and-patterns/)
+- [Blend nodes with a mask](/apps/materialcraft/blend-with-a-mask/)
+- [Make height, normal and roughness maps](/apps/materialcraft/make-height-normal-and-roughness-maps/)
+- [Preview a material in the 3D View](/apps/materialcraft/preview-in-the-3d-view/)
+- [Export texture maps](/apps/materialcraft/export-texture-maps/)
+- [Expose parameters and save presets](/apps/materialcraft/expose-parameters-and-presets/)
+- [Reuse nodes as a graph instance](/apps/materialcraft/reuse-nodes-as-a-graph-instance/)
+
 ## The panels
 
 | Panel | What it's for |
 | --- | --- |
-| **Explorer** | The open package and its graphs. Click a graph to open it |
+| **Explorer** | The open package and its graphs. Double-click a graph to open it |
 | **Library** | Every node you can add. Search it, or drag a node onto the graph |
 | **Graph** | Where you build the material |
 | **Properties** | The settings of the selected node, or of the graph |
@@ -70,7 +83,7 @@ A package is one .sbs file. It can hold several graphs, plus the images they use
 
 An exposed parameter becomes a slider or color on the graph itself, so you can tune the material without opening its nodes.
 
-1. Right-click a node's parameter in **Properties** and choose **Expose as graph input**.
+1. Choose the **…** button beside a node's parameter in **Properties**, then **Expose as new graph input**.
 2. Clear the selection to show the graph's own **Properties**. The parameter is listed under **Input parameters**. This is also where you find **Random seed** and the graph's **Attributes**: category, description, author and tags.
 3. To keep a look, type a **Preset name** and choose **Save preset**. The **Presets** list applies it again later. **Delete preset** removes the one named in the field.
 
@@ -118,7 +131,7 @@ While you edit, previews are computed at a smaller size to stay fast. Change it 
 
 ## Export
 
-- **File › Export outputs...** (**Ctrl+Shift+E**) writes every output of the graph as an image. Pick the **Folder**, **Format**, **Bit depth**, **Resolution** (up to 8192 pixels) and the **File names** pattern.
+- **File › Export outputs...** (**Ctrl+Shift+E**) writes every output of the graph as an image. Pick the **Destination**, **Format**, **Bit depth** and the file name **Pattern**. The maps are exported at the graph's size.
 - **File › Export material...** writes a portable .mcmat file with the maps and the graph together.
 
 ## Preferences

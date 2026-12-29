@@ -9,6 +9,19 @@ LightCraft has two main views. The grid (**View › Photo Grid** or **View › S
 
 To see every keyboard shortcut, choose **Help › Keyboard Shortcuts** (**Ctrl+/**, or **⌘/** on a Mac).
 
+## Guides
+
+Each guide covers one job step by step, most of them with screenshots.
+
+- [Import photos](/apps/lightcraft/import-photos/)
+- [Rate, flag and filter photos](/apps/lightcraft/rate-flag-and-filter-photos/)
+- [Organize with albums and keywords](/apps/lightcraft/organize-with-albums-and-keywords/)
+- [Adjust light and color](/apps/lightcraft/adjust-light-and-color/)
+- [Crop and straighten](/apps/lightcraft/crop-and-straighten/)
+- [Use presets and copy edits](/apps/lightcraft/use-presets-and-copy-edits/)
+- [Edit part of a photo with masks](/apps/lightcraft/edit-part-of-a-photo-with-masks/)
+- [Export photos](/apps/lightcraft/export-photos/)
+
 ## Import photos
 
 Choose **File › Import Photos…** or **File › Import from Folder…**. In the **Import Photos** window:

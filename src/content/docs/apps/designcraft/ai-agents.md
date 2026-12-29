@@ -16,7 +16,7 @@ DesignCraft is built so that AI assistants can use it as well as people. Any ass
 Assistants talk to DesignCraft through its command-line tool, `designcraft-cli`:
 
 - **Windows**: `designcraft-cli.exe` is next to `designcraft.exe` in the install folder or portable zip. The default install folder is `%LOCALAPPDATA%\Programs\ArtCraft\DesignCraft\`.
-- **macOS**: it's inside the app, at `/Applications/DesignCraft.app/Contents/MacOS/designcraft-cli`. You can also download it on its own as `designcraft-cli-<ver>-macos-universal.zip` from the [release page](https://github.com/storytold/designcraft/releases/latest).
+- **macOS**: it's inside the app, at `/Applications/DesignCraft.app/Contents/MacOS/designcraft-cli`. You can also download it on its own as `designcraft-cli-<ver>-macos-aarch64.zip` (Apple silicon) or `designcraft-cli-<ver>-macos-x86_64.zip` (Intel) from the [release page](https://github.com/storytold/designcraft/releases/latest).
 - **Linux `.deb` and `.rpm`**: it's installed as `/usr/bin/designcraft-cli`.
 - **Linux tarball and FreeBSD**: it's in the `bin` folder, next to `designcraft`.
 

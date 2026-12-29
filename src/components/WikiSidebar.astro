@@ -2,10 +2,12 @@
 import { apps, appCategories, thirdPartyApps, sharedGuides } from '../data/apps.mjs';
 import WikiAppName from './WikiAppName.astro';
 import WikiGuideLinks from './WikiGuideLinks.astro';
+import WikiSnow from './WikiSnow.astro';
 const pathname = Astro.url.pathname;
 const appBySlug = Object.fromEntries(apps.map((app) => [app[0], app]));
 ---
 <div class="wiki-sidebar-inner" transition:persist="wiki-sidebar">
+  <WikiSnow surface="menu" />
   <label class="wiki-search-label" for="wiki-app-search">Find an app</label>
   <input id="wiki-app-search" type="search" placeholder="Search apps..." autocomplete="off" />
   <a href="/" class:list={['wiki-home-link', { active: pathname === '/' }]}><span>All documentation</span></a>
@@ -26,7 +28,10 @@ const appBySlug = Object.fromEntries(apps.map((app) => [app[0], app]));
         <div class="wiki-app-list">
           {slugs.map((slug) => appBySlug[slug]).map(([slug, name, ext = 'webp']) => (
             <details class="wiki-app-group" data-name={name.toLowerCase()} open={pathname.startsWith(`/apps/${slug}/`)}>
-              <summary><img src={`/assets/apps/${slug}.${ext}`} alt="" /><span><WikiAppName slug={slug} name={name} /></span><span class="wiki-chevron" aria-hidden="true"></span></summary>
+              <summary>
+                <a class="wiki-app-link" href={`/apps/${slug}/`} aria-label={`${name} guides`}><img src={`/assets/apps/${slug}.${ext}`} alt="" /></a>
+                <span><WikiAppName slug={slug} name={name} /></span><span class="wiki-chevron" aria-hidden="true"></span>
+              </summary>
               <WikiGuideLinks slug={slug} />
             </details>
           ))}
@@ -38,7 +43,10 @@ const appBySlug = Object.fromEntries(apps.map((app) => [app[0], app]));
   <div id="wiki-thirdparty-app-list">
     {thirdPartyApps.map(([slug, name, ext = 'webp']) => (
       <details class="wiki-app-group" data-name={name.toLowerCase()} open={pathname.startsWith(`/apps/${slug}/`)}>
-        <summary><img src={`/assets/apps/${slug}.${ext}`} alt="" /><span><WikiAppName slug={slug} name={name} /></span><span class="wiki-chevron" aria-hidden="true"></span></summary>
+        <summary>
+          <a class="wiki-app-link" href={`/apps/${slug}/`} aria-label={`${name} guides`}><img src={`/assets/apps/${slug}.${ext}`} alt="" /></a>
+          <span><WikiAppName slug={slug} name={name} /></span><span class="wiki-chevron" aria-hidden="true"></span>
+        </summary>
         <WikiGuideLinks slug={slug} />
       </details>
     ))}
@@ -46,17 +54,103 @@ const appBySlug = Object.fromEntries(apps.map((app) => [app[0], app]));
   <p id="wiki-no-results" hidden>No apps found.</p>
 </div>
 <script>
+  import type { TransitionBeforeSwapEvent } from 'astro:transitions/client';
   const search = document.querySelector<HTMLInputElement>('#wiki-app-search');
   const groups = document.querySelectorAll<HTMLElement>('.wiki-app-group');
   const labels = document.querySelectorAll<HTMLElement>('.wiki-sidebar-label, .wiki-sidebar-category');
   const noResults = document.querySelector<HTMLElement>('#wiki-no-results');
-  function updateCurrentPage() {
+  // The menu persists between Astro routes. Only the article outline is page-specific.
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  let incoming: HTMLElement | null = null;
+  let sidebarScroll = 0;
+  let anchor: { link: Element; offset: number } | undefined;
+  let anchorFrame = 0;
+
+  // A link's position in the scrollable content excludes wheel and touch movement.
+  function contentOffset(pane: Element, link: Element) {
+    return Math.round(link.getBoundingClientRect().top - pane.getBoundingClientRect().top + pane.scrollTop);
+  }
+
+  function restoreSidebar(pane: HTMLElement) {
+    const pin = anchor;
+    anchor = undefined;
+    pane.scrollTop = sidebarScroll;
+    if (!pin || !pane.clientHeight) return;
+
+    // Native anchoring may pick a row above the outline instead of the clicked link.
+    // Apply only the layout delta so the reader can still scroll during the swap.
+    pane.setAttribute('data-wiki-anchoring', '');
+    const compensate = () => {
+      if (pane.clientHeight && pin.link.getClientRects().length) {
+        const next = contentOffset(pane, pin.link);
+        if (next !== pin.offset) pane.scrollTop += next - pin.offset;
+        pin.offset = next;
+        if (pane.querySelector('.wiki-outline[inert]')) {
+          anchorFrame = requestAnimationFrame(compensate);
+          return;
+        }
+      }
+      pane.removeAttribute('data-wiki-anchoring');
+    };
+    compensate();
+  }
+
+  // Astro moves the persisted menu between documents. Only replay a list's
+  // entrance after the reader actually closes and reopens that list.
+  document.querySelector('.wiki-sidebar-inner')?.addEventListener('toggle', event => {
+    const group = event.target;
+    if (group instanceof HTMLDetailsElement && !group.open) group.removeAttribute('data-wiki-preserved');
+  }, true);
+  document.addEventListener('astro:before-swap', event => {
+    cancelAnimationFrame(anchorFrame);
+    const pane = document.querySelector('.sidebar-pane');
+    pane?.removeAttribute('data-wiki-anchoring');
+    const { sourceElement, newDocument } = event as TransitionBeforeSwapEvent;
+    const link = sourceElement?.closest('.wiki-sidebar-inner a');
+    sidebarScroll = pane?.scrollTop ?? 0;
+    anchor = pane && sidebarScroll > 0 && link && link.getClientRects().length
+      ? { link, offset: contentOffset(pane, link) } : undefined;
+    document.querySelectorAll('.wiki-sidebar-inner details[open]').forEach(group => group.setAttribute('data-wiki-preserved', ''));
+    incoming = newDocument.querySelector('.wiki-outline');
+  });
+  document.addEventListener('astro:after-swap', () => {
+    const previous = document.querySelector<HTMLElement>('.wiki-outline:not([inert])');
+    updateCurrentPage(incoming);
+    // Collapse the old outline while the new one opens. Removing it first
+    // would briefly pull every link below it up by the full outline height.
+    if (reducedMotion.matches) {
+      previous?.remove();
+    } else {
+      const timing = { duration: 240, easing: 'cubic-bezier(.22,.74,.26,1)' };
+      const closed = { height: '0px', paddingBottom: '0px', overflow: 'clip' };
+      if (previous) {
+        previous.inert = true;
+        const exit = previous.animate(
+          [{ height: previous.getBoundingClientRect().height + 'px', overflow: 'clip' }, { ...closed, opacity: 0 }],
+          { ...timing, fill: 'forwards' },
+        );
+        const remove = () => previous.remove();
+        exit.onfinish = exit.oncancel = remove;
+      }
+      if (incoming) {
+        incoming.animate([closed, { height: incoming.getBoundingClientRect().height + 'px', overflow: 'clip' }], timing);
+      }
+    }
+    incoming = null;
+    const sidebar = document.querySelector<HTMLElement>('.sidebar-pane');
+    if (sidebar) restoreSidebar(sidebar);
+  });
+  function updateCurrentPage(outline: HTMLElement | null) {
     const path = location.pathname;
     document.querySelector('.wiki-home-link')?.classList.toggle('active', path === '/');
-    document.querySelectorAll<HTMLAnchorElement>('.wiki-guide-links a').forEach(link => {
+    document.querySelectorAll<HTMLAnchorElement>('.wiki-app-link, .wiki-guide-links a:not([href^="#"])').forEach(link => {
       const active = link.pathname === path;
       if (active) {
         link.setAttribute('aria-current', 'page');
+        if (outline) {
+          (link.closest('summary, .wiki-guide-category-row') ?? link).after(outline);
+          outline = null;
+        }
         let parent = link.parentElement;
         while (parent && !parent.classList.contains('wiki-sidebar-inner')) {
           if (parent instanceof HTMLDetailsElement) parent.open = true;
@@ -65,8 +159,68 @@ const appBySlug = Object.fromEntries(apps.map((app) => [app[0], app]));
       } else link.removeAttribute('aria-current');
     });
   }
-  document.addEventListener('astro:page-load', updateCurrentPage);
-  updateCurrentPage();
+  let stopWatching: (() => void) | undefined;
+  function watchOutline() {
+    stopWatching?.();
+    const outline = document.querySelector<HTMLElement>('.wiki-outline:not([inert])');
+    if (!outline) return;
+    const sections = Array.from(outline.querySelectorAll('a'), link => ({
+      link, heading: document.getElementById(decodeURIComponent(link.hash.slice(1))),
+    }));
+    const header = document.querySelector('header.header');
+    let active = outline.querySelector('a[aria-current]');
+    function select(link?: HTMLAnchorElement) {
+      if (!link || link === active) return;
+      active?.removeAttribute('aria-current');
+      link.setAttribute('aria-current', 'true');
+      active = link;
+    }
+    function update() {
+      const top = header?.getBoundingClientRect().bottom ?? 0;
+      const atEnd = scrollY + innerHeight >= document.documentElement.scrollHeight - 1;
+      // Several short sections can share one scroll position. Show the visible
+      // headings together, but keep a single current link for screen readers.
+      if (atEnd) {
+        const visible = sections.filter(({ heading }) => {
+          const rect = heading?.getBoundingClientRect();
+          return rect && rect.top >= top - 1 && rect.top < innerHeight;
+        });
+        const target = visible.find(({ link }) => link.hash === location.hash);
+        for (const section of sections) section.link.toggleAttribute('data-in-view', visible.includes(section));
+        select((target ?? (scrollY > 0 ? sections.at(-1) : sections[0]))?.link);
+        return;
+      }
+      outline.querySelectorAll('[data-in-view]').forEach(link => link.removeAttribute('data-in-view'));
+      const section = sections.findLast(({ heading }) => heading && heading.getBoundingClientRect().top <= top + 36);
+      select((section ?? sections[0])?.link);
+    }
+    let highlight: Animation | undefined;
+    outline.addEventListener('click', (event) => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      const section = sections.find(({ link }) => link === event.target);
+      if (!section) return;
+      select(section.link);
+      outline.closest<HTMLElement>('.sidebar-pane[popover]')?.hidePopover();
+      // Replay even if the same fragment is clicked twice without scrolling.
+      highlight?.cancel();
+      highlight = section.heading?.animate(
+        { backgroundColor: ['#b4c6f840', '#b4c6f840', '#b4c6f800'] },
+        { duration: 1200, easing: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'step-end' : 'ease-out' },
+      );
+    });
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('hashchange', update);
+    window.addEventListener('resize', update);
+    stopWatching = () => {
+      highlight?.cancel();
+      window.removeEventListener('scroll', update);
+      window.removeEventListener('hashchange', update);
+      window.removeEventListener('resize', update);
+    };
+    update();
+  }
+  updateCurrentPage(null);
+  document.addEventListener('astro:page-load', watchOutline);
   search?.addEventListener('input', () => {
     const query = search.value.trim().toLowerCase();
     let visible = 0;

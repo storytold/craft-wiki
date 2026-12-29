@@ -15,7 +15,7 @@ PhotoCraft doesn't include an AI model, and doesn't need one. The AI assistant i
 | --- | --- |
 | Windows installer | `%LOCALAPPDATA%\Programs\ArtCraft\PhotoCraft\photocraft-cli.exe` (installed for your account) or `C:\Program Files\ArtCraft\PhotoCraft\photocraft-cli.exe` (installed for everyone). It isn't added to `PATH`. |
 | Windows portable zip | Next to `photocraft.exe` |
-| macOS | A separate download: `photocraft-cli-<ver>-macos-universal.zip` on the [latest release](https://github.com/storytold/photocraft/releases/latest). It is signed and notarized. |
+| macOS | A separate download: `photocraft-cli-<ver>-macos-aarch64.zip` (Apple silicon) or `photocraft-cli-<ver>-macos-x86_64.zip` (Intel) on the [latest release](https://github.com/storytold/photocraft/releases/latest). It is signed and notarized. |
 | Linux `.deb` and `.rpm` | `/usr/bin/photocraft-cli` |
 | Linux AppImage | Run the AppImage with `--cli` first, for example `./photocraft-<ver>-linux-x86_64.AppImage --cli --help` |
 

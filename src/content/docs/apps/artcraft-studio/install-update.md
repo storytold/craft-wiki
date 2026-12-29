@@ -21,7 +21,9 @@ Download `ArtCraft_<ver>_x64-setup.exe` or `ArtCraft_<ver>_x64_en-US.msi` and ru
 
 ### macOS
 
-Download `ArtCraft_<ver>_universal.dmg`, open it, and drag **ArtCraft** to Applications. It runs on Apple silicon and Intel Macs.
+In **Apple menu → About This Mac**, check the chip or processor. For split downloads, choose `aarch64` for Apple silicon or `x64` for Intel in place of `<arch>`. If the release lists a `universal` installer, it works on either Mac.
+
+Download `ArtCraft_<ver>_<arch>.dmg`, open it, and drag **ArtCraft** to Applications.
 
 ### Linux
 

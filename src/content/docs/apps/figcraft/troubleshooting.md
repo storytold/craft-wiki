@@ -26,7 +26,9 @@ If you've set `WGPU_BACKEND` and the window still won't open, unset it so FigCra
 
 ## The web version shows nothing
 
-The web version draws with WebGPU, and falls back to WebGL2 in browsers without it. To force WebGL2, add `?webgl` to the end of the page's address.
+The web version tries WebGPU first and can fall back to WebGL2. To test WebGL2 directly, open the editor with `?webgl` in the address, before any `#` fragment. If the address already has a query, append `&webgl` instead.
+
+Open the browser's developer console before reloading. Look for FigCraft's `wgpu backend` message: `BrowserWebGpu` means WebGPU, and `Gl` means WebGL2. Once the toolbar appears, draw a rectangle in the blank editor to check that the canvas updates. Repeat on another machine or in a [hosted Chrome session](https://cloudbrowser.tv/browser-in-browser) if you need to compare environments. In one test of the v0.20.0 build, local Chrome used WebGPU by default, while hosted Chrome used WebGL2 and could still draw.
 
 ## FigCraft closed and I lost my work
 

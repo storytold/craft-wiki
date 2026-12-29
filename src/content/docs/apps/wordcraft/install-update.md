@@ -29,7 +29,9 @@ The installers and programs are code-signed.
 
 ### macOS
 
-Download `wordcraft-<ver>-macos-universal.dmg`, open it, and drag **WordCraft** to Applications. It runs on Apple silicon and Intel Macs, and is signed and notarized by Apple.
+In **Apple menu → About This Mac**, check the chip or processor. For split downloads, choose `aarch64` for Apple silicon or `x86_64` for Intel in place of `<arch>`. If the release lists a `universal` installer, it works on either Mac.
+
+Download `wordcraft-<ver>-macos-<arch>.dmg`, open it, and drag **WordCraft** to Applications. The app is signed and notarized.
 
 ### Linux
 
@@ -58,7 +60,7 @@ Download `wordcraft-<ver>-freebsd-x86_64.tar.gz` (or `freebsd-aarch64` for ARM64
 
 ### In a browser
 
-`wordcraft-web-<ver>.zip` is the web version. Unpack it onto any web server and open it in a modern browser. The web version checks English spelling only, and can't connect to Zotero.
+`wordcraft-web-<ver>.zip` is the web version. Unpack it onto any web server and open it in a modern browser. The web version checks English spelling only, and can't connect to a [citation provider](/apps/wordcraft/citations/).
 
 ## Update
 

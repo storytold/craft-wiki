@@ -69,8 +69,8 @@ A quick mask protects part of the model while you paint. Press **Y** to turn it 
 | Polygon fill | **4** | Fills a triangle, a UV island or the whole mesh |
 | Smudge | **5** | |
 | Clone | **6** | Hold **V** and click to set the source |
-| Path | **7** | Draw a path, then press **Enter** to paint along it, or fill it once it is closed |
-| Geometry mask | **8** | Click mesh parts to show or hide the selected layer on them |
+| Path | None | Draw a path, then press **Enter** to paint along it, or fill it once it is closed |
+| Geometry mask | None | Click mesh parts to show or hide the selected layer on them |
 | Color picker | **P** | |
 
 Brush settings (size, flow, stroke opacity, spacing) are in the bar at the top. **Shift** and the mouse wheel change the brush size over the model. The bar also has symmetry, lazy mouse and a particle brush button: with it on, paint slides down the surface.
@@ -117,7 +117,7 @@ Open **Window › Views › Display Settings** to change how the model is lit an
 
 Choose **Mode › Bake Mesh Maps** (**F8**). Select the texture sets on the left, then select the maps you want under **Mesh Map Bakers**: normal, world space normal, ID, ambient occlusion, curvature, position, thickness, height, bent normals, opacity, color map and world space direction. Click a baker to see its settings.
 
-To bake detail from a high-poly model, choose **Add High-Poly Meshes** in the common parameters. Choose **Bake Selected Textures** to start, and **Return to Painting Mode** when it's done.
+To bake detail from a high-poly model, choose **Add High-Poly Meshes** in the common parameters. Choose **Bake** under the 3D view to start, and **Return to Painting Mode** when it's done.
 
 Baking uses your graphics card when it can, and your processor otherwise. You can also use mesh maps you baked in another app: drop the image from the **Assets** panel onto a slot in **Texture Set Settings**.
 
@@ -167,7 +167,7 @@ The **File** menu has more than open and save:
 - **Remove unused resources...**: drops imported images that no layer uses, which makes the project file smaller.
 - **Import resources...**: adds images to the project, to use in fills and masks.
 - **Import MaterialX material...**: reads a .mtlx file into one new fill layer, with its textures and values.
-- **Close** (**Ctrl+F4**) closes the project. **Quit** (**Ctrl+Q**) closes TextureCraft.
+- **Close** (**Ctrl+F4**) closes the project. **Quit** (**Alt+F4**) closes TextureCraft.
 
 ## Bring in a changed model
 

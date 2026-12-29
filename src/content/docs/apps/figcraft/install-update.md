@@ -29,7 +29,9 @@ The portable zip keeps its settings in a `config` folder next to `figcraft.exe`,
 
 ### macOS
 
-Download `figcraft-<ver>-macos-universal.dmg`, open it, and drag **FigCraft** to Applications. It runs on Apple silicon and Intel Macs, macOS 11 or later.
+In **Apple menu → About This Mac**, check the chip or processor. For split downloads, choose `aarch64` for Apple silicon or `x86_64` for Intel in place of `<arch>`. If the release lists a `universal` installer, it works on either Mac.
+
+Download `figcraft-<ver>-macos-<arch>.dmg`, open it, and drag **FigCraft** to Applications. Requires macOS 11 or later.
 
 ### Linux
 

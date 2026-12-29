@@ -13,11 +13,13 @@ Your assistant needs two things from you: the **command**, which is where the ap
 Find your app in this table. Some apps need a folder as well; replace `<folder>` with the full path to a folder you choose, as shown in [Get the full path](#get-the-full-path).
 
 - For MaterialCraft, PdfCraft, PhotoCraft and TextureCraft, the folders are a limit: the assistant can only use files inside them.
+- For BoxCraft, the two folders are the only places the assistant can read an installer from or download one to.
 - For LightCraft, the folder is just the photos to start with. It doesn't limit where the assistant can save.
 
 | App | Command | Arguments | More detail |
 | --- | --- | --- | --- |
 | AniCraft | `anicraft-cli` | `mcp` | [AI agents](/apps/anicraft/ai-agents/) |
+| BoxCraft | `boxcraft-cli` (or `boxcraft-nightly-cli` on nightly Linux packages) | `mcp` `--automation-read-root` `<folder>` `--automation-write-root` `<folder>` | [Workflows](/apps/boxcraft/workflows/#use-it-with-an-ai-assistant) |
 | CADCraft | `cadcraft-cli` | `mcp` | [Automation](/apps/cadcraft/automation/#let-an-ai-agent-draw) |
 | Craft Anything | `craft-anything-cli` | `mcp` | [Workflows](/apps/craft-anything/workflows/#from-an-ai-agent-mcp) |
 | DeckCraft | `deckcraft-cli` | `mcp` | [AI agents](/apps/deckcraft/ai-agents/) |
@@ -30,6 +32,7 @@ Find your app in this table. Some apps need a folder as well; replace `<folder>`
 | LoopCraft | `loopcraft-cli` (or `loopcraft-nightly-cli` on nightly Linux packages) | `mcp` | [Workflows](/apps/loopcraft/workflows/#use-it-with-an-ai-assistant) |
 | MailCraft | `mailcraft-cli` | `mcp` `--sample` to try it | [Workflows](/apps/mailcraft/workflows/#ai-agents-mcp) |
 | MaterialCraft | `materialcraft-cli` | `mcp` `--read-root` `<folder>` `--write-root` `<folder>` | [Workflows](/apps/materialcraft/workflows/#use-it-with-an-ai-assistant) |
+| NoteCraft | `notecraft-cli` | `mcp` | [Workflows](/apps/notecraft/workflows/#ai-agents-mcp) |
 | PdfCraft | `pdfcraft-cli` | `mcp` `--root` `<folder>` | [AI agents](/apps/pdfcraft/ai-agents/) |
 | PhotoCraft | `photocraft-cli` | `mcp` `--automation-read-root` `<folder>` `--automation-write-root` `<folder>` | [Automation](/apps/photocraft/automation/#connect-an-ai-assistant) |
 | SolidCraft | `solidcraft-cli` | `mcp` | [Workflows](/apps/solidcraft/workflows/#automation-and-ai-agents-mcp) |
@@ -85,7 +88,7 @@ Keep this path to hand for Step 2.
 This step is optional, but it catches most problems early.
 
 1. Open a terminal. On Windows, open the Start menu and type **PowerShell**. On macOS, open **Terminal** from **Applications › Utilities**.
-2. Type the full path, a space, and `mcp`, then press **Enter**. On Windows, put `& ` before the path if you pasted it with quotes:
+2. Type the full path, a space, and `mcp`, followed by any other arguments the table lists for your app, then press **Enter**. On Windows, put `& ` before the path if you pasted it with quotes:
 
    ```powershell
    & "C:\Users\sam\AppData\Local\Programs\ArtCraft\WordCraft\wordcraft-cli.exe" mcp

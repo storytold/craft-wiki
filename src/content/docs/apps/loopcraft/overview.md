@@ -15,10 +15,10 @@ LoopCraft is in active development and does not have a stable release yet. Devel
 
 ## What it does
 
-- **Channel rack and step sequencer**: program drums up to four bars per pattern with swing, step fills, per-step velocity, pan, pitch and shift, plus channel cut groups, arpeggiators, note echoes and layering.
+- **Channel rack and step sequencer**: program drums on a step grid, in patterns set to 1, 2, 4 or 8 bars or left to follow their notes, with swing, step fills, per-step velocity, pan, pitch and shift, plus channel cut groups, arpeggiators, note echoes and layering.
 - **Piano roll**: draw, paint, slice and select notes; stamp chords and scale runs; snap to scales; use slide notes, ghost notes, quantise, strum, chop, humanise and a velocity, pan and fine-pitch event lane.
 - **Playlist, automation and performance**: arrange pattern, audio and automation clips with tempo and time-signature changes, markers, slip editing, transient chopping, track freeze and a live **Performance mode** for launching clips and scenes.
-- **Instruments, effects and mixer**: sixteen built-in instruments (Sampler, Triple Osc, Drum Synth, Bass Line, Drum Machine, Drum Pads, Pluck, FM Synth, Super Saw, Wavetable, Additive, SoundFont 2 player, Slicer, Granular, String Ensemble and Noise & Tone), thirty-three effects with factory presets, CLAP and VST3 plugin hosting, a multi-track mixer with sends, sidechains and plugin delay compensation, and a non-destructive audio editor.
+- **Instruments, effects and mixer**: seventeen built-in instruments (Sampler, Triple Osc, Drum Synth, Bass Line, Drum Machine, Drum Pads, Pluck, FM Synth, Super Saw, Wavetable, Additive, SoundFont 2 player, Slicer, Granular, String Ensemble, Noise & Tone and Piano), thirty-three effects with factory presets, CLAP and VST3 plugin hosting, a multi-track mixer with sends, sidechains and plugin delay compensation, and a non-destructive audio editor.
 - **Headless CLI, scripts and AI automation**: `loopcraft-cli` renders songs and stems, converts audio and MIDI, runs `.loopscript` macros and serves an MCP server, either headlessly or bridged to the open desktop window.
 
 ## Your files
@@ -38,5 +38,16 @@ It imports **WAV**, **AIFF**, **FLAC**, **MP3**, **Ogg Vorbis**, **AAC/M4A**, **
 - [Install and update](/apps/loopcraft/install-update/): install Developer Builds through ArtCraft Launcher, download packages by hand, or build from source.
 - [Workflows](/apps/loopcraft/workflows/): channel rack, piano roll, playlist, automation, instruments, mixer, scripts, the CLI and AI assistants.
 - [Troubleshooting](/apps/loopcraft/troubleshooting/): fix common audio, MIDI and startup issues and check current limitations.
+
+Task guides, one job per page:
+
+- [Program drums in the channel rack](/apps/loopcraft/program-drums/): steps, the graph editor, the row menu and cut groups.
+- [Write melodies in the piano roll](/apps/loopcraft/write-melodies/): note tools, scales, chord stamps and the Tools menu.
+- [Use the built-in instruments](/apps/loopcraft/use-instruments/): add an instrument, load a preset and shape its sound.
+- [Arrange patterns in the playlist](/apps/loopcraft/arrange-patterns/): clips, tracks, the loop region, markers and arrangements.
+- [Automate a parameter](/apps/loopcraft/automate-a-parameter/): automation clips, the automation editor, ranges and LFOs.
+- [Perform with clips and scenes](/apps/loopcraft/perform-live/): launch clips as pads and record the performance.
+- [Mix with the mixer and effects](/apps/loopcraft/mix-with-effects/): levels, effect slots, sends and layouts.
+- [Export audio and stems](/apps/loopcraft/export-audio-and-stems/): the Export dialog, stems and background renders.
 
 [LoopCraft on GitHub](https://github.com/storytold/loopcraft)

@@ -1,55 +1,36 @@
 ---
 title: Getting started
-description: Install StencilCraft, open a starter document, apply kerf compensation and export a cut-ready file.
+description: Open a sample stencil and export an SVG without connecting a cutter.
 sidebar:
   order: 1
 ---
 
-## 1. Install StencilCraft
+## Install StencilCraft
 
-The quickest way to try StencilCraft is [ArtCraft Launcher](https://github.com/storytold/craft-launcher/releases/latest):
+The quickest way to install StencilCraft is [ArtCraft Launcher](https://getartcraft.com/apps/stencilcraft):
 
-1. Open ArtCraft Launcher and enable **Developer Builds** if StencilCraft is not yet listed under stable releases.
+1. Open ArtCraft Launcher.
 2. Find **StencilCraft** and press **Install**.
 
-To download a nightly package by hand or build from source, see [Install and update](/apps/stencilcraft/install-update/).
+To download a standalone installer or package by hand, switch to nightly Developer Builds, or build from source, see [Install and update](/apps/stencilcraft/install-update/).
 
-## 2. Open or start a document
+## Open the botanical stencil
 
-When StencilCraft opens, you can start on a blank canvas or open an existing **.stencilcraft** file from **File › Open...**.
+[Download the botanical stencil](https://github.com/storytold/stencilcraft/blob/9eb57890f80e713c59907e1fc31141cadec176b0/examples/botanical-stencil.stencilcraft) using **Download raw file** on GitHub. Open the `.stencilcraft` file with **File › Open** and press **F** to fit it to the window.
 
-If you cloned the repository or want a ready-made layout to inspect, try one of the bundled examples in `examples/`:
+Expand the scissors row in **Operations** to see the shapes assigned to the cut. Use **Geometry** to select an individual shape on the canvas.
 
-- `starter.stencilcraft`
-- `stencil-frame.stencilcraft`
-- `poster.stencilcraft`
+## Export an SVG
 
-You can also generate the canonical starter document from the command line:
+1. Choose **Make**, then select **Design only**. You don't need a cutter connected.
+2. Check the sheet size and that the export includes all 33 visible paths.
+3. Choose **Export SVG**. Open the exported file to check its size and outlines before using it with your cutter.
 
-```bash
-stencilcraft-cli make-starter --out starter.stencilcraft
-```
+![Make in Design only mode, showing the sheet size, path count and export buttons.](/assets/uploads/stencilcraft/botanical-make.png)
 
-## 3. Import or draw your design
-
-- Use the shape tools in the toolbar to draw rectangles, rounded rectangles, ellipses, polygons and stars, or select existing shapes with click, box or lasso selection.
-- Choose **File › Import...** to bring in an SVG, DXF or raster image (which you can trace into cut contours).
-- Adjust dimensions, position and operation settings in the **Inspector** on the right.
-
-## 4. Check kerf compensation
-
-Turn on **Kerf preview** to see how your paths shift when compensated for blade or laser beam width. Pick **miter**, **round** or **bevel** joins depending on your material and corner sharpness.
-
-## 5. Preview in Make
-
-Switch from **Design** to **Make** to review your cut operations and run a live dry-run of the toolpath before exporting or sending anything to hardware.
-
-## 6. Save and export
-
-- Press **Ctrl+S** (**⌘S** on a Mac) to save your project as a **.stencilcraft** file.
-- Export cut-ready output as **SVG**, **DXF (R14)** or **G-code** from the **File** menu, or run batch exports with `stencilcraft-cli`.
+Use **File › Save As** if you want to keep an editable copy of your project. To start your own design, draw with the toolbar or use **File › Import**.
 
 ## Next steps
 
-- [Workflows](/apps/stencilcraft/workflows/): sheet tiling, Pathfinder, replicate, G-code profiles and connecting an AI assistant.
+- [Workflows](/apps/stencilcraft/workflows/): sheet tiling, boolean path operations, replicate, G-code profiles and connecting an AI assistant.
 - [Troubleshooting](/apps/stencilcraft/troubleshooting/): common issues and current development limitations.

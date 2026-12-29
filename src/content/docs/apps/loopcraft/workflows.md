@@ -34,7 +34,7 @@ Press **Space** to play or stop, **L** to toggle **PAT** (pattern) and **SONG** 
 
 ## Instruments, effects and mixer
 
-- **Sixteen built-in instruments**: Sampler (with regions, loop points, filters, envelopes, LFO and time-stretch), Triple Osc, Drum Synth, Bass Line, Drum Machine, Drum Pads (16 pads), Pluck, FM Synth, Super Saw, Wavetable, Additive (32 partials), SoundFont 2 Player (`.sf2`), Slicer, Granular, String Ensemble and Noise & Tone.
+- **Seventeen built-in instruments**: Sampler (with regions, loop points, filters, envelopes, LFO and time-stretch), Triple Osc, Drum Synth, Bass Line, Drum Machine, Drum Pads (16 pads), Pluck, FM Synth, Super Saw, Wavetable, Additive (32 partials), SoundFont 2 Player (`.sf2`), Slicer, Granular, String Ensemble, Noise & Tone and Piano.
 - **Thirty-three built-in effects**: parametric and graphic EQs, reverbs (including convolution), delays, compressors (multiband and sidechain), gate, limiter and maximizer, distortion, chorus/flanger/phaser, pitch and frequency shifters, stutter, vocoder, lo-fi, stereo imager, peak controller, spectrum analyser, BS.1770 loudness meter and tuner — each with factory presets.
 - **Third-party plugins**: scan and load installed **CLAP** and **VST3** instruments and effects via **Options › Manage plugins**. Each plugin file is scanned out of process so a misbehaving plugin does not crash LoopCraft.
 - **Mixer routing**: unlimited insert tracks routed to the master or to send/sidechain tracks, with automatic plugin delay compensation and `.loopmix` track-state presets.

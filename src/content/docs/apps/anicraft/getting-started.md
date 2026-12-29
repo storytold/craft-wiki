@@ -51,7 +51,7 @@ The timeline sits below the stage:
 
 ## 6. Export
 
-Choose **File › Export › Export Animated GIF...** or **File › Export › Export Video...** to output your work. You can also export PNG image sequences or Lottie JSON files.
+Choose **File › Export › Export Animated GIF...** or **File › Export › Export Video...** to output your work. You can also export PNG image sequences or Lottie JSON files. Video export (MP4/WebM) uses an ffmpeg you install once; the step-by-step setup for Windows, macOS, and Linux is in [Troubleshooting](/apps/anicraft/troubleshooting/#video-export-fails-mp4--webm).
 
 ## What's next
 

@@ -19,7 +19,7 @@ The MCP server is part of `filmcraft-cli`, FilmCraft's command-line tool.
 | --- | --- |
 | Windows installer | `%LOCALAPPDATA%\Programs\ArtCraft\FilmCraft\filmcraft-cli.exe` (or `C:\Program Files\ArtCraft\FilmCraft\` if you installed for everyone). It isn't on your `PATH`. |
 | Linux `.deb` or `.rpm` | `/usr/bin/filmcraft-cli` |
-| macOS | A separate download: `filmcraft-cli-<ver>-macos-universal.zip` on the [release page](https://github.com/storytold/filmcraft/releases/latest) |
+| macOS | A separate download: `filmcraft-cli-<ver>-macos-aarch64.zip` (Apple silicon) or `filmcraft-cli-<ver>-macos-x86_64.zip` (Intel) on the [release page](https://github.com/storytold/filmcraft/releases/latest) |
 
 Use the CLI from the same release as the app.
 

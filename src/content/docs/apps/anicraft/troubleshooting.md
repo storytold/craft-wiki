@@ -39,11 +39,44 @@ anicraft --gpu nvidia
 
 ## Video export fails (MP4 / WebM)
 
-AniCraft relies on **FFmpeg** for video encoding. While animated GIF, PNG sequences, SVG frame bundles, and Lottie JSON export natively without external dependencies, MP4 and WebM video exports require `ffmpeg` to be accessible on your system `PATH`.
+AniCraft does not include a video encoder, so MP4 and WebM export use **ffmpeg**, a free program you install once on your own computer. Animated GIF, PNG sequences, SVG frame bundles, sprite sheets, and Lottie JSON export natively and need none of this.
 
-- **Windows**: Install via `winget install Gyan.FFmpeg` or download from [ffmpeg.org](https://ffmpeg.org) and add its `bin` folder to your PATH.
-- **macOS**: Install via `brew install ffmpeg`.
-- **Linux**: Install via your package manager, e.g. `sudo apt install ffmpeg` or `sudo dnf install ffmpeg`.
+Why isn't ffmpeg included? The encoder behind MP4 video (H.264, usually with AAC audio) is covered by patent pools, so the project chooses not to bundle patent-pool encoders. That is a project policy, not a claim that bundling is legally impossible in all circumstances; an ffmpeg you install yourself provides the encoder instead. WebM (VP9 video with Opus audio) is royalty-free, and evaluating a bundled royalty-free encoder is tracked in [AniCraft issue #1064](https://github.com/storytold/anicraft/issues/1064), but for now both formats use your ffmpeg.
+
+Follow the steps for your system, then verify the install before exporting.
+
+### Windows
+
+1. Open PowerShell or Windows Terminal and run `winget install Gyan.FFmpeg`. This installs a full ffmpeg build, including the H.264 encoder MP4 needs.
+2. Close and reopen AniCraft, so it picks up the updated `PATH`.
+3. Verify the encoders, not just the program: open a new terminal and run `ffmpeg -encoders`, and look for `libx264` (MP4, plus `aac` if your animation has sound), `libvpx-vp9` and `libopus` (WebM). `ffmpeg -version` only proves an ffmpeg binary runs; it says nothing about which encoders that build includes. Note also that a terminal finding ffmpeg does not guarantee AniCraft launched from the desktop sees the same `PATH`: fully quit and reopen AniCraft after installing, and if it still cannot find ffmpeg, set `ANICRAFT_FFMPEG` to the full path instead: that avoids relying on `PATH`, though the variable itself still has to be set in the environment AniCraft is launched with, so restart AniCraft after setting it.
+
+If you would rather install manually, download a release build from [ffmpeg.org](https://ffmpeg.org/download.html) (it links to gyan.dev builds), unzip it somewhere permanent such as `C:\ffmpeg`. The archive normally unpacks into a versioned subfolder, so the program ends up at a path like `C:\ffmpeg\ffmpeg-<version>-full_build\bin\ffmpeg.exe` rather than directly under `C:\ffmpeg\bin` — check the actual folder name on your disk and use that. Then either add that `bin` folder to your `PATH` (Settings, search for "environment variables", choose **Path**, then **Edit**, then **New**), or skip `PATH` entirely and set the environment variable `ANICRAFT_FFMPEG` to the full path of `ffmpeg.exe` inside that versioned subfolder. Restart AniCraft after changing either variable; already-running programs do not see the change.
+
+### macOS
+
+1. If you use Homebrew, run `brew install ffmpeg` in Terminal.
+2. Otherwise, download a static build from [ffmpeg.org](https://ffmpeg.org/download.html), put the `ffmpeg` program somewhere permanent, and set `ANICRAFT_FFMPEG` to its full path, for example by launching AniCraft from Terminal with `ANICRAFT_FFMPEG=/path/to/ffmpeg` in front of the launch command. That setting only applies to that Terminal launch: AniCraft opened from the Dock or Finder does not inherit environment variables set in a Terminal window, so either launch from Terminal each time, or run `launchctl setenv ANICRAFT_FFMPEG /path/to/ffmpeg` and then reopen AniCraft from the Dock (this lasts until you log out). If macOS blocks a downloaded build as unverified, only allow it if you downloaded it from a source you trust.
+3. Verify the encoders: run `ffmpeg -encoders` in Terminal (or the full path you set in `ANICRAFT_FFMPEG`, followed by `-encoders`) and look for `libx264` (MP4, plus `aac` if your animation has sound), `libvpx-vp9` and `libopus` (WebM); `-version` alone only proves the binary runs. Restart AniCraft afterwards, remembering that a Dock or Finder launch does not see Terminal-set variables (see above).
+
+### Linux and FreeBSD
+
+Install your distribution's ffmpeg package, for example `sudo apt install ffmpeg` (Debian/Ubuntu), `sudo dnf install ffmpeg` (Fedora), `sudo pacman -S ffmpeg` (Arch), or `pkg install ffmpeg` (FreeBSD). Then verify the encoders with `ffmpeg -encoders` in a terminal, looking for `libx264` (MP4, plus `aac` if your animation has sound), `libvpx-vp9` and `libopus` (WebM) — `ffmpeg -version` only proves the binary runs, not which encoders it includes. A terminal finding ffmpeg also does not guarantee AniCraft launched from your desktop session sees the same `PATH`, so fully quit and reopen AniCraft, or set `ANICRAFT_FFMPEG` to the full path: that avoids relying on `PATH`, provided the variable itself is set in the environment AniCraft is launched with.
+
+One caution: video export from the Flatpak build is still being verified. Flatpak runs AniCraft in a sandbox, which may prevent it from running an ffmpeg installed on the host system, so do not rely on MP4 or WebM export from Flatpak yet. Use another package format (AppImage, deb, rpm, or tarball) for video export, or export a GIF or PNG sequence from Flatpak meanwhile.
+
+### Exporting, and choosing WebM or MP4
+
+Once the encoder check passes, choose **File > Export > Export Video...** and end the file name in `.webm` or `.mp4`. Note that the check passing in a terminal does not by itself guarantee AniCraft launched from the desktop (or the macOS Dock/Finder) sees the same `PATH` or finds the same ffmpeg; if export still cannot find ffmpeg, fully quit and reopen AniCraft, or set `ANICRAFT_FFMPEG` to the full path as described for your system above:
+
+- `.webm` needs an ffmpeg build with the VP9 encoder (`libvpx-vp9`), plus the Opus encoder (`libopus`) if your animation has sound. It plays in browsers and on most video sites. Do not assume a given build includes these encoders; confirm them with `ffmpeg -encoders` as described above.
+- `.mp4` needs an ffmpeg build with the H.264 encoder (`libx264`), plus the AAC encoder (`aac`) if your animation has sound. Do not assume a given build includes these encoders either; confirm them with `ffmpeg -encoders`. If one format exports while the other fails, a missing encoder for the failing format is the usual cause: install a build that includes it, as described for your system.
+
+### Still failing?
+
+- ffmpeg works in a terminal but AniCraft still complains: AniCraft was probably started before the install, or launched from a desktop session (or the macOS Dock/Finder) whose `PATH` and environment differ from your terminal's. Fully quit and reopen AniCraft; if it persists, set `ANICRAFT_FFMPEG` to the full path of the `ffmpeg` program — on macOS via `launchctl setenv` for Dock/Finder launches — and restart AniCraft.
+- `ffmpeg` is not recognised in a terminal: the install did not finish, or its folder is not on `PATH`. Re-run the install step for your system, open a **new** terminal, and check `ffmpeg -encoders` again.
+- WebM works but MP4 does not: your ffmpeg most likely lacks an encoder MP4 needs. Confirm with `ffmpeg -encoders` (look for `libx264`, and `aac` if your animation has sound) and install a build that includes them if either is missing; see the MP4 note above.
 
 ## Opening `.fla` or `.xfl` files
 

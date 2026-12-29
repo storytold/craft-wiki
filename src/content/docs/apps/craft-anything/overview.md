@@ -61,6 +61,13 @@ Use Craft Anything on software you own or are allowed to examine. It doesn't byp
 - [Getting started](/apps/craft-anything/getting-started/)
 - [Install and update](/apps/craft-anything/install-update/)
 - [Workflows](/apps/craft-anything/workflows/)
+  - [Look inside a program](/apps/craft-anything/look-inside-a-program/)
+  - [Find and run a tool](/apps/craft-anything/find-and-run-a-tool/)
+  - [Check the evidence behind a finding](/apps/craft-anything/check-the-evidence/)
+  - [Study a file from the command line](/apps/craft-anything/study-a-file-from-the-command-line/)
+  - [Switch between Clean room and Deep](/apps/craft-anything/switch-clean-room-and-deep/)
+  - [Change the mode, theme and language](/apps/craft-anything/change-mode-theme-and-language/)
+  - [Tune how builds are checked](/apps/craft-anything/tune-how-builds-are-checked/)
 - [Troubleshooting](/apps/craft-anything/troubleshooting/)
 
 [Craft Anything on GitHub](https://github.com/storytold/craft-anything) · [Product page](https://getartcraft.com/apps/craft-anything) · [Discord](https://discord.gg/artcraft)

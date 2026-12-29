@@ -68,5 +68,5 @@ Arabic, Persian, Urdu and Hebrew text is laid out right to left, and Arabic-scri
 ## Limits
 
 - DWG files are converted on the way in and out, so very large DWG drawings can be slow to open.
-- CADCraft can't yet import PDFs, or open DGN or DWF files.
+- CADCraft can't yet open DGN or DWF files. **File › Import PDF...** brings in a PDF.
 - The web version opens and saves DXF only, not DWG.

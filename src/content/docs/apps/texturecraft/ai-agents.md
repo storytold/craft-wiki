@@ -16,7 +16,7 @@ TextureCraft is built so that AI assistants can use it as well as people. Any as
 Assistants talk to TextureCraft through its command-line tool, `texturecraft-cli`:
 
 - **Windows**: `texturecraft-cli.exe` is next to `texturecraft.exe` in the install folder or portable zip.
-- **macOS**: download `texturecraft-cli-<ver>-macos-universal.zip` from the [release page](https://github.com/storytold/texturecraft/releases/latest).
+- **macOS**: download `texturecraft-cli-<ver>-macos-aarch64.zip` (Apple silicon) or `texturecraft-cli-<ver>-macos-x86_64.zip` (Intel) from the [release page](https://github.com/storytold/texturecraft/releases/latest).
 - **Linux `.deb`, `.rpm`, tarball, and FreeBSD**: it's installed alongside the app.
 
 ## Choose which folders it can use

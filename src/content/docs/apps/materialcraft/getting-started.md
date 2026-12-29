@@ -51,9 +51,9 @@ Press **Ctrl+S** (**⌘S** on a Mac). MaterialCraft saves the package as an .sbs
 ## 7. Export the maps
 
 1. Choose **File › Export outputs...** (**Ctrl+Shift+E**).
-2. Choose a **Folder**.
-3. Pick a **Format**, a **Bit depth** and a **Resolution**.
-4. Change **File names** if you like. `$(graph)`, `$(identifier)` and `$(usage)` are replaced by the graph name, the output's name and its usage.
+2. Choose a **Destination**.
+3. Pick a **Format** and a **Bit depth**. The maps are exported at the graph's size.
+4. Change the **Pattern** for file names if you like. `$(graph)`, `$(identifier)` and `$(usage)` are replaced by the graph name, the output's name and its usage.
 5. Choose **Export**.
 
 ## Next steps

@@ -34,7 +34,7 @@ The MCP server is part of `vectorcraft-cli`, which comes with VectorCraft:
 | Windows installer | `%LOCALAPPDATA%\Programs\ArtCraft\VectorCraft\vectorcraft-cli.exe` (or under `C:\Program Files\ArtCraft\VectorCraft\` if you installed for everyone) |
 | Windows portable zip | Next to `vectorcraft.exe` |
 | Linux `.deb` or `.rpm` | `/usr/bin/vectorcraft-cli` |
-| macOS | A separate download on the release page: `vectorcraft-cli-<ver>-macos-universal.zip` |
+| macOS | A separate download on the release page: `vectorcraft-cli-<ver>-macos-aarch64.zip` (Apple silicon) or `vectorcraft-cli-<ver>-macos-x86_64.zip` (Intel) |
 
 ## Connect Claude Code
 

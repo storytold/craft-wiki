@@ -26,7 +26,9 @@ The `.msi` package installs AniCraft into `Program Files` and creates Start menu
 
 ### macOS
 
-Download `anicraft-<ver>-macos-universal.dmg`, open it, and drag **AniCraft** into your Applications folder. Universal builds run natively on both Apple silicon and Intel Macs.
+In **Apple menu → About This Mac**, check the chip or processor. For split downloads, choose `aarch64` for Apple silicon or `x86_64` for Intel in place of `<arch>`. If the release lists a `universal` installer, it works on either Mac.
+
+Download `anicraft-<ver>-macos-<arch>.dmg`, open it, and drag **AniCraft** into your Applications folder.
 
 ### Linux
 

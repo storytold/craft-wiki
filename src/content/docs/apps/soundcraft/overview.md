@@ -43,6 +43,14 @@ Everything runs on your computer. Your sessions stay there.
 - [Getting started](/apps/soundcraft/getting-started/): open the demo song, make a session and bounce it.
 - [Install and update](/apps/soundcraft/install-update/): download SoundCraft for your system.
 - [Workflows](/apps/soundcraft/workflows/): editing, recording, mixing, plugins, automation and MIDI.
+  - [Edit clips on the timeline](/apps/soundcraft/edit-clips-on-the-timeline/)
+  - [Add fades and set clip gain](/apps/soundcraft/add-fades-and-clip-gain/)
+  - [Create and group tracks](/apps/soundcraft/create-and-group-tracks/)
+  - [Mix with faders, pan and sends](/apps/soundcraft/mix-with-faders-and-sends/)
+  - [Add effects with plugin inserts](/apps/soundcraft/add-effects-with-plugin-inserts/)
+  - [Automate volume, pan and plugins](/apps/soundcraft/automate-a-mix/)
+  - [Write a MIDI part](/apps/soundcraft/write-a-midi-part/)
+  - [Bounce a mix](/apps/soundcraft/bounce-a-mix/)
 - [AI agents](/apps/soundcraft/ai-agents/): let an AI assistant build and mix sessions.
 - [Troubleshooting](/apps/soundcraft/troubleshooting/): fix common problems.
 
