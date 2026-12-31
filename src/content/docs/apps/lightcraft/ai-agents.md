@@ -44,6 +44,18 @@ LightCraft only listens for connections from your own computer, but it doesn't a
 The assistant can change ratings, edits and files in your library, and export files anywhere your account can write. Only connect assistants you trust. Edits can be undone with **Edit › Undo** like your own.
 :::
 
+## Use it in the web version
+
+The web version can't run `lightcraft-cli`, so the setups above don't reach it. Instead, it gives the page a JavaScript API, `window.lightcraft`, with one call, `command`. An assistant that can run JavaScript in your browser tab, such as one in a browser extension that runs its script in the page itself, can use it:
+
+```js
+await lightcraft.command("library.info", "{}");     // what's in the library
+await lightcraft.command("develop.set",             // edit the selected photo
+  JSON.stringify({ control: "light.exposure", value: 0.4 }));
+```
+
+The parameters are a JSON object written as text, and the answer comes back as JSON text. The API runs commands; it has no screenshot call, so check the result in the window. LightCraft answers each call as it draws, so keep its tab visible while the assistant works: in a hidden tab, calls can be slow or fail. Any script running on the page can use `window.lightcraft`, the same as the page's own scripts.
+
 ## More
 
 The technical reference is in LightCraft's [MCP guide](https://github.com/storytold/lightcraft/blob/main/docs/mcp.md) and [control protocol](https://github.com/storytold/lightcraft/blob/main/docs/control-protocol.md).
