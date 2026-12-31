@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Enter and format
 summary: Number formats, the Format Cells dialog and cell styles.
-cover: /assets/uploads/gridcraft/format-cell-styles.webp
+cover: https://media.craft.wiki/gridcraft/format-cell-styles-3ef31acacda8.webp
 parent: workflows
 ---
 
@@ -38,7 +38,7 @@ The buttons under the box are shortcuts: **Accounting Number Format** (**$**), *
 
 **Format Cells** holds every formatting option in one place. To open it, select the cells and press **Ctrl+1** (**⌘1** on a Mac). You can also right-click the selection and choose **Format Cells…**, or choose **More Number Formats…** at the bottom of the number format box.
 
-![The Format Cells dialog on its Number tab beside a list of orders: Currency is selected under Category, the Sample reads $24.50, and the Type box holds the format code with a list of other codes under it](/assets/uploads/gridcraft/format-cells-dialog.webp)
+![The Format Cells dialog on its Number tab beside a list of orders: Currency is selected under Category, the Sample reads $24.50, and the Type box holds the format code with a list of other codes under it](https://media.craft.wiki/gridcraft/format-cells-dialog-9d4d105ccd15.webp)
 
 | Tab | What you set there |
 | --- | --- |
@@ -70,7 +70,7 @@ A cell style sets font, fill, border and number format in one step. Use styles f
 2. On the **Home** tab, click **Cell Styles**.
 3. Click a style.
 
-![The Cell Styles gallery open on the Home tab, with the groups Good, Bad and Neutral, Data and Model, Titles and Headings, Themed Cell Styles and Number Format. In the list behind it, row 1 has the Heading 3 style and row 13 the Total style](/assets/uploads/gridcraft/format-cell-styles.webp)
+![The Cell Styles gallery open on the Home tab, with the groups Good, Bad and Neutral, Data and Model, Titles and Headings, Themed Cell Styles and Number Format. In the list behind it, row 1 has the Heading 3 style and row 13 the Total style](https://media.craft.wiki/gridcraft/format-cell-styles-3ef31acacda8.webp)
 
 | Group | Styles |
 | --- | --- |

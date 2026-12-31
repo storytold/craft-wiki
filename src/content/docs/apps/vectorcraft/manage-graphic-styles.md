@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Effects and appearance
 subcategory: Styles
-cover: /assets/uploads/vectorcraft/manage-graphic-styles-redefine.webp
+cover: https://media.craft.wiki/vectorcraft/manage-graphic-styles-redefine-799451a25266.webp
 summary: Name, redefine, merge and share graphic styles.
 parent: workflows
 ---
@@ -45,7 +45,7 @@ You can change a style by changing one object that uses it and then redefining t
 2. Open the Appearance panel with **Window → Appearance** (**Shift+F6**) and change the object's fills, strokes, effects or opacity.
 3. Open the Appearance panel menu and choose **Redefine Graphic Style “*name*”**, where *name* is the style that the object was last linked to.
 
-![The NIGHT MARKET signs with the MAP button selected and recolored coral while TICKETS and FOOD are still teal. The Appearance panel menu is open with Redefine Graphic Style “Market Button” highlighted](/assets/uploads/vectorcraft/manage-graphic-styles-redefine.webp)
+![The NIGHT MARKET signs with the MAP button selected and recolored coral while TICKETS and FOOD are still teal. The Appearance panel menu is open with Redefine Graphic Style “Market Button” highlighted](https://media.craft.wiki/vectorcraft/manage-graphic-styles-redefine-799451a25266.webp)
 
 The style takes the selected object's new look. Every other object that is linked to the style and still matches it changes to the new look. In this example TICKETS and FOOD turn coral as well. A linked object that you had edited on its own is unlinked instead and keeps its look.
 
@@ -86,13 +86,13 @@ The panel menu has three views and two preview shapes. Each one is a check item,
 | **Use Square for Previews** | Each style drawn on a square. This is the default |
 | **Use Text for Previews** | Each style drawn on the letters "Aa" |
 
-![The HARBOR NIGHTS poster with its amber title selected. The Graphic Styles panel shows each style on the letters Aa, with the title's style highlighted](/assets/uploads/vectorcraft/manage-graphic-styles-text-previews.webp)
+![The HARBOR NIGHTS poster with its amber title selected. The Graphic Styles panel shows each style on the letters Aa, with the title's style highlighted](https://media.craft.wiki/vectorcraft/manage-graphic-styles-text-previews-bb755b981108.webp)
 
 **Override Character Color** in the panel menu controls how a style applies to type. It is on by default. While it is on, a style with a fill removes the characters' own fill, and a style with a stroke removes their own stroke. In the HARBOR NIGHTS example, the Characters row in the Appearance panel shows no fill and no stroke, and the style's fill and stroke paint the title. Turn it off to keep the characters' own fill and stroke.
 
 ## Graphic Styles panel menu
 
-![The NIGHT MARKET signs with the TICKETS button selected and its Market Button style highlighted in the Graphic Styles panel. The panel menu is open beside the list of styles](/assets/uploads/vectorcraft/manage-graphic-styles-panel-menu.webp)
+![The NIGHT MARKET signs with the TICKETS button selected and its Market Button style highlighted in the Graphic Styles panel. The panel menu is open beside the list of styles](https://media.craft.wiki/vectorcraft/manage-graphic-styles-panel-menu-4fa43d680f3b.webp)
 
 | Item | What it does | Available when |
 |---|---|---|
@@ -139,7 +139,7 @@ To add styles without applying them:
 
 A style that the document already has, with the same name and the same look, is not added again. When another style in the document already has the name, the added style gets a number, for example "Halo 2". Patterns that the styles paint with are added too.
 
-![A game interface mock-up over a dusk landscape with its health bar selected and the Game HUD library panel open. The Health Fill style is highlighted in the library and now ends the document's Graphic Styles panel](/assets/uploads/vectorcraft/manage-graphic-styles-library.webp)
+![A game interface mock-up over a dusk landscape with its health bar selected and the Game HUD library panel open. The Health Fill style is highlighted in the library and now ends the document's Graphic Styles panel](https://media.craft.wiki/vectorcraft/manage-graphic-styles-library-37ae117fe9fe.webp)
 
 The library panel's menu has **Add to Graphic Styles**; **Small Thumbnail View**, **Medium Thumbnail View**, **Large Thumbnail View**, **Small List View** and **Large List View**; **Show Find Field**; **Previous Library** and **Next Library**; **Persistent**; and **Close Library**. Type in the **Find** field to show only the styles whose names contain that text.
 

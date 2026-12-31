@@ -9,23 +9,23 @@ AniCraft performs automatic boolean operations based on certain rules.
 
 ## Rule #1: Same colours combine.
 
-![](/assets/uploads/combine1.png)
+![](https://media.craft.wiki/anicraft/combine1-27a65a309f32.png)
 
-![](/assets/uploads/combine2.png)
+![](https://media.craft.wiki/anicraft/combine2-27893c015f90.png)
 
 When two fill shapes with the same colour overlap, they combine to form one shape.
 
 ## Rule #2: Different colours subtract.
 
-![](/assets/uploads/subtract1.png)
+![](https://media.craft.wiki/anicraft/subtract1-efb71d8338c5.png)
 
-![](/assets/uploads/subtract2.png)
+![](https://media.craft.wiki/anicraft/subtract2-09e993501f2e.png)
 
-![](/assets/uploads/subtract2.5.png)
+![](https://media.craft.wiki/anicraft/subtract2-5-d4f061f51b41.png)
 
 Deselect the red square by clicking anywhere on the Stage. That triggers the boolean operation.
 
-![](/assets/uploads/subtract3.png)
+![](https://media.craft.wiki/anicraft/subtract3-00103579fbe6.png)
 
 Then, click and drag the red square away.
 
@@ -33,11 +33,11 @@ When a fill shape with one colour overlaps a fill shape with a different colour,
 
 ## Rule #3: Strokes cut fills.
 
-![](/assets/uploads/cutShapes1.png)
+![](https://media.craft.wiki/anicraft/cutshapes1-9b9faad6ed06.png)
 
-![](/assets/uploads/cutShapes2.png)
+![](https://media.craft.wiki/anicraft/cutshapes2-c34b4136192e.png)
 
-![](/assets/uploads/cutShapes3.png)
+![](https://media.craft.wiki/anicraft/cutshapes3-022cafc25e0f.png)
 
 A stroke line will carve, or cut, a fill into separate pieces.
 

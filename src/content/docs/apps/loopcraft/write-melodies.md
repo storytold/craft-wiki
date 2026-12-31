@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Make beats
 summary: Draw notes, stay in key, stamp chords and tidy the timing.
-cover: /assets/uploads/loopcraft/write-melodies-piano-roll.webp
+cover: https://media.craft.wiki/loopcraft/write-melodies-piano-roll-54bf8efa0142.webp
 parent: workflows
 ---
 
@@ -20,7 +20,7 @@ The **Piano roll** edits the notes of one channel in one pattern. This guide cov
 
 The title bar names the channel, for example **Piano roll – Lead**. To edit another channel without leaving, pick it in the channel box above the grid.
 
-![The piano roll showing the Lead pattern of the First Light demo song: tool buttons and the Slide, Porta, snap, channel, root and scale boxes above the grid, the keys at the left, green notes labeled with their pitch on rows tinted for A minor, and velocity stems in the lane underneath](/assets/uploads/loopcraft/write-melodies-piano-roll.webp)
+![The piano roll showing the Lead pattern of the First Light demo song: tool buttons and the Slide, Porta, snap, channel, root and scale boxes above the grid, the keys at the left, green notes labeled with their pitch on rows tinted for A minor, and velocity stems in the lane underneath](https://media.craft.wiki/loopcraft/write-melodies-piano-roll-54bf8efa0142.webp)
 
 ## Draw and edit notes
 
@@ -65,7 +65,7 @@ The strip under the grid shows one stem for each note. Drag a stem up or down to
 
 The **Tools** button opens the note tools. They act on the selected notes. With no notes selected they use the time selection, and with neither they change every note of the channel in this pattern.
 
-![The Tools menu open over the piano roll, listing Export score as MIDI…, Quantize, Legato, Chop, Glue, Chord, Flip, Limit to A minor, then Quantize…, Staccato…, Arpeggiate…, Strum…, Chop…, Claw machine…, Flam…, Thin out…, Randomize…, Humanize…, Scale levels… and LFO…](/assets/uploads/loopcraft/write-melodies-tools-menu.webp)
+![The Tools menu open over the piano roll, listing Export score as MIDI…, Quantize, Legato, Chop, Glue, Chord, Flip, Limit to A minor, then Quantize…, Staccato…, Arpeggiate…, Strum…, Chop…, Claw machine…, Flam…, Thin out…, Randomize…, Humanize…, Scale levels… and LFO…](https://media.craft.wiki/loopcraft/write-melodies-tools-menu-cee57cdde392.webp)
 
 | Item | What it does |
 |---|---|

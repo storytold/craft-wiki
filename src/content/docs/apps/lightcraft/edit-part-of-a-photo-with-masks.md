@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Edit
 summary: Darken a sky with a linear gradient, then combine and manage masks.
-cover: /assets/uploads/lightcraft/mask-linear-overlay.webp
+cover: https://media.craft.wiki/lightcraft/mask-linear-overlay-69ff78799cb9.webp
 parent: workflows
 ---
 
@@ -19,7 +19,7 @@ This guide shows how to change one part of a photo and leave the rest alone. A m
 
 On a photo with no masks, the panel shows the mask types and the line **No masks yet. Choose a mask type above.**
 
-![The Masks panel on a photo of a lavender field at sunset, with ten mask type buttons in a grid: Object, Describe, Subject, Sky, Background, Brush, Linear, Radial, Luminance and Color. Below them is the line No masks yet. Choose a mask type above](/assets/uploads/lightcraft/mask-types.webp)
+![The Masks panel on a photo of a lavender field at sunset, with ten mask type buttons in a grid: Object, Describe, Subject, Sky, Background, Brush, Linear, Radial, Luminance and Color. Below them is the line No masks yet. Choose a mask type above](https://media.craft.wiki/lightcraft/mask-types-e395de0ae2b2.webp)
 
 | Type | How it selects |
 | --- | --- |
@@ -42,7 +42,7 @@ On a photo with no masks, the panel shows the mask types and the line **No masks
 5. Drag the sliders under **Light**. For a deeper sky, lower **Exposure**.
 6. Turn the overlay off again (**O**) to judge the result.
 
-![A linear gradient mask named Sky on the lavender field photo. The overlay tints the sky red from the top of the photo, fading out between two horizontal lines above the horizon. In the Masks panel the Sky mask is selected with a Linear Gradient row under it, Show Overlay is checked, Amount reads 100 and Exposure reads -0.6](/assets/uploads/lightcraft/mask-linear-overlay.webp)
+![A linear gradient mask named Sky on the lavender field photo. The overlay tints the sky red from the top of the photo, fading out between two horizontal lines above the horizon. In the Masks panel the Sky mask is selected with a Linear Gradient row under it, Show Overlay is checked, Amount reads 100 and Exposure reads -0.6](https://media.craft.wiki/lightcraft/mask-linear-overlay-69ff78799cb9.webp)
 
 The new mask is listed in the panel, with a row under it for each shape it is made of. A mask starts with a name such as **Mask 1**.
 

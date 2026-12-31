@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Type
 subcategory: Setting type
-cover: /assets/uploads/vectorcraft/place-text-from-files-import-options.webp
+cover: https://media.craft.wiki/vectorcraft/place-text-from-files-import-options-1f774ca9dcfb.webp
 summary: Bring text from text, Rich Text and Word files into a document.
 parent: workflows
 ---
@@ -19,7 +19,7 @@ This guide shows how to bring the text of a plain text file, a Rich Text file or
 2. In the Place dialog, press **Place**. The Text Import Options dialog opens.
 3. Set the options, as described in [Set the Text Import Options](#set-the-text-import-options), and press **OK**.
 
-![The Text Import Options dialog over the river-market-news newsletter, with an empty rectangle selected under the heading This week at the market. Platform is Windows and Character Set is Unicode, Join the lines of each paragraph and Remove blank lines between paragraphs are on, and Replace is on with 3 or more spaces with a tab](/assets/uploads/vectorcraft/place-text-from-files-import-options.webp)
+![The Text Import Options dialog over the river-market-news newsletter, with an empty rectangle selected under the heading This week at the market. Platform is Windows and Character Set is Unicode, Join the lines of each paragraph and Remove blank lines between paragraphs are on, and Replace is on with 3 or more spaces with a tab](https://media.craft.wiki/vectorcraft/place-text-from-files-import-options-1f774ca9dcfb.webp)
 
 VectorCraft places the text as one area type object, names it after the file and selects it. The text is set in Source Sans 3 Regular at 12 pt. Placing it is one step that **Edit → Undo** reverses.
 
@@ -82,7 +82,7 @@ Placed text is area type, so it wraps inside its frame. VectorCraft sizes the fr
 
 To pour text into a column you have laid out, draw a rectangle where the text should go, select it, and place the file with **Replace** on.
 
-![The river-market-news newsletter with the placed text selected in the column under the heading This week at the market, set in Source Sans 3 Regular at 12 pt, and a red plus at the frame's lower right corner. The Properties panel shows the type at X 205 pt, Y 450 pt, W 330 pt and H 196 pt, and the Paragraph panel is open beside it](/assets/uploads/vectorcraft/place-text-from-files-placed.webp)
+![The river-market-news newsletter with the placed text selected in the column under the heading This week at the market, set in Source Sans 3 Regular at 12 pt, and a red plus at the frame's lower right corner. The Properties panel shows the type at X 205 pt, Y 450 pt, W 330 pt and H 196 pt, and the Paragraph panel is open beside it](https://media.craft.wiki/vectorcraft/place-text-from-files-placed-9a768c6c1bff.webp)
 
 When the text is longer than the frame, a red plus appears in the frame's out port. To show the rest of it:
 

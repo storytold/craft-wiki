@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Color and paint
 subcategory: Color
-cover: /assets/uploads/vectorcraft/use-swatch-libraries-menu.webp
+cover: https://media.craft.wiki/vectorcraft/use-swatch-libraries-menu-f0d6875118c6.webp
 summary: Pick colors from ready-made libraries and save your own.
 parent: workflows
 ---
@@ -18,7 +18,7 @@ This guide covers swatch libraries: read-only sets of colors, gradients and patt
 1. Choose **Window → Swatch Libraries**, or click **Swatch Libraries Menu** at the bottom left of the Swatches panel. The Swatches panel menu lists the same libraries under **Open Swatch Library**.
 2. Choose a library. Gradient libraries are in the **Gradients** submenu, pattern libraries are in **Patterns**, and libraries you saved are in **User Defined**.
 
-![The Window menu over the Canyon Dusk scene, with its Swatch Libraries submenu open. The submenu lists Default Swatches, the built-in libraries, the Gradients, Patterns and User Defined submenus, Other Library… and Save Swatch Library…, and Earth Tones is highlighted.](/assets/uploads/vectorcraft/use-swatch-libraries-menu.webp)
+![The Window menu over the Canyon Dusk scene, with its Swatch Libraries submenu open. The submenu lists Default Swatches, the built-in libraries, the Gradients, Patterns and User Defined submenus, Other Library… and Save Swatch Library…, and Earth Tones is highlighted.](https://media.craft.wiki/vectorcraft/use-swatch-libraries-menu-f0d6875118c6.webp)
 
 The library opens in a panel of its own, floating over the window. Drag its tab to dock it with the other panels, as with any panel. Choosing a library that is already open brings its panel to the front. In the Swatches panel's library menu, the libraries that are open have a check mark, and the **Swatch Libraries Menu** button stays lit while any of them is open.
 
@@ -59,7 +59,7 @@ To paint art with a library color, and add that color to the document:
 2. Click the **Fill** or **Stroke** box in the toolbar to make it active.
 3. Click a swatch in the library panel. Alt-click (Option-click on macOS) paints the box that is not active instead.
 
-![The Earth Tones library panel docked below the Swatches panel, with seven color groups of earth swatches. The selected middle mesa is filled with the highlighted Clay 3 swatch, which now also appears at the end of the third row in the Swatches panel.](/assets/uploads/vectorcraft/use-swatch-libraries-earth-tones.webp)
+![The Earth Tones library panel docked below the Swatches panel, with seven color groups of earth swatches. The selected middle mesa is filled with the highlighted Clay 3 swatch, which now also appears at the end of the third row in the Swatches panel.](https://media.craft.wiki/vectorcraft/use-swatch-libraries-earth-tones-b5b51166762a.webp)
 
 The click adds the swatch to the document's swatches and paints the art in one step, so one **Edit → Undo** removes both. When the swatch is a solid color, it also becomes the Color Guide's base color.
 
@@ -98,7 +98,7 @@ A library opened this way is listed under **Other Libraries** in the **Swatch Li
 2. Choose **Save Swatch Library…** from the Swatches panel menu or from the **Swatch Libraries Menu** button's menu. **Window → Swatch Libraries → Save Swatch Library…** opens the same dialog, but from there it always saves every swatch.
 3. Set the options in the following table and click **OK**.
 
-![The Save Swatch Library dialog with the name Canyon Dusk, the Swatch Exchange (.ase) format, Save To set to User Defined Libraries and Selected Swatches Only (2) turned on. A note under the options says that swatch exchange files keep solid colors only.](/assets/uploads/vectorcraft/use-swatch-libraries-save.webp)
+![The Save Swatch Library dialog with the name Canyon Dusk, the Swatch Exchange (.ase) format, Save To set to User Defined Libraries and Selected Swatches Only (2) turned on. A note under the options says that swatch exchange files keep solid colors only.](https://media.craft.wiki/vectorcraft/use-swatch-libraries-save-1d3c01170a49.webp)
 
 | Option | Default | What it does |
 |---|---|---|

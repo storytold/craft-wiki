@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Export
 summary: Render the mix or a section of it to an audio file.
-cover: /assets/uploads/soundcraft/bounce-dialog.webp
+cover: https://media.craft.wiki/soundcraft/bounce-dialog-92b5a736a5d0.webp
 parent: workflows
 ---
 
@@ -30,7 +30,7 @@ SoundCraft bounces the edit selection. When nothing is selected, it bounces the 
 5. Turn on the options you need (see the table below).
 6. Click **Bounce**.
 
-![The Bounce Mix dialog over the Edit window, where bars 5 to 13 are selected. It has a File field with a file name ending in .wav and a Browse button, a Format menu on WAV, a Bit Depth menu on 24-bit, unchecked Normalize to -0.1 dBFS and Dither (TPDF) options, a note that it bounces the edit selection or the whole session when nothing is selected, and Cancel and Bounce buttons](/assets/uploads/soundcraft/bounce-dialog.webp)
+![The Bounce Mix dialog over the Edit window, where bars 5 to 13 are selected. It has a File field with a file name ending in .wav and a Browse button, a Format menu on WAV, a Bit Depth menu on 24-bit, unchecked Normalize to -0.1 dBFS and Dither (TPDF) options, a note that it bounces the edit selection or the whole session when nothing is selected, and Cancel and Bounce buttons](https://media.craft.wiki/soundcraft/bounce-dialog-92b5a736a5d0.webp)
 
 | Option | What it does |
 | --- | --- |

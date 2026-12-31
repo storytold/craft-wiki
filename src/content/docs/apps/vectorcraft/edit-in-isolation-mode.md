@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Organize
 subcategory: Arrange and align
-cover: /assets/uploads/vectorcraft/edit-in-isolation-mode-path.webp
+cover: https://media.craft.wiki/vectorcraft/edit-in-isolation-mode-path-ce9dd11db1f6.webp
 summary: Edit one group, object or layer while the rest of the artwork is dimmed.
 parent: workflows
 ---
@@ -23,7 +23,7 @@ When the Control bar is showing (**Window → Control**) and one object that can
 
 In the following image, the violet ridge, a single path, is isolated. The Direct Selection tool is dragging a marquee around the anchor point at the ridge's tallest peak. The sky, the sun and the other ridges are dimmed.
 
-![An alpine dawn scene in isolation mode, with the bar at the top of the canvas reading Layer 1 › Violet Ridge. A dashed Direct Selection marquee surrounds the tallest peak of the violet ridge, and the sky, the sun and the other ridges are dimmed](/assets/uploads/vectorcraft/edit-in-isolation-mode-path.webp)
+![An alpine dawn scene in isolation mode, with the bar at the top of the canvas reading Layer 1 › Violet Ridge. A dashed Direct Selection marquee surrounds the tallest peak of the violet ridge, and the sky, the sun and the other ridges are dimmed](https://media.craft.wiki/vectorcraft/edit-in-isolation-mode-path-ce9dd11db1f6.webp)
 
 A double-click opens some objects in their own editing modes instead:
 
@@ -42,7 +42,7 @@ A double-click opens some objects in their own editing modes instead:
 
 **Enter Isolation Mode** is available only when the highlighted row is one layer or one group. You can also isolate a group this way. To highlight several rows and reorganize them, see [Move, copy and merge layers](/apps/vectorcraft/rearrange-and-merge-layers/).
 
-![The Layers panel with the Stalls layer highlighted and expanded to show Fruit Stall and Lantern Stall, between the Foreground and Sky layers. The panel menu is open with Enter Isolation Mode highlighted, beside a night market stall under a violet sky](/assets/uploads/vectorcraft/edit-in-isolation-mode-layer.webp)
+![The Layers panel with the Stalls layer highlighted and expanded to show Fruit Stall and Lantern Stall, between the Foreground and Sky layers. The panel menu is open with Enter Isolation Mode highlighted, beside a night market stall under a violet sky](https://media.craft.wiki/vectorcraft/edit-in-isolation-mode-layer-b4a8a5b543ab.webp)
 
 ## What you can isolate
 
@@ -68,7 +68,7 @@ While an object is isolated, VectorCraft draws the artwork around it dimmed. You
 
 In the following image, the Lantern Stall group is isolated, and the Star tool is drawing a new star above its awning. The star goes into the group and is not dimmed.
 
-![A night market scene in isolation mode, with the bar at the top of the canvas reading Stalls › Lantern Stall. The Star tool is drawing an amber star above the left stall's awning, with a readout of R1 60.03 px and R2 30.02 px, while the right stall and the sky are dimmed. The Layers panel lists the new star as the first item inside Lantern Stall](/assets/uploads/vectorcraft/edit-in-isolation-mode-draw-inside.webp)
+![A night market scene in isolation mode, with the bar at the top of the canvas reading Stalls › Lantern Stall. The Star tool is drawing an amber star above the left stall's awning, with a readout of R1 60.03 px and R2 30.02 px, while the right stall and the sky are dimmed. The Layers panel lists the new star as the first item inside Lantern Stall](https://media.craft.wiki/vectorcraft/edit-in-isolation-mode-draw-inside-106b9fa27853.webp)
 
 ## Move between levels with the isolation bar
 

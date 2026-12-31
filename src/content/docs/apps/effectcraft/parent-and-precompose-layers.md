@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Compositions and layers
 summary: Move layers together with a parent, or wrap them into one nested composition.
-cover: /assets/uploads/effectcraft/parent-layers.webp
+cover: https://media.craft.wiki/effectcraft/parent-layers-fb2395ddb786.webp
 parent: workflows
 ---
 
@@ -32,7 +32,7 @@ A null object is a layer that draws nothing in the finished video. It is a handl
 
 The menu shows the parent's number and name, for example **2. Controller**. Choose **None** to let a layer go.
 
-![The Launch Title composition with the Controller null selected and its Rotation shown with two keyframes. The ORBIT and Planet layers both show 2. Controller in the Parent & Link column, and the null is drawn as a small red square at the center of the Composition panel](/assets/uploads/effectcraft/parent-layers.webp)
+![The Launch Title composition with the Controller null selected and its Rotation shown with two keyframes. The ORBIT and Planet layers both show 2. Controller in the Parent & Link column, and the null is drawn as a small red square at the center of the Composition panel](https://media.craft.wiki/effectcraft/parent-layers-fb2395ddb786.webp)
 
 A child keeps its own keyframes and effects. Its **Position**, **Scale** and **Rotation** are measured from the parent instead of from the composition, so the child can still be animated on top of the parent's motion. Any layer can be a parent, not only a null.
 
@@ -52,7 +52,7 @@ A child keeps its own keyframes and effects. Its **Position**, **Scale** and **R
 
 The selected layers are replaced by one layer named after the new composition, and the new composition is added to the Project panel.
 
-![The Launch Title composition after pre-composing. The Timeline has three layers, Color Grade, Title Group and Background, and the Project panel lists a new Title Group composition. Above the picture, the Composition panel's navigator reads Launch Title, then Title Group](/assets/uploads/effectcraft/precompose-layers.webp)
+![The Launch Title composition after pre-composing. The Timeline has three layers, Color Grade, Title Group and Background, and the Project panel lists a new Title Group composition. Above the picture, the Composition panel's navigator reads Launch Title, then Title Group](https://media.craft.wiki/effectcraft/precompose-layers-bc356a4e43b4.webp)
 
 ## Work inside a nested composition
 

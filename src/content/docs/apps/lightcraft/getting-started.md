@@ -15,7 +15,7 @@ LightCraft opens your library, a folder at `Pictures/LightCraft Library` in your
 
 The sidebar on the left lists **All Photos**, **Recently Added**, **Picks**, your **Albums**, **By Date** and **Recently Deleted**.
 
-![The Photo Grid showing All Photos from the demo library, with ratings and flags on the thumbnails. The sidebar on the left lists Recently Added, Picks, albums inside a Travel 2026 folder, By Date and Recently Deleted, and the Edit panel is open on the right](/assets/uploads/lightcraft/grid.webp)
+![The Photo Grid showing All Photos from the demo library, with ratings and flags on the thumbnails. The sidebar on the left lists Recently Added, Picks, albums inside a Travel 2026 folder, By Date and Recently Deleted, and the Edit panel is open on the right](https://media.craft.wiki/lightcraft/grid-fbb539e80bb9.webp)
 
 ## 3. Import your photos
 

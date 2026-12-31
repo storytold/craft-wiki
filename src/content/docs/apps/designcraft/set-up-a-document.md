@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Pages and layout
 summary: Choose the page size, pages, columns, margins and bleed, and change them later.
-cover: /assets/uploads/designcraft/new-document.webp
+cover: https://media.craft.wiki/designcraft/new-document-16b3ea573262.webp
 parent: workflows
 ---
 
@@ -23,7 +23,7 @@ Shortcuts on this page use **Ctrl**. On a Mac, use **⌘** in place of **Ctrl**,
 5. Set the rest of the details. The table below lists them.
 6. Click **Create**.
 
-![The New Document dialog on its Print tab. The left side shows a grid of blank presets from Letter to B6. Preset Details on the right has the name Harbor Lines, a width of 51p0 and height of 66p0 in picas, 4 pages, Facing Pages turned on, 2 columns with a 1p0 gutter, and Margins and Bleed and Slug sections below](/assets/uploads/designcraft/new-document.webp)
+![The New Document dialog on its Print tab. The left side shows a grid of blank presets from Letter to B6. Preset Details on the right has the name Harbor Lines, a width of 51p0 and height of 66p0 in picas, 4 pages, Facing Pages turned on, 2 columns with a 1p0 gutter, and Margins and Bleed and Slug sections below](https://media.craft.wiki/designcraft/new-document-16b3ea573262.webp)
 
 | Detail | What it sets |
 | --- | --- |
@@ -54,7 +54,7 @@ The **Pages** panel (**Window › Pages**) shows every page as a thumbnail. With
 2. Change **Number of Pages**, **Start Page #**, **Facing Pages**, **Page Size**, **Width**, **Height**, **Orientation** or the margins. Open **Bleed and Slug** to set the bleed and slug on each side.
 3. Click **OK**.
 
-![The Document Setup dialog over a blank four-page document. It shows Intent set to Print, Number of Pages 4, Facing Pages turned on, Page Size Letter at 51p0 by 66p0, margins of 4p6 and 3p6, and a bleed of 0p9 on all four sides. The Pages panel on the right shows page 1 alone, pages 2 and 3 as a spread, and page 4 alone](/assets/uploads/designcraft/document-setup.webp)
+![The Document Setup dialog over a blank four-page document. It shows Intent set to Print, Number of Pages 4, Facing Pages turned on, Page Size Letter at 51p0 by 66p0, margins of 4p6 and 3p6, and a bleed of 0p9 on all four sides. The Pages panel on the right shows page 1 alone, pages 2 and 3 as a spread, and page 4 alone](https://media.craft.wiki/designcraft/document-setup-f18feda2cae0.webp)
 
 **Intent** switches the document between print, web and mobile. To change the page size or margins of a document that already has content, use **File › Adjust Layout…** (**Alt+Shift+P**), which moves and resizes the objects on the pages to follow the change.
 

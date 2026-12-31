@@ -6,7 +6,7 @@ sidebar:
 type: reference
 category: Reference
 subcategory: Reference
-cover: /assets/uploads/vectorcraft/command-reference-search.webp
+cover: https://media.craft.wiki/vectorcraft/command-reference-search-4b5f96add5d2.webp
 summary: Find a command's id, where it sits in the menus and which guide covers it.
 parent: workflows
 ---
@@ -64,7 +64,7 @@ One id, `object.convertDocumentColorMode`, is kept so that older scripts keep wo
 
 The list shows up to 14 results. A command with a menu placement shows it before its label, as in "Window › Align › Distribute", and the command's shortcut appears beside it. A command with an empty `menu` field shows only its label, as in "Show Perspective Grid". Tools, plug-in commands and the filter plug-ins you installed are in the list too.
 
-![The Search Commands box is open over a dusk city skyline, and two navy towers are selected. The search box holds "align", and the list shows 14 results from Window › Align › Align, which is highlighted, to Horizontal Align Right.](/assets/uploads/vectorcraft/command-reference-search.webp)
+![The Search Commands box is open over a dusk city skyline, and two navy towers are selected. The search box holds "align", and the list shows 14 results from Window › Align › Align, which is highlighted, to Horizontal Align Right.](https://media.craft.wiki/vectorcraft/command-reference-search-4b5f96add5d2.webp)
 
 ### The command line and the MCP server
 

@@ -21,7 +21,7 @@ On macOS, substitute **⌘** for **Ctrl** in the shortcuts below.
 
 Press **Ctrl+K** (or **⌘K** on macOS) at any time to open the **Command Palette**. Search for any tool, menu item, or operation and execute it with instant keyboard navigation.
 
-![AniCraft's command palette searching for keyframe operations](/assets/uploads/anicraft/palette.webp)
+![AniCraft's command palette searching for keyframe operations](https://media.craft.wiki/anicraft/palette-c1b4d038eb65.webp)
 
 ## Symbols and nested timelines
 
@@ -32,7 +32,7 @@ Turn reusable artwork into symbols:
 3. Double-click the instance to edit its nested internal timeline.
 4. Use the **Free Transform** tool to scale, rotate, skew, or position the instance.
 
-![Using Free Transform on a symbol instance on the stage](/assets/uploads/anicraft/transform.webp)
+![Using Free Transform on a symbol instance on the stage](https://media.craft.wiki/anicraft/transform-71b53d2dee89.webp)
 
 ## Onion skinning
 

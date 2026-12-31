@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Tables and pictures
 summary: Insert a table, shape it, style it and sort it.
-cover: /assets/uploads/wordcraft/guide-table-design.webp
+cover: https://media.craft.wiki/wordcraft/guide-table-design-3e6e0f3f2cbd.webp
 parent: workflows
 ---
 
@@ -18,7 +18,7 @@ In this guide you insert a table, change its rows, columns and cells, give it a 
 2. On the **Insert** tab, click **Table**.
 3. Move the pointer across the grid until it covers the number of columns and rows you want, then click. The label above the grid shows the size, such as **4x3 Table**.
 
-![The Table menu on the Insert tab. Four columns and three rows of the grid are highlighted under the label 4x3 Table, and below the grid are Insert Table, Draw Table, Convert Text to Table and Quick Tables](/assets/uploads/wordcraft/guide-table-insert.webp)
+![The Table menu on the Insert tab. Four columns and three rows of the grid are highlighted under the label 4x3 Table, and below the grid are Insert Table, Draw Table, Convert Text to Table and Quick Tables](https://media.craft.wiki/wordcraft/guide-table-insert-f70881a0f262.webp)
 
 The menu has four more ways to start:
 
@@ -37,7 +37,7 @@ Click a cell and type. **Tab** moves to the next cell. In the last cell of the t
 
 When the cursor is in a table, two more tabs appear at the end of the ribbon: **Table Design** and **Table Layout**.
 
-![The Table Layout tab with the cursor in the Shared equipment table. The ribbon has the groups Table, Draw, Rows and Columns, Merge, Cell Size, Alignment and Data](/assets/uploads/wordcraft/guide-table-layout.webp)
+![The Table Layout tab with the cursor in the Shared equipment table. The ribbon has the groups Table, Draw, Rows and Columns, Merge, Cell Size, Alignment and Data](https://media.craft.wiki/wordcraft/guide-table-layout-69ce34cb2281.webp)
 
 On **Table Layout**:
 
@@ -65,7 +65,7 @@ The nine buttons in the **Alignment** group place the text in a cell, from **Ali
 2. Click a style in the **Table Styles** gallery, such as **Grid Table 4 – Orange**.
 3. Turn the check boxes in **Table Style Options** on or off to choose which parts get special formatting: **Header Row**, **Total Row**, **Banded Rows**, **First Column**, **Last Column** and **Banded Columns**.
 
-![The Table Design tab with the Shared equipment table in an orange style: a dark orange header row, bold first column and pale orange bands on alternate rows. Header Row, First Column and Banded Rows are checked](/assets/uploads/wordcraft/guide-table-design.webp)
+![The Table Design tab with the Shared equipment table in an orange style: a dark orange header row, bold first column and pale orange bands on alternate rows. Header Row, First Column and Banded Rows are checked](https://media.craft.wiki/wordcraft/guide-table-design-3e6e0f3f2cbd.webp)
 
 **Shading** colors the selected cells. **Borders** adds or removes lines: **All Borders**, **Outside Borders**, **Inside Borders**, **Top Border**, **Bottom Border** or **No Border**. To keep your own look, **Styles** next to the gallery has **New Table Style…**, **Modify Table Style…** and **Delete Table Style**.
 

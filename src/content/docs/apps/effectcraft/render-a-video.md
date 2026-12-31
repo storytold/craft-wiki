@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Effects and output
 summary: Queue a composition, choose the format and file, and render it.
-cover: /assets/uploads/effectcraft/render-queue-items.webp
+cover: https://media.craft.wiki/effectcraft/render-queue-items-8a36c215604f.webp
 parent: workflows
 ---
 
@@ -24,7 +24,7 @@ Each item in the queue is one render of one composition. Queue the same composit
 
 Click the arrow at the left of an item to twirl it open. The line beside **Render Settings** sums up what will be rendered: the frame size, the frame rate, the start and end times and the number of frames.
 
-![The Render Queue with two items for the Launch Title composition, both twirled open. Item 1 has the status Done, a start time and a render time of 3.5 s, with Best Settings, the output module H.264 - Match Render Settings and an .mp4 file name beside Output To. Item 2 is checked and Queued, with a Custom output module and a .mov file name. Each item shows 1920×1080, 30.000 fps, 0.00s to 1.00s and 30 frames](/assets/uploads/effectcraft/render-queue-items.webp)
+![The Render Queue with two items for the Launch Title composition, both twirled open. Item 1 has the status Done, a start time and a render time of 3.5 s, with Best Settings, the output module H.264 - Match Render Settings and an .mp4 file name beside Output To. Item 2 is checked and Queued, with a Custom output module and a .mov file name. Each item shows 1920×1080, 30.000 fps, 0.00s to 1.00s and 30 frames](https://media.craft.wiki/effectcraft/render-queue-items-8a36c215604f.webp)
 
 ## Render only part of the composition
 

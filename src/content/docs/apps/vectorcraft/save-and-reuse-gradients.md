@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Color and paint
 subcategory: Gradients
-cover: /assets/uploads/vectorcraft/save-and-reuse-gradients-presets.webp
+cover: https://media.craft.wiki/vectorcraft/save-and-reuse-gradients-presets-c56921b4600c.webp
 summary: Reuse gradients from presets and swatches, and fine-tune their stops.
 parent: workflows
 ---
@@ -44,7 +44,7 @@ A preset sets the gradient's type, stops and method, and for a fill also its dit
 
 When the gradient matches a preset, the **Presets** box shows that preset's name. Otherwise the box is blank.
 
-![The Last Light beach poster with its violet-to-coral sky selected. The Gradient panel's Presets menu is open on the Sky Gradients group, which lists Dawn, Noon, Sunset, Dusk and Night, with the Sunset row highlighted](/assets/uploads/vectorcraft/save-and-reuse-gradients-presets.webp)
+![The Last Light beach poster with its violet-to-coral sky selected. The Gradient panel's Presets menu is open on the Sky Gradients group, which lists Dawn, Noon, Sunset, Dusk and Night, with the Sunset row highlighted](https://media.craft.wiki/vectorcraft/save-and-reuse-gradients-presets-c56921b4600c.webp)
 
 ## Save your own preset
 
@@ -97,7 +97,7 @@ The popover and the row of fields below the slider hold these settings.
 
 To add a stop, click just below the slider. You can also remove the selected stop by dragging it down off the slider. A gradient always keeps at least two stops.
 
-![The Gradient panel over the Last Light poster, with the middle stop of the sky gradient selected and its popover open on the Swatches tab. The Sunset Coral tile is outlined and named in a tooltip, and the popover shows Opacity 100% and Location 60%](/assets/uploads/vectorcraft/save-and-reuse-gradients-stop-popover.webp)
+![The Gradient panel over the Last Light poster, with the middle stop of the sky gradient selected and its popover open on the Swatches tab. The Sunset Coral tile is outlined and named in a tooltip, and the popover shows Opacity 100% and Location 60%](https://media.craft.wiki/vectorcraft/save-and-reuse-gradients-stop-popover-5c3ab43eaf8e.webp)
 
 ## Move the midpoint between two stops
 
@@ -109,7 +109,7 @@ A diamond above the gradient slider sits between each pair of stops. It marks th
 
 A selected diamond turns white, and no stop is selected. **Location** then shows where the midpoint sits between its two stops, from 13% to 87%. A new midpoint starts at 50%. While a diamond is selected, the **Opacity** field is dimmed.
 
-![The Last Light poster with the Gradient Tool active on the sky, and the pointer beside the upper diamond next to the sky's gradient bar, dragging it toward the top. In the docked Gradient panel, Location shows 34.8% and Opacity is dimmed](/assets/uploads/vectorcraft/save-and-reuse-gradients-midpoint.webp)
+![The Last Light poster with the Gradient Tool active on the sky, and the pointer beside the upper diamond next to the sky's gradient bar, dragging it toward the top. In the docked Gradient panel, Location shows 34.8% and Opacity is dimmed](https://media.craft.wiki/vectorcraft/save-and-reuse-gradients-midpoint-09e2b393d15d.webp)
 
 ## Copy, swap and link stops
 

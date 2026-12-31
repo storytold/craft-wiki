@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Text and tables
 summary: Insert a table in a text frame, add a header row, and change rows, columns and cells.
-cover: /assets/uploads/designcraft/table.webp
+cover: https://media.craft.wiki/designcraft/table-fad73e3c6364.webp
 parent: workflows
 ---
 
@@ -21,7 +21,7 @@ Shortcuts on this page use **Ctrl**. On a Mac, use **⌘** in place of **Ctrl**,
 3. Set the size of the table. The table below lists the fields.
 4. Click **OK**.
 
-![The Insert Table dialog over a newsletter spread. Under Table Dimensions it has Body Rows 4, Columns 3, Header Rows 1 and Footer Rows 0, and below them Table Style set to Basic Table](/assets/uploads/designcraft/insert-table.webp)
+![The Insert Table dialog over a newsletter spread. Under Table Dimensions it has Body Rows 4, Columns 3, Header Rows 1 and Footer Rows 0, and below them Table Style set to Basic Table](https://media.craft.wiki/designcraft/insert-table-b636dd29f81e.webp)
 
 | Field | What it sets |
 | --- | --- |
@@ -39,7 +39,7 @@ Click in a cell with the **Type Tool** and type. A cell holds text like a small 
 
 **Table › Select** has **Select Row**, **Select Column** and **Select Table** for the row, column or table the cursor is in.
 
-![The finished table in the right column of page 3, under the bold heading Moorings by quay. Its tinted header row reads Quay, Rings and Ladders, and four body rows list East, North, West and Breakwater with their numbers. The cell East is selected. The Table panel at the bottom right shows Cell Type, Move buttons for rows and columns, Table Style Basic Table, Cell Style None, Rows 5, Columns 3, a Row Height of At Least 0p3 and a Column Width of 7p0](/assets/uploads/designcraft/table.webp)
+![The finished table in the right column of page 3, under the bold heading Moorings by quay. Its tinted header row reads Quay, Rings and Ladders, and four body rows list East, North, West and Breakwater with their numbers. The cell East is selected. The Table panel at the bottom right shows Cell Type, Move buttons for rows and columns, Table Style Basic Table, Cell Style None, Rows 5, Columns 3, a Row Height of At Least 0p3 and a Column Width of 7p0](https://media.craft.wiki/designcraft/table-fad73e3c6364.webp)
 
 ## Use the Table panel
 

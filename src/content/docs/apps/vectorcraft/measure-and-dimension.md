@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Draw and edit
 subcategory: Drawing aids
-cover: /assets/uploads/vectorcraft/measure-tool.webp
+cover: https://media.craft.wiki/vectorcraft/measure-tool-ba4f1e1685d9.webp
 summary: Measure distances and add dimensions that follow the art when it changes.
 parent: workflows
 ---
@@ -32,7 +32,7 @@ The line and the readout stay on the canvas until your next drag. The Measure to
 
 The readout shows only while **Measurement Labels** is on. Measurement Labels is in **Edit → Preferences… → Smart Guides** (**Ctrl+K**) on Windows and Linux, and in **VectorCraft → Settings → Smart Guides…** (**Cmd+K**) on macOS. It is on by default. With it off, the tool still draws the line.
 
-![A lantern bracket drawing on a violet drafting grid under a night sky, with a teal stone wall, a cream wall plate, arm and brace, and a coral lantern on the hook. A blue Measure line runs from the amber rosette on the wall plate to the hook with the readout D 219.35 mm, Angle 4.3°, dX 218.72 mm and dY -16.58 mm, and the Info panel shows the pointer's X and Y, the selected lantern's W and H, and the pointer's distance D and angle A from the lantern's center](/assets/uploads/vectorcraft/measure-tool.webp)
+![A lantern bracket drawing on a violet drafting grid under a night sky, with a teal stone wall, a cream wall plate, arm and brace, and a coral lantern on the hook. A blue Measure line runs from the amber rosette on the wall plate to the hook with the readout D 219.35 mm, Angle 4.3°, dX 218.72 mm and dY -16.58 mm, and the Info panel shows the pointer's X and Y, the selected lantern's W and H, and the pointer's distance D and angle A from the lantern's center](https://media.craft.wiki/vectorcraft/measure-tool-ba4f1e1685d9.webp)
 
 ## Read positions and sizes in the Info panel
 
@@ -50,7 +50,7 @@ The Info panel does not show the Measure tool's result, which appears only besid
 
 Choose **Hide Options** from the panel menu to hide D and A, and **Show Options** to show them again.
 
-![The Info panel docked beside Properties, Layers and Libraries while the Lantern Bracket title is selected on the drawing. It shows X, Y, W, H, D and A in millimeters, a fill of R 255, G 210 and B 122 with no stroke, and Source Serif 4 Regular at 28 pt with a tracking of 0](/assets/uploads/vectorcraft/info-panel-type.webp)
+![The Info panel docked beside Properties, Layers and Libraries while the Lantern Bracket title is selected on the drawing. It shows X, Y, W, H, D and A in millimeters, a fill of R 255, G 210 and B 122 with no stroke, and Source Serif 4 Regular at 28 pt with a tracking of 0](https://media.craft.wiki/vectorcraft/info-panel-type-ebd47189cd73.webp)
 
 ## Add a linear dimension
 
@@ -64,7 +64,7 @@ To measure between any two points instead, click the first point and then the se
 
 The new dimension is selected after you place it. Press Esc to cancel a dimension you have started. VectorCraft removes the unfinished dimension from the canvas.
 
-![The lantern bracket with two lavender dimensions, 218.7 mm along the arm and 98.8 mm down the wall plate, and a third dimension of 148.9 mm along the brace, just placed and selected, with the brace still highlighted and a 148.9 mm readout beside it. The floating Dimension Tool bar has Linear selected, and the Properties panel shows the new dimension's Dimension section with Millimeters and precision 1](/assets/uploads/vectorcraft/dimension-linear.webp)
+![The lantern bracket with two lavender dimensions, 218.7 mm along the arm and 98.8 mm down the wall plate, and a third dimension of 148.9 mm along the brace, just placed and selected, with the brace still highlighted and a 148.9 mm readout beside it. The floating Dimension Tool bar has Linear selected, and the Properties panel shows the new dimension's Dimension section with Millimeters and precision 1](https://media.craft.wiki/vectorcraft/dimension-linear-740354ff62f2.webp)
 
 Linked dimensions follow the art:
 
@@ -91,13 +91,13 @@ To dimension a circle or an arc:
 
 A click on a circle or an arc places its radius dimension at once.
 
-![The Dimension tool with Radial chosen in the floating Dimension Tool bar, and a 26.8 mm diameter dimension just placed and selected across the scroll ring between the arm and the brace, with the ring's center marked. A 25.8° angular dimension marks the corner between the brace and the arm, and the Properties panel's Dimension section shows the new dimension's settings with Apply to All and Set as Default](/assets/uploads/vectorcraft/dimension-radial.webp)
+![The Dimension tool with Radial chosen in the floating Dimension Tool bar, and a 26.8 mm diameter dimension just placed and selected across the scroll ring between the arm and the brace, with the ring's center marked. A 25.8° angular dimension marks the corner between the brace and the arm, and the Properties panel's Dimension section shows the new dimension's settings with Apply to All and Set as Default](https://media.craft.wiki/vectorcraft/dimension-radial-afdb4d7d5829.webp)
 
 ## Set units, precision and style
 
 Double-click the Dimension tool, or click **Tool Options…** in the Dimension Tool bar, to open **Dimension Tool Options**. **Save** sets the style of the dimensions you draw next. Dimensions you already placed keep their style. **Reset** restores the defaults, and the line under the options shows the label that 1 inch on the page would get. VectorCraft keeps the tool's kind and style with its preferences.
 
-![The Dimension Tool Options dialog set to Millimeters, precision 1 and scale 1:1, with 1 pt dimension lines and filled arrows, 0.75 pt extension lines with a 4 pt offset and a 6 pt extension, and the value in Inter Semi Bold at 13 pt, away from the line and centered. The line under the options reads Preview (1 inch on the page): 25.4 mm](/assets/uploads/vectorcraft/dimension-tool-options.webp)
+![The Dimension Tool Options dialog set to Millimeters, precision 1 and scale 1:1, with 1 pt dimension lines and filled arrows, 0.75 pt extension lines with a 4 pt offset and a 6 pt extension, and the value in Inter Semi Bold at 13 pt, away from the line and centered. The line under the options reads Preview (1 inch on the page): 25.4 mm](https://media.craft.wiki/vectorcraft/dimension-tool-options-8115dc00febc.webp)
 
 | Option | Default | What it does |
 |---|---|---|
@@ -143,11 +143,11 @@ The **Measure & Inspect Tool** measures a drag as the Measure tool does, with D,
 
 Readouts use the document's units. The tool does not draw anything into the document.
 
-![The Measure & Inspect tool on the lantern bracket. A measurement from the scroll ring's center to the top of the brace reads D 108.92 mm, Angle 10.1°, dX 107.24 mm and dY -19.05 mm, and the pointer over the hook reads Open path with 3 anchors, its segment and path lengths, area, tangent, a straight radius, anchor 2 as a corner at 180.0° and its Out handle of 7.06 mm at -90.0°](/assets/uploads/vectorcraft/measure-inspect.webp)
+![The Measure & Inspect tool on the lantern bracket. A measurement from the scroll ring's center to the top of the brace reads D 108.92 mm, Angle 10.1°, dX 107.24 mm and dY -19.05 mm, and the pointer over the hook reads Open path with 3 anchors, its segment and path lengths, area, tangent, a straight radius, anchor 2 as a corner at 180.0° and its Out handle of 7.06 mm at -90.0°](https://media.craft.wiki/vectorcraft/measure-inspect-3af215e852e5.webp)
 
 The **Anchor Inspector** panel edits anchor points with typed values. Select anchor points with the Direct Selection tool (A). The panel shows how many are selected, and the **X** and **Y** position of the first one. **In** and **Out** set the length and angle of its handles. The panel also has **Make Smooth**, **Make Corner**, **Equalize Handles**, **Remove Points, Keep Shape**, **Add Points** and **Close Path**. [Cut, join and refine paths](/apps/vectorcraft/cut-join-and-refine-paths/#edit-points-in-the-anchor-inspector) describes these.
 
-![The Anchor Inspector panel docked beside Properties, Layers and Libraries, with one anchor point of the hook selected with the Direct Selection tool. The panel shows its X and Y position, an In handle of 0 mm, an Out handle of 7.0556 mm at -90°, and the Make Smooth, Make Corner, Equalize Handles, Remove Points, Keep Shape, Add Points and Close Path buttons](/assets/uploads/vectorcraft/anchor-inspector-hook.webp)
+![The Anchor Inspector panel docked beside Properties, Layers and Libraries, with one anchor point of the hook selected with the Direct Selection tool. The panel shows its X and Y position, an In handle of 0 mm, an Out handle of 7.0556 mm at -90°, and the Make Smooth, Make Corner, Equalize Handles, Remove Points, Keep Shape, Add Points and Close Path buttons](https://media.craft.wiki/vectorcraft/anchor-inspector-hook-3a061fc1838d.webp)
 
 ## List what a document holds with Document Info
 
@@ -163,7 +163,7 @@ Choose **Window → Document Info**. The panel lists the document in these categ
 | **Linked Images**, **Embedded Images** | Each image's name and size in pixels, and for a linked image, its file |
 | **Repeat Objects** | Each Repeat object's name, kind and number of instances |
 
-![The Document Info panel docked beside the canvas. Under Document it lists the name lantern-bracket.vectorcraft, RGB color mode, Millimeters, 1 artboard of 395.1111 mm × 282.2222 mm, 72 ppi raster effects and 51 swatches, and under Objects 136 paths with a path length of 20660.5328 mm](/assets/uploads/vectorcraft/document-info.webp)
+![The Document Info panel docked beside the canvas. Under Document it lists the name lantern-bracket.vectorcraft, RGB color mode, Millimeters, 1 artboard of 395.1111 mm × 282.2222 mm, 72 ppi raster effects and 51 swatches, and under Objects 136 paths with a path length of 20660.5328 mm](https://media.craft.wiki/vectorcraft/document-info-3786f53f2755.webp)
 
 The panel menu changes what the list shows:
 
@@ -171,7 +171,7 @@ The panel menu changes what the list shows:
 - Choose a category to show it alone, or **All Categories** to show every category.
 - **Save…** writes the categories the panel shows to a text file named after the document, such as `lantern-bracket Info.txt`. **File → Package…** writes the same report.
 
-![The Document Info panel menu open with Fonts checked, and the list behind it showing only the Fonts category: Fonts (3), with Inter Semi Bold, Source Sans 3 Regular and Source Serif 4 Regular](/assets/uploads/vectorcraft/document-info-fonts.webp)
+![The Document Info panel menu open with Fonts checked, and the list behind it showing only the Fonts category: Fonts (3), with Inter Semi Bold, Source Sans 3 Regular and Source Serif 4 Regular](https://media.craft.wiki/vectorcraft/document-info-fonts-3761d668aaa0.webp)
 
 ## Related
 

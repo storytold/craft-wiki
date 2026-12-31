@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Documents and artboards
 subcategory: Rulers, grids and guides
-cover: /assets/uploads/vectorcraft/draw-on-the-grid-snap.webp
+cover: https://media.craft.wiki/vectorcraft/draw-on-the-grid-snap-dc405030a96e.webp
 summary: Show a grid behind or over your art and snap shapes to it.
 parent: workflows
 ---
@@ -34,7 +34,7 @@ You can also click **Show Grid** in the **Rulers & Grids** section of the Proper
 2. Under **Grid**, set the options in the following table.
 3. Click **OK**. Open documents redraw their grid with the new spacing.
 
-![The Preferences dialog on the Guides & Grid page over the town icons, with the grid Color #9d8fd6, Style Dots, Gridline every 32 px, Subdivisions 4, Grids In Back off and Show Pixel Grid (Above 600% Zoom) on. Rows of violet dots mark the grid on the canvas behind the dialog](/assets/uploads/vectorcraft/draw-on-the-grid-preferences.webp)
+![The Preferences dialog on the Guides & Grid page over the town icons, with the grid Color #9d8fd6, Style Dots, Gridline every 32 px, Subdivisions 4, Grids In Back off and Show Pixel Grid (Above 600% Zoom) on. Rows of violet dots mark the grid on the canvas behind the dialog](https://media.craft.wiki/vectorcraft/draw-on-the-grid-preferences-c17582d826c9.webp)
 
 | Option | Default | What it does |
 |---|---|---|
@@ -57,7 +57,7 @@ The [Guides & Grid preferences](/apps/vectorcraft/preferences/#guides--grid) lis
 2. Choose **View → Snap to Grid** (**Ctrl+Shift+'**, or **Cmd+Shift+'** on macOS). You can also turn it on in the Control bar's **Snapping** menu, in the Properties panel's **Snap Options** while nothing is selected, or with the **Snap to Grid** check box in **Preferences → Guides & Grid**.
 3. Draw, move or resize art. The points you place snap to the nearest grid point.
 
-![The Town icons document at 200% with a muted violet grid over two icon tiles, each a violet to coral sky with a sun and navy and teal houses with amber windows. The Rectangle tool is drawing a new pale amber window in the teal house with its corners on grid lines, a readout shows W: 32.00 px and H: 16.00 px, and the status bar shows the Rectangle tool's hints](/assets/uploads/vectorcraft/draw-on-the-grid-snap.webp)
+![The Town icons document at 200% with a muted violet grid over two icon tiles, each a violet to coral sky with a sun and navy and teal houses with amber windows. The Rectangle tool is drawing a new pale amber window in the teal house with its corners on grid lines, a readout shows W: 32.00 px and H: 16.00 px, and the status bar shows the Rectangle tool's hints](https://media.craft.wiki/vectorcraft/draw-on-the-grid-snap-dc405030a96e.webp)
 
 Snap to Grid snaps to the subdivision lines as well as the gridlines. With **Gridline every** set to 32 px and **Subdivisions** set to 4, art snaps every 8 px. Set **Subdivisions** to 1 to snap to the gridlines alone.
 
@@ -95,7 +95,7 @@ The pixel grid draws a line at every pixel, so you can see which pixels the art 
 3. To place art on whole pixels, choose **View → Snap to Pixel** and make sure **View → Snap to Grid** is off.
 4. Draw or move art. With the **Selection** tool, the readout shows the move in whole pixels.
 
-![A coral house roof at 800% in Pixel Preview, its sloped edges drawn as steps of whole pixels under a fine gray pixel grid that also covers the navy wall and three amber windows. The Selection tool is moving the roof, a readout shows dX: 6.00 px and dY: -6.00 px, and the status bar reads 800%](/assets/uploads/vectorcraft/draw-on-the-grid-pixel-grid.webp)
+![A coral house roof at 800% in Pixel Preview, its sloped edges drawn as steps of whole pixels under a fine gray pixel grid that also covers the navy wall and three amber windows. The Selection tool is moving the roof, a readout shows dX: 6.00 px and dY: -6.00 px, and the status bar reads 800%](https://media.craft.wiki/vectorcraft/draw-on-the-grid-pixel-grid-4e45fe7ff82f.webp)
 
 The pixel grid needs **Show Pixel Grid (Above 600% Zoom)** on in **Preferences → Guides & Grid**. It is on by default. While Pixel Preview is on, the tools do not snap to Smart Guides. To make art you have already drawn line up with the pixels, see [Keep small art sharp on screen](/apps/vectorcraft/export-for-screens-and-the-web/#keep-small-art-sharp-on-screen).
 

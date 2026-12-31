@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Effects and output
 summary: Stack effects on one layer, or on everything below an adjustment layer.
-cover: /assets/uploads/effectcraft/effects-effect-controls.webp
+cover: https://media.craft.wiki/effectcraft/effects-effect-controls-95a925a4e250.webp
 parent: workflows
 ---
 
@@ -37,7 +37,7 @@ The **Effects & Presets** panel groups effects in folders:
 
 Open **Effect Controls** with **F3**. Its first line names the composition and the layer, and each effect on the layer has a block below it.
 
-![The Launch Title composition with the Planet layer selected. Effect Controls on the left shows the Glow effect with Glow Threshold 40, Glow Radius 120, Glow Intensity 1, and its other settings, with Reset and About beside the effect's name. The orange circle in the Composition panel has a soft orange glow, and the Effects & Presets panel on the right lists the effect folders](/assets/uploads/effectcraft/effects-effect-controls.webp)
+![The Launch Title composition with the Planet layer selected. Effect Controls on the left shows the Glow effect with Glow Threshold 40, Glow Radius 120, Glow Intensity 1, and its other settings, with Reset and About beside the effect's name. The orange circle in the Composition panel has a soft orange glow, and the Effects & Presets panel on the right lists the effect folders](https://media.craft.wiki/effectcraft/effects-effect-controls-95a925a4e250.webp)
 
 - Change a number, a color or a menu to adjust the effect. The Composition panel updates as you go.
 - Click the arrow beside the effect's name to fold its settings away.

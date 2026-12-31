@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Select and transform
 subcategory: Transforming
-cover: /assets/uploads/vectorcraft/distort-with-the-free-transform-tool-widget.webp
+cover: https://media.craft.wiki/vectorcraft/distort-with-the-free-transform-tool-widget-fff8b8494227.webp
 summary: Scale, rotate and shear with one tool, or pull corners in perspective or freely.
 parent: workflows
 ---
@@ -21,7 +21,7 @@ Shortcuts are written for Windows and Linux first, then macOS.
 2. Press **E**, or choose the Free Transform tool in the Tools panel. It shares a slot with the Puppet Warp tool.
 3. A bounding box with eight handles appears around the selection, and a small widget appears at the top left of the canvas. Click one of the widget's three lower buttons to choose a mode.
 
-![The night market scene with the coral NOODLES sign selected and the Free Transform tool active. Eight blue handles surround the sign, and the widget at the canvas's top left shows the Constrain button above the three mode buttons, with the Free Transform tooltip showing](/assets/uploads/vectorcraft/distort-with-the-free-transform-tool-widget.webp)
+![The night market scene with the coral NOODLES sign selected and the Free Transform tool active. Eight blue handles surround the sign, and the widget at the canvas's top left shows the Constrain button above the three mode buttons, with the Free Transform tooltip showing](https://media.craft.wiki/vectorcraft/distort-with-the-free-transform-tool-widget-fff8b8494227.webp)
 
 | Mode | Corner handle | Side handle | Outside a corner |
 |------|---------------|-------------|------------------|
@@ -46,7 +46,7 @@ In Free Transform mode the tool works like the bounding box of the Selection too
 
 Press **Ctrl** (**Cmd** on macOS) after the drag starts, not before. When you press **Ctrl** or **Cmd** before the pointer goes down, that drag uses the selection tool you used last instead of the Free Transform tool.
 
-![The night market scene at 150% zoom with the NOODLES sign part way through a shear in Free Transform mode. The top side has moved right so that the sign and its letters lean, the eight blue handles follow the slanted outline, and the widget at the canvas's top left shows Free Transform selected](/assets/uploads/vectorcraft/distort-with-the-free-transform-tool-shear.webp)
+![The night market scene at 150% zoom with the NOODLES sign part way through a shear in Free Transform mode. The top side has moved right so that the sign and its letters lean, the eight blue handles follow the slanted outline, and the widget at the canvas's top left shows Free Transform selected](https://media.craft.wiki/vectorcraft/distort-with-the-free-transform-tool-shear-cb2e1cc8f5fc.webp)
 
 A drag follows the keys you hold at each moment. If you press or release a key part way through and the action changes, for example from scaling to shearing, VectorCraft cancels the preview so far and starts the new action as its own undo step.
 
@@ -79,7 +79,7 @@ Perspective Distort pulls two corners together or apart, so a flat shape looks a
 3. Drag a corner. The corner moves along the direction in which you drag further, horizontally or vertically. The other corner on the same side moves the same distance the opposite way, so that side narrows or widens evenly about its middle.
 4. Release the mouse button.
 
-![The NOODLES sign at 150% zoom in Perspective Distort mode. Its top edge is narrower than its bottom by the same amount on both sides, only the four corner handles show, and a readout beside the top-right corner reads dX: -45.00 pt and dY: 2.00 pt](/assets/uploads/vectorcraft/distort-with-the-free-transform-tool-perspective.webp)
+![The NOODLES sign at 150% zoom in Perspective Distort mode. Its top edge is narrower than its bottom by the same amount on both sides, only the four corner handles show, and a readout beside the top-right corner reads dX: -45.00 pt and dY: 2.00 pt](https://media.craft.wiki/vectorcraft/distort-with-the-free-transform-tool-perspective-ef61163ddcd8.webp)
 
 A drag inside the bounding box still moves the selection in this mode.
 
@@ -92,7 +92,7 @@ Free Distort moves each corner on its own, so the bounding box can become any fo
 3. Drag a corner handle to move that corner alone, or drag a side handle to move both corners of that side together.
 4. Release the mouse button.
 
-![The teal and amber striped awning panel of the left stall in Free Distort mode, with its top-left corner pulled down so that its top edge runs parallel to the slanted roof beam above. Eight blue handles follow the new outline, and a readout beside the corner reads dX: 0.00 pt and dY: 31.00 pt](/assets/uploads/vectorcraft/distort-with-the-free-transform-tool-free-distort.webp)
+![The teal and amber striped awning panel of the left stall in Free Distort mode, with its top-left corner pulled down so that its top edge runs parallel to the slanted roof beam above. Eight blue handles follow the new outline, and a readout beside the corner reads dX: 0.00 pt and dY: 31.00 pt](https://media.craft.wiki/vectorcraft/distort-with-the-free-transform-tool-free-distort-cce65ade454f.webp)
 
 A distortion in either distort mode changes the paths themselves. VectorCraft moves every anchor point and direction handle of the selected paths to fit the new corners:
 

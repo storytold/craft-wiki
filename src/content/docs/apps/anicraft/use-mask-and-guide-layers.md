@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Layers and camera
 summary: Reveal art through a mask, keep sketches on guide layers, and follow a drawn path.
-cover: /assets/uploads/anicraft/soft-mask.webp
+cover: https://media.craft.wiki/anicraft/soft-mask-e079fdbfce1b.webp
 parent: workflows
 ---
 
@@ -49,7 +49,7 @@ A mask can fade the artwork instead of cutting it with a hard edge.
 | **Alpha** | The opacity of the mask. A gradient that goes to transparent fades the artwork out with it, and a shape at 50 % opacity shows the artwork at half strength. Strokes, bitmaps and colour effects on the mask count too. |
 | **Luminance** | The brightness of the mask. White shows, black hides, and greys show partly. |
 
-![The Layer Properties window for a layer named Soft mask. Type is set to Mask and Mask type is set to Alpha, next to Shape and Luminance. The layer list shows the Soft mask layer with the Bands layer indented under it](/assets/uploads/anicraft/soft-mask.webp)
+![The Layer Properties window for a layer named Soft mask. Type is set to Mask and Mask type is set to Alpha, next to Shape and Luminance. The layer list shows the Soft mask layer with the Bands layer indented under it](https://media.craft.wiki/anicraft/soft-mask-e079fdbfce1b.webp)
 
 Soft masks show on the stage and in Test Movie. They export to SVG, Lottie and HTML canvas.
 

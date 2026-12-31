@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Prepare for cutting
 summary: Make vinyl easier to weed and keep stencil islands in place.
-cover: /assets/uploads/stencilcraft/stencil-bridges.webp
+cover: https://media.craft.wiki/stencilcraft/stencil-bridges-ae2673b9ef71.webp
 parent: workflows
 ---
 
@@ -26,7 +26,7 @@ Two effects prepare a design for the material it is cut from. For vinyl, a borde
 | **Direction** | **Vertical** | **Vertical**, **Horizontal** or **Both** |
 | **Clearance** | 1 mm | How far the weed lines stop short of the design |
 
-![The word BOOK in outline letters with a weeding box around it and vertical weed lines every 12 mm. The lines stop short of each letter and continue inside the letter openings. The Effects panel shows Border margin 3, Weed line spacing 12, Direction Vertical and Clearance 1.](/assets/uploads/stencilcraft/weed-lines.webp)
+![The word BOOK in outline letters with a weeding box around it and vertical weed lines every 12 mm. The lines stop short of each letter and continue inside the letter openings. The Effects panel shows Border margin 3, Weed line spacing 12, Direction Vertical and Clearance 1.](https://media.craft.wiki/stencilcraft/weed-lines-20f628bf0d4e.webp)
 
 The effect adds the box and the lines as two new shapes in the cut operation. The lines are broken where they would cross the design, so they never cut into it. The status bar shows `Weed Lines and Border applied`.
 
@@ -54,7 +54,7 @@ In a stencil, the material inside a closed shape is removed. A shape inside that
 
 The bridges run through the centre of each island. If the selection has no islands, the panel says so and adds nothing.
 
-![The word BOOK after Bridges with a width of 1.5 mm and Above and below. The letters are split by narrow vertical gaps at the top and bottom of their openings, and all outlines are red. The Geometry panel lists the new pieces with a cut badge.](/assets/uploads/stencilcraft/stencil-bridges.webp)
+![The word BOOK after Bridges with a width of 1.5 mm and Above and below. The letters are split by narrow vertical gaps at the top and bottom of their openings, and all outlines are red. The Geometry panel lists the new pieces with a cut badge.](https://media.craft.wiki/stencilcraft/stencil-bridges-ae2673b9ef71.webp)
 
 ### Put the pieces back in the cut operation
 

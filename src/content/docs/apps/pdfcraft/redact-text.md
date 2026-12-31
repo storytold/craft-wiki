@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Protect and share
 summary: Mark every match of a name or pattern, review the marks, then remove the content for good.
-cover: /assets/uploads/pdfcraft/redact-applied.webp
+cover: https://media.craft.wiki/pdfcraft/redact-applied-82ff5fc93aab.webp
 parent: workflows
 ---
 
@@ -28,7 +28,7 @@ PdfCraft is in alpha. For now, use another tool to redact sensitive documents be
 4. The window stays open, so you can type another phrase and press **Mark all** again.
 5. Press **Cancel** to close the window. The marks stay.
 
-![The Find text and redact window with "Robin Example" typed under Single word or phrase. Below it are Multiple words or phrases, Patterns, Whole words only and Case-sensitive, and the line "3 match(es) marked for redaction". Red outlines show on the page behind the window](/assets/uploads/pdfcraft/redact-find-dialog.webp)
+![The Find text and redact window with "Robin Example" typed under Single word or phrase. Below it are Multiple words or phrases, Patterns, Whole words only and Case-sensitive, and the line "3 match(es) marked for redaction". Red outlines show on the page behind the window](https://media.craft.wiki/pdfcraft/redact-find-dialog-f7ab7c615c39.webp)
 
 | Option | What it does |
 | --- | --- |
@@ -43,7 +43,7 @@ The search reads the text of the pages. Words inside a scanned picture aren't fo
 
 Each mark is a red outline around the content it will remove. The bottom of the **Redact a PDF** panel counts them, such as **4 marks**.
 
-![Page 6 of the sample handbook with red outlines around three occurrences of a name and around an email address. The Redact a PDF panel on the left lists its tools, and the bottom of the panel reads 4 marks next to a Clear all button](/assets/uploads/pdfcraft/redact-marks.webp)
+![Page 6 of the sample handbook with red outlines around three occurrences of a name and around an email address. The Redact a PDF panel on the left lists its tools, and the bottom of the panel reads 4 marks next to a Clear all button](https://media.craft.wiki/pdfcraft/redact-marks-9d7b2a629626.webp)
 
 Go through every page before you apply. A pattern can miss an unusual way of writing a number, and a phrase search can't find a name that is spelled differently.
 
@@ -60,7 +60,7 @@ Go through every page before you apply. A pattern can miss an unusual way of wri
 3. Press **Apply**.
 4. Save the PDF. Saving rewrites the whole file, so the removed content doesn't stay in it.
 
-![The same page after the redactions are applied: solid black boxes cover the name in three places and the email address. A notice at the bottom says the marks were applied, to save to remove the content from the file, and that the redacted text also appears in a bookmark title](/assets/uploads/pdfcraft/redact-applied.webp)
+![The same page after the redactions are applied: solid black boxes cover the name in three places and the email address. A notice at the bottom says the marks were applied, to save to remove the content from the file, and that the redacted text also appears in a bookmark title](https://media.craft.wiki/pdfcraft/redact-applied-82ff5fc93aab.webp)
 
 ## Check what is left
 

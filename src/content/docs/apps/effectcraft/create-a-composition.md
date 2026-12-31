@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Compositions and layers
 summary: Set the frame size and length, then stack the layers that make the picture.
-cover: /assets/uploads/effectcraft/create-composition-layers.webp
+cover: https://media.craft.wiki/effectcraft/create-composition-layers-19bdc742dcb9.webp
 parent: workflows
 ---
 
@@ -36,7 +36,7 @@ The composition opens in the Composition panel and gets its own tab in the Timel
 
 To change any of these later, choose **Composition › Composition Settings...** (**Ctrl+K**). The window has three tabs: **Basic**, **Advanced** and **3D Renderer**.
 
-![The Composition Settings window over the Launch Title composition, on its Basic tab, with the preset Social Media Landscape HD 1920x1080 30 fps, a width of 1920 px, a height of 1080 px, square pixels, a frame rate of 30, a duration of 0:00:05:00 and a black background color](/assets/uploads/effectcraft/create-composition-settings.webp)
+![The Composition Settings window over the Launch Title composition, on its Basic tab, with the preset Social Media Landscape HD 1920x1080 30 fps, a width of 1920 px, a height of 1080 px, square pixels, a frame rate of 30, a duration of 0:00:05:00 and a black background color](https://media.craft.wiki/effectcraft/create-composition-settings-904db4c80a08.webp)
 
 ## Add layers
 
@@ -65,7 +65,7 @@ The other guides use these five layers. Make them in this order, so they stack a
 
 To rename a layer, select it and press **Enter**.
 
-![The Launch Title composition with five layers in the Timeline, from top to bottom Color Grade, Controller, ORBIT, Planet and Background. The Composition panel shows the white word ORBIT and an orange circle on a dark blue background, and the Properties panel shows the selected ORBIT layer's transform, font, size and paragraph settings](/assets/uploads/effectcraft/create-composition-layers.webp)
+![The Launch Title composition with five layers in the Timeline, from top to bottom Color Grade, Controller, ORBIT, Planet and Background. The Composition panel shows the white word ORBIT and an orange circle on a dark blue background, and the Properties panel shows the selected ORBIT layer's transform, font, size and paragraph settings](https://media.craft.wiki/effectcraft/create-composition-layers-19bdc742dcb9.webp)
 
 ## Read a layer's row in the Timeline
 

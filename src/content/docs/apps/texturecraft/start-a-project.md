@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Projects and baking
 summary: Pick a mesh, a template and a texture size, then check the texture sets.
-cover: /assets/uploads/texturecraft/new-project.webp
+cover: https://media.craft.wiki/texturecraft/new-project-dd783671167c.webp
 parent: workflows
 ---
 
@@ -21,7 +21,7 @@ On a Mac, use **⌘** in place of **Ctrl**.
 3. Change the other settings if you need to. They are described below.
 4. Choose **Create**.
 
-![The New Project window over the sample project: Basic settings with the 3D mesh row reading No file selected beside a Select button, the Project template set to Default (OpenPBR) and the Document resolution set to 1024 x 1024, then Advanced settings with the Normal map format, the UV Tile settings, the Import settings, Import baked maps and Physical size, and Cancel and Create at the bottom](/assets/uploads/texturecraft/new-project.webp)
+![The New Project window over the sample project: Basic settings with the 3D mesh row reading No file selected beside a Select button, the Project template set to Default (OpenPBR) and the Document resolution set to 1024 x 1024, then Advanced settings with the Normal map format, the UV Tile settings, the Import settings, Import baked maps and Physical size, and Cancel and Create at the bottom](https://media.craft.wiki/texturecraft/new-project-dd783671167c.webp)
 
 TextureCraft reads these mesh files:
 
@@ -73,7 +73,7 @@ The small circled **i** at the end of each row shows a short explanation when yo
 
 Each material in the model becomes a texture set, listed in the **Texture Sets** panel at the top right. The picture below shows a crate whose model has three materials, so the project has three texture sets: **Crate**, **Lid** and **Handle**.
 
-![A new project in Painting mode: the gray crate in the 3D view on the left and its six UV islands in the 2D view on the right, the Texture Sets panel listing Crate, Lid and Handle at 1024 with Main shader, the Layers panel holding one paint layer called Layer 1, the Assets panel of materials on the left and the Properties panel of the Paint tool at the bottom right](/assets/uploads/texturecraft/texture-sets.webp)
+![A new project in Painting mode: the gray crate in the 3D view on the left and its six UV islands in the 2D view on the right, the Texture Sets panel listing Crate, Lid and Handle at 1024 with Main shader, the Layers panel holding one paint layer called Layer 1, the Assets panel of materials on the left and the Properties panel of the Paint tool at the bottom right](https://media.craft.wiki/texturecraft/texture-sets-ea743caafdcf.webp)
 
 - Click a texture set to work on it. The **Layers** panel and the 2D view show the selected set.
 - The eye icon at the left of a row shows or hides that part of the model.

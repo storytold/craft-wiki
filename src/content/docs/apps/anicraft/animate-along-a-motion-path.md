@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Tweens and easing
 summary: Make a motion tween, bend the path the object travels, and edit its curves.
-cover: /assets/uploads/anicraft/motion-path.webp
+cover: https://media.craft.wiki/anicraft/motion-path-19660869eda1.webp
 parent: workflows
 ---
 
@@ -34,7 +34,7 @@ A motion tween has no ordinary keyframes in the middle of its span. Instead, eac
 
 Select the object, or a frame of its span, to see the path.
 
-![The Star layer has a sky-blue motion tween span. On the stage, a dotted motion path curves from the star up and over to the sun, with diamonds labelled 1 and 48 at its two ends](/assets/uploads/anicraft/motion-path.webp)
+![The Star layer has a sky-blue motion tween span. On the stage, a dotted motion path curves from the star up and over to the sun, with diamonds labelled 1 and 48 at its two ends](https://media.craft.wiki/anicraft/motion-path-19660869eda1.webp)
 
 | To do this | Tool | Action |
 |---|---|---|
@@ -49,7 +49,7 @@ Select the object, or a frame of its span, to see the path.
 
 The two ends of the path always stay, because the motion starts and ends there. The object follows the path at the pace its X and Y curves set, so your eases carry over when you bend the path.
 
-![The Subselection tool is active and a point in the middle of the star's motion path is selected, showing its two handles. The Star layer's span is selected on the timeline](/assets/uploads/anicraft/motion-path-points.webp)
+![The Subselection tool is active and a point in the middle of the star's motion path is selected, showing its two handles. The Star layer's span is selected on the timeline](https://media.craft.wiki/anicraft/motion-path-points-277375cc83b9.webp)
 
 In **Properties › Frame**:
 
@@ -77,7 +77,7 @@ A pinned point makes the object pass exactly through that point on that frame, h
    - click to move the playhead.
 4. To add or remove a key at the playhead without the curve, click the diamond (**◇**) next to the property.
 
-![The Motion Editor tab shows the Star's properties X, Y, Scale X, Scale Y, Rotation and Skew with their values at frame 7. The Y curve is selected and shows three keys with ease handles, and the bottom row has the Y ease menu, Same for all, Add Colour Effect, Keep area and Remove Tween](/assets/uploads/anicraft/motion-editor.webp)
+![The Motion Editor tab shows the Star's properties X, Y, Scale X, Scale Y, Rotation and Skew with their values at frame 7. The Y curve is selected and shows three keys with ease handles, and the bottom row has the Y ease menu, Same for all, Add Colour Effect, Keep area and Remove Tween](https://media.craft.wiki/anicraft/motion-editor-1283dd441fd7.webp)
 
 Under the curve, the ease menu sets a preset or saved ease for the segment at the playhead, and **✎** opens the **Custom Ease** window. **Same for all** gives every property's segment there the same ease. **Add Colour Effect** lists a colour effect's properties so that you can key them. **Remove Tween** takes the motion tween away and leaves the object as it is on the span's first frame.
 

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Export
 subcategory: Export
-cover: /assets/uploads/vectorcraft/save-pdf-files-press-quality.webp
+cover: https://media.craft.wiki/vectorcraft/save-pdf-files-press-quality-f132a0aa609a.webp
 summary: Save artboards as PDF files with presets, standards, marks and passwords.
 parent: workflows
 ---
@@ -25,7 +25,7 @@ This page covers **File → Save as PDF…** and every section of the Save PDF d
 
 When VectorCraft cannot write the file, for example because the range names an artboard that does not exist, the dialog stays open so you can fix the setting.
 
-![The VectorCraft window with the harbor-poster.vectorcraft tab at 62%. The Harbor Lights poster, with a lighthouse, a sailboat and a setting sun on a teal sea, sits to the left of the Save PDF dialog. Preset is set to Press Quality, Standard to None and Compatibility to PDF 1.6. The General section is selected; View PDF after saving is turned on, the other options are off, and Artboards is set to All](/assets/uploads/vectorcraft/save-pdf-files-press-quality.webp)
+![The VectorCraft window with the harbor-poster.vectorcraft tab at 62%. The Harbor Lights poster, with a lighthouse, a sailboat and a setting sun on a teal sea, sits to the left of the Save PDF dialog. Preset is set to Press Quality, Standard to None and Compatibility to PDF 1.6. The General section is selected; View PDF after saving is turned on, the other options are off, and Artboards is set to All](https://media.craft.wiki/vectorcraft/save-pdf-files-press-quality-f132a0aa609a.webp)
 
 **File → Save As…** with the PDF format opens the same dialog, filled with the PDF options the document was last saved with.
 
@@ -66,7 +66,7 @@ When you choose a standard, the dialog changes these settings:
 
 Every PDF/X file has an output intent (by default the CMYK profile in effect), a trim box on every page that matches the artboard, and a title. A document without a title is saved with the title "Untitled". Fonts are embedded, or written as outlines when **Convert text to outlines** is on. When the written file would still break its standard, for example because transparency is left after flattening, VectorCraft does not save it and shows the reason.
 
-![The Save PDF dialog next to the Harbor Lights poster with Preset set to PDF/X-4:2010, Standard PDF/X-4:2010 and Compatibility PDF 1.6. The Output section shows Color conversion set to No conversion, Destination and Profile inclusion dimmed, the note that files of this standard tag their colors with ICC profiles, and Output intent profile set to CMYK profile in effect](/assets/uploads/vectorcraft/save-pdf-files-standard-pdfx4.webp)
+![The Save PDF dialog next to the Harbor Lights poster with Preset set to PDF/X-4:2010, Standard PDF/X-4:2010 and Compatibility PDF 1.6. The Output section shows Color conversion set to No conversion, Destination and Profile inclusion dimmed, the note that files of this standard tag their colors with ICC profiles, and Output intent profile set to CMYK profile in effect](https://media.craft.wiki/vectorcraft/save-pdf-files-standard-pdfx4-2ca505504d93.webp)
 
 ## General options
 
@@ -104,7 +104,7 @@ The Compression section has a group of rows for **Color images**, **Grayscale im
 
 Printer's marks are drawn outside the artboard in the registration color, so they print on every plate. Bleed extends the page past the artboard so that art which runs off the edge still prints after trimming.
 
-![The Save PDF dialog next to the Harbor Lights poster with Preset set to Press Quality. The Marks and Bleeds section shows All printer's marks, Trim marks, Registration marks, Color bars and Page information turned on, Printer mark type Roman, Trim mark weight 0.25 pt and Offset 6 pt. Use document bleed settings is on, and the dimmed Top, Bottom, Left and Right fields show 9 pt](/assets/uploads/vectorcraft/save-pdf-files-marks-and-bleeds.webp)
+![The Save PDF dialog next to the Harbor Lights poster with Preset set to Press Quality. The Marks and Bleeds section shows All printer's marks, Trim marks, Registration marks, Color bars and Page information turned on, Printer mark type Roman, Trim mark weight 0.25 pt and Offset 6 pt. Use document bleed settings is on, and the dimmed Top, Bottom, Left and Right fields show 9 pt](https://media.craft.wiki/vectorcraft/save-pdf-files-marks-and-bleeds-6f14086c962e.webp)
 
 | Option | Choices or range | Default |
 |---|---|---|
@@ -162,7 +162,7 @@ For color settings and soft proofing before you save, see [Manage color and proo
 
 The Security section protects the PDF with passwords. It is unavailable when a PDF standard is chosen.
 
-![The Save PDF dialog next to the City Nights flyer, which shows navy buildings with amber windows under a violet sky and the line ROOFTOP MARKET · FRIDAYS 6 PM. Preset is set to Smallest File Size, Standard to None and Compatibility to PDF 1.6. The Security section shows Require a password to open the document turned on with a masked password, Restrict printing, editing and other tasks turned on with a masked permissions password, Printing allowed set to Low resolution (150 ppi), Changes allowed set to Commenting, filling in form fields and signing, copying and plaintext metadata turned on, and the note that the encryption is 128-bit AES](/assets/uploads/vectorcraft/save-pdf-files-security.webp)
+![The Save PDF dialog next to the City Nights flyer, which shows navy buildings with amber windows under a violet sky and the line ROOFTOP MARKET · FRIDAYS 6 PM. Preset is set to Smallest File Size, Standard to None and Compatibility to PDF 1.6. The Security section shows Require a password to open the document turned on with a masked password, Restrict printing, editing and other tasks turned on with a masked permissions password, Printing allowed set to Low resolution (150 ppi), Changes allowed set to Commenting, filling in form fields and signing, copying and plaintext metadata turned on, and the note that the encryption is 128-bit AES](https://media.craft.wiki/vectorcraft/save-pdf-files-security-e1d52d5c0ca8.webp)
 
 1. To require a password to open the file, turn on **Require a password to open the document** and type the password in **Open password**.
 2. To limit what people can do with the file, turn on **Restrict printing, editing and other tasks** and type a different password in **Permissions password**.
@@ -199,7 +199,7 @@ Click **Summary** in the section list to check the settings before you save.
 - **Options** lists each option that differs from the chosen preset, as the section, the option and its value, for example "General › Thumbnails: On". When nothing differs, it reads "Every option matches the preset."
 - **Warnings** lists what VectorCraft will change or leave out in this document, such as flattened transparency, a left-out bleed or permissions without a password. It reads "None." when there is nothing to report.
 
-![The Save PDF dialog next to the Harbor Lights poster, whose sun has a soft transparent coral glow and a pale amber beam from the lighthouse crossing the sky. Preset and Standard are set to PDF/X-1a:2001 and Compatibility to PDF 1.3. The Summary section lists General › Thumbnails: On under Options, and under Warnings the warning that transparency is flattened into opaque art and images because PDF/X-1a:2001 files have none](/assets/uploads/vectorcraft/save-pdf-files-summary.webp)
+![The Save PDF dialog next to the Harbor Lights poster, whose sun has a soft transparent coral glow and a pale amber beam from the lighthouse crossing the sky. Preset and Standard are set to PDF/X-1a:2001 and Compatibility to PDF 1.3. The Summary section lists General › Thumbnails: On under Options, and under Warnings the warning that transparency is flattened into opaque art and images because PDF/X-1a:2001 files have none](https://media.craft.wiki/vectorcraft/save-pdf-files-summary-f752cf31c0b1.webp)
 
 The Summary checks the open document, so its warnings change with the art. In this example, the glow around the sun and the lighthouse beam are transparent, so PDF/X-1a flattens them.
 

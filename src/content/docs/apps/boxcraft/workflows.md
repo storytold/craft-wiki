@@ -52,7 +52,7 @@ Recipes, versions and requirements are listed in the [guided setup guide](https:
 
 A snapshot records a powered-off machine's disks and hardware settings. Snapshots are shown as a tree, and each can be restored, renamed or deleted.
 
-![The Snapshots page with a name field, the automatic snapshot choices and one disk snapshot offering Restore, Rename and Delete](/assets/uploads/boxcraft/snapshots.webp)
+![The Snapshots page with a name field, the automatic snapshot choices and one disk snapshot offering Restore, Rename and Delete](https://media.craft.wiki/boxcraft/snapshots-f2da8e9bf830.webp)
 
 - **Restoring discards every disk change made since the chosen snapshot.** Take another snapshot first to keep the current state.
 - Snapshots share the machine's disk file. Losing that file loses the snapshots too, so a snapshot is not a backup.

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Arrange and perform
 summary: Draw a curve that moves a fader or knob as the song plays.
-cover: /assets/uploads/loopcraft/automate-editor.webp
+cover: https://media.craft.wiki/loopcraft/automate-editor-f6919375a589.webp
 parent: workflows
 ---
 
@@ -17,7 +17,7 @@ An automation clip holds a curve, and a parameter follows that curve while the c
 1. Right-click the control you want to automate.
 2. Choose **Create automation clip**.
 
-![The mixer in its wide layout with the Lead track selected and the right-click menu of its fader open, showing Create automation clip, Link to controller… and Reset this track](/assets/uploads/loopcraft/automate-fader-menu.webp)
+![The mixer in its wide layout with the Lead track selected and the right-click menu of its fader open, showing Create automation clip, Link to controller… and Reset this track](https://media.craft.wiki/loopcraft/automate-fader-menu-3087439347d0.webp)
 
 Controls you can automate this way include a mixer track's fader, the volume and pan knobs of a channel in the rack, and the knobs of an instrument or effect window. For the tempo, right-click the tempo display in the toolbar.
 
@@ -37,7 +37,7 @@ Press **F5** to open the **Playlist**. With the **Draw** tool:
 3. Drag the handle in the middle of a stretch to bend the line between two points.
 4. Right-click a point for its menu.
 
-![The playlist of the demo song with an automation clip named Lead volume on a taller track under the pattern clips: a line with diamond points and round bend handles that rises until bar 9, stays level until bar 13 and falls to the end of the song](/assets/uploads/loopcraft/automate-clip.webp)
+![The playlist of the demo song with an automation clip named Lead volume on a taller track under the pattern clips: a line with diamond points and round bend handles that rises until bar 9, stays level until bar 13 and falls to the end of the song](https://media.craft.wiki/loopcraft/automate-clip-06c63fb407d9.webp)
 
 Turn on **STEP** in the playlist's tool strip to draw in steps: drag across the clip to write a point on each grid line you cross. Hold **Shift** to keep the previous level until each crossing.
 
@@ -47,7 +47,7 @@ To give a track more room for a curve, click **…** in its header and choose a 
 
 Click the small triangle at the top right of the clip and choose **Edit curve…**. The **Automation editor** opens with the curve at full size, and the scale at its left reads in the units of the parameter, such as dB for a fader.
 
-![The Automation editor for the Lead volume clip: Draw, Line, Select, Snap and Slide buttons above a five-point curve with a dB scale at the left and bar numbers along the top, and Simplify, Flip vertically, Flip horizontally, Copy, Paste, Delete, Scale levels and LFO… buttons below](/assets/uploads/loopcraft/automate-editor.webp)
+![The Automation editor for the Lead volume clip: Draw, Line, Select, Snap and Slide buttons above a five-point curve with a dB scale at the left and bar numbers along the top, and Simplify, Flip vertically, Flip horizontally, Copy, Paste, Delete, Scale levels and LFO… buttons below](https://media.craft.wiki/loopcraft/automate-editor-f6919375a589.webp)
 
 | Control | What it does |
 |---|---|

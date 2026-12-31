@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Sound and export
 summary: Import a sound, sync it to the timeline, and shape its volume.
-cover: /assets/uploads/anicraft/sound-envelope.webp
+cover: https://media.craft.wiki/anicraft/sound-envelope-78a7c2700c6b.webp
 parent: workflows
 ---
 
@@ -25,7 +25,7 @@ You can also drag a sound file from your file manager onto the stage, onto a lay
 
 Sounds are saved inside the document as they were imported. The timeline draws each sound's waveform over its frames, so you can line up keyframes with beats and syllables.
 
-![A layer named anicraft-beat is at the top of the timeline with a speaker icon, and its span shows the waveform of four beats. The Library lists anicraft-beat.wav, and the status bar says the 2.00 s sound is on a new layer from frame 1](/assets/uploads/anicraft/sound.webp)
+![A layer named anicraft-beat is at the top of the timeline with a speaker icon, and its span shows the waveform of four beats. The Library lists anicraft-beat.wav, and the status bar says the 2.00 s sound is on a new layer from frame 1](https://media.craft.wiki/anicraft/sound-22b125fc9aae.webp)
 
 To put a Library sound on the timeline, select it in the **Library** and drag it onto the stage, or use **Place on Timeline**. It goes on the active layer's keyframe. Selecting a sound in the Library shows its waveform with a play button.
 
@@ -62,7 +62,7 @@ For your own volume curve:
 3. Drag a point to move it, or right-click it to delete it. You can also select a point and type its time and its **Left** and **Right** levels below the waveforms.
 4. Click the play button to hear the sound with its envelope.
 
-![The Edit Envelope window for anicraft-beat.wav. The left and right channels each show a waveform with a volume line through four points, the Effect menu shows Custom, and the row below shows Point 2 of 4 at 0.400 s with Left 100 % and Right 25 %](/assets/uploads/anicraft/sound-envelope.webp)
+![The Edit Envelope window for anicraft-beat.wav. The left and right channels each show a waveform with a volume line through four points, the Effect menu shows Custom, and the row below shows Point 2 of 4 at 0.400 s with Left 100 % and Right 25 %](https://media.craft.wiki/anicraft/sound-envelope-78a7c2700c6b.webp)
 
 **Seconds** and **Frames** switch the time scale, and **−**, **+** and **Fit** zoom the waveform. Editing a preset turns it into **Custom**.
 

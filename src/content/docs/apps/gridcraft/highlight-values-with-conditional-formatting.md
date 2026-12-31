@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Enter and format
 summary: Color cells by value with rules, data bars, color scales and icons.
-cover: /assets/uploads/gridcraft/conditional-formatting-menu.webp
+cover: https://media.craft.wiki/gridcraft/conditional-formatting-menu-8ab2d17e71a5.webp
 parent: workflows
 ---
 
@@ -14,7 +14,7 @@ Conditional formatting changes how a cell looks depending on its value, and upda
 
 All of it starts from **Home › Conditional Formatting**.
 
-![The Conditional Formatting menu open on the Home tab with its Highlight Cells Rules submenu, listing Greater Than, Less Than, Between, Equal To, Text that Contains, A Date Occurring and Duplicate Values. In the list behind it, the Units column has blue data bars and the totals above 300 have a green fill](/assets/uploads/gridcraft/conditional-formatting-menu.webp)
+![The Conditional Formatting menu open on the Home tab with its Highlight Cells Rules submenu, listing Greater Than, Less Than, Between, Equal To, Text that Contains, A Date Occurring and Duplicate Values. In the list behind it, the Units column has blue data bars and the totals above 300 have a green fill](https://media.craft.wiki/gridcraft/conditional-formatting-menu-8ab2d17e71a5.webp)
 
 ## Highlight cells that match a condition
 
@@ -68,7 +68,7 @@ The first type is the color scale editor. Choose a **Format Style**, such as **3
 
 **Home › Conditional Formatting › Manage Rules…** opens **Conditional Formatting Rules Manager**. It lists every rule on the sheet with the cells it applies to.
 
-![The Conditional Formatting Rules Manager listing two rules, a cell rule that applies to F2:F11 and a data bar that applies to D2:D11, each with an up arrow, a down arrow and a Delete button. The list behind it shows both rules at work](/assets/uploads/gridcraft/conditional-formatting-rules.webp)
+![The Conditional Formatting Rules Manager listing two rules, a cell rule that applies to F2:F11 and a data bar that applies to D2:D11, each with an up arrow, a down arrow and a Delete button. The list behind it shows both rules at work](https://media.craft.wiki/gridcraft/conditional-formatting-rules-e8ff9d3822c6.webp)
 
 - Click the up or down arrow beside a rule to move it in the list.
 - Click **Delete** to remove one rule.

@@ -6,7 +6,7 @@ sidebar:
 type: reference
 category: Reference
 subcategory: Reference
-cover: /assets/uploads/vectorcraft/glossary-path-anatomy.webp
+cover: https://media.craft.wiki/vectorcraft/glossary-path-anatomy-10783fa5fac9.webp
 summary: Look up a term from the guides and find the guide that teaches it.
 parent: workflows
 ---
@@ -15,7 +15,7 @@ This page defines the terms the VectorCraft guides use, in alphabetical order, a
 
 The following image shows several of these terms at once. The sail of the boat is a path selected with the Direct Selection Tool, the anchor point at the widest point of its curved edge is selected, its two direction handles stand out from the edge above and below it, and the Appearance panel lists the path's stroke and fill.
 
-![The Harbor Lights scene in VectorCraft, with a striped lighthouse, an amber sailboat on teal water and a coral sun under a violet sky. The Direct Selection Tool has one anchor point on the sail's curved edge selected with its two in-line direction handles, and the Appearance panel shows the path's 3 pt coral stroke and its fill.](/assets/uploads/vectorcraft/glossary-path-anatomy.webp)
+![The Harbor Lights scene in VectorCraft, with a striped lighthouse, an amber sailboat on teal water and a coral sun under a violet sky. The Direct Selection Tool has one anchor point on the sail's curved edge selected with its two in-line direction handles, and the Appearance panel shows the path's 3 pt coral stroke and its fill.](https://media.craft.wiki/vectorcraft/glossary-path-anatomy-10783fa5fac9.webp)
 
 ## A to C
 

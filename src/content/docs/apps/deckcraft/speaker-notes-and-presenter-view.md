@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Present and share
 summary: Write notes for each slide and read them in Presenter View as you present.
-cover: /assets/uploads/deckcraft/presenter-view.webp
+cover: https://media.craft.wiki/deckcraft/presenter-view-da0775959fa8.webp
 parent: workflows
 ---
 
@@ -27,7 +27,7 @@ Keep notes short. In Presenter View you read them at a glance while you talk, so
 
 Choose **View › Notes Page**. Each page shows a small picture of the slide with its notes below it, the way a printed notes page looks. You can type the notes here too.
 
-![Notes Page view with the View tab open: a page with a small picture of the chart slide at the top and a box below it holding two lines of speaker notes](/assets/uploads/deckcraft/notes-page.webp)
+![Notes Page view with the View tab open: a page with a small picture of the chart slide at the top and a box below it holding two lines of speaker notes](https://media.craft.wiki/deckcraft/notes-page-d5ce430f7880.webp)
 
 Choose **View › Normal** to go back to editing slides.
 
@@ -43,7 +43,7 @@ Presenter View opens in a window of its own beside the slide show. Put it on the
 
 ## Read the Presenter View window
 
-![The Presenter View window on a dark background. A timer reading 00:01:15, the time of day and Slide 5 of 8 are at the top left, above the Pause, Reset, Black, White, All slides and Zoom buttons. Previous, Next and End Show are at the top right. The current slide, a column chart, fills the left side. On the right are a smaller picture of the next slide under the label Next, and the speaker notes in large text with A- and A+ buttons above them](/assets/uploads/deckcraft/presenter-view.webp)
+![The Presenter View window on a dark background. A timer reading 00:01:15, the time of day and Slide 5 of 8 are at the top left, above the Pause, Reset, Black, White, All slides and Zoom buttons. Previous, Next and End Show are at the top right. The current slide, a column chart, fills the left side. On the right are a smaller picture of the next slide under the label Next, and the speaker notes in large text with A- and A+ buttons above them](https://media.craft.wiki/deckcraft/presenter-view-da0775959fa8.webp)
 
 | Part | What it does |
 | --- | --- |

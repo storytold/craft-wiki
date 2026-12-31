@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Images and data
 subcategory: Images
-cover: /assets/uploads/vectorcraft/place-linked-documents-placed-badge.webp
+cover: https://media.craft.wiki/vectorcraft/place-linked-documents-placed-badge-9f162fb69155.webp
 summary: Place a document or PDF page as one linked object and keep it updated.
 parent: workflows
 ---
@@ -29,7 +29,7 @@ The placed object keeps a copy of the file and a preview of up to 1024 pixels on
 
 When the object is selected, the Properties panel reads **Placed Document**, and the Links panel lists the file. Its Link Info shows **Format** VectorCraft, **Dimensions** in points, **Scale** as a percentage of the artboard's size, the **Page** (the artboard number) and the **Status**.
 
-![The festival-program document with the placed lantern-badge.vectorcraft, a teal disc with an amber lantern, selected in its violet to coral header. The Properties panel reads Placed Document, and the Links panel lists the file with Link Info showing Format VectorCraft, Location C:\Art\lantern-festival, Dimensions 240 pt × 240 pt, Scale H: 70.0% V: 70.0%, Page 1 and Status Linked](/assets/uploads/vectorcraft/place-linked-documents-placed-badge.webp)
+![The festival-program document with the placed lantern-badge.vectorcraft, a teal disc with an amber lantern, selected in its violet to coral header. The Properties panel reads Placed Document, and the Links panel lists the file with Link Info showing Format VectorCraft, Location C:\Art\lantern-festival, Dimensions 240 pt × 240 pt, Scale H: 70.0% V: 70.0%, Page 1 and Status Linked](https://media.craft.wiki/vectorcraft/place-linked-documents-placed-badge-9f162fb69155.webp)
 
 To place several files at once, see [Place a file instead of opening it](/apps/vectorcraft/open-and-save-files/#place-a-file-instead-of-opening-it).
 
@@ -54,7 +54,7 @@ A file with one page and no password is placed at once, cropped to its Crop box.
 
 A page with no Art, Trim or Bleed box uses its Crop box instead. Every box is clipped to the Media box.
 
-![The Place PDF dialog over the festival-program document, showing page 2 of a three-page PDF: a navy map titled Lantern routes with a teal river and amber and coral routes. The page box reads 2 of 3 between the page arrows, and the Crop To list is open with Bounding Box, Art, Crop, Trim, Bleed and Media, Trim highlighted](/assets/uploads/vectorcraft/place-linked-documents-place-pdf.webp)
+![The Place PDF dialog over the festival-program document, showing page 2 of a three-page PDF: a navy map titled Lantern routes with a teal river and amber and coral routes. The page box reads 2 of 3 between the page arrows, and the Crop To list is open with Bounding Box, Art, Crop, Trim, Bleed and Media, Trim highlighted](https://media.craft.wiki/vectorcraft/place-linked-documents-place-pdf-dc5c21063bb8.webp)
 
 ### Place a password-protected PDF
 
@@ -72,11 +72,11 @@ A page placed with a password is placed as an editable group, not as a linked ob
 3. Edit the document in the new tab that opens.
 4. Choose **File → Save** (**Ctrl+S**, or **Cmd+S** on macOS).
 
-![The lantern-badge.vectorcraft tab open beside the festival-program tab after Edit Original, with the Direct Selection tool active and the lantern body selected. The Properties panel shows the path with its Fill set to coral, and the lantern on the canvas is now coral on the teal disc](/assets/uploads/vectorcraft/place-linked-documents-edit-original.webp)
+![The lantern-badge.vectorcraft tab open beside the festival-program tab after Edit Original, with the Direct Selection tool active and the lantern body selected. The Properties panel shows the path with its Fill set to coral, and the lantern on the canvas is now coral on the teal disc](https://media.craft.wiki/vectorcraft/place-linked-documents-edit-original-44657f2c26e5.webp)
 
 When you save the original in VectorCraft, every open document that places it shows the change at once, and each update is one undo step in that document.
 
-![Back in the festival-program document after the badge was saved, the placed lantern-badge.vectorcraft now shows a coral lantern. It is selected, and the Links panel shows its Link Info with Status Linked](/assets/uploads/vectorcraft/place-linked-documents-updated.webp)
+![Back in the festival-program document after the badge was saved, the placed lantern-badge.vectorcraft now shows a coral lantern. It is selected, and the Links panel shows its Link Info with Status Linked](https://media.craft.wiki/vectorcraft/place-linked-documents-updated-eda1c42cc5b0.webp)
 
 VectorCraft checks the linked files every two seconds for changes made by another app. What happens when a file changed depends on **Update Links** in **Edit → Preferences… → File Handling** on Windows and Linux, or **VectorCraft → Settings → File Handling…** on macOS:
 
@@ -106,7 +106,7 @@ Select the placed document, or its row in the Links panel, and choose a command 
 
 **Object → Expand…** also turns a placed document into an editable copy of its art. Each update, relink and embed is one undo step. A placed document stays linked when you embed it if its file cannot be read or has changed since it was read. Relink or update it first.
 
-![The Links panel menu open beside the festival-program document with the coral badge selected. The menu lists Relink…, Relink to Folder…, Find in Folder…, Go To Link, Update Link (unavailable), Edit Original, Embed Image(s) (highlighted), Unembed… (unavailable), Placement Options… and Show in Folder, then Select Linked and the other select choices, and Show All (checked), Show Missing, Show Modified and Show Embedded](/assets/uploads/vectorcraft/place-linked-documents-links-menu.webp)
+![The Links panel menu open beside the festival-program document with the coral badge selected. The menu lists Relink…, Relink to Folder…, Find in Folder…, Go To Link, Update Link (unavailable), Edit Original, Embed Image(s) (highlighted), Unembed… (unavailable), Placement Options… and Show in Folder, then Select Linked and the other select choices, and Show All (checked), Show Missing, Show Modified and Show Embedded](https://media.craft.wiki/vectorcraft/place-linked-documents-links-menu-7d5c5616e7dd.webp)
 
 When you open a document, VectorCraft looks for each placed file at its saved path, then at its path relative to the document and by name in the document's folder. A placed document whose file VectorCraft cannot find shows its saved preview, or its full art when the document was saved with **Include Linked Files**. See [Fix missing links when a document opens](/apps/vectorcraft/work-with-placed-images/#fix-missing-links-when-a-document-opens).
 

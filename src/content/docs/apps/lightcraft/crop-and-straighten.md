@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Edit
 summary: Crop to a ratio, level the horizon and fix leaning verticals.
-cover: /assets/uploads/lightcraft/crop-straighten.webp
+cover: https://media.craft.wiki/lightcraft/crop-straighten-1cda6ef12d61.webp
 parent: workflows
 ---
 
@@ -37,7 +37,7 @@ A frame with eight handles appears on the photo, and the area outside it is dimm
 
 The two buttons beside the menu change how the ratio is used. The lock (**A**) switches between a locked shape and a free one. The button after it (**X**) turns the ratio on its side, so a landscape **4 × 5** becomes a portrait one.
 
-![The Crop panel on a photo of trees reflected in a lake at dusk. A 4 by 5 crop frame, turned 2 degrees, covers the middle of the photo with a rule-of-thirds overlay, and the area outside it is dimmed. The panel shows Aspect Ratio 4 × 5 / 8 × 10, Straighten -2.00°, the Thirds overlay, three crop suggestions and the Geometry section](/assets/uploads/lightcraft/crop-straighten.webp)
+![The Crop panel on a photo of trees reflected in a lake at dusk. A 4 by 5 crop frame, turned 2 degrees, covers the middle of the photo with a rule-of-thirds overlay, and the area outside it is dimmed. The panel shows Aspect Ratio 4 × 5 / 8 × 10, Straighten -2.00°, the Thirds overlay, three crop suggestions and the Geometry section](https://media.craft.wiki/lightcraft/crop-straighten-1cda6ef12d61.webp)
 
 ### Let LightCraft suggest a crop
 

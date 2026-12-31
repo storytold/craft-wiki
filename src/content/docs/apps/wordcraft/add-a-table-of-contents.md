@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Format and layout
 summary: Build a table of contents from headings and keep it current.
-cover: /assets/uploads/wordcraft/guide-toc-inserted.webp
+cover: https://media.craft.wiki/wordcraft/guide-toc-inserted-3c61ec186f72.webp
 parent: workflows
 ---
 
@@ -28,11 +28,11 @@ The table lists paragraphs that use the heading styles, so apply those first.
 2. On the **References** tab, click **Table of Contents**.
 3. Choose **Automatic Table 1 (3 levels)** or **Automatic Table 2 (2 levels)**.
 
-![The Table of Contents menu open on the References tab, with Automatic Table 1 (3 levels), Automatic Table 2 (2 levels), Custom Table of Contents and Remove Table of Contents](/assets/uploads/wordcraft/guide-toc-menu.webp)
+![The Table of Contents menu open on the References tab, with Automatic Table 1 (3 levels), Automatic Table 2 (2 levels), Custom Table of Contents and Remove Table of Contents](https://media.craft.wiki/wordcraft/guide-toc-menu-5621ee06b817.webp)
 
 The table appears under the heading **Contents**. Each entry has the heading's text, a row of dots and the page number, and lower levels are indented.
 
-![The Studio handbook sample with a table of contents under its title. Under the heading Contents are Why share a studio, the indented entries What we agree on, Shared equipment and Opening the studio, and Membership, each with dots leading to a page number at the right margin](/assets/uploads/wordcraft/guide-toc-inserted.webp)
+![The Studio handbook sample with a table of contents under its title. Under the heading Contents are Why share a studio, the indented entries What we agree on, Shared equipment and Opening the studio, and Membership, each with dots leading to a page number at the right margin](https://media.craft.wiki/wordcraft/guide-toc-inserted-3c61ec186f72.webp)
 
 ## Choose what the table shows
 

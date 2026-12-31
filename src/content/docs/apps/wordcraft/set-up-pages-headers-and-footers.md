@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Format and layout
 summary: Margins, paper size, breaks, headers, footers and page numbers.
-cover: /assets/uploads/wordcraft/guide-page-setup-dialog.webp
+cover: https://media.craft.wiki/wordcraft/guide-page-setup-dialog-7033078fa14b.webp
 parent: workflows
 ---
 
@@ -17,7 +17,7 @@ In this guide you set up the page itself: its margins, its orientation and its p
 1. On the **Layout** tab, click **Margins**.
 2. Choose a preset: **Normal** (1" on all sides), **Narrow** (0.5" on all sides), **Moderate**, **Wide**, **Mirrored** or **Office 2003 Default**.
 
-![The Margins menu open on the Layout tab, listing Normal 1 inch all, Narrow 0.5 inch all, Moderate, Wide, Mirrored, Office 2003 Default and Custom Margins. Normal is selected](/assets/uploads/wordcraft/guide-page-margins.webp)
+![The Margins menu open on the Layout tab, listing Normal 1 inch all, Narrow 0.5 inch all, Moderate, Wide, Mirrored, Office 2003 Default and Custom Margins. Normal is selected](https://media.craft.wiki/wordcraft/guide-page-margins-ccebef8292a4.webp)
 
 For your own values, choose **Custom Margins…** at the bottom of the menu. It opens the **Page Setup** dialog, described below.
 
@@ -31,7 +31,7 @@ For your own values, choose **Custom Margins…** at the bottom of the menu. It 
 
 The small button in the corner of the **Page Setup** group opens a dialog with all the page settings in one place.
 
-![The Page Setup dialog with the sections Margins, Orientation, Pages, Paper, Document Grid, and Headers and footers. The margins are 1 inch, the orientation is Portrait and the paper size is Letter](/assets/uploads/wordcraft/guide-page-setup-dialog.webp)
+![The Page Setup dialog with the sections Margins, Orientation, Pages, Paper, Document Grid, and Headers and footers. The margins are 1 inch, the orientation is Portrait and the paper size is Letter](https://media.craft.wiki/wordcraft/guide-page-setup-dialog-7033078fa14b.webp)
 
 | Section | Settings |
 |---|---|
@@ -68,7 +68,7 @@ Section breaks divide the document into parts that can be numbered separately: s
 
 While you edit a header or footer, a small tag names it, the body text is gray and the status bar reads **Editing header/footer**.
 
-![The header of the Studio handbook sample being edited. A dashed line and a blue Header tag separate it from the body text, which is gray. The header reads The Open Studio Handbook at the left and Spring edition at the right](/assets/uploads/wordcraft/guide-page-header.webp)
+![The header of the Studio handbook sample being edited. A dashed line and a blue Header tag separate it from the body text, which is gray. The header reads The Open Studio Handbook at the left and Spring edition at the right](https://media.craft.wiki/wordcraft/guide-page-header-39f82d44a393.webp)
 
 To change a header later, double-click it, or choose **Insert › Header › Edit Header**. **Remove Header** and **Remove Footer** in the same menus take them out.
 

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Customize and extend
 subcategory: Workspace
-cover: /assets/uploads/vectorcraft/back-up-and-move-your-settings-imported.webp
+cover: https://media.craft.wiki/vectorcraft/back-up-and-move-your-settings-imported-87134de6d67c.webp
 summary: Save, move and restore your settings.
 parent: workflows
 ---
@@ -36,7 +36,7 @@ To save one action set to a file, use **Save Actions…** in the Actions panel m
 
 **Export Preferences…** and **Import Preferences…** are at the bottom left of the Preferences dialog, above **Reset Preferences**.
 
-![The Preferences dialog over the Harbor Lights poster with its pier lamps, open on the User Interface page. The pointer rests on Export Preferences… at the lower left, Import Preferences… is beside it, and Reset Preferences is below, across from Cancel and OK.](/assets/uploads/vectorcraft/back-up-and-move-your-settings-export.webp)
+![The Preferences dialog over the Harbor Lights poster with its pier lamps, open on the User Interface page. The pointer rests on Export Preferences… at the lower left, Import Preferences… is beside it, and Reset Preferences is below, across from Cancel and OK.](https://media.craft.wiki/vectorcraft/back-up-and-move-your-settings-export-cd88efef7190.webp)
 
 To save your preferences:
 
@@ -52,7 +52,7 @@ To load them on another computer, or after a reset:
 2. Click **Import Preferences…** and choose the file.
 3. VectorCraft applies the preferences at once. The dialog shows the imported values, and the status bar shows "Preferences imported."
 
-![VectorCraft with a heron at sunset on the canvas and Preferences open on the User Interface page after an import. Accent Color reads Blue and Show Tool Group Labels is on, the OK button and the selected page show the blue accent, the Tools panel shows its group labels, and the status bar reads "Preferences imported."](/assets/uploads/vectorcraft/back-up-and-move-your-settings-imported.webp)
+![VectorCraft with a heron at sunset on the canvas and Preferences open on the User Interface page after an import. Accent Color reads Blue and Show Tool Group Labels is on, the OK button and the selected page show the blue accent, the Tools panel shows its group labels, and the status bar reads "Preferences imported."](https://media.craft.wiki/vectorcraft/back-up-and-move-your-settings-imported-87134de6d67c.webp)
 
 Settings that the file leaves out keep their values, and the import does not change the open document's units. The import does not add a step to the History panel.
 

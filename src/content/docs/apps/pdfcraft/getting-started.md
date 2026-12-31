@@ -25,7 +25,7 @@ To keep a folder at hand, such as where your scanner or a synced cloud drive sav
 - The controls at the bottom right show the page number and change the zoom.
 - **Find tools and commands** at the top (**Ctrl+K**, **⌘K** on a Mac) finds any tool or command by name.
 
-![The Find tools and commands box with "page" typed in it, listing matching commands such as Rotate pages clockwise, Delete pages, Insert pages from file and Extract pages, each with the tool it belongs to](/assets/uploads/pdfcraft/palette.webp)
+![The Find tools and commands box with "page" typed in it, listing matching commands such as Rotate pages clockwise, Delete pages, Insert pages from file and Extract pages, each with the tool it belongs to](https://media.craft.wiki/pdfcraft/palette-3f4b4a686410.webp)
 
 ## 4. Move through the document
 

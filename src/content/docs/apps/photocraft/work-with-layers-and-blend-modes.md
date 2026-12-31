@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Layers and masks
 summary: Add, arrange, group and merge layers, and set blend modes and opacity.
-cover: /assets/uploads/photocraft/guide-layers-blend-mode.webp
+cover: https://media.craft.wiki/photocraft/guide-layers-blend-mode-b016b5c5eb5b.webp
 parent: workflows
 ---
 
@@ -65,7 +65,7 @@ A blend mode decides how a layer's colors mix with the layers below it. **Normal
 2. Open the blend mode menu at the top of the **Layers** panel and pick a mode.
 3. Lower **Opacity** to make the layer more see-through.
 
-![The harbor sample image with an orange glow around the sun. In the Layers panel the Sun glow layer is selected inside an open group called Sky, the blend mode menu reads Screen, Opacity is 80%, and the word Screen shows at the right of the layer's row](/assets/uploads/photocraft/guide-layers-blend-mode.webp)
+![The harbor sample image with an orange glow around the sun. In the Layers panel the Sun glow layer is selected inside an open group called Sky, the blend mode menu reads Screen, Opacity is 80%, and the word Screen shows at the right of the layer's row](https://media.craft.wiki/photocraft/guide-layers-blend-mode-b016b5c5eb5b.webp)
 
 A layer with a mode other than **Normal** shows the mode's name at the right of its row. The menu lists the modes in groups:
 

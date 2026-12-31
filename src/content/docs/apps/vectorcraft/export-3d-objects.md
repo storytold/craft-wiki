@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Export
 subcategory: Export
-cover: /assets/uploads/vectorcraft/export-3d-objects-collect.webp
+cover: https://media.craft.wiki/vectorcraft/export-3d-objects-collect-2fdf6f23552d.webp
 summary: Export extruded, revolved and inflated objects as USDA, USDZ, glTF or OBJ meshes.
 parent: workflows
 ---
@@ -34,7 +34,7 @@ VectorCraft names each asset, and its mesh file, after the object. Name the obje
 2. Choose **Window → Asset Export**.
 3. Open the panel menu and choose **Export 3D Object**. The command is dimmed when nothing is selected.
 
-![A dusk scene with an amber revolved lantern under a coral cap and a teal extruded crate on navy ground below a violet-to-coral sky and a pale moon. The lantern is selected. The 3D and Materials panel shows Revolve with Revolve angle 360.0°, Axis side Left and Rotation X -18.0°, and the Asset Export panel menu below it is open with Export 3D Object highlighted](/assets/uploads/vectorcraft/export-3d-objects-collect.webp)
+![A dusk scene with an amber revolved lantern under a coral cap and a teal extruded crate on navy ground below a violet-to-coral sky and a pale moon. The lantern is selected. The 3D and Materials panel shows Revolve with Revolve angle 360.0°, Axis side Left and Rotation X -18.0°, and the Asset Export panel menu below it is open with Export 3D Object highlighted](https://media.craft.wiki/vectorcraft/export-3d-objects-collect-2fdf6f23552d.webp)
 
 Each object becomes its own 3D asset, named after the object, or Asset 1, Asset 2 and so on when it has no name. The new assets are selected in the panel, and each tile shows a **3D** mark in its top-left corner. An object that is already a 3D asset keeps its asset, so choosing the command again does not add a second tile.
 
@@ -46,7 +46,7 @@ A 3D asset stays linked to its object. When you change the object or its 3D effe
 
 A new 3D asset exports to USDA. To pick another format, select the 3D assets in the panel and choose a format from **3D Format** under **Export Settings**. The row appears only when the selected assets, or all assets when none is selected, include a 3D asset. It is blank when those 3D assets use different formats.
 
-![The Asset Export panel beside the edge of the dusk scene, showing three assets: Moon without a mark, and Crate and Lantern marked 3D. Lantern is selected, the 3D Format list is open on glTF with USDA, USDZ, glTF and OBJ, and the button reads Export 1 Selected](/assets/uploads/vectorcraft/export-3d-objects-format.webp)
+![The Asset Export panel beside the edge of the dusk scene, showing three assets: Moon without a mark, and Crate and Lantern marked 3D. Lantern is selected, the 3D Format list is open on glTF with USDA, USDZ, glTF and OBJ, and the button reads Export 1 Selected](https://media.craft.wiki/vectorcraft/export-3d-objects-format-ccc434a6d014.webp)
 
 | Format | Files it writes | Notes |
 |---|---|---|
@@ -87,7 +87,7 @@ VectorCraft checks each object when you choose **Export 3D Object** and again wh
 
 When you choose **Export 3D Object**, the message names the object. An object without a name appears as `#` followed by its id number, such as `#42`. When you export, the message names the asset instead.
 
-![The dusk scene with the navy ground rectangle selected and the 3D and Materials panel showing no 3D effect. The status bar line ends with the message that Ground can't be exported in 3D because the object has no 3D effect (Extrude & Bevel, Revolve, Inflate or Rotate)](/assets/uploads/vectorcraft/export-3d-objects-refused.webp)
+![The dusk scene with the navy ground rectangle selected and the 3D and Materials panel showing no 3D effect. The status bar line ends with the message that Ground can't be exported in 3D because the object has no 3D effect (Extrude & Bevel, Revolve, Inflate or Rotate)](https://media.craft.wiki/vectorcraft/export-3d-objects-refused-6e3cda36d2a7.webp)
 
 | Message after the name | Cause | What to change |
 |---|---|---|

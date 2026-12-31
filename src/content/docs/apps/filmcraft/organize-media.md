@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Media
 summary: Import files, sort them into bins, and find and label clips.
-cover: /assets/uploads/filmcraft/assembly.webp
+cover: https://media.craft.wiki/filmcraft/assembly-7ed482092901.webp
 parent: workflows
 ---
 
@@ -40,7 +40,7 @@ You can also drop files or folders anywhere on the window, or stay on the **Edit
 
 Open the panel with **Window › Project** (**Shift+1**). The **Assembly** workspace (**Alt+Shift+2**, or **Option+Shift+2** on a Mac) gives it the most room.
 
-![The Assembly workspace: the Project panel in icon view at the top left with clip thumbnails, the Source and Program monitors beside it, and the timeline below](/assets/uploads/filmcraft/assembly.webp)
+![The Assembly workspace: the Project panel in icon view at the top left with clip thumbnails, the Source and Program monitors beside it, and the timeline below](https://media.craft.wiki/filmcraft/assembly-7ed482092901.webp)
 
 - The top row shows where you are, for example **FilmCraft – Demo Project.fcproj / Footage**. The arrow at its left is **Up one level**.
 - The **Search** box searches the project, and the count at the right says how many items are shown.

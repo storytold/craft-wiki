@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Draw and edit
 summary: Copy a shape into rows, mirrors, rings or a full page.
-cover: /assets/uploads/stencilcraft/replicate-fill-page.webp
+cover: https://media.craft.wiki/stencilcraft/replicate-fill-page-0d2af499e623.webp
 parent: workflows
 ---
 
@@ -40,7 +40,7 @@ Each copy is an independent shape in the same operation as the original. Changin
 3. Type the gap between parts in **Spacing**.
 4. Choose **Fill Page**, or press **Ctrl+Shift+F**.
 
-![A page filled with four rows of six five-pointed stars, all selected. The Replicate panel shows Spacing 4 mm and the Duplicate, Mirror, Rows and columns and Rotate copies sections, and the status bar shows page filled and 24 shapes.](/assets/uploads/stencilcraft/replicate-fill-page.webp)
+![A page filled with four rows of six five-pointed stars, all selected. The Replicate panel shows Spacing 4 mm and the Duplicate, Mirror, Rows and columns and Rotate copies sections, and the status bar shows page filled and 24 shapes.](https://media.craft.wiki/stencilcraft/replicate-fill-page-0d2af499e623.webp)
 
 StencilCraft lays a grid over the whole page, lined up with the selection, and places a copy in every cell: to the left, to the right, above and below. A cell is the size of the selection plus the spacing. Only cells that lie completely on the page get a copy, so no part hangs over the edge. To fill only part of a page, delete the copies you do not need afterwards. The status bar shows `page filled` and the new number of shapes.
 

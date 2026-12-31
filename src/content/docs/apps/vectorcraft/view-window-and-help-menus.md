@@ -6,7 +6,7 @@ sidebar:
 type: reference
 category: Reference
 subcategory: Reference
-cover: /assets/uploads/vectorcraft/view-window-and-help-menus-view.webp
+cover: https://media.craft.wiki/vectorcraft/view-window-and-help-menus-view-12146c4d1d92.webp
 summary: Look up what each View, Window and Help menu item does and its shortcut.
 parent: workflows
 ---
@@ -19,7 +19,7 @@ Many View items show or hide something, and their names change to match. For exa
 
 ## View menu
 
-![The View menu open over a city skyline at dusk in Skyline.vectorcraft, with rulers along the top and left of the canvas and two cyan guides crossing the artwork. The menu is scrolled down to its lower half, the Guides submenu is open and lists Hide Guides, Lock Guides, Make Guides, Release Guides and Clear Guides, with Lock Guides highlighted and Make Guides grayed out.](/assets/uploads/vectorcraft/view-window-and-help-menus-view.webp)
+![The View menu open over a city skyline at dusk in Skyline.vectorcraft, with rulers along the top and left of the canvas and two cyan guides crossing the artwork. The menu is scrolled down to its lower half, the Guides submenu is open and lists Hide Guides, Lock Guides, Make Guides, Release Guides and Clear Guides, with Lock Guides highlighted and Make Guides grayed out.](https://media.craft.wiki/vectorcraft/view-window-and-help-menus-view-12146c4d1d92.webp)
 
 ### Previews and screen modes
 
@@ -32,7 +32,7 @@ Many View items show or hide something, and their names change to match. For exa
 | **Presentation Mode** | Shows the active artboard on the whole screen with nothing but the artwork. The Left and Right arrow keys and a click go between artboards, and Escape leaves the mode. | Shift+F | Shift+F | [Customize the workspace](/apps/vectorcraft/customize-the-workspace/#presentation-mode) |
 | **Screen Mode → Normal Screen Mode**, **Full Screen Mode with Menu Bar**, **Full Screen Mode** | Switches the window between the three screen modes. **F** steps through them. | F | F | [Customize the workspace](/apps/vectorcraft/customize-the-workspace/#screen-modes) |
 
-![Harbor Lights.vectorcraft in Outline view, with the tab reading Harbor Lights.vectorcraft @ 70.12 % (RGB/Outline). The stars, the lighthouse and its beam, two sailboats, the sun, the pier with its lamps and the hills are drawn as thin black outlines on white, and the lighthouse tower is selected with its bounding box in blue while the Properties panel shows it as a Path, 108 px wide and 310 px tall.](/assets/uploads/vectorcraft/view-window-and-help-menus-outline.webp)
+![Harbor Lights.vectorcraft in Outline view, with the tab reading Harbor Lights.vectorcraft @ 70.12 % (RGB/Outline). The stars, the lighthouse and its beam, two sailboats, the sun, the pier with its lamps and the hills are drawn as thin black outlines on white, and the lighthouse tower is selected with its bounding box in blue while the Properties panel shows it as a Path, 108 px wide and 310 px tall.](https://media.craft.wiki/vectorcraft/view-window-and-help-menus-outline-8e5ac960836f.webp)
 
 ### Proofing
 

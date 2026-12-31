@@ -51,7 +51,7 @@ A component is a design you reuse. Change the main component and every copy (ins
 - In a component, a frame has a **Slot** menu with **Make slot**. FigCraft asks for a slot name. Instances can then fill the slot with their own content.
 - **Libraries › Hide when publishing** keeps the selected components out of the library you publish.
 
-![The Assets panel listing Button, Difficulty, Search field and Toggle components; on the canvas a button component set of nine variants is selected, and the Design panel shows its Style and State properties](/assets/uploads/figcraft/components.webp)
+![The Assets panel listing Button, Difficulty, Search field and Toggle components; on the canvas a button component set of nine variants is selected, and the Design panel shows its Style and State properties](https://media.craft.wiki/figcraft/components-946e051dbc72.webp)
 
 To use components in other files, publish this file as a library with **Libraries › Publish library…**, then add it in other files from **Libraries › Open libraries**.
 
@@ -97,7 +97,7 @@ Switch the right panel to **Prototype** (**Shift+E** toggles between Design and 
 
 While presenting, **→**, **Space** or **N** goes to the next frame, **←** to the previous one, **R** restarts and **F** goes full screen.
 
-![Four onboarding screens in the Prototype panel, joined by green connection curves from their buttons to the next screen. The Get started button is selected, and the panel shows its On click, Navigate to 2 Interests interaction](/assets/uploads/figcraft/prototype.webp)
+![Four onboarding screens in the Prototype panel, joined by green connection curves from their buttons to the next screen. The Get started button is selected, and the panel shows its On click, Navigate to 2 Interests interaction](https://media.craft.wiki/figcraft/prototype-cea672988ea9.webp)
 
 Prototypes can also set and check variables, so a screen can count taps or remember a choice.
 
@@ -109,7 +109,7 @@ Press **Shift+D**, or choose **Inspect** in the toolbar's switcher, to turn on D
 - Hold **Alt** and point at another layer to measure the distance. Add measurements and annotations that stay on the canvas.
 - Mark a frame **Ready for dev**. **Compare changes** shows what's changed since then.
 
-![Dev Mode on a home screen marked Ready for dev. An annotation points at a card, and the right panel shows a Playground preview of the selected trail row with generated React code below it](/assets/uploads/figcraft/devmode.webp)
+![Dev Mode on a home screen marked Ready for dev. An annotation points at a card, and the right panel shows a Playground preview of the selected trail row with generated React code below it](https://media.craft.wiki/figcraft/devmode-85c6990cfb58.webp)
 
 ## Comment and keep versions
 
@@ -132,7 +132,7 @@ If the main file changed while you worked, click **Update from main** to bring i
 
 **File › New board** makes a whiteboard file. It has sticky notes (**Q**), shapes (**B**), connectors (**X**), a marker (**M**), a highlighter (**U**) and stamps (**W**), and templates such as a retrospective and a flow chart. Run a timer and a vote from the bar at the top right. Boards work in [live sessions](/apps/figcraft/live-sessions/) too.
 
-![A board with a sprint retro made from the retrospective template: sticky notes under Went well, To improve and Next steps with vote counts, a flow chart joined by connectors below, and a timer at the top right](/assets/uploads/figcraft/board.webp)
+![A board with a sprint retro made from the retrospective template: sticky notes under Went well, To improve and Next steps with vote counts, a flow chart joined by connectors below, and a timer at the top right](https://media.craft.wiki/figcraft/board-7eeea8c64532.webp)
 
 ## Export
 

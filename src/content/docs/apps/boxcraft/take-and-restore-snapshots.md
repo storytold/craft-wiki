@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Run and protect
 summary: Save a machine's disk before a change and go back to it later.
-cover: /assets/uploads/boxcraft/snapshot-tree.webp
+cover: https://media.craft.wiki/boxcraft/snapshot-tree-21684857c649.webp
 parent: workflows
 ---
 
@@ -27,7 +27,7 @@ A disk holds up to 128 snapshots.
 
 ## Read the snapshot tree
 
-![The Snapshots page with a name field and a Create button, and below it a tree of four snapshots with Current state under the snapshot named Experiment. The selected snapshot offers Restore, Rename and Delete](/assets/uploads/boxcraft/snapshot-tree.webp)
+![The Snapshots page with a name field and a Create button, and below it a tree of four snapshots with Current state under the snapshot named Experiment. The selected snapshot offers Restore, Rename and Delete](https://media.craft.wiki/boxcraft/snapshot-tree-21684857c649.webp)
 
 Snapshots are listed as a tree. Each snapshot sits below the one it was taken from. **Current state**, marked **You are here**, sits below the snapshot the disk's present contents are based on: the one you took or restored last.
 

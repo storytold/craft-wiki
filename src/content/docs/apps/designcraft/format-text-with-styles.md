@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Text and tables
 summary: Make, apply and edit paragraph and character styles.
-cover: /assets/uploads/designcraft/paragraph-styles.webp
+cover: https://media.craft.wiki/designcraft/paragraph-styles-f37daceae7c5.webp
 parent: workflows
 ---
 
@@ -31,7 +31,7 @@ Every document starts with one paragraph style, **[Basic Paragraph]**. Text you 
 
 The **Properties** panel does the same job without another panel. While you edit text, its **Text Style** section has **Paragraph Styles** and **Character Styles** buttons and a list of styles below them. Pick a style from the list to apply it.
 
-![A two-page spread of a newsletter with the cursor in the bold subhead The fish market. The Paragraph Styles panel at the bottom right lists Basic Paragraph, Body, Subhead, Headline and Deck, with Subhead outlined. The Properties panel above it shows Text Style set to Subhead and the character settings Source Serif 4, Bold, 13 pt on 16 pt leading](/assets/uploads/designcraft/paragraph-styles.webp)
+![A two-page spread of a newsletter with the cursor in the bold subhead The fish market. The Paragraph Styles panel at the bottom right lists Basic Paragraph, Body, Subhead, Headline and Deck, with Subhead outlined. The Properties panel above it shows Text Style set to Subhead and the character settings Source Serif 4, Bold, 13 pt on 16 pt leading](https://media.craft.wiki/designcraft/paragraph-styles-f37daceae7c5.webp)
 
 **Edit › Quick Apply…** (**Ctrl+Return**) is the fastest way when you know the name: type a few letters of the style and press **Enter**.
 
@@ -49,7 +49,7 @@ The **Properties** panel does the same job without another panel. While you edit
 3. Turn on **Preview** to watch the text change as you work.
 4. Click **OK**. Every paragraph with that style updates.
 
-![The Paragraph Style Options dialog for the style Subhead. The list on the left runs from General and Basic Character Formats to Export Tagging. The General section shows Style Name Subhead, Based On set to No Paragraph Style, Next Style set to Body, a Shortcut field, and Style Settings that read Space after 3 pt, Space before 10 pt, Font style Bold, Leading 16 and Size 13 pt](/assets/uploads/designcraft/paragraph-style-options.webp)
+![The Paragraph Style Options dialog for the style Subhead. The list on the left runs from General and Basic Character Formats to Export Tagging. The General section shows Style Name Subhead, Based On set to No Paragraph Style, Next Style set to Body, a Shortcut field, and Style Settings that read Space after 3 pt, Space before 10 pt, Font style Bold, Leading 16 and Size 13 pt](https://media.craft.wiki/designcraft/paragraph-style-options-7cb28a0ae0c5.webp)
 
 The **General** section has these settings:
 

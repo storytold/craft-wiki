@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Automate
 subcategory: Automation
-cover: /assets/uploads/vectorcraft/scripts-menu.webp
+cover: https://media.craft.wiki/vectorcraft/scripts-menu-4d7a87dacc15.webp
 summary: Run JavaScript files from the Scripts menu and read their output.
 parent: workflows
 ---
@@ -52,7 +52,7 @@ The menu can also show one of these notes:
 
 A script from the Scripts menu runs at once, without the warning that **Other Script…** shows. If the file has been moved or deleted since the menu was read, VectorCraft does not run it and reads the folder again.
 
-![The File menu open on Scripts over a night-violet sheet of twelve star badges in amber, coral and teal. The Scripts submenu lists Badge Grid, which is highlighted, a Cleanup submenu, Number Artboards and Rename Layers, then Check Script… and Other Script… with Ctrl+F12. The tab reads badge-sheet.vectorcraft and the Script Console is docked on the right.](/assets/uploads/vectorcraft/scripts-menu.webp)
+![The File menu open on Scripts over a night-violet sheet of twelve star badges in amber, coral and teal. The Scripts submenu lists Badge Grid, which is highlighted, a Cleanup submenu, Number Artboards and Rename Layers, then Check Script… and Other Script… with Ctrl+F12. The tab reads badge-sheet.vectorcraft and the Script Console is docked on the right.](https://media.craft.wiki/vectorcraft/scripts-menu-4d7a87dacc15.webp)
 
 While a script runs, the status bar shows **Running a script…** and a **Stop** button. The documents stay as they were before the run until the script finishes, and you cannot edit, select or save them.
 
@@ -62,7 +62,7 @@ While a script runs, the status bar shows **Running a script…** and a **Stop**
 2. Choose a `.js` or `.jsx` file. If you choose a file of another type, VectorCraft does not run it and shows the message "Choose a .js or .jsx script".
 3. In the **Run Script** warning, read the file name, then click **Run**, or click **Cancel** to close the warning without running the script.
 
-![The Run Script warning for random-stars.jsx over the star badge sheet. It reads "A script can change the open documents and can write files through the commands it runs. Run only scripts you trust." The Do not show this warning again checkbox is cleared, and the buttons are Cancel and Run.](/assets/uploads/vectorcraft/script-run-warning.webp)
+![The Run Script warning for random-stars.jsx over the star badge sheet. It reads "A script can change the open documents and can write files through the commands it runs. Run only scripts you trust." The Do not show this warning again checkbox is cleared, and the buttons are Cancel and Run.](https://media.craft.wiki/vectorcraft/script-run-warning-82824db457c4.webp)
 
 To stop the warning from appearing, select **Do not show this warning again** before you click **Run**. This turns off **Show External Script Warning** on the **General** page of [Preferences](/apps/vectorcraft/preferences/#general). To see the warning again, choose **Edit → Preferences…** (**Ctrl+K**; on macOS, **VectorCraft → Settings → General…**, **Cmd+K**) and select **Show External Script Warning** on the **General** page. The setting is on by default.
 
@@ -76,7 +76,7 @@ A script can open three kinds of dialogs. The dialog's title is the title the sc
 | Confirm | **Yes**, **No**, **Stop** | **Yes** and **No** give the script your answer. |
 | Prompt | **OK**, **Cancel**, **Stop** | **OK** gives the script the text in the field. **Cancel** gives it no text. |
 
-![A prompt from the Badge Grid script over the star badge sheet. It asks "How many columns?" with 4 typed in the field, Stop on the left, and Cancel and OK on the right.](/assets/uploads/vectorcraft/script-prompt.webp)
+![A prompt from the Badge Grid script over the star badge sheet. It asks "How many columns?" with 4 typed in the field, Stop on the left, and Cancel and OK on the right.](https://media.craft.wiki/vectorcraft/script-prompt-dbcb45d4ed73.webp)
 
 - Press Enter to click the highlighted button: **OK**, or **Yes** in a confirm. A script can make **No** the highlighted button instead.
 - Press Esc to answer **Cancel** in a prompt, **No** in a confirm, or **Stop** in an alert.
@@ -100,7 +100,7 @@ Files that the script saved or exported before it was stopped stay on disk. The 
 
 The same three commands are in the panel menu. Closing the panel only hides it, and scripts go on writing to it.
 
-![The Script Console docked under the Properties panel beside a night sky of small yellow and lavender stars over teal and indigo hills, with a moon in the corner. It shows two runs of random-stars.jsx, numbered 5 and 6, each with a start line, three "Batch" lines, a Finished line and a line with the time and host calls. The line "#6 random-stars.jsx: Batch 2: 20 stars" is selected, and the Clear, Copy Selected and Copy All buttons are at the bottom.](/assets/uploads/vectorcraft/script-console.webp)
+![The Script Console docked under the Properties panel beside a night sky of small yellow and lavender stars over teal and indigo hills, with a moon in the corner. It shows two runs of random-stars.jsx, numbered 5 and 6, each with a start line, three "Batch" lines, a Finished line and a line with the time and host calls. The line "#6 random-stars.jsx: Batch 2: 20 stars" is selected, and the Clear, Copy Selected and Copy All buttons are at the bottom.](https://media.craft.wiki/vectorcraft/script-console-a6d0dcd673ec.webp)
 
 Each line starts with the run's number and the script's name, for example `#6 random-stars.jsx:`. A run writes these lines:
 

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Animation
 summary: Reveal text letter by letter with a preset or your own animator.
-cover: /assets/uploads/effectcraft/text-animator.webp
+cover: https://media.craft.wiki/effectcraft/text-animator-c86608fc281f.webp
 parent: workflows
 ---
 
@@ -63,11 +63,11 @@ Start with a text layer that has no animators. A preset you applied earlier keep
 
 As **Start** moves from 0 to 100, the selected range shrinks from the left, and the letters it leaves behind return to their normal opacity and position.
 
-![The Title Card composition at 0:00:01:00. The text layer is twirled open to Animator 1, whose Range Selector 1 has Start animated at 50 percent between two keyframes, End at 100 and Offset at 0, with Position 0, 90 and Opacity 0 below. The Composition panel shows MOTION MA, the first half of the line MOTION MADE SIMPLE, and the Properties panel shows the Text, Paragraph and Text Animation sections](/assets/uploads/effectcraft/text-animator.webp)
+![The Title Card composition at 0:00:01:00. The text layer is twirled open to Animator 1, whose Range Selector 1 has Start animated at 50 percent between two keyframes, End at 100 and Offset at 0, with Position 0, 90 and Opacity 0 below. The Composition panel shows MOTION MA, the first half of the line MOTION MADE SIMPLE, and the Properties panel shows the Text, Paragraph and Text Animation sections](https://media.craft.wiki/effectcraft/text-animator-c86608fc281f.webp)
 
 ### What an animator can change
 
-![The Animate menu open over the Timeline. It lists Enable Per-character 3D, then Anchor Point, Position, Scale, Skew, Rotation, Opacity and All Transform Properties, then Line Anchor, Line Spacing, Character Offset, Character Value and Blur, then the Fill Color and Stroke Color options, Stroke Width and Tracking, and the Front, Bevel, Side and Back colors](/assets/uploads/effectcraft/text-animate-menu.webp)
+![The Animate menu open over the Timeline. It lists Enable Per-character 3D, then Anchor Point, Position, Scale, Skew, Rotation, Opacity and All Transform Properties, then Line Anchor, Line Spacing, Character Offset, Character Value and Blur, then the Fill Color and Stroke Color options, Stroke Width and Tracking, and the Front, Bevel, Side and Back colors](https://media.craft.wiki/effectcraft/text-animate-menu-35bb575b1235.webp)
 
 | Group | Properties |
 | --- | --- |

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Select and retouch
 summary: Pick an area, add to it, soften its edge and save it.
-cover: /assets/uploads/photocraft/guide-selection-magic-wand.webp
+cover: https://media.craft.wiki/photocraft/guide-selection-magic-wand-2e08ddf6f7a7.webp
 parent: workflows
 ---
 
@@ -55,7 +55,7 @@ The first four buttons in the options bar of the marquee, lasso, Object Selectio
 2. Click the Add button.
 3. Select the next area. Both are now selected.
 
-![The harbor sample image with the Magic Wand Tool active. The Add button is highlighted in the options bar, Tolerance is 32, and a dashed selection line runs around both sails of the boat](/assets/uploads/photocraft/guide-selection-magic-wand.webp)
+![The harbor sample image with the Magic Wand Tool active. The Add button is highlighted in the options bar, Tolerance is 32, and a dashed selection line runs around both sails of the boat](https://media.craft.wiki/photocraft/guide-selection-magic-wand-2e08ddf6f7a7.webp)
 
 In the picture, one click selected the white sail, and a second click with Add selected the red one.
 
@@ -78,7 +78,7 @@ The commands in **Select › Modify** change a selection you have made. Each ope
 | **Border…** | Selects a band along the edge in place of the area |
 | **Feather…** (**Shift+F6**) | Makes the edge fade out, so that an edit blends into the image around it |
 
-![The Feather dialog over the harbor sample image, with a Radius field and slider set to 1 px and an Apply At Canvas Bounds checkbox. Behind it, the selection around the sails has been made larger with Expand](/assets/uploads/photocraft/guide-selection-feather.webp)
+![The Feather dialog over the harbor sample image, with a Radius field and slider set to 1 px and an Apply At Canvas Bounds checkbox. Behind it, the selection around the sails has been made larger with Expand](https://media.craft.wiki/photocraft/guide-selection-feather-7380211a47e2.webp)
 
 In the **Feather** dialog, a larger **Radius** gives a softer edge. You can also set **Feather** in the options bar of the marquee and lasso tools before you make the selection.
 

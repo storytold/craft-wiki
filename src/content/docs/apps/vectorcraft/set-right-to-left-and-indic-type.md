@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Type
 subcategory: Languages and spelling
-cover: /assets/uploads/vectorcraft/set-right-to-left-and-indic-type-direction.webp
+cover: https://media.craft.wiki/vectorcraft/set-right-to-left-and-indic-type-direction-01959d14d54d.webp
 summary: Set the direction, digits and kashidas of Arabic, Hebrew and Indic type.
 parent: workflows
 ---
@@ -40,7 +40,7 @@ The paragraph direction sets the side that each line starts from and the order o
 1. Select the type object, or click in the paragraph with the Type tool.
 2. In the Paragraph panel, click **Right-to-Left Paragraph Direction** or **Left-to-Right Paragraph Direction**.
 
-![The desert-lights-banner document with a selected paragraph of Arabic area type whose lines start at the right edge of the frame. In the Paragraph panel, the Right-to-Left Paragraph Direction button is on and shows its tooltip, Justify with last line aligned right is on, and Insert Kashidas is set to None](/assets/uploads/vectorcraft/set-right-to-left-and-indic-type-direction.webp)
+![The desert-lights-banner document with a selected paragraph of Arabic area type whose lines start at the right edge of the frame. In the Paragraph panel, the Right-to-Left Paragraph Direction button is on and shows its tooltip, Justify with last line aligned right is on, and Insert Kashidas is set to None](https://media.craft.wiki/vectorcraft/set-right-to-left-and-indic-type-direction-01959d14d54d.webp)
 
 Until you click a button, each paragraph takes its direction from its first letter: a paragraph that starts with a Hebrew or Arabic letter runs right to left, and any other paragraph runs left to right. Digits and punctuation at the start of a paragraph do not decide its direction. The button for the direction that the paragraphs run in is on. When the selected paragraphs run in different directions, neither button is on.
 
@@ -70,7 +70,7 @@ Digits sets the numerals that VectorCraft draws for the digits of the selected c
 1. With the Type tool, select the characters, or select the type object to set all of its text.
 2. Open the Character panel menu and choose **Digits**, then choose a numeral system. The current one has a check mark.
 
-![The Character panel menu open with the Digits submenu listing Default, Arabic, Hindi with a check mark, Farsi, then Devanagari to Malayalam after a separator. To the left, the selected coral date line of the banner shows its numbers in Arabic-Indic numerals](/assets/uploads/vectorcraft/set-right-to-left-and-indic-type-digits.webp)
+![The Character panel menu open with the Digits submenu listing Default, Arabic, Hindi with a check mark, Farsi, then Devanagari to Malayalam after a separator. To the left, the selected coral date line of the banner shows its numbers in Arabic-Indic numerals](https://media.craft.wiki/vectorcraft/set-right-to-left-and-indic-type-digits-8bfee237b3ad.webp)
 
 | Digits | Numerals drawn |
 |---|---|
@@ -98,7 +98,7 @@ A kashida lengthens the stroke that joins two Arabic letters. When kashidas are 
 2. In the Paragraph panel, click one of the justify buttons, for example **Justify with last line aligned right**.
 3. Choose a length from the **Insert Kashidas** menu.
 
-![The banner with the Arabic paragraph selected and the Insert Kashidas list open in the Paragraph panel, showing None, Short, Medium, Long highlighted and Stylistic. In the justified Arabic lines, several words have a lengthened joining stroke between their last two joined letters](/assets/uploads/vectorcraft/set-right-to-left-and-indic-type-kashidas.webp)
+![The banner with the Arabic paragraph selected and the Insert Kashidas list open in the Paragraph panel, showing None, Short, Medium, Long highlighted and Stylistic. In the justified Arabic lines, several words have a lengthened joining stroke between their last two joined letters](https://media.craft.wiki/vectorcraft/set-right-to-left-and-indic-type-kashidas-d1a90fd52e98.webp)
 
 | Insert Kashidas | What it does |
 |---|---|

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Customize and extend
 subcategory: Workspace
-cover: /assets/uploads/vectorcraft/workspace-switcher.webp
+cover: https://media.craft.wiki/vectorcraft/workspace-switcher-7f208f5e9050.webp
 summary: Arrange panels, save workspaces and build your own toolbars.
 parent: workflows
 ---
@@ -20,7 +20,7 @@ A workspace is a saved arrangement of the bars, the Tools panel and the panels. 
 1. Choose **Window → Workspace**, or click the workspace switcher at the right end of the menu bar. The switcher shows the name of the current workspace.
 2. Click a workspace in the list. The current one has a check mark.
 
-![The Window menu open over a dusk street corner with a lit building, with the Workspace submenu listing Essentials, Essentials Classic, Automation, Layout, Painting, Printing and Proofing, Tracing, Typography, Web and Touch. Essentials is checked, Typography is highlighted, and Reset Essentials, New Workspace… and Manage Workspaces… are at the bottom](/assets/uploads/vectorcraft/workspace-switcher.webp)
+![The Window menu open over a dusk street corner with a lit building, with the Workspace submenu listing Essentials, Essentials Classic, Automation, Layout, Painting, Printing and Proofing, Tracing, Typography, Web and Touch. Essentials is checked, Typography is highlighted, and Reset Essentials, New Workspace… and Manage Workspaces… are at the bottom](https://media.craft.wiki/vectorcraft/workspace-switcher-7f208f5e9050.webp)
 
 | Workspace | Control bar | What else it sets up |
 |---|---|---|
@@ -52,7 +52,7 @@ The dock runs down the right edge of the window. Its outer column holds the Prop
 - Click an icon in the column of icons to open its panel in a flyout beside the column. To resize the flyout, drag its edge on the canvas side or its bottom edge. The edge beside the icons stays where it is. The workspace keeps the size you set, and the buttons at the foot of the panel stay at the bottom of a taller flyout.
 - Press Tab to hide the panels, the Tools panel and the Control bar, and press Tab again to show them. Press Shift+Tab to hide or show only the panels.
 
-![The Harbor Lights festival poster on the canvas, with the dock rearranged into three groups: the Layers tab open at the top listing the Type, Lanterns, Harbor and Background layers, the Swatches and Color tabs docked below it with Swatches open, and the Brushes and Symbols group collapsed to its tabs at the bottom](/assets/uploads/vectorcraft/panel-groups.webp)
+![The Harbor Lights festival poster on the canvas, with the dock rearranged into three groups: the Layers tab open at the top listing the Type, Lanterns, Harbor and Background layers, the Swatches and Color tabs docked below it with Swatches open, and the Brushes and Symbols group collapsed to its tabs at the bottom](https://media.craft.wiki/vectorcraft/panel-groups-8a5f043f5a3a.webp)
 
 In the desktop app, the floating panel windows are hidden while a dialog, a menu, a tool flyout or the All Tools drawer is open. A panel that you float during that time is hidden with them, and it shows with the others when the dialog, menu, flyout or drawer closes.
 
@@ -62,7 +62,7 @@ In the desktop app, the floating panel windows are hidden while a dialog, a menu
 2. Choose **Window → Workspace → New Workspace…**.
 3. Type a name and click **OK**. VectorCraft suggests "Workspace 1," "Workspace 2" and so on.
 
-![The New Workspace dialog over the Harbor Lights poster, with Poster Layout typed in the Name field above the note that the dialog saves the current bars, toolbar and panel layout, and the Cancel and OK buttons below it](/assets/uploads/vectorcraft/new-workspace-dialog.webp)
+![The New Workspace dialog over the Harbor Lights poster, with Poster Layout typed in the Name field above the note that the dialog saves the current bars, toolbar and panel layout, and the Cancel and OK buttons below it](https://media.craft.wiki/vectorcraft/new-workspace-dialog-060f17f80f6d.webp)
 
 The new workspace appears in the Workspace menu below the built-in ones. You cannot use the name of a built-in workspace. If you use the name of one of your own workspaces, the new layout replaces it.
 
@@ -72,7 +72,7 @@ To rename or delete your workspaces, choose **Window → Workspace → Manage Wo
 2. To rename it, type the new name in the field and click **Rename**. To delete it, click **Delete**.
 3. Click **OK**.
 
-![The Manage Workspaces dialog listing the built-in workspaces from Essentials to Touch in dimmed text, followed by two saved workspaces, Poster Layout and Color Review. Color Review is selected, Color Proofing is typed in the name field, and the New, Rename and Delete buttons sit beside the field](/assets/uploads/vectorcraft/manage-workspaces-dialog.webp)
+![The Manage Workspaces dialog listing the built-in workspaces from Essentials to Touch in dimmed text, followed by two saved workspaces, Poster Layout and Color Review. Color Review is selected, Color Proofing is typed in the name field, and the New, Rename and Delete buttons sit beside the field](https://media.craft.wiki/vectorcraft/manage-workspaces-dialog-715a8292ab6a.webp)
 
 If you delete the workspace you are using, VectorCraft switches to Essentials. To save the current layout as another workspace from the same dialog, type a name in the field and click **New**. You do not need to select a workspace first.
 
@@ -86,7 +86,7 @@ The Control bar runs across the top of the window under the menu bar. The Help B
 - To keep the task bar in one place, open its **More Options** menu and choose **Pin Bar Position**. Choose **Reset Bar Position** to put it back under the selection.
 - Choose **Window → Tools** to show or hide the Tools panel.
 
-![The Lanterns Sold title selected on a night market sales chart, with the Control bar across the top showing the type's fill, stroke, character and paragraph settings. The Contextual Task Bar under the title has its More Options menu open, listing Hide Bar, Pin Bar Position, Reset Bar Position and Show Properties Panel, with Pin Bar Position highlighted](/assets/uploads/vectorcraft/task-bar-options.webp)
+![The Lanterns Sold title selected on a night market sales chart, with the Control bar across the top showing the type's fill, stroke, character and paragraph settings. The Contextual Task Bar under the title has its More Options menu open, listing Hide Bar, Pin Bar Position, Reset Bar Position and Show Properties Panel, with Pin Bar Position highlighted](https://media.craft.wiki/vectorcraft/task-bar-options-af9386133198.webp)
 
 ### Read the Help Bar
 
@@ -94,7 +94,7 @@ The Help Bar shows what the current tool does with each click, drag and key. The
 
 When a hint is wider than the window, the Help Bar cuts it off with an ellipsis (…). Hold the pointer over the hint to read it in full in a tooltip.
 
-![The lighthouse scene at dusk in lighthouse.vectorcraft, with the Pen tool drawing a new wave across the sea. Three anchor points are placed, the next segment previews to the pointer with a distance readout beside it, and the Help Bar above the status bar reads Click to add a corner point, Drag to add a smooth point, Click the first point to close, Enter to finish](/assets/uploads/vectorcraft/help-bar.webp)
+![The lighthouse scene at dusk in lighthouse.vectorcraft, with the Pen tool drawing a new wave across the sea. Three anchor points are placed, the next segment previews to the pointer with a distance readout beside it, and the Help Bar above the status bar reads Click to add a corner point, Drag to add a smooth point, Click the first point to close, Enter to finish](https://media.craft.wiki/vectorcraft/help-bar-a9b94da9fe1c.webp)
 
 ### Choose what the Control bar shows
 
@@ -107,7 +107,7 @@ The menu lists these groups, in this order: Snapping, Anchor Points, Tool Option
 
 Every group starts on. A group that is on shows only when the tool or the selection uses it. A group that is off stays out of the bar even when its tool or object is selected, and it takes no room in the bar. VectorCraft keeps your choice with the preferences and with each workspace.
 
-![The top of the window with the lighthouse group selected and the Control bar showing Snapping, Group, the fill and stroke settings, the Align buttons and the Transform fields. The Control bar's panel menu is open at the right end, with Opacity and Graphic Style unchecked, every other group checked, and Dock to Top checked below them](/assets/uploads/vectorcraft/control-bar-groups.webp)
+![The top of the window with the lighthouse group selected and the Control bar showing Snapping, Group, the fill and stroke settings, the Align buttons and the Transform fields. The Control bar's panel menu is open at the right end, with Opacity and Graphic Style unchecked, every other group checked, and Dock to Top checked below them](https://media.craft.wiki/vectorcraft/control-bar-groups-56f516883d2f.webp)
 
 The same menu has **Dock to Top** and **Dock to Bottom**, which move the Control bar to the top or the bottom of the window. You can also drag the gripper at the left end of the bar to the top or bottom edge of the window.
 
@@ -125,7 +125,7 @@ The **View** menu has commands that hide or show the marks VectorCraft draws ove
 | **View → Hide Corner Widget** | The corner widgets at the corners of the selected paths |
 | **View → Show Live Paint Gaps** | The gaps in the selected Live Paint groups, in each group's gap preview color. The gaps show only while edges show |
 
-![The View menu open over a column graph of lanterns sold per night, with Hide Edges (Ctrl+H) highlighted. The graph is selected, so its bounding box and the anchor points of every bar show, and the lower part of the menu lists Hide Bounding Box, Show Transparency Grid, Hide Text Threads, Hide Gradient Annotator, Hide Corner Widget and Show Live Paint Gaps](/assets/uploads/vectorcraft/view-menu-edges.webp)
+![The View menu open over a column graph of lanterns sold per night, with Hide Edges (Ctrl+H) highlighted. The graph is selected, so its bounding box and the anchor points of every bar show, and the lower part of the menu lists Hide Bounding Box, Show Transparency Grid, Hide Text Threads, Hide Gradient Annotator, Hide Corner Widget and Show Live Paint Gaps](https://media.craft.wiki/vectorcraft/view-menu-edges-d0f85f48eb75.webp)
 
 ## Make your own toolbar
 
@@ -139,7 +139,7 @@ The Tools panel comes in two layouts. Choose **Window → Toolbars → Advanced*
 4. To show or hide the controls under the tools, click a button in the **Show** section at the foot of the drawer: **Fill and Stroke Controls**, **Coloring Controls**, **Draw Mode Controls** or **Screen Mode Controls**. VectorCraft saves these settings with the preferences.
 5. Press Esc or click outside the drawer to close it.
 
-![The All Tools drawer open beside the Tools panel over a dusk garden scene with a starry sky, hills and a coral picket fence. The tools already in the Tools panel are dimmed in the drawer, and the pointer rests on the second of the four Show buttons at the foot of the drawer, whose tooltip reads Coloring Controls](/assets/uploads/vectorcraft/tools-drawer-show.webp)
+![The All Tools drawer open beside the Tools panel over a dusk garden scene with a starry sky, hills and a coral picket fence. The tools already in the Tools panel are dimmed in the drawer, and the pointer rests on the second of the four Show buttons at the foot of the drawer, whose tooltip reads Coloring Controls](https://media.craft.wiki/vectorcraft/tools-drawer-show-81c9f153004f.webp)
 
 The Show section appears only when you open the drawer from the Tools panel. A toolbar made with **New Toolbar…** has no Show section.
 
@@ -152,7 +152,7 @@ To put the Tools panel back the way it ships, open the drawer's menu and choose 
 3. Click the **•••** button at the foot of the new toolbar to open the All Tools drawer beside it.
 4. Drag tools from the drawer onto the toolbar.
 
-![A floating toolbar holding the Paintbrush, Blob Brush, Width and Eyedropper tools, with the All Tools drawer open beside it over a dusk garden with stars, hills, a vine and a picket fence. The Smooth tool is being dragged from the drawer's Draw section, a line under the Eyedropper shows where it will drop, and the Help Bar shows the Eyedropper tool's hints](/assets/uploads/vectorcraft/custom-toolbar.webp)
+![A floating toolbar holding the Paintbrush, Blob Brush, Width and Eyedropper tools, with the All Tools drawer open beside it over a dusk garden with stars, hills, a vine and a picket fence. The Smooth tool is being dragged from the drawer's Draw section, a line under the Eyedropper shows where it will drop, and the Help Bar shows the Eyedropper tool's hints](https://media.craft.wiki/vectorcraft/custom-toolbar-8d95d025b19f.webp)
 
 You can also fill a new toolbar from a menu instead of dragging:
 
@@ -162,7 +162,7 @@ You can also fill a new toolbar from a menu instead of dragging:
 
 The menu scrolls when it is taller than the window. The **+** button also works from the keyboard: when it has the focus, press Enter to open the menu, and press Enter on a tool to add it. Only toolbars made with **New Toolbar…** have the **+** button.
 
-![A floating toolbar over the lighthouse scene with its Pen, Pencil, Paintbrush and Blob Brush tools. Its Add Tool menu is open below the + button and scrolled to the Draw heading, where Pen Tool, Paintbrush Tool, Blob Brush Tool and Pencil Tool are dimmed and Curvature Tool is highlighted](/assets/uploads/vectorcraft/toolbar-plus.webp)
+![A floating toolbar over the lighthouse scene with its Pen, Pencil, Paintbrush and Blob Brush tools. Its Add Tool menu is open below the + button and scrolled to the Draw heading, where Pen Tool, Paintbrush Tool, Blob Brush Tool and Pencil Tool are dimmed and Curvature Tool is highlighted](https://media.craft.wiki/vectorcraft/toolbar-plus-000b43443568.webp)
 
 Drag a toolbar by its title bar to move it. Click the double arrow in the title bar to switch between one and two columns, and click the × to hide it. Each toolbar you make is listed under **Window → Toolbars**, where you can show it again. VectorCraft keeps each toolbar with the workspace you made it in. A workspace can have up to 64 toolbars.
 
@@ -196,7 +196,7 @@ To see several documents or views at once, choose a command from **Window → Ar
 | **Float All in Windows** | Moves every document into a floating window of its own |
 | **Consolidate All Windows** | Puts every document back in the tab strip, so one document shows at a time |
 
-![Four panes tiled in the window: the heron scene at 32.81% in heron.vectorcraft:1, a close-up of the heron at 85% in heron.vectorcraft:2, the dusk garden scene, and the Harbor Lights poster. The heron.vectorcraft:2 pane is active and has an orange outline](/assets/uploads/vectorcraft/arrange-tile.webp)
+![Four panes tiled in the window: the heron scene at 32.81% in heron.vectorcraft:1, a close-up of the heron at 85% in heron.vectorcraft:2, the dusk garden scene, and the Harbor Lights poster. The heron.vectorcraft:2 pane is active and has an orange outline](https://media.craft.wiki/vectorcraft/arrange-tile-505fd893417c.webp)
 
 To dock one floating document again, drag its window onto the tab strip. VectorCraft does not save the window arrangement. Each document opens in the tab strip.
 
@@ -208,13 +208,13 @@ A saved view stores the position, zoom and rotation of the canvas in the documen
 2. Choose **View → New View…**. The dialog suggests the first free name of the form "View 1," "View 2" and so on. Type a name and click **OK**.
 3. To go back to the view later, choose its name at the bottom of the **View** menu.
 
-![The bottom of the View menu over a 160% close-up of the heron, with New View… and Edit Views… above three saved views: Whole Scene, Heron Close-up and Reeds and Sun. The pointer rests on Whole Scene](/assets/uploads/vectorcraft/saved-views-menu.webp)
+![The bottom of the View menu over a 160% close-up of the heron, with New View… and Edit Views… above three saved views: Whole Scene, Heron Close-up and Reeds and Sun. The pointer rests on Whole Scene](https://media.craft.wiki/vectorcraft/saved-views-menu-399e799f8a84.webp)
 
 A document can have up to 25 saved views, each with a different name.
 
 To rename or delete views, choose **View → Edit Views…**. This command is available once the document has a saved view. Select a view, edit its name or click **Delete**, and click **OK**. All the renames and deletions you make in the dialog are one undo step, and **Cancel** leaves the views as they were.
 
-![The Edit Views dialog with Whole Scene, Heron Close-up and Reeds at Sunset in the Saved Views list. Reeds at Sunset is selected, the Name field shows the new name, and a Delete button sits below the field](/assets/uploads/vectorcraft/edit-views-dialog.webp)
+![The Edit Views dialog with Whole Scene, Heron Close-up and Reeds at Sunset in the Saved Views list. Reeds at Sunset is selected, the Name field shows the new name, and a Delete button sits below the field](https://media.craft.wiki/vectorcraft/edit-views-dialog-8cbadb6fe37b.webp)
 
 To set up and move between artboards, see [Set up a document and artboards](/apps/vectorcraft/set-up-documents-and-artboards/).
 
@@ -229,7 +229,7 @@ Choose **Window → Navigator**. The panel shows a thumbnail of the document wit
 - In the panel menu, choose **View Artboard Only** to fit the thumbnail to the artboards. Without it, the thumbnail also takes in artwork that lies outside them.
 - Choose **Panel Options…** in the panel menu to set the color of the view box (Light Red by default) and to turn on **Draw Dashed Lines as Solid Lines** for the thumbnail.
 
-![The Navigator Panel Options dialog over a dusk skyline zoomed to 150%, with Color set to Light Red and Draw Dashed Lines as Solid Lines turned off. The Navigator panel below Properties shows the whole skyline with a red box around the part on screen, and its zoom field reads 150%](/assets/uploads/vectorcraft/navigator-panel-options.webp)
+![The Navigator Panel Options dialog over a dusk skyline zoomed to 150%, with Color set to Light Red and Draw Dashed Lines as Solid Lines turned off. The Navigator panel below Properties shows the whole skyline with a red box around the part on screen, and its zoom field reads 150%](https://media.craft.wiki/vectorcraft/navigator-panel-options-5bbfc2b36cf9.webp)
 
 ### Rotate the view
 
@@ -241,7 +241,7 @@ Rotating the view turns the canvas on screen. The artwork itself does not rotate
 
 To rotate the view without changing tools, hold Space and Shift and drag.
 
-![The heron illustration turned 30° on the canvas with the Rotate View tool, with a dial at the center of the canvas reading 30°. The Navigator panel below Properties shows the whole artwork with a red view box turned to match, and the status bar shows 30° next to the zoom level of 105%](/assets/uploads/vectorcraft/rotate-view.webp)
+![The heron illustration turned 30° on the canvas with the Rotate View tool, with a dial at the center of the canvas reading 30°. The Navigator panel below Properties shows the whole artwork with a red view box turned to match, and the status bar shows 30° next to the zoom level of 105%](https://media.craft.wiki/vectorcraft/rotate-view-6a7a130f7f7b.webp)
 
 You can also set the angle from the menus:
 
@@ -271,7 +271,7 @@ Presentation Mode shows only the canvas, with no menu bar, tabs, panels, toolbar
 2. Press → or click to go to the next artboard. Press ← to go back.
 3. Press Esc to leave Presentation Mode.
 
-![The Harbor Lights festival poster in Presentation Mode, filling the screen on a dark background with no menu bar, tabs, panels, toolbars or status bar](/assets/uploads/vectorcraft/presentation-mode.webp)
+![The Harbor Lights festival poster in Presentation Mode, filling the screen on a dark background with no menu bar, tabs, panels, toolbars or status bar](https://media.craft.wiki/vectorcraft/presentation-mode-b33caa91cd94.webp)
 
 In Presentation Mode, other keys and the tools do not change the document.
 
@@ -282,7 +282,7 @@ Choose **Window → History**. The panel lists every step you have taken in the 
 1. Click a row to go back to that step. The steps after it stay in the list, dimmed.
 2. Click a dimmed row to go forward to it again.
 
-![The History panel below Properties listing Open, Group, Move, Fill Color and Fill Color, with the second Fill Color highlighted as the current state and the later Fill Color and Rotate rows dimmed. On the canvas, the small sailboat on the Harbor Lights poster is selected with a coral hull and the title is yellow](/assets/uploads/vectorcraft/history-panel.webp)
+![The History panel below Properties listing Open, Group, Move, Fill Color and Fill Color, with the second Fill Color highlighted as the current state and the later Fill Color and Rotate rows dimmed. On the canvas, the small sailboat on the Harbor Lights poster is selected with a coral hull and the title is yellow](https://media.craft.wiki/vectorcraft/history-panel-9f1fd2b52e2e.webp)
 
 If you make a change after going back, the new step replaces the dimmed steps. The panel menu also has these commands:
 

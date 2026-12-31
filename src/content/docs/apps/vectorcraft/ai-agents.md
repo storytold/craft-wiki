@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Automate
 subcategory: Automation
-cover: /assets/uploads/vectorcraft/agent-drawing.webp
+cover: https://media.craft.wiki/vectorcraft/agent-drawing-97ff3c5a51f7.webp
 summary: Let an AI assistant draw, edit and export through the MCP server.
 ---
 
@@ -80,7 +80,7 @@ The MCP server looks for the app once, when it starts. If you opened VectorCraft
 
 With the window connected, each change the assistant makes shows up in the document as it happens. The Layers panel lists the layers it creates, and the objects it selects show their bounding box.
 
-![The Desert Night poster in the VectorCraft window, with a purple-to-coral sky, a low sun, coral, amber and plum dunes, two dark saguaros and the title Desert Night. The front plum dune is selected, and the Layers panel lists Title, Cactus, Dune 3, Dune 2, Dune 1, Sun and Sky with Dune 3 highlighted](/assets/uploads/vectorcraft/agent-drawing.webp)
+![The Desert Night poster in the VectorCraft window, with a purple-to-coral sky, a low sun, coral, amber and plum dunes, two dark saguaros and the title Desert Night. The front plum dune is selected, and the Layers panel lists Title, Cactus, Dune 3, Dune 2, Dune 1, Sun and Sky with Dune 3 highlighted](https://media.craft.wiki/vectorcraft/agent-drawing-97ff3c5a51f7.webp)
 
 ## What the assistant can do
 
@@ -123,7 +123,7 @@ The server gives the assistant 33 tools. Most of them work with or without the w
 
 Every menu item, tool and panel action in VectorCraft is a command, so `list_commands` finds the same commands that **Help → Search Commands…** shows you. To see what an assistant can run, press **Ctrl+Shift+/** (**Cmd+Shift+/** on macOS) and type a word in Search Commands.
 
-![Search Commands open over the Desert Night poster with "pathfinder" typed in, listing the Pathfinder commands under Window → Pathfinder with Unite highlighted, while the two saguaros are selected behind the box](/assets/uploads/vectorcraft/agent-search-commands.webp)
+![Search Commands open over the Desert Night poster with "pathfinder" typed in, listing the Pathfinder commands under Window → Pathfinder with Unite highlighted, while the two saguaros are selected behind the box](https://media.craft.wiki/vectorcraft/agent-search-commands-4fe874ef4f4b.webp)
 
 ### The window
 
@@ -206,7 +206,7 @@ Each command the assistant runs is a step in the document's history. You check a
 2. Click a row to take the document back to that step. The steps after it turn gray, and clicking one of them takes the document forward to it again.
 3. To undo one step at a time, choose **Edit → Undo** or press **Ctrl+Z** (**Cmd+Z** on macOS). **Edit → Redo** is **Ctrl+Shift+Z** (**Cmd+Shift+Z** on macOS).
 
-![The History panel open beside the Desert Night poster, listing the latest steps such as Rounded Rectangle, Unite, Group, New Layer and two Type steps, with the last Type step highlighted at the bottom](/assets/uploads/vectorcraft/agent-history.webp)
+![The History panel open beside the Desert Night poster, listing the latest steps such as Rounded Rectangle, Unite, Group, New Layer and two Type steps, with the last Type step highlighted at the bottom](https://media.craft.wiki/vectorcraft/agent-history-24d11a13237b.webp)
 
 You can also ask the assistant to undo or redo with its `undo` and `redo` tools. When the assistant runs several commands with `command_batch` and `atomic` set, the whole batch is one step in the history, named after its `label`.
 

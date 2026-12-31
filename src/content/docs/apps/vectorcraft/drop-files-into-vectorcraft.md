@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Files and formats
 subcategory: Open and save
-cover: /assets/uploads/vectorcraft/drop-files-into-vectorcraft-placed-picture.webp
+cover: https://media.craft.wiki/vectorcraft/drop-files-into-vectorcraft-placed-picture-421c616e018c.webp
 summary: Drop files on the window to open documents and place pictures.
 parent: workflows
 ---
@@ -46,7 +46,7 @@ When a document is open, a picture or a text file that you drop is placed in tha
 2. Drag the picture or text file over the window. VectorCraft outlines the canvas to show that the file will be placed.
 3. Release the mouse button. VectorCraft places the file in the middle of the view and selects it.
 
-![The Dusk Bay postcard with lantern-street.png just placed in the middle of the view, filling the photo frame. The picture is selected with its bounding box and the Contextual Task Bar below it, the Links panel lists lantern-street.png with Status Linked, 480 × 320 px and 100% scale, and the status bar shows the Selection tool hints.](/assets/uploads/vectorcraft/drop-files-into-vectorcraft-placed-picture.webp)
+![The Dusk Bay postcard with lantern-street.png just placed in the middle of the view, filling the photo frame. The picture is selected with its bounding box and the Contextual Task Bar below it, the Links panel lists lantern-street.png with Status Linked, 480 × 320 px and 100% scale, and the status bar shows the Selection tool hints.](https://media.craft.wiki/vectorcraft/drop-files-into-vectorcraft-placed-picture-421c616e018c.webp)
 
 | File | How it is placed |
 |---|---|
@@ -67,7 +67,7 @@ You can select several files in your file manager and drop them together. Vector
 
 When you drop only documents, the last one opened becomes the active tab. When the drop also includes pictures or text files, the desktop version places them while the documents open, and the document they are placed in comes back to the front once they are placed.
 
-![The tab bar shows the tabs harbor-lights.svg and city-at-dusk.pdf after a first tab that the open File menu covers, with city-at-dusk.pdf active and showing a lit two-sided building at sunset. The File menu is open on Open Recent Files, which lists city-at-dusk.pdf and harbor-lights.svg above Clear Recent Files, and the Layers panel lists the objects of the PDF.](/assets/uploads/vectorcraft/drop-files-into-vectorcraft-opened-tabs.webp)
+![The tab bar shows the tabs harbor-lights.svg and city-at-dusk.pdf after a first tab that the open File menu covers, with city-at-dusk.pdf active and showing a lit two-sided building at sunset. The File menu is open on Open Recent Files, which lists city-at-dusk.pdf and harbor-lights.svg above Clear Recent Files, and the Layers panel lists the objects of the PDF.](https://media.craft.wiki/vectorcraft/drop-files-into-vectorcraft-opened-tabs-496b0d4b3e02.webp)
 
 ## Files that open as something else
 

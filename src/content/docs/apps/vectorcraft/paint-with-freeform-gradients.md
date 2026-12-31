@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Color and paint
 subcategory: Gradients
-cover: /assets/uploads/vectorcraft/paint-with-freeform-gradients-points.webp
+cover: https://media.craft.wiki/vectorcraft/paint-with-freeform-gradients-points-391f9db4591a.webp
 summary: Blend colors from points and lines you place anywhere in a shape.
 parent: workflows
 ---
@@ -44,7 +44,7 @@ On a freeform gradient, the Gradient panel shows a freeform section in place of 
 
 While the Gradient Tool is active, the Properties panel shows the same **Draw** setting as **Points** and **Lines** radio buttons. While no point is selected, the Gradient panel's **Opacity** and **Spread** fields are blank, and the Gradient panel shows "Click the art with the Gradient tool to add or select points."
 
-![A dusk mountain lake whose sky blends from deep violet through magenta to coral, with five point chips on it and the coral point near the horizon selected inside a dashed spread ring. The Gradient panel shows Freeform Gradient, Draw set to Points, Color F97362, Opacity 100% and Spread 30%](/assets/uploads/vectorcraft/paint-with-freeform-gradients-points.webp)
+![A dusk mountain lake whose sky blends from deep violet through magenta to coral, with five point chips on it and the coral point near the horizon selected inside a dashed spread ring. The Gradient panel shows Freeform Gradient, Draw set to Points, Color F97362, Opacity 100% and Spread 30%](https://media.craft.wiki/vectorcraft/paint-with-freeform-gradients-points-391f9db4591a.webp)
 
 ## Add points
 
@@ -67,7 +67,7 @@ A line joins points with a smooth curve. Each spot on a line gets a color betwee
 
 Clicking a line adds a point on it and ends the line you are drawing.
 
-![The teal water of the dusk lake with three points joined by a smooth curve, and a dashed line running from the selected last point toward the right side of the water. The Gradient panel shows Draw set to Lines and the selected point's color 2DD4BF, Opacity 100% and Spread 0%](/assets/uploads/vectorcraft/paint-with-freeform-gradients-lines.webp)
+![The teal water of the dusk lake with three points joined by a smooth curve, and a dashed line running from the selected last point toward the right side of the water. The Gradient panel shows Draw set to Lines and the selected point's color 2DD4BF, Opacity 100% and Spread 0%](https://media.craft.wiki/vectorcraft/paint-with-freeform-gradients-lines-83a63d5f289a.webp)
 
 ## Color a point
 
@@ -80,7 +80,7 @@ Click a point with the Gradient Tool to select it. The selected point's chip is 
 
 A popover opened by a double-click appears beside the selected shape where there is room, otherwise next to the point. Its **Swatches** tab and the Swatches panel give the point the swatch's color, so a later change to the swatch does not change the point.
 
-![The popover of the horizon point over the dusk sky, on the Color tab, with R 245, G 158, B 11 and hex F59E0B, Opacity 100% and Spread 35%. The amber point's chip sits above the popover, its dashed spread ring circles the glow, and the sky around it shows amber blending into violet and magenta](/assets/uploads/vectorcraft/paint-with-freeform-gradients-popover.webp)
+![The popover of the horizon point over the dusk sky, on the Color tab, with R 245, G 158, B 11 and hex F59E0B, Opacity 100% and Spread 35%. The amber point's chip sits above the popover, its dashed spread ring circles the glow, and the sky around it shows amber blending into violet and magenta](https://media.craft.wiki/vectorcraft/paint-with-freeform-gradients-popover-c737d42b77c3.webp)
 
 ## Spread a point's color
 

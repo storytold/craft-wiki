@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Select and transform
 subcategory: Transforming
-cover: /assets/uploads/vectorcraft/shape-tools.webp
+cover: https://media.craft.wiki/vectorcraft/shape-tools-26540d5f3f80.webp
 summary: Draw shapes, round their corners, and move, rotate, scale and reflect them.
 parent: workflows
 ---
@@ -26,7 +26,7 @@ Shortcuts are written for Windows and Linux first, then macOS. **Edit → Keyboa
    - With the Polygon or Star tool, press **Up Arrow** or **Down Arrow** to add or remove sides or points.
 4. To draw a shape at an exact size, click once without dragging. The tool's dialog opens. Type the values and click **OK**.
 
-![Six shapes in a row on a night sky, each labeled with the tool that drew it: a teal square (Rectangle), a coral rounded square (Rounded Rectangle), a sun-colored circle (Ellipse), a purple hexagon (Polygon), an amber star (Star) and a light blue line (Line). The Star tool is part way through dragging out the star with its two radii showing, and the status bar shows its keys](/assets/uploads/vectorcraft/shape-tools.webp)
+![Six shapes in a row on a night sky, each labeled with the tool that drew it: a teal square (Rectangle), a coral rounded square (Rounded Rectangle), a sun-colored circle (Ellipse), a purple hexagon (Polygon), an amber star (Star) and a light blue line (Line). The Star tool is part way through dragging out the star with its two radii showing, and the status bar shows its keys](https://media.craft.wiki/vectorcraft/shape-tools-26540d5f3f80.webp)
 
 | Tool | Key | A drag draws | Keys while dragging |
 |---|---|---|---|
@@ -104,7 +104,7 @@ The Line Segment, Arc, Spiral, grid and Flare tools show no hints in the status 
 | **Slope** | 50 | From −100 (**Concave**) to 100 (**Convex**) |
 | **Fill Arc** | Off | Gives the arc the current fill |
 
-![The Arc Segment Tool Options dialog over a dusk scene of violet and teal hills with a setting sun. Length X-Axis is 300 pt, Length Y-Axis is 120 pt, Type is Closed, Base Along is X Axis, the Slope slider sits at 60 toward Convex and Fill Arc is selected](/assets/uploads/vectorcraft/arc-options.webp)
+![The Arc Segment Tool Options dialog over a dusk scene of violet and teal hills with a setting sun. Length X-Axis is 300 pt, Length Y-Axis is 120 pt, Type is Closed, Base Along is X Axis, the Slope slider sits at 60 toward Convex and Fill Arc is selected](https://media.craft.wiki/vectorcraft/arc-options-9d12cd580d0a.webp)
 
 The **Spiral** dialog draws a spiral centered on the click:
 
@@ -128,7 +128,7 @@ The **Spiral** dialog draws a spiral centered on the click:
    - **X** and **C** lower and raise the skew of the vertical dividers (rectangular grid) or the concentric dividers (polar grid) by 10%.
 4. Release the mouse button. The next grid you drag uses the same dividers and skews.
 
-![The Evening Street scene: four indigo townhouses with lit amber and pale yellow windows against a violet-to-coral sky, a teal street and a coral streetlight glow. The Rectangular Grid tool is part way through a drag on the fourth house, with 4 horizontal and 3 vertical dividers previewed in blue and a W 238.81 pt, H 95.00 pt readout beside the pointer. The Properties panel is open](/assets/uploads/vectorcraft/grid-tool-facade.webp)
+![The Evening Street scene: four indigo townhouses with lit amber and pale yellow windows against a violet-to-coral sky, a teal street and a coral streetlight glow. The Rectangular Grid tool is part way through a drag on the fourth house, with 4 horizontal and 3 vertical dividers previewed in blue and a W 238.81 pt, H 95.00 pt readout beside the pointer. The Properties panel is open](https://media.craft.wiki/vectorcraft/grid-tool-facade-43e8736676d6.webp)
 
 Click once with a grid tool to open the **Rectangular Grid** or **Polar Grid** dialog, which draws a grid at the point you clicked. Double-click the tool in the toolbar to open **Rectangular Grid Tool Options** or **Polar Grid Tool Options**, which sets the values the tool uses next without drawing. Both dialogs start with a reference point locator that chooses which point of the grid goes on the click.
 
@@ -202,7 +202,7 @@ The **Transform** panel (**Window → Transform**, or **Shift+F8**) shows the pr
 | Ellipse | **Ellipse Properties** | **Pie Start Angle**, **Pie End Angle** and the **Invert Pie** button |
 | Polygon | **Polygon Properties** | **Sides**, **Angle**, **Corner**, **Corner Radius**, **Radius**, **Side Length** and the **Make Sides Equal** button |
 
-![A sunset postcard rectangle selected with its corner widgets showing inside each corner while one is dragged to round all four corners to a 48 px radius. The Transform panel shows Rectangle Properties with the Corner Radius field](/assets/uploads/vectorcraft/live-corners.webp)
+![A sunset postcard rectangle selected with its corner widgets showing inside each corner while one is dragged to round all four corners to a 48 px radius. The Transform panel shows Rectangle Properties with the Corner Radius field](https://media.craft.wiki/vectorcraft/live-corners-79d27bd00583.webp)
 
 :::note
 Stars and paths drawn with the Pen tool are not live shapes. To round their corners, select them with the Direct Selection tool (A), which shows a corner widget at each corner anchor.
@@ -268,7 +268,7 @@ The [Clipboard Handling](/apps/vectorcraft/preferences/#clipboard-handling) pref
 3. Type a value in a field and press **Enter**. Press **Alt+Enter** (**Option+Return** on macOS) to apply the value to a copy instead. Press **Ctrl+Enter** (**Cmd+Return** on macOS) in **W** or **H** to scale the other side in proportion.
 4. Press **Tab** to move to the next field and **Shift+Tab** to move back, one press for each field. The position and size fields run **X**, **W**, **Y**, **H**, and the **Constrain Width and Height Proportions** link comes after the fields.
 
-![The Rolling Hills scene: violet and teal hills drawn from closed arcs under a violet-to-coral sky, with the sun selected between the two front hills and its bounding box showing. The Transform panel, docked in its own group below the Properties, Layers and Libraries tabs, shows the sun at X 690 pt, Y 560 pt, W 170 pt and H 170 pt with Rotate and Shear at 0°, Ellipse Properties with Pie Start Angle 0° and Pie End Angle 360°, and Scale Corners and Scale Strokes & Effects cleared](/assets/uploads/vectorcraft/transform-panel.webp)
+![The Rolling Hills scene: violet and teal hills drawn from closed arcs under a violet-to-coral sky, with the sun selected between the two front hills and its bounding box showing. The Transform panel, docked in its own group below the Properties, Layers and Libraries tabs, shows the sun at X 690 pt, Y 560 pt, W 170 pt and H 170 pt with Rotate and Shear at 0°, Ellipse Properties with Pie Start Angle 0° and Pie End Angle 360°, and Scale Corners and Scale Strokes & Effects cleared](https://media.craft.wiki/vectorcraft/transform-panel-84ed5bee2bcc.webp)
 
 | Control | What it does |
 |---|---|
@@ -376,7 +376,7 @@ To make a rosette from one shape:
 3. Set the angle to 30°, select **Copy (make a transformed copy)**, and click **OK**. A rotated copy appears and is selected.
 4. Press **Ctrl+D** (**Cmd+D** on macOS) ten times. Each press adds one more rotated copy. After the tenth press, the rosette has twelve petals.
 
-![A rosette of twelve overlapping coral-to-magenta petals around an amber center on a dark indigo square artboard with lavender star dots. All twelve petals are selected with the Rotate tool active, and the Object menu, left of the artboard, is open on the Transform submenu with Transform Again highlighted and its shortcut Ctrl+D shown. The status bar shows the Rotate tool's hints](/assets/uploads/vectorcraft/transform-again.webp)
+![A rosette of twelve overlapping coral-to-magenta petals around an amber center on a dark indigo square artboard with lavender star dots. All twelve petals are selected with the Rotate tool active, and the Object menu, left of the artboard, is open on the Transform submenu with Transform Again highlighted and its shortcut Ctrl+D shown. The status bar shows the Rotate tool's hints](https://media.craft.wiki/vectorcraft/transform-again-485eef5cc221.webp)
 
 :::caution
 Transform Again repeats the last transform on whatever is selected now. If you change the selection between presses, the transform applies to the new selection.

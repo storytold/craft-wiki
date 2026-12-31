@@ -6,13 +6,13 @@ sidebar:
 type: guide
 category: Get started
 subcategory: Basics
-cover: /assets/uploads/vectorcraft/gs-window-tour.webp
+cover: https://media.craft.wiki/vectorcraft/gs-window-tour-2fdaab0f55ce.webp
 summary: Make a first badge, from a blank artboard to a PNG and an SVG.
 ---
 
 This guide takes you through a first project in about 15 minutes. You make a badge with a rounded gradient background, a faded logo, a circle, a star, a wavy line and a line of type, save it as a VectorCraft file and export it as a PNG and an SVG. The following image shows the badge you make in this guide, as exported to PNG.
 
-<img src="/assets/uploads/vectorcraft/gs-badge.webp" alt="The finished badge: a square with rounded corners and a gradient from deep violet at the top through coral to amber at the bottom, the VectorCraft dragon icon faded and filling it edge to edge, a white ring holding an orange red star outlined in white and the word Hello! in bold white letters, and a white wavy line below the ring" width="360" style="display: block; margin-inline: auto;" />
+<img src="https://media.craft.wiki/vectorcraft/gs-badge-abf60c7160fb.webp" alt="The finished badge: a square with rounded corners and a gradient from deep violet at the top through coral to amber at the bottom, the VectorCraft dragon icon faded and filling it edge to edge, a white ring holding an orange red star outlined in white and the word Hello! in bold white letters, and a white wavy line below the ring" width="360" style="display: block; margin-inline: auto;" />
 
 ## 1. Install VectorCraft
 
@@ -38,7 +38,7 @@ To return to the Home screen while documents are open, click the **Home** button
 
 The window has the same layout on every platform. The following screenshot shows the badge from this guide with the wavy line selected, and numbers the main areas of the window to match the list after it.
 
-![The VectorCraft window editing Badge.vectorcraft, with the white wave selected over the gradient background and ten numbered markers: 1 on the menu bar, 2 on the Control bar, 3 on the document tab, 4 beside the Tools panel, 5 on the white top-left corner of the artboard, 6 on the Contextual Task Bar under the wave, 7 on the column of panel icons below its last icon, 8 on the panel dock showing the Properties panel, 9 on the hint line and 10 on the status bar](/assets/uploads/vectorcraft/gs-window-tour.webp)
+![The VectorCraft window editing Badge.vectorcraft, with the white wave selected over the gradient background and ten numbered markers: 1 on the menu bar, 2 on the Control bar, 3 on the document tab, 4 beside the Tools panel, 5 on the white top-left corner of the artboard, 6 on the Contextual Task Bar under the wave, 7 on the column of panel icons below its last icon, 8 on the panel dock showing the Properties panel, 9 on the hint line and 10 on the status bar](https://media.craft.wiki/vectorcraft/gs-window-tour-2fdaab0f55ce.webp)
 
 1. **Menu bar**: holds the File, Edit, Object, Type, Select, Effect, View, Window and Help menus. The search button and the **Essentials** workspace menu are at its right end.
 2. **Control bar**: shows the fill, stroke, stroke weight, opacity and alignment of the selection. The Essentials workspace hides it; choose **Window → Control** to show it.
@@ -64,7 +64,7 @@ The new document opens with one 1080 × 1080 px artboard. Double-clicking a pres
 
 The following screenshot shows New Document the first time it opens, on the Print tab with the Letter card selected. After you create a document, New Document opens on the Recent tab.
 
-![The New Document window over the badge from this guide, open on the Print tab with the Letter card selected. Preset Details shows Untitled-1, 612 pt by 792 pt in Points, portrait orientation, 1 artboard, 0 pt bleed on every side and Transparent background contents, and Advanced Options shows CMYK Color, High (300 ppi) and Default](/assets/uploads/vectorcraft/gs-new-document.webp)
+![The New Document window over the badge from this guide, open on the Print tab with the Letter card selected. Preset Details shows Untitled-1, 612 pt by 792 pt in Points, portrait orientation, 1 artboard, 0 pt bleed on every side and Transparent background contents, and Advanced Options shows CMYK Color, High (300 ppi) and Default](https://media.craft.wiki/vectorcraft/gs-new-document-c8877c4ec2ef.webp)
 
 The tabs across the top are **Recent**, **Saved**, **Mobile**, **Web**, **Print**, **Film & Video**, **Art & Illustration**, **Branding** and **Social**. Choosing a card fills in **PRESET DETAILS**. The defaults in the following table are those of the Letter card on the Print tab.
 
@@ -103,7 +103,7 @@ The background is a square with rounded corners and a gradient fill, with a logo
 
 The following screenshot shows the logo after steps 7 and 8.
 
-![The badge background: a square with rounded corners and a gradient from deep violet at the top through coral to amber, and the VectorCraft dragon icon placed over it, faded and filling the square edge to edge, selected with its bounding box. The Properties panel shows the Group's Transform section with X and Y at 540 px and W and H at 1080 px, and the Appearance section with Opacity at 12%](/assets/uploads/vectorcraft/gs-place-logo.webp)
+![The badge background: a square with rounded corners and a gradient from deep violet at the top through coral to amber, and the VectorCraft dragon icon placed over it, faded and filling the square edge to edge, selected with its bounding box. The Properties panel shows the Group's Transform section with X and Y at 540 px and W and H at 1080 px, and the Appearance section with Opacity at 12%](https://media.craft.wiki/vectorcraft/gs-place-logo-2456ebc3e051.webp)
 
 An SVG logo is placed as a group of its paths, which you can edit like the rest of the artwork. [Fill, stroke and color](/apps/vectorcraft/fill-stroke-and-color/) covers gradients and opacity, and [Open and save files](/apps/vectorcraft/open-and-save-files/#place-a-file-instead-of-opening-it) covers the Place options.
 
@@ -121,7 +121,7 @@ New objects get a white fill and a 1 pt black stroke until you change them. The 
 
 The following screenshot shows the shapes and the pen path before any color is added.
 
-![The circle and star drawn with a white fill and a thin black stroke over the gradient background and the faded logo, and the Pen tool part way through the wave below the circle. The unfinished wave is filled white by the default fill and has a corner point, a smooth point at the crest, a smooth point in the trough with its handles, and the preview of the last segment with the magenta anchor guide label and its distance and angle readout. The hint line reads Click to add a corner point, Drag to add a smooth point, Click the first point to close, Enter to finish](/assets/uploads/vectorcraft/gs-shapes-and-path.webp)
+![The circle and star drawn with a white fill and a thin black stroke over the gradient background and the faded logo, and the Pen tool part way through the wave below the circle. The unfinished wave is filled white by the default fill and has a corner point, a smooth point at the crest, a smooth point in the trough with its handles, and the preview of the last segment with the magenta anchor guide label and its distance and angle readout. The hint line reads Click to add a corner point, Drag to add a smooth point, Click the first point to close, Enter to finish](https://media.craft.wiki/vectorcraft/gs-shapes-and-path-1b81e4d21bc1.webp)
 
 :::note
 Clicking the first point of a path with the Pen tool closes it. [Draw and edit paths](/apps/vectorcraft/draw-and-edit-paths/) covers the Pen, Curvature and Pencil tools in detail.
@@ -150,7 +150,7 @@ Each object has a fill (the inside) and a stroke (the outline). The Fill and Str
 5. Color the other objects the same way. In the example, the star has an Orange Red fill and a White stroke with a weight of `10`.
 6. Select the wave, set its fill to **[None]** and its stroke to White, and type a stroke weight of `14` in the **Stroke** field.
 
-![The badge with color: a white ring, an orange red star with a white stroke and a white wave over the gradient background and the faded logo. The star is selected, the Swatches panel is open beside the dock with White and Orange Red in its Recent Colors row, the Properties panel shows an Orange Red fill and a 10 pt white stroke, and the Contextual Task Bar shows Edit Path, Offset Path, Simplify and Duplicate](/assets/uploads/vectorcraft/gs-color.webp)
+![The badge with color: a white ring, an orange red star with a white stroke and a white wave over the gradient background and the faded logo. The star is selected, the Swatches panel is open beside the dock with White and Orange Red in its Recent Colors row, the Properties panel shows an Orange Red fill and a 10 pt white stroke, and the Contextual Task Bar shows Edit Path, Offset Path, Simplify and Duplicate](https://media.craft.wiki/vectorcraft/gs-color-de744b916bc0.webp)
 
 You can also color a selected object from the **Appearance** section of the Properties panel: click the **Fill** or **Stroke** swatch there and pick a color.
 
@@ -176,7 +176,7 @@ To go back several steps at once, choose **Window → History**. The History pan
 4. In the **Character** section of the Properties panel, choose a bold style and a size of `110 pt`, and set the fill to White.
 5. Drag the type to center it under the star.
 
-![The word Hello! in bold white letters inside the white ring, below the star, selected. The Properties panel shows Transform, Character set to Source Sans 3 Bold at 110 pt, Paragraph, Appearance with a white fill, and Align, and the Contextual Task Bar offers Create Outlines and Convert To Area Type](/assets/uploads/vectorcraft/gs-type.webp)
+![The word Hello! in bold white letters inside the white ring, below the star, selected. The Properties panel shows Transform, Character set to Source Sans 3 Bold at 110 pt, Paragraph, Appearance with a white fill, and Align, and the Contextual Task Bar offers Create Outlines and Convert To Area Type](https://media.craft.wiki/vectorcraft/gs-type-835a6168e2a7.webp)
 
 :::tip
 Dragging with the Type tool, instead of clicking, draws a frame for area type that wraps inside it. [Add and style type](/apps/vectorcraft/add-and-style-type/) covers area type, type on a path and the Character and Paragraph panels.
@@ -190,7 +190,7 @@ Objects stack in the order you draw or place them, so the last one is in front. 
 2. Choose **Object → Group** (**Ctrl+G**, or **Cmd+G** on macOS). The three objects now move and scale together.
 3. Choose the **Layers** tab in the panel dock. **Layer 1** lists the group, the wave, the logo and the rounded rectangle.
 
-![The badge with the circle, star and type selected as one group. The Layers tab of the panel dock lists Layer 1 with Group, Path, vectorcraft.svg and Rounded Rectangle rows, each with a thumbnail and a visibility eye, and the Group row is highlighted](/assets/uploads/vectorcraft/gs-group-layers.webp)
+![The badge with the circle, star and type selected as one group. The Layers tab of the panel dock lists Layer 1 with Group, Path, vectorcraft.svg and Rounded Rectangle rows, each with a thumbnail and a visibility eye, and the Group row is highlighted](https://media.craft.wiki/vectorcraft/gs-group-layers-da7998c3eaea.webp)
 
 To change the stacking order, select an object and choose a command from **Object → Arrange**:
 
@@ -219,7 +219,7 @@ VectorCraft keeps recovery copies of unsaved work in the background. If it close
 3. Press **Export…**, choose a folder and a file name, and save.
 4. In **PNG Options**, check the settings and press **Export**.
 
-![The Export As dialog over the badge, with Format set to PNG, Use Artboards turned on with All selected, a note that each artboard is written to its own file named after the document and the artboard, and the Cancel and Export… buttons](/assets/uploads/vectorcraft/gs-export-as.webp)
+![The Export As dialog over the badge, with Format set to PNG, Use Artboards turned on with All selected, a note that each artboard is written to its own file named after the document and the artboard, and the Cancel and Export… buttons](https://media.craft.wiki/vectorcraft/gs-export-as-ac49a68f4748.webp)
 
 | PNG option | Default | What it sets |
 |---|---|---|
@@ -281,7 +281,7 @@ When the active tool has no hints of its own, the hint line shows the shortcut t
 
 The following screenshot shows four artboards made with tools that the guides cover: Pathfinder, Gradient Mesh, Repeat and Envelope Distort.
 
-![The Dusk Showcase document in the dark theme with four square artboards: 01 Pathfinder with an amber crescent moon, yellow stars and violet hills on a night sky; 02 Gradient Mesh with glowing magenta, cyan and violet spheres; 03 Repeat with a radial teal and yellow flower; and 04 Envelope with the word WARP arched over coral, amber and teal stripes. Nothing is selected, the Properties panel shows the Document section with Units, Document Setup and Edit Artboards, and the status bar shows 1 Pathfinder in the artboard navigator](/assets/uploads/vectorcraft/artboards.webp)
+![The Dusk Showcase document in the dark theme with four square artboards: 01 Pathfinder with an amber crescent moon, yellow stars and violet hills on a night sky; 02 Gradient Mesh with glowing magenta, cyan and violet spheres; 03 Repeat with a radial teal and yellow flower; and 04 Envelope with the word WARP arched over coral, amber and teal stripes. Nothing is selected, the Properties panel shows the Document section with Units, Document Setup and Edit Artboards, and the status bar shows 1 Pathfinder in the artboard navigator](https://media.craft.wiki/vectorcraft/artboards-7b6a46aeaf47.webp)
 
 Each step of this guide has a guide of its own:
 

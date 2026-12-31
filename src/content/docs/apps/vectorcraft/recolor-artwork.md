@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Color and paint
 subcategory: Color
-cover: /assets/uploads/vectorcraft/recolor-artwork-assign.webp
+cover: https://media.craft.wiki/vectorcraft/recolor-artwork-assign-0c63a6354c4c.webp
 summary: Change every color of finished artwork in one dialog.
 parent: workflows
 ---
@@ -65,7 +65,7 @@ The **Assign** tab lists the art's colors in rows. Each row shows its current co
 5. Watch the canvas. With **Preview** on, the art shows the new colors as you change them.
 6. Click **OK** to keep the new colors, or **Cancel** to leave the art as it was.
 
-![The Recolor Artwork dialog on the Assign tab over the Harbor Lights poster, with the violet and coral rows set to two teals and the amber row excluded by a dashed arrow. The RGB sliders show 13, 148 and 136 for the selected row, and the preview sky runs from deep violet to teal.](/assets/uploads/vectorcraft/recolor-artwork-assign.webp)
+![The Recolor Artwork dialog on the Assign tab over the Harbor Lights poster, with the violet and coral rows set to two teals and the amber row excluded by a dashed arrow. The RGB sliders show 13, 148 and 136 for the selected row, and the preview sky runs from deep violet to teal.](https://media.craft.wiki/vectorcraft/recolor-artwork-assign-0c63a6354c4c.webp)
 
 Three buttons under the rows act on all the rows at once:
 
@@ -115,7 +115,7 @@ The **Edit** tab shows the new colors of the rows that are not excluded as marke
 4. Drag a marker to change its color. Drag the **Brightness** slider under the wheel to change the brightness of the base color.
 5. Click **OK**.
 
-![The Recolor Artwork dialog on the Edit tab with Harmony Rules set to Triad, and three markers spaced evenly around the smooth color wheel, the pink base marker the largest. The Harbor Lights poster beside it shows a blue sky, a pink sun and a green sea.](/assets/uploads/vectorcraft/recolor-artwork-edit-wheel.webp)
+![The Recolor Artwork dialog on the Edit tab with Harmony Rules set to Triad, and three markers spaced evenly around the smooth color wheel, the pink base marker the largest. The Harbor Lights poster beside it shows a blue sky, a pink sun and a green sea.](https://media.craft.wiki/vectorcraft/recolor-artwork-edit-wheel-1150489d99cd.webp)
 
 The link button at the right end of the **Harmony Rules** line sets how markers move. It is on when the dialog opens.
 
@@ -150,7 +150,7 @@ Global Adjust changes every new color at once, by the same amount.
 
 At 0% a slider leaves the colors as they are. The amounts stay in effect when you switch **Color Mode** back to a color model to edit a single row. Excluded rows do not change.
 
-![The Recolor Artwork dialog on the Edit tab with Color Mode set to Global Adjust, Saturation at -20%, Temperature at 35%, and Brightness and Luminosity at 0%. The Harbor Lights poster beside it shows a softer, warmer violet sky and teal sea.](/assets/uploads/vectorcraft/recolor-artwork-global-adjust.webp)
+![The Recolor Artwork dialog on the Edit tab with Color Mode set to Global Adjust, Saturation at -20%, Temperature at 35%, and Brightness and Luminosity at 0%. The Harbor Lights poster beside it shows a softer, warmer violet sky and teal sea.](https://media.craft.wiki/vectorcraft/recolor-artwork-global-adjust-f2729ad0f009.webp)
 
 ## Recolor with a preset or a library
 
@@ -174,7 +174,7 @@ You can also pick the same setups from the **Preset** menu at the top of the dia
 
 When a new color comes from a library, the art takes that swatch itself. A spot color stays a spot color, and the swatch is added to the document's swatches.
 
-![The Recolor Artwork dialog with Preset set to 2 Color Job and Limit to Library set to Document Swatches, merging eight current colors into one teal row and three violets into one violet row. The Harbor Lights poster in the preview shows tints of teal and violet.](/assets/uploads/vectorcraft/recolor-artwork-two-color-job.webp)
+![The Recolor Artwork dialog with Preset set to 2 Color Job and Limit to Library set to Document Swatches, merging eight current colors into one teal row and three violets into one violet row. The Harbor Lights poster in the preview shows tints of teal and violet.](https://media.craft.wiki/vectorcraft/recolor-artwork-two-color-job-eb9ad07e74d2.webp)
 
 ## Save the new colors as a color group
 

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Connect and share
 summary: Pick a network mode and reach a guest's SSH or web server from your computer.
-cover: /assets/uploads/boxcraft/port-forwarding.webp
+cover: https://media.craft.wiki/boxcraft/port-forwarding-1f79e0deda94.webp
 parent: workflows
 ---
 
@@ -18,7 +18,7 @@ A new machine uses NAT: the guest can reach the internet through your computer, 
 2. Open **Settings** (**Ctrl+S**, or **⌘S** on a Mac) and choose **Network**.
 3. Pick a mode, then choose **Save changes**.
 
-![The Network category of Machine settings with the modes Disconnected, NAT, Host-only, Internal, Bridged and Named network, the network card choice, and a Port forwarding section that lists two rules](/assets/uploads/boxcraft/settings-network.webp)
+![The Network category of Machine settings with the modes Disconnected, NAT, Host-only, Internal, Bridged and Named network, the network card choice, and a Port forwarding section that lists two rules](https://media.craft.wiki/boxcraft/settings-network-68f742842063.webp)
 
 | Mode | What the guest reaches |
 | --- | --- |
@@ -45,7 +45,7 @@ A rule connects a port on your computer to a port in the guest. This example for
 6. Choose **Add rule** again for the web server: **TCP**, `8080` and `80`.
 7. Choose **Save rules**.
 
-![The Port forwarding page of a machine with two TCP rules: 127.0.0.1 port 2222 to guest port 22, and 127.0.0.1 port 8080 to guest port 80. Below them are Add rule, the count 2 of 32 rules, Save rules and Cancel](/assets/uploads/boxcraft/port-forwarding.webp)
+![The Port forwarding page of a machine with two TCP rules: 127.0.0.1 port 2222 to guest port 22, and 127.0.0.1 port 8080 to guest port 80. Below them are Add rule, the count 2 of 32 rules, Save rules and Cancel](https://media.craft.wiki/boxcraft/port-forwarding-1f79e0deda94.webp)
 
 | Rule part | Allowed values |
 | --- | --- |

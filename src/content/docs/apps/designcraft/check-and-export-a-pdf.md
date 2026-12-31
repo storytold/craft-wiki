@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Check and export
 summary: Fix what Preflight finds, then export a PDF with the right preset, marks and bleed.
-cover: /assets/uploads/designcraft/preflight.webp
+cover: https://media.craft.wiki/designcraft/preflight-567615e9a30c.webp
 parent: workflows
 ---
 
@@ -27,7 +27,7 @@ Click the count and choose **Preflight Panel…** to open the panel. It is also 
 
 The top line of the panel counts the errors and the warnings. Below it, each problem has its own line with the page it is on.
 
-![A newsletter spread with the Preflight panel open at the bottom right. The panel reads 1 errors, 1 warnings, then Overset text: 93 characters on page 4 and spring-cover.png: effective 88 ppi, under 150, on page 3. The status bar shows a red light and 1 error](/assets/uploads/designcraft/preflight.webp)
+![A newsletter spread with the Preflight panel open at the bottom right. The panel reads 1 errors, 1 warnings, then Overset text: 93 characters on page 4 and spring-cover.png: effective 88 ppi, under 150, on page 3. The status bar shows a red light and 1 error](https://media.craft.wiki/designcraft/preflight-567615e9a30c.webp)
 
 - An **error** is marked with a round symbol. Errors mean the export would be missing something or look wrong, such as text that doesn't fit its frame.
 - A **warning** is marked with a triangle. Warnings are worth a look but may be fine for your job, such as a picture with a low resolution in a document for the screen.
@@ -60,7 +60,7 @@ See [Place and fit pictures](/apps/designcraft/place-and-fit-pictures/#check-the
 4. Change any other setting you need. The table below lists the sections.
 5. Click **OK**, then choose where to save the file.
 
-![The Export PDF dialog over the spread. Its General section has Preset set to Desktop Printing, Page Range all and a Spreads checkbox. The Compression section below starts with Color Images: Downsampling Bicubic, Resolution 300 ppi, For images above 450 ppi, Compression Automatic and Image Quality Maximum, followed by Grayscale Images](/assets/uploads/designcraft/export-pdf.webp)
+![The Export PDF dialog over the spread. Its General section has Preset set to Desktop Printing, Page Range all and a Spreads checkbox. The Compression section below starts with Color Images: Downsampling Bicubic, Resolution 300 ppi, For images above 450 ppi, Compression Automatic and Image Quality Maximum, followed by Grayscale Images](https://media.craft.wiki/designcraft/export-pdf-2e92ac501b1f.webp)
 
 The dialog is one list of sections. Scroll down to reach the later ones.
 

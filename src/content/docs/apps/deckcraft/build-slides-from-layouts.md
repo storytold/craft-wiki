@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Build slides
 summary: Add slides, pick a layout, fill its placeholders and group slides into sections.
-cover: /assets/uploads/deckcraft/layouts-gallery.webp
+cover: https://media.craft.wiki/deckcraft/layouts-gallery-4deb55a16c28.webp
 parent: workflows
 ---
 
@@ -24,7 +24,7 @@ The new slide comes after the selected one. On a Mac, use **⌘** in place of **
 
 Below the gallery, the same menu has **Duplicate Selected Slides**, which makes a copy of the slides selected in the thumbnails.
 
-![A new slide with the Two Content layout: a title placeholder reading Click to add title above two side-by-side text placeholders reading Click to add text, with the slide selected in the thumbnails](/assets/uploads/deckcraft/layouts-placeholders.webp)
+![A new slide with the Two Content layout: a title placeholder reading Click to add title above two side-by-side text placeholders reading Click to add text, with the slide selected in the thumbnails](https://media.craft.wiki/deckcraft/layouts-placeholders-c00868102b75.webp)
 
 In a text placeholder, each paragraph is a bullet. Press **Tab** at the start of a paragraph to move it one list level in, and **Shift+Tab** to move it back out.
 
@@ -36,7 +36,7 @@ In a text placeholder, each paragraph is a bullet. Press **Tab** at the start of
 
 The text you already typed moves into the matching placeholders of the new layout.
 
-![The Layout gallery open on the Home tab over slide 2, with eleven layouts shown as outlines, from Title Slide and Title and Content to Vertical Title and Text](/assets/uploads/deckcraft/layouts-gallery.webp)
+![The Layout gallery open on the Home tab over slide 2, with eleven layouts shown as outlines, from Title Slide and Title and Content to Vertical Title and Text](https://media.craft.wiki/deckcraft/layouts-gallery-4deb55a16c28.webp)
 
 The built-in theme has these layouts:
 

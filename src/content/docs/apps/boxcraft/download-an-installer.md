@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Set up machines
 summary: Pick a verified installer from the catalog and start a machine from it.
-cover: /assets/uploads/boxcraft/catalog.webp
+cover: https://media.craft.wiki/boxcraft/catalog-7be269cd27f9.webp
 parent: workflows
 ---
 
@@ -16,7 +16,7 @@ BoxCraft has a built-in catalog of operating system installers. This guide shows
 
 Choose **Download ISO** in the toolbar, **File › Download ISO…**, or press **Ctrl+D** (**⌘D** on a Mac). The **New virtual machine** form has the same button, and the **Get started** page calls it **Download an OS**.
 
-![The Download an operating system page listing popular installers for this computer in two columns, each with its architecture, size, source site and a Download or Open page button](/assets/uploads/boxcraft/catalog.webp)
+![The Download an operating system page listing popular installers for this computer in two columns, each with its architecture, size, source site and a Download or Open page button](https://media.craft.wiki/boxcraft/catalog-7be269cd27f9.webp)
 
 Each row names the installer, its architecture, its size and the site it comes from.
 

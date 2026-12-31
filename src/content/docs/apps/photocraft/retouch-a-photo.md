@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Select and retouch
 summary: Remove spots and unwanted objects, and lighten or darken small areas.
-cover: /assets/uploads/photocraft/guide-retouch-after.webp
+cover: https://media.craft.wiki/photocraft/guide-retouch-after-0d5cfd3424ee.webp
 parent: workflows
 ---
 
@@ -41,9 +41,9 @@ The healing tools share the **J** key, and the stamps share **S**. Press **Shift
 2. Press **[** or **]** until the brush is a little larger than the mark. The size shows at the left of the options bar.
 3. Click the mark. For a scratch or a wire, paint along it.
 
-![The harbor sample image, flattened to one Background layer, with three dark round specks: one in the sky, one on the water at the right and one at the lower left. The Spot Healing Brush Tool is active, and the options bar shows Type set to Content-Aware](/assets/uploads/photocraft/guide-retouch-before.webp)
+![The harbor sample image, flattened to one Background layer, with three dark round specks: one in the sky, one on the water at the right and one at the lower left. The Spot Healing Brush Tool is active, and the options bar shows Type set to Content-Aware](https://media.craft.wiki/photocraft/guide-retouch-before-bb4a25894810.webp)
 
-![The same image after one click of the Spot Healing Brush Tool on each speck. The three specks are gone, and the sky and water continue smoothly where they were](/assets/uploads/photocraft/guide-retouch-after.webp)
+![The same image after one click of the Spot Healing Brush Tool on each speck. The three specks are gone, and the sky and water continue smoothly where they were](https://media.craft.wiki/photocraft/guide-retouch-after-0d5cfd3424ee.webp)
 
 **Type** in the options bar sets how the repair is made: **Content-Aware** (the default), **Create Texture** or **Proximity Match**. If one leaves a smudge, press **Ctrl+Z** and try another, or try a smaller brush.
 

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Present and share
 summary: Set slide transitions, then animate shapes and order them in the Animation Pane.
-cover: /assets/uploads/deckcraft/animation-pane.webp
+cover: https://media.craft.wiki/deckcraft/animation-pane-37eaeaf4260b.webp
 parent: workflows
 ---
 
@@ -19,7 +19,7 @@ This guide shows how to add motion to a presentation. A transition plays when a 
 3. Click **Effect Options** to choose a direction or variant, if the transition has any.
 4. Click **Preview** to watch it.
 
-![The Transitions tab with Push selected in the gallery for slide 2 and the Effect Options menu open, listing From Bottom, From Top, From Right and From Left. To the right are the Sound list, the Duration box, the On Mouse Click and After boxes, and Apply To All](/assets/uploads/deckcraft/transition-options.webp)
+![The Transitions tab with Push selected in the gallery for slide 2 and the Effect Options menu open, listing From Bottom, From Top, From Right and From Left. To the right are the Sound list, the Duration box, the On Mouse Click and After boxes, and Apply To All](https://media.craft.wiki/deckcraft/transition-options-f075bf6f6235.webp)
 
 A slide that has a transition or an animation has a small star under its number in the thumbnails.
 
@@ -69,7 +69,7 @@ Select the animated shape and use the boxes on the right of the **Animations** t
 
 Click **Animation Pane** on the **Animations** tab. The pane lists the slide's animations in the order they play. Each row has the shape's name and a bar that shows when the effect starts and ends, over a scale in seconds. A number marks each animation that waits for a click.
 
-![The Animations tab with the Animation Pane open beside slide 4. The pane lists four animations, three rectangles and a star, each with a short green bar placed one after another on a scale from 0 to 2 seconds. The second row is highlighted and the matching shape is selected on the slide](/assets/uploads/deckcraft/animation-pane.webp)
+![The Animations tab with the Animation Pane open beside slide 4. The pane lists four animations, three rectangles and a star, each with a short green bar placed one after another on a scale from 0 to 2 seconds. The second row is highlighted and the matching shape is selected on the slide](https://media.craft.wiki/deckcraft/animation-pane-37eaeaf4260b.webp)
 
 - The row of the shape that is selected on the slide is highlighted.
 - **Play From** plays the animations starting at the selected row.

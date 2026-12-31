@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Edit and arrange
 summary: Split, move, trim, duplicate and mute clips.
-cover: /assets/uploads/soundcraft/edit-clips-separate.webp
+cover: https://media.craft.wiki/soundcraft/edit-clips-separate-ca0b71b8c248.webp
 parent: workflows
 ---
 
@@ -36,7 +36,7 @@ The demo song's grid is a sixteenth note.
 
 SoundCraft cuts the clips on that track at both ends of the selection. The part between the cuts becomes a clip of its own, and the **Clips** list on the right gains an entry for it. An end of the selection that already sits on a clip boundary needs no cut.
 
-![The Edit window in Grid mode with the Selector tool. On the Bass track, the two bars from bar 7 to bar 9 are selected and form a clip of their own between two other Bass clips, and the counter shows Start 7|1|000 and End 9|1|000](/assets/uploads/soundcraft/edit-clips-separate.webp)
+![The Edit window in Grid mode with the Selector tool. On the Bass track, the two bars from bar 7 to bar 9 are selected and form a clip of their own between two other Bass clips, and the counter shows Start 7|1|000 and End 9|1|000](https://media.craft.wiki/soundcraft/edit-clips-separate-ca0b71b8c248.webp)
 
 To join the pieces again, select across the cut and choose **Edit › Heal Separation** (**⌘H**). **⌘Z** undoes any edit.
 
@@ -55,7 +55,7 @@ Both commands work on the selection, so they suit a selected clip as well as a r
 2. Choose **Edit › Duplicate** (**⌘D**) to put one copy directly after the selection. The copy replaces whatever was in that place on the track.
 3. For several copies in a row, choose **Edit › Repeat...** (**⌥R**), enter how many **times**, and click **OK**.
 
-![The Repeat dialog over the Edit window, with a field that reads 2.0 times and Cancel and OK buttons, while a two-bar Bass clip is selected](/assets/uploads/soundcraft/edit-clips-repeat.webp)
+![The Repeat dialog over the Edit window, with a field that reads 2.0 times and Cancel and OK buttons, while a two-bar Bass clip is selected](https://media.craft.wiki/soundcraft/edit-clips-repeat-4b248f2e4de0.webp)
 
 ## Mute a clip
 

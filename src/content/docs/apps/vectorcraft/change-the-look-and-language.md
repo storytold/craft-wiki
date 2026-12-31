@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Customize and extend
 subcategory: Workspace
-cover: /assets/uploads/vectorcraft/change-the-look-and-language-brightness.webp
+cover: https://media.craft.wiki/vectorcraft/change-the-look-and-language-brightness-308d2b9e772a.webp
 summary: Set the brightness, colors, size and language of the interface.
 parent: workflows
 ---
@@ -29,7 +29,7 @@ This guide covers the settings on the **User Interface** page of Preferences: th
 4. With **Modern**, choose an **Accent Color**: **Coral** (the default), **Blue**, **Violet**, **Green**, **Amber** or **Pink**. The accent color marks controls that are on, chosen or focused, such as a checked box, the selected page in a list and the **OK** button. While **Color Scheme** is **Classic**, **Accent Color** is dimmed.
 5. Click **OK**. The window is redrawn in the new brightness and colors.
 
-![The Preferences dialog on the User Interface page, moved to the left over a dusk scene so that a red and white lighthouse on a teal cliff shows beside it. Brightness is set to Medium Light, Color Scheme Modern, Accent Color Violet and Canvas Color Match User Interface Brightness, and the Language list shows Auto. The window behind is drawn in the light gray Medium Light interface, with the selected page and the OK button in violet](/assets/uploads/vectorcraft/change-the-look-and-language-brightness.webp)
+![The Preferences dialog on the User Interface page, moved to the left over a dusk scene so that a red and white lighthouse on a teal cliff shows beside it. Brightness is set to Medium Light, Color Scheme Modern, Accent Color Violet and Canvas Color Match User Interface Brightness, and the Language list shows Auto. The window behind is drawn in the light gray Medium Light interface, with the selected page and the OK button in violet](https://media.craft.wiki/vectorcraft/change-the-look-and-language-brightness-308d2b9e772a.webp)
 
 Switching workspaces does not change the brightness. On macOS you can also change the brightness from the **Appearance** menu (see [On macOS: the Language and Appearance menus](#on-macos-the-language-and-appearance-menus)).
 
@@ -52,7 +52,7 @@ The canvas color is the color of the area around the artboards.
 
 **Canvas Color** does not change the color of the artboards or of the artwork.
 
-![VectorCraft in Dark brightness with the Classic color scheme: neutral gray panels, a dark gray canvas around a harbor poster at dusk, taller document tabs, and the group names Select, Shapes, Draw, Modify, Type, Navi... (cut short) and Color above the tools. The sailboat is selected with blue handles, with the Contextual Task Bar below it](/assets/uploads/vectorcraft/change-the-look-and-language-classic.webp)
+![VectorCraft in Dark brightness with the Classic color scheme: neutral gray panels, a dark gray canvas around a harbor poster at dusk, taller document tabs, and the group names Select, Shapes, Draw, Modify, Type, Navi... (cut short) and Color above the tools. The sailboat is selected with blue handles, with the Contextual Task Bar below it](https://media.craft.wiki/vectorcraft/change-the-look-and-language-classic-c77ad5ad0267.webp)
 
 ## Make the interface larger or smaller
 
@@ -63,7 +63,7 @@ The canvas color is the color of the area around the artboards.
 3. Turn on **Scale Cursor Proportional to UI** to make the tool cursors grow and shrink with the scale. While it is off (the default), the tool cursors keep their size.
 4. Click **OK**.
 
-![The User Interface page drawn at a scale of 1.25, moved to the right so that a garden scene at dusk shows beside it: a starry purple sky, green hills and a coral fence with yellow flowers. The Scale slider is at 1.25 and Scale Cursor Proportional to UI is turned on. The menu bar, tools, document tab and dialog are larger than at the default scale](/assets/uploads/vectorcraft/change-the-look-and-language-scale.webp)
+![The User Interface page drawn at a scale of 1.25, moved to the right so that a garden scene at dusk shows beside it: a starry purple sky, green hills and a coral fence with yellow flowers. The Scale slider is at 1.25 and Scale Cursor Proportional to UI is turned on. The menu bar, tools, document tab and dialog are larger than at the default scale](https://media.craft.wiki/vectorcraft/change-the-look-and-language-scale-5e6eaf62bf9a.webp)
 
 ## Choose how tabs, tools and panels behave
 
@@ -113,7 +113,7 @@ For example, start VectorCraft with `VECTORCRAFT_TITLEBAR=desktop vectorcraft`. 
 
 The panels in the **Window** menu are listed alphabetically by their names in the interface language. The same goes for the **Window → Type** submenu and for **Window → Brush Libraries**, **Graphic Style Libraries**, **Swatch Libraries** and **Symbol Libraries**. Accented letters sort with their plain letters, so in Polish **Łącza** (Links) sorts under L. When you change the language, the order changes with it.
 
-![VectorCraft in German with the Fenster (Window) menu open over a night market street at dusk. Neues Fenster, Anordnen and Arbeitsbereich are at the top, followed by Steuerung, Hilfeleiste, Kontextbezogene Taskleiste, Werkzeuge and Werkzeugleisten, then the panels in German alphabetical order from 3D und Materialien, Aktionen and Angleichen down to Musteroptionen](/assets/uploads/vectorcraft/change-the-look-and-language-language.webp)
+![VectorCraft in German with the Fenster (Window) menu open over a night market street at dusk. Neues Fenster, Anordnen and Arbeitsbereich are at the top, followed by Steuerung, Hilfeleiste, Kontextbezogene Taskleiste, Werkzeuge and Werkzeugleisten, then the panels in German alphabetical order from 3D und Materialien, Aktionen and Angleichen down to Musteroptionen](https://media.craft.wiki/vectorcraft/change-the-look-and-language-language-e4489a2e7f1b.webp)
 
 The interface language does not change the language of the text in your documents. To set the language used for spelling and hyphenation, and to set type in other scripts, see [Set type for other languages](/apps/vectorcraft/set-type-for-other-languages/).
 

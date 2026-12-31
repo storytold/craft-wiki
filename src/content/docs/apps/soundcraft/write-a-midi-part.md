@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: MIDI and instruments
 summary: Add an instrument track and write notes for it.
-cover: /assets/uploads/soundcraft/midi-editor.webp
+cover: https://media.craft.wiki/soundcraft/midi-editor-f44291f5dd02.webp
 parent: workflows
 ---
 
@@ -28,7 +28,7 @@ The track starts with the **Subtractive Synth** as its instrument.
 3. Open **Built-in** and choose **Subtractive Synth**, **Drum Synth** or **Sampler**. **CLAP** and **VST3** list instrument plugins installed on your computer, and **Search instruments...** finds one by name.
 4. To shape the sound, choose **Track › Instrument › Edit Parameters...**. A window opens with a slider for each setting. For the Subtractive Synth these include the two oscillators, **Cutoff**, **Resonance** and the amp and filter envelopes.
 
-![The Mix window with the Track menu open on Instrument. The submenu has a Search instruments field, the current instrument Subtractive Synth, Edit Parameters, and the Built-in, CLAP and VST3 submenus. A new instrument track called Arp is selected in the track list](/assets/uploads/soundcraft/midi-instrument-menu.webp)
+![The Mix window with the Track menu open on Instrument. The submenu has a Search instruments field, the current instrument Subtractive Synth, Edit Parameters, and the Built-in, CLAP and VST3 submenus. A new instrument track called Arp is selected in the track list](https://media.craft.wiki/soundcraft/midi-instrument-menu-fbc7919e4150.webp)
 
 ## Make a MIDI clip
 
@@ -50,7 +50,7 @@ The clip is as long as the selection. With no range selected, it is one bar long
 | Move the selected notes | Press the arrow keys |
 | Remove the selected notes | Press **Delete** |
 
-![The Edit window with the MIDI Editor open under the tracks. It shows the Arp clip's 16 notes as an arpeggio that rises and falls twice, a piano keyboard at the left with C3 and C4 labeled, a Velocity lane with one bar per note, and the buttons Quantize, Vel +10, Vel −10 and Legato](/assets/uploads/soundcraft/midi-editor.webp)
+![The Edit window with the MIDI Editor open under the tracks. It shows the Arp clip's 16 notes as an arpeggio that rises and falls twice, a piano keyboard at the left with C3 and C4 labeled, a Velocity lane with one bar per note, and the buttons Quantize, Vel +10, Vel −10 and Legato](https://media.craft.wiki/soundcraft/midi-editor-f44291f5dd02.webp)
 
 Four buttons at the top right of the editor change the notes: **Quantize**, **Vel +10**, **Vel −10** and **Legato**.
 

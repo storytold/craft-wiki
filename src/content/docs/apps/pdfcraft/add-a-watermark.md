@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Edit pages
 summary: Put a word such as DRAFT across every page, and change or remove it later.
-cover: /assets/uploads/pdfcraft/watermark-result.webp
+cover: https://media.craft.wiki/pdfcraft/watermark-result-8bb632390a91.webp
 parent: workflows
 ---
 
@@ -22,7 +22,7 @@ A watermark is text or a picture printed across a page, often a word such as DRA
 
 With the settings as they come, the word is gray, half transparent, turned 45 degrees, and sized to fill the page.
 
-![The Add Watermark window with DRAFT typed in the Text box. Fit to page is ticked, the rotation is 45, the opacity is 50%, and Appear on top of page is selected. A small preview at the bottom left shows the word across page 3](/assets/uploads/pdfcraft/watermark-dialog.webp)
+![The Add Watermark window with DRAFT typed in the Text box. Fit to page is ticked, the rotation is 45, the opacity is 50%, and Appear on top of page is selected. A small preview at the bottom left shows the word across page 3](https://media.craft.wiki/pdfcraft/watermark-dialog-6d9fc431457e.webp)
 
 ## Adjust the watermark
 
@@ -39,7 +39,7 @@ With the settings as they come, the word is gray, half transparent, turned 45 de
 
 The line under the preview, such as **Applies to 6 pages**, confirms the page range. Clear **Preview** if you don't need the small picture.
 
-![A page of the sample handbook with the word DRAFT in large pale gray letters running diagonally across it, over the text](/assets/uploads/pdfcraft/watermark-result.webp)
+![A page of the sample handbook with the word DRAFT in large pale gray letters running diagonally across it, over the text](https://media.craft.wiki/pdfcraft/watermark-result-8bb632390a91.webp)
 
 ## Use a picture instead of text
 

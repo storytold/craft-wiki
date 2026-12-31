@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Analyze data
 summary: Sort by several columns and show only the rows you need.
-cover: /assets/uploads/gridcraft/sort-dialog.webp
+cover: https://media.craft.wiki/gridcraft/sort-dialog-ebe915c8c389.webp
 parent: workflows
 ---
 
@@ -37,7 +37,7 @@ The same commands are in **Home › Sort & Filter**, and in the menu that opens 
 4. Click **Add Level**, and in the new **Then by** row choose the next column and its direction.
 5. Choose **OK**.
 
-![The Sort dialog beside a list of orders, with two levels: Sort by Region, on Cell Values, A to Z, then by Total, on Cell Values, Largest to Smallest. My list has headers is selected](/assets/uploads/gridcraft/sort-dialog.webp)
+![The Sort dialog beside a list of orders, with two levels: Sort by Region, on Cell Values, A to Z, then by Total, on Cell Values, Largest to Smallest. My list has headers is selected](https://media.craft.wiki/gridcraft/sort-dialog-ebe915c8c389.webp)
 
 Rows are sorted by the first level. Rows with the same value there are sorted by the next level.
 
@@ -59,7 +59,7 @@ If a sort isn't what you wanted, press **Ctrl+Z** (**⌘Z** on a Mac) to put the
 4. Clear the check boxes of the values to hide. **(Select All)** selects or clears all of them. In a long list, type in **Search** to narrow the values.
 5. Choose **Apply**.
 
-![The filter menu of the Region column open over a sorted list: Sort Ascending and Sort Descending at the top, then a Search box and check boxes for Select All, East, North, South and West with only North and South selected, and the Clear Filter and Apply buttons](/assets/uploads/gridcraft/filter-menu.webp)
+![The filter menu of the Region column open over a sorted list: Sort Ascending and Sort Descending at the top, then a Search box and check boxes for Select All, East, North, South and West with only North and South selected, and the Clear Filter and Apply buttons](https://media.craft.wiki/gridcraft/filter-menu-5783f1752581.webp)
 
 Rows that don't match are hidden, and their row numbers are skipped at the left of the sheet. You can filter by more than one column: a row shows only when it passes every filter.
 

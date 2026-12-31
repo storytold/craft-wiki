@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Files and formats
 subcategory: Open and save
-cover: /assets/uploads/vectorcraft/package-a-document-created.webp
+cover: https://media.craft.wiki/vectorcraft/package-a-document-created-8fcb2ce4fb14.webp
 summary: Collect a document, its linked files and its fonts in one folder.
 parent: workflows
 ---
@@ -21,9 +21,9 @@ parent: workflows
 4. Press **Package**.
 5. When the package is written, the **Package created** prompt gives the number of files and the folder. Press **OK** to show the package folder in your system's file manager, or **Cancel** to close the prompt. The status bar also reports the result, for example `Packaged 6 files in C:/Art/Print Jobs\night-market Folder`.
 
-![The Package dialog over the night market poster, with Location set to C:/Art/Print Jobs, Folder Name set to night-market Folder, all five options checked, and the note about fonts that are not copied above the Cancel and Package buttons](/assets/uploads/vectorcraft/package-a-document-dialog.webp)
+![The Package dialog over the night market poster, with Location set to C:/Art/Print Jobs, Folder Name set to night-market Folder, all five options checked, and the note about fonts that are not copied above the Cancel and Package buttons](https://media.craft.wiki/vectorcraft/package-a-document-dialog-18ff327b12cd.webp)
 
-![The Package created prompt over the night market poster, reporting 6 files in C:/Art/Print Jobs\night-market Folder and asking whether to show the package folder, with Cancel and OK buttons. The Links panel on the right lists harbor-sunset.png and lantern-street.png, and the status bar reads Packaged 6 files in C:/Art/Print Jobs\night-market Folder.](/assets/uploads/vectorcraft/package-a-document-created.webp)
+![The Package created prompt over the night market poster, reporting 6 files in C:/Art/Print Jobs\night-market Folder and asking whether to show the package folder, with Cancel and OK buttons. The Links panel on the right lists harbor-sunset.png and lantern-street.png, and the status bar reads Packaged 6 files in C:/Art/Print Jobs\night-market Folder.](https://media.craft.wiki/vectorcraft/package-a-document-created-8fcb2ce4fb14.webp)
 
 Packaging does not change the open document. It keeps its own links and fonts, and you go on working in it.
 
@@ -87,7 +87,7 @@ If a font in the package's `Fonts` folder is not installed on the other computer
 2. Clear the check box of any file you do not want to add.
 3. Press **Add Fonts**. VectorCraft copies the checked files into its own Fonts folder, which the dialog names, and redraws the type set in those fonts.
 
-![The Missing Fonts dialog over the packaged night market poster, with Archivo SemiBold Regular marked missing and Archivo-Bold.ttf found and checked in the Fonts folder of night-market Folder. The dialog reports 1 folder and 2 files searched, with the Add Fonts button below the note that VectorCraft copies the fonts to its Fonts folder.](/assets/uploads/vectorcraft/package-a-document-missing-fonts.webp)
+![The Missing Fonts dialog over the packaged night market poster, with Archivo SemiBold Regular marked missing and Archivo-Bold.ttf found and checked in the Fonts folder of night-market Folder. The dialog reports 1 folder and 2 files searched, with the Add Fonts button below the note that VectorCraft copies the fonts to its Fonts folder.](https://media.craft.wiki/vectorcraft/package-a-document-missing-fonts-fcedfeb91350.webp)
 
 For **Find in Folder…**, **Find Fonts** and replacing a font instead, see [Add or replace missing fonts](/apps/vectorcraft/open-and-save-files/#add-or-replace-missing-fonts).
 

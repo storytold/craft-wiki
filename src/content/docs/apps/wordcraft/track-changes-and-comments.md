@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Review and mailings
 summary: Suggest edits, discuss them in comments, then accept or reject.
-cover: /assets/uploads/wordcraft/guide-review-markup.webp
+cover: https://media.craft.wiki/wordcraft/guide-review-markup-3c2dd211ec86.webp
 parent: workflows
 ---
 
@@ -24,7 +24,7 @@ From now on, edits are marked instead of applied:
 - Text you delete stays in place, struck through.
 - A line in the margin marks each line that has a change.
 
-![The Review tab with Track Changes on. In the Studio handbook sample the word forty is inserted before a struck-through thirty, a sentence is added at the end of a paragraph, and two comments by WordCraft User sit in the margin beside the highlighted text they refer to](/assets/uploads/wordcraft/guide-review-markup.webp)
+![The Review tab with Track Changes on. In the Studio handbook sample the word forty is inserted before a struck-through thirty, a sentence is added at the end of a paragraph, and two comments by WordCraft User sit in the margin beside the highlighted text they refer to](https://media.craft.wiki/wordcraft/guide-review-markup-3c2dd211ec86.webp)
 
 Click **Track Changes** again to stop recording. The changes already marked stay until someone accepts or rejects them.
 
@@ -40,7 +40,7 @@ The text is highlighted and the comment appears in the margin beside it, with yo
 
 Click a comment in the margin to select it.
 
-![A comment selected in the margin of the Studio handbook sample. Under its text, Add the bakery rota here, is a box labeled Add a reply with a Post button, and below that the buttons Reply, Resolve and Delete](/assets/uploads/wordcraft/guide-review-comment.webp)
+![A comment selected in the margin of the Studio handbook sample. Under its text, Add the bakery rota here, is a box labeled Add a reply with a Post button, and below that the buttons Reply, Resolve and Delete](https://media.craft.wiki/wordcraft/guide-review-comment-5021309dbfc8.webp)
 
 | To | Do this |
 |---|---|
@@ -62,7 +62,7 @@ Point at a change to see what kind it is, who made it and when.
 
 The arrows beside **Accept** and **Reject** open menus with more choices:
 
-![The Accept menu open on the Review tab, with Accept and Move to Next, Accept This Change, Accept All Changes, and Accept All Changes and Stop Tracking](/assets/uploads/wordcraft/guide-review-accept.webp)
+![The Accept menu open on the Review tab, with Accept and Move to Next, Accept This Change, Accept All Changes, and Accept All Changes and Stop Tracking](https://media.craft.wiki/wordcraft/guide-review-accept-49dc15651f71.webp)
 
 | Accept menu | Reject menu | What it does |
 |---|---|---|

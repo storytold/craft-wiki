@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Effects and appearance
 subcategory: Transparency and masks
-cover: /assets/uploads/vectorcraft/mask-artwork-draw-inside.webp
+cover: https://media.craft.wiki/vectorcraft/mask-artwork-draw-inside-671efbab859a.webp
 summary: Clip art to a shape, fade it with an opacity mask, and edit masks later.
 parent: workflows
 ---
@@ -34,7 +34,7 @@ Draw Inside puts everything you draw or paste inside one shape, clipped to its o
 3. Draw with any drawing tool. Dotted marks at the corners of the shape show which object you are drawing into, while the mode lasts.
 4. When you are done, press **Shift+D** to go back to **Draw Normal**.
 
-![With Draw Inside on in the city-window document, the Ellipse tool drags a navy ellipse across the edge of a teal ellipse with an amber outline, and the navy fill shows only inside the teal ellipse, which dotted blue corner marks surround. The Layers panel shows a Clip Group with the underlined clipping Ellipse at its bottom](/assets/uploads/vectorcraft/mask-artwork-draw-inside.webp)
+![With Draw Inside on in the city-window document, the Ellipse tool drags a navy ellipse across the edge of a teal ellipse with an amber outline, and the navy fill shows only inside the teal ellipse, which dotted blue corner marks surround. The Layers panel shows a Clip Group with the underlined clipping Ellipse at its bottom](https://media.craft.wiki/vectorcraft/mask-artwork-draw-inside-671efbab859a.webp)
 
 The first object you draw makes a clip group where the shape was. The group holds a copy of the shape with no fill or stroke as the clipping path, then the shape itself with its own fill and stroke, then the new art on top. Everything you draw after that goes into the same group, above the art already in it. If the shape is already the clipped object of a clip group, the art goes into that group.
 
@@ -57,7 +57,7 @@ The Layers panel can turn the top object of a layer or group into a clipping pat
 
 The top object loses its fill and stroke, moves to the bottom of the layer, and clips the rest of the layer. Its name in the panel is underlined. Art you add to the layer later goes above the clipping path and is clipped too. A new sublayer also goes above the clipping path.
 
-![In the harbor-postcard document, a dusk harbor scene with a lighthouse and a sailboat shows only inside a selected rounded rectangle on a dark starry background. The Layers panel shows the Postcard layer highlighted with its underlined Rounded Rectangle clipping path as the bottom row, and the Make/Release Clipping Mask tooltip shows at the bottom right of the panel](/assets/uploads/vectorcraft/mask-artwork-layer-clip.webp)
+![In the harbor-postcard document, a dusk harbor scene with a lighthouse and a sailboat shows only inside a selected rounded rectangle on a dark starry background. The Layers panel shows the Postcard layer highlighted with its underlined Rounded Rectangle clipping path as the bottom row, and the Make/Release Clipping Mask tooltip shows at the bottom right of the panel](https://media.craft.wiki/vectorcraft/mask-artwork-layer-clip-ea80980abed3.webp)
 
 The button works on the one highlighted layer or group row. With no row highlighted, it works on the one selected group, and otherwise on the current layer. Ruler guides at the top of a layer do not count as its top object. A layer with no objects cannot be clipped.
 
@@ -84,7 +84,7 @@ The mask art of an opacity mask can be edited in place with every tool and comma
 3. Edit the mask art. For example, select the mask's gradient rectangle and drag across it with the Gradient tool to change where the fade starts and ends.
 4. To stop editing the mask, click the art thumbnail, the left-hand thumbnail.
 
-![Mask editing is on in the skyline-fade document, where a bar above the canvas reads Opacity Mask Editing and the Gradient tool is dragging down across the selected mask rectangle over a magenta, coral and violet skyline. In the Transparency panel the mask thumbnail, a black to white gradient, has the heavier frame](/assets/uploads/vectorcraft/mask-artwork-opacity-mask-edit.webp)
+![Mask editing is on in the skyline-fade document, where a bar above the canvas reads Opacity Mask Editing and the Gradient tool is dragging down across the selected mask rectangle over a magenta, coral and violet skyline. In the Transparency panel the mask thumbnail, a black to white gradient, has the heavier frame](https://media.craft.wiki/vectorcraft/mask-artwork-opacity-mask-edit-18cb46c39523.webp)
 
 While you edit the mask:
 
@@ -118,7 +118,7 @@ Two items in the panel menu set how new masks start. They do not change masks yo
 | **New Opacity Masks Are Clipping** | On | New masks start with **Clip** on. |
 | **New Opacity Masks Are Inverted** | Off | New masks start with **Invert Mask** on. |
 
-![The Transparency panel menu is open over a starry sky with a full moon. The menu lists Hide Thumbnails, Hide Options, a dimmed Make Opacity Mask, Release Opacity Mask, Disable Opacity Mask, Unlink Opacity Mask, a checked New Opacity Masks Are Clipping, New Opacity Masks Are Inverted, Page Isolated Blending, Page Knockout Group and Float Panel](/assets/uploads/vectorcraft/mask-artwork-transparency-menu.webp)
+![The Transparency panel menu is open over a starry sky with a full moon. The menu lists Hide Thumbnails, Hide Options, a dimmed Make Opacity Mask, Release Opacity Mask, Disable Opacity Mask, Unlink Opacity Mask, a checked New Opacity Masks Are Clipping, New Opacity Masks Are Inverted, Page Isolated Blending, Page Knockout Group and Float Panel](https://media.craft.wiki/vectorcraft/mask-artwork-transparency-menu-9679a96f06a8.webp)
 
 The opacity mask items in the panel menu are not available while a fill or stroke row is active in the Appearance panel.
 

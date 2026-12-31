@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Color and paint
 subcategory: Color
-cover: /assets/uploads/vectorcraft/pick-and-sample-colors-picker.webp
+cover: https://media.craft.wiki/vectorcraft/pick-and-sample-colors-picker-bd68abd3d039.webp
 summary: Choose exact colors and control what the Eyedropper copies.
 parent: workflows
 ---
@@ -31,7 +31,7 @@ The picker starts on the color in the box you double-clicked. For a gradient, th
 
 To pick an artboard's background color, click the Fill chip in the Artboards section of the Properties panel, or choose **Color Picker…** from the Fill menu beside it. The picker then shows the color on the artboard's paper.
 
-![The Color Picker is open over a dusk lighthouse scene with the H channel chosen and FFB347 in the hex field. The selected lantern room already shows the new amber color, and the New chip sits above the Original chip](/assets/uploads/vectorcraft/pick-and-sample-colors-picker.webp)
+![The Color Picker is open over a dusk lighthouse scene with the H channel chosen and FFB347 in the hex field. The selected lantern room already shows the new amber color, and the New chip sits above the Original chip](https://media.craft.wiki/vectorcraft/pick-and-sample-colors-picker-bd68abd3d039.webp)
 
 ## Pick in the color field
 
@@ -74,7 +74,7 @@ Two warnings can appear below the New and Original chips. Each warning has an ic
 
 Turn on **Only Web Colors** to keep every pick on a web color. A web color uses only the values 00, 33, 66, 99, CC and FF in each of its red, green and blue channels. With the option on, the field and the slider show only web colors, and any color you type snaps to the nearest one.
 
-![The Color Picker holds a vivid cyan, 1CEBFF, and shows the out-of-gamut warning beside a darker teal chip and the out-of-web warning beside a bright cyan chip. The teal chip's tooltip reads Out of Gamut Warning: click to correct to the closest color (#07c0d5)](/assets/uploads/vectorcraft/pick-and-sample-colors-gamut.webp)
+![The Color Picker holds a vivid cyan, 1CEBFF, and shows the out-of-gamut warning beside a darker teal chip and the out-of-web warning beside a bright cyan chip. The teal chip's tooltip reads Out of Gamut Warning: click to correct to the closest color (#07c0d5)](https://media.craft.wiki/vectorcraft/pick-and-sample-colors-gamut-509a78419f0b.webp)
 
 For color settings, profiles and soft proofing, see [Manage color and proof](/apps/vectorcraft/manage-color-and-proof/).
 
@@ -111,7 +111,7 @@ You can also apply them from the spectrum bar at the bottom of the Color panel:
 | Invert | Ctrl+Shift-click the spectrum | Cmd+Shift-click the spectrum |
 | Apply to the inactive box | Add Alt | Add Option |
 
-![The sea is selected in the lighthouse scene, and the Color panel shows its teal, 14B8A6, in RGB mode. The panel menu is open with Complement highlighted below Invert, and Create New Swatch… and Copy Color Value (Hex) further down](/assets/uploads/vectorcraft/pick-and-sample-colors-color-panel-menu.webp)
+![The sea is selected in the lighthouse scene, and the Color panel shows its teal, 14B8A6, in RGB mode. The panel menu is open with Complement highlighted below Invert, and Create New Swatch… and Copy Color Value (Hex) further down](https://media.craft.wiki/vectorcraft/pick-and-sample-colors-color-panel-menu-82314cbfdf09.webp)
 
 In RGB and HSB modes, the Color panel shows the same out-of-gamut warning as the Color Picker, below the Fill and Stroke boxes. The out-of-web warning appears in every mode except Web Safe RGB and Grayscale.
 
@@ -169,7 +169,7 @@ Both columns list the same attributes:
 
 Every attribute is checked by default. The Eyedropper copies an attribute only when it is checked in both columns. Checking or clearing a group's box changes every attribute under it, and a group with some attributes on and some off shows a dash. VectorCraft saves these options in your preferences, so they apply to every document.
 
-![Eyedropper Options is open over the lighthouse scene, which has a cloudy dusk photo in the sky. Raster Sample Size is 3 x 3 Average, and under Eyedropper Applies, Weight and Dash Pattern are cleared, so Focal Stroke and Appearance show a dash](/assets/uploads/vectorcraft/pick-and-sample-colors-eyedropper-options.webp)
+![Eyedropper Options is open over the lighthouse scene, which has a cloudy dusk photo in the sky. Raster Sample Size is 3 x 3 Average, and under Eyedropper Applies, Weight and Dash Pattern are cleared, so Focal Stroke and Appearance show a dash](https://media.craft.wiki/vectorcraft/pick-and-sample-colors-eyedropper-options-95fdb01478e6.webp)
 
 With these settings, a click copies the stroke's color and style from another object but keeps the selected objects' own stroke weight and dashes.
 

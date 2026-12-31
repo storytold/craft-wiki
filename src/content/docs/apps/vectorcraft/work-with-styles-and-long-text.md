@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Type
 subcategory: Type layout
-cover: /assets/uploads/vectorcraft/paragraph-styles.webp
+cover: https://media.craft.wiki/vectorcraft/paragraph-styles-190950955520.webp
 summary: Use paragraph and character styles, OpenType features, tabs and text wrap.
 parent: workflows
 ---
@@ -38,7 +38,7 @@ To make a character style, select the characters with the Type tool, then do the
 
 The following screenshot shows a two-column menu card with the dish name Scallion pancake selected with the Type tool. The Paragraph Styles panel lists the Normal style and the Heading, Dish and Price styles, with Dish highlighted.
 
-![A two-column night market menu card on a dark indigo background with a string of lanterns across the top. The dish name Scallion pancake in the right column is highlighted as a Type tool selection, and the Paragraph Styles panel lists Normal Paragraph Style, Heading, Dish and Price, with Dish highlighted](/assets/uploads/vectorcraft/paragraph-styles.webp)
+![A two-column night market menu card on a dark indigo background with a string of lanterns across the top. The dish name Scallion pancake in the right column is highlighted as a Type tool selection, and the Paragraph Styles panel lists Normal Paragraph Style, Heading, Dish and Price, with Dish highlighted](https://media.craft.wiki/vectorcraft/paragraph-styles-190950955520.webp)
 
 ## Apply and update a style
 
@@ -52,7 +52,7 @@ To change a style and every paragraph that uses it:
 1. Change the formatting of one paragraph that uses the style.
 2. With the caret in that paragraph, select the style in the panel and choose **Redefine Paragraph Style** from the panel menu. Text that has its own overrides keeps them.
 
-![A night market menu card with the caret in the dish name Scallion pancake, which has extra space above it. The Paragraph Styles panel shows Dish+ highlighted, and its panel menu is open with Redefine Paragraph Style under the pointer](/assets/uploads/vectorcraft/paragraph-style-overrides.webp)
+![A night market menu card with the caret in the dish name Scallion pancake, which has extra space above it. The Paragraph Styles panel shows Dish+ highlighted, and its panel menu is open with Redefine Paragraph Style under the pointer](https://media.craft.wiki/vectorcraft/paragraph-style-overrides-5c1eaed760be.webp)
 
 The panel menu holds these commands:
 
@@ -80,7 +80,7 @@ Shift-click a style to highlight a range of styles, or Ctrl-click (Cmd-click on 
 3. Change the fields. With **Preview** on, which is the default, the paragraphs that use the style show the change on the canvas while the dialog is open.
 4. Click **OK**. The change is one undo step. Text that has its own overrides keeps them.
 
-![The Paragraph Style Options dialog on its Basic Paragraph Formats section, over a three-column harbor newsletter with a lighthouse and sailboats at dusk across the top and the coral masthead The Harbor Light partly behind the dialog. Alignment is Justify with last line aligned left, Left Indent 0 pt, First-line Left Indent 12 pt and Space After Paragraph 6 pt, with Right Indent and Space Before Paragraph empty. The Paragraph Styles panel at the top right lists Normal Paragraph Style, Body Text, Masthead and Pull Quote, with Body Text highlighted](/assets/uploads/vectorcraft/paragraph-style-options.webp)
+![The Paragraph Style Options dialog on its Basic Paragraph Formats section, over a three-column harbor newsletter with a lighthouse and sailboats at dusk across the top and the coral masthead The Harbor Light partly behind the dialog. Alignment is Justify with last line aligned left, Left Indent 0 pt, First-line Left Indent 12 pt and Space After Paragraph 6 pt, with Right Indent and Space Before Paragraph empty. The Paragraph Styles panel at the top right lists Normal Paragraph Style, Body Text, Masthead and Pull Quote, with Body Text highlighted](https://media.craft.wiki/vectorcraft/paragraph-style-options-0e7952e4d14b.webp)
 
 An empty field leaves that attribute out of the style, so each paragraph keeps its own value. A checkbox has three states: click it once to turn it on, again to turn it off, and a third time to leave it empty. In the **Hyphenation** and **Justification** sections, an empty field takes its default value once any other field of the same section is set. **Reset Panel** empties every field of the section that shows. It is not available on **General**.
 
@@ -107,7 +107,7 @@ The OpenType panel (**Window → Type → OpenType**; **Ctrl+Alt+Shift+T**, or *
 
 Tracked text does not use ligatures, and the panel shows "Ligatures are off while the text is tracked." **Reset OpenType Features** in the panel menu turns every feature back to the default.
 
-![The price 5.50 in the right column of a night market menu card is selected with the Type tool. The OpenType panel shows Figure set to Proportional Oldstyle, Position set to Default Position, and Standard Ligatures and Contextual Alternates turned on](/assets/uploads/vectorcraft/opentype-panel.webp)
+![The price 5.50 in the right column of a night market menu card is selected with the Type tool. The OpenType panel shows Figure set to Proportional Oldstyle, Position set to Default Position, and Standard Ligatures and Contextual Alternates turned on](https://media.craft.wiki/vectorcraft/opentype-panel-ca88e081a534.webp)
 
 The Glyphs panel (**Type → Glyphs** or **Window → Type → Glyphs**) shows every character in the font of the selected text.
 
@@ -115,11 +115,11 @@ The Glyphs panel (**Type → Glyphs** or **Window → Type → Glyphs**) shows e
 2. In the Glyphs panel, pick a group of characters from **Show**: **Entire Font**, **Basic Latin**, **Latin-1 Supplement**, **Latin Extended**, **Punctuation**, **Currency & Symbols** or **Greek & Cyrillic**.
 3. Double-click the character. It goes in at the caret. With type objects selected instead, it goes at the end of their text.
 
-![The letter g in the dish name Mango sticky rice is selected with the Type tool on a night market menu card. The Glyphs panel shows Basic Latin characters of Source Sans 3 Semibold, with the g highlighted in the grid](/assets/uploads/vectorcraft/glyphs-panel.webp)
+![The letter g in the dish name Mango sticky rice is selected with the Type tool on a night market menu card. The Glyphs panel shows Basic Latin characters of Source Sans 3 Semibold, with the g highlighted in the grid](https://media.craft.wiki/vectorcraft/glyphs-panel-631bc3c19cf3.webp)
 
 To swap a letter for an alternate form, select the letter with the Type tool and choose **Alternates for Current Selection** from **Show**. Double-click an alternate to replace the letter. The **−** and **+** buttons make the previews smaller or larger, and **Use the Selected Text's Font** in the panel menu returns the panel to the font of the selected text after you browse another font.
 
-![The Glyphs panel with Show set to Alternates for Current Selection lists three forms of the g selected in Mango sticky rice: the default g, a single-story g and a small capital G](/assets/uploads/vectorcraft/glyph-alternates.webp)
+![The Glyphs panel with Show set to Alternates for Current Selection lists three forms of the g selected in Mango sticky rice: the default g, a single-story g and a small capital G](https://media.craft.wiki/vectorcraft/glyph-alternates-5eeaa9fecc98.webp)
 
 ## Set tab stops
 
@@ -132,7 +132,7 @@ Tab stops line up text after a tab character, for example prices at the right ed
 5. Type the exact position in **X**, and the characters that fill the gap before the stop in **Leader**, for example a period and a space. A leader repeats up to eight characters.
 6. For a decimal tab, type the character to line up on in **Align On**. The default is a period.
 
-![The Tabs panel floats just above the right column of a night market menu, with its ruler running from 0 at the column's left edge past the selected right-justified stop at 400 px, which is highlighted in red directly over the right edge of the prices 8.75, 5.50, 4.50 and 6.00. The Right-Justified Tab button is on, X reads 400 px, Leader and Align On each hold a period, and the caret sits in the line crispy, soy dip, where dot leaders run to the price](/assets/uploads/vectorcraft/tabs-panel-leaders.webp)
+![The Tabs panel floats just above the right column of a night market menu, with its ruler running from 0 at the column's left edge past the selected right-justified stop at 400 px, which is highlighted in red directly over the right edge of the prices 8.75, 5.50, 4.50 and 6.00. The Right-Justified Tab button is on, X reads 400 px, Leader and Align On each hold a period, and the caret sits in the line crispy, soy dip, where dot leaders run to the price](https://media.craft.wiki/vectorcraft/tabs-panel-leaders-97e4c0a2018e.webp)
 
 Stops are measured from the left edge of the text, or of the frame for area type. A stop lands on the nearest whole point. Hold Shift while you drag, or turn on **Snap to Unit** in the panel menu, to land on the ruler's ticks. Ctrl-drag a stop (Cmd-drag on macOS) to move every stop by the same distance. The ruler's indent markers set **First-line Left Indent** and **Left Indent**.
 
@@ -153,7 +153,7 @@ Text wrap makes area type flow around an object, such as an illustration placed 
 
 To stop the wrap, select the object and choose **Object → Text Wrap → Release**. The object stays where it is.
 
-![The Text Wrap Options dialog with Invert off and Offset set to 9, over the right column of a menu card. A coral lantern sits at the top right of the left column, and the opening paragraph flows around the lantern's left side](/assets/uploads/vectorcraft/text-wrap.webp)
+![The Text Wrap Options dialog with Invert off and Offset set to 9, over the right column of a menu card. A coral lantern sits at the top right of the left column, and the opening paragraph flows around the lantern's left side](https://media.craft.wiki/vectorcraft/text-wrap-0230f788d70f.webp)
 
 ## Find and replace text
 
@@ -168,7 +168,7 @@ With **Whole Word** on, a change of font or color inside a word does not split t
 
 In VectorCraft 0.24.1, **Edit → Find Next** does not search. Choosing it from the menu shows the error "invalid parameters for `edit.findNext`: missing `find`". To find text, use **Edit → Find and Replace…**.
 
-![The Find and Replace dialog with Find set to noodle, Replace set to ramen, Match Case off and Whole Word on, open over the lanterns of a night market menu card. Below it, with nothing selected, the left column lists Lantern noodle bowl and Sesame noodle salad, and the right column starts with Garlic butter noodles](/assets/uploads/vectorcraft/find-replace.webp)
+![The Find and Replace dialog with Find set to noodle, Replace set to ramen, Match Case off and Whole Word on, open over the lanterns of a night market menu card. Below it, with nothing selected, the left column lists Lantern noodle bowl and Sesame noodle salad, and the right column starts with Garlic butter noodles](https://media.craft.wiki/vectorcraft/find-replace-daed5c598be5.webp)
 
 ## Insert spaces and breaks
 
@@ -179,7 +179,7 @@ In VectorCraft 0.24.1, **Edit → Find Next** does not search. Choosing it from 
 | **Insert Whitespace Character** | **Em Space**, **En Space**, **Hair Space**, **Sixth Space**, **Thin Space**, **Nonbreaking Space**, **Figure Space**, **Punctuation Space**, **Third Space**, **Quarter Space** |
 | **Insert Break Character** | **Forced Line Break**, **Tab** |
 
-![The right column of a night market menu card is selected, and the Type menu is open with the Insert Whitespace Character submenu listing Em Space, En Space, Hair Space, Sixth Space, Thin Space, Nonbreaking Space, Figure Space, Punctuation Space, Third Space and Quarter Space](/assets/uploads/vectorcraft/insert-whitespace-menu.webp)
+![The right column of a night market menu card is selected, and the Type menu is open with the Insert Whitespace Character submenu listing Em Space, En Space, Hair Space, Sixth Space, Thin Space, Nonbreaking Space, Figure Space, Punctuation Space, Third Space and Quarter Space](https://media.craft.wiki/vectorcraft/insert-whitespace-menu-837ba3a8bff7.webp)
 
 These commands do not insert at the caret. The Glyphs panel does not list space characters, so you cannot place one of these spaces at the caret from there either.
 
@@ -207,7 +207,7 @@ The tate-chu-yoko commands set a short run, such as a two-digit number, upright 
 3. In the Character panel menu, choose **Tate-chu-yoko**. The characters stand side by side across one em of the column.
 4. To nudge the block, choose **Tate-chu-yoko Settings…** from the same menu. A positive **Up/Down** moves it up and a positive **Left/Right** moves it right, from -1296 to 1296 pt.
 
-![A lantern festival poster with the vertical banner OPEN 18 TO 24 down its left edge and the number 18 selected with the Type tool. The Character panel menu is open with Tate-chu-yoko checked and Tate-chu-yoko Settings… below it](/assets/uploads/vectorcraft/tate-chu-yoko-menu.webp)
+![A lantern festival poster with the vertical banner OPEN 18 TO 24 down its left edge and the number 18 selected with the Type tool. The Character panel menu is open with Tate-chu-yoko checked and Tate-chu-yoko Settings… below it](https://media.craft.wiki/vectorcraft/tate-chu-yoko-menu-e533ab8a7959.webp)
 
 **Standard Vertical Roman Alignment** in the same menu sets Latin letters and digits upright, one below the other, instead of rotated. Tate-chu-yoko and Standard Vertical Roman Alignment do not change horizontal type.
 
@@ -231,7 +231,7 @@ To turn hyphenation on, turn on **Hyphenate** in the Paragraph panel, or press *
 | **Hyphenation Zone** | A line whose text already ends this close to the right edge moves the next word down instead of breaking it, from 0 to 1296 pt | 0 |
 | **Hyphenate Capitalized Words** | Allows breaks in words that start with a capital letter. Words in capitals only never break | On |
 
-![The Hyphenation dialog with Hyphenation on, Words Longer Than 5, After First 3, Before Last 3, Hyphen Limit 0, Hyphenation Zone 0 px and Hyphenate Capitalized Words on, open over a night market menu card whose selected left column is justified](/assets/uploads/vectorcraft/hyphenation-dialog.webp)
+![The Hyphenation dialog with Hyphenation on, Words Longer Than 5, After First 3, Before Last 3, Hyphen Limit 0, Hyphenation Zone 0 px and Hyphenate Capitalized Words on, open over a night market menu card whose selected left column is justified](https://media.craft.wiki/vectorcraft/hyphenation-dialog-38ee7bb61b5f.webp)
 
 The **Justification…** dialog sets spacing as a percentage. **Desired** applies to every line. **Minimum** and **Maximum** limit how far justified lines may go to fill the width. Minimum must not exceed Desired, and Desired must not exceed Maximum. While a row is out of order, the dialog shows the warning "Minimum must not exceed Desired, nor Desired Maximum." and **OK** is unavailable. Turn on **Preview** to see the spacing on the canvas while the dialog is open.
 
@@ -241,7 +241,7 @@ The **Justification…** dialog sets spacing as a percentage. **Desired** applie
 | **Letter Spacing** | Space added after each letter, as a share of a word space | -100% to 500% | 0%, 0%, 0% |
 | **Glyph Scaling** | The width of the letters | 50% to 200% | 100%, 100%, 100% |
 
-![The Justification dialog with Word Spacing set to 75%, 100% and 150%, Letter Spacing to 0%, 0% and 10%, Glyph Scaling to 100% in all three columns, Auto Leading to 120%, Single Word Justification to Full Justify and Preview on. The selected, justified left column of a night market menu card shows beside it](/assets/uploads/vectorcraft/justification-dialog.webp)
+![The Justification dialog with Word Spacing set to 75%, 100% and 150%, Letter Spacing to 0%, 0% and 10%, Glyph Scaling to 100% in all three columns, Auto Leading to 120%, Single Word Justification to Full Justify and Preview on. The selected, justified left column of a night market menu card shows beside it](https://media.craft.wiki/vectorcraft/justification-dialog-632f85f05405.webp)
 
 The dialog also holds two single settings. **Auto Leading** sets the leading of characters set to Auto, as a share of the font size, from 0% to 500%. The default is 120%. **Single Word Justification** sets how a justified line that holds one word is set: **Full Justify** (the default), **Align left**, **Align center** or **Align right**.
 
@@ -256,7 +256,7 @@ Text Tweaker, part of the built-in Type Tools plug-in, changes one attribute let
 3. Set the options from the following table. Turn on **Preview** to see the change on the canvas.
 4. Click **OK**. The change is one undo step.
 
-![The Text Tweaker dialog with Attribute set to Baseline Shift, From 0 pt, To 14 pt, Shape set to Bow, and Skip Spaces and Preview on. Above it, the letters of the heading NIGHT MARKET MENU rise toward the middle of the line and drop again at both ends](/assets/uploads/vectorcraft/text-tweaker-baseline.webp)
+![The Text Tweaker dialog with Attribute set to Baseline Shift, From 0 pt, To 14 pt, Shape set to Bow, and Skip Spaces and Preview on. Above it, the letters of the heading NIGHT MARKET MENU rise toward the middle of the line and drop again at both ends](https://media.craft.wiki/vectorcraft/text-tweaker-baseline-224de8a2e76d.webp)
 
 | Option | What it does |
 |---|---|
@@ -296,7 +296,7 @@ Release Type on a Path, also part of the Type Tools plug-in, turns type on a pat
 | **Keep Original** | Leaves the type on a path in place and puts the released objects just above it | Off |
 | **Preview** | Shows the result on the canvas while the dialog is open | Off |
 
-![The Release Type on a Path dialog with Mode set to Text and Path, Keep Original off and Preview on, over a lantern festival poster. Above the dialog, the title LANTERN FESTIVAL ON THE RIVER sits on one straight line, and the arc it was set on shows as a separate path](/assets/uploads/vectorcraft/release-type-on-path.webp)
+![The Release Type on a Path dialog with Mode set to Text and Path, Keep Original off and Preview on, over a lantern festival poster. Above the dialog, the title LANTERN FESTIVAL ON THE RIVER sits on one straight line, and the arc it was set on shows as a separate path](https://media.craft.wiki/vectorcraft/release-type-on-path-a5c3a81d0eba.webp)
 
 ## Other type commands
 

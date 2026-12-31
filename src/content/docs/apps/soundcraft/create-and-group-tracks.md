@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Edit and arrange
 summary: Add tracks of any type and group them.
-cover: /assets/uploads/soundcraft/tracks-new-dialog.webp
+cover: https://media.craft.wiki/soundcraft/tracks-new-dialog-7097b7242cd2.webp
 parent: workflows
 ---
 
@@ -21,7 +21,7 @@ On a Mac, the shortcuts on this page use **⌘** and **⌥**. On Windows and Lin
 3. To create different kinds of track in one go, click **+** at the end of the row to add another row. **−** removes a row.
 4. Click **Create**.
 
-![The New Tracks dialog with one row that reads Create 1 new Mono Audio Track in Samples, a Name field, and minus and plus buttons. The track type list is open and shows Audio Track, Aux Input, Master Fader, MIDI Track, Instrument Track, VCA Master, Routing Folder Track and Video Track](/assets/uploads/soundcraft/tracks-new-dialog.webp)
+![The New Tracks dialog with one row that reads Create 1 new Mono Audio Track in Samples, a Name field, and minus and plus buttons. The track type list is open and shows Audio Track, Aux Input, Master Fader, MIDI Track, Instrument Track, VCA Master, Routing Folder Track and Video Track](https://media.craft.wiki/soundcraft/tracks-new-dialog-7097b7242cd2.webp)
 
 ## Choose a track type
 
@@ -51,7 +51,7 @@ Tracks in a group act together. With the demo song's drums in a group, dragging 
 5. Under **Tracks**, check or uncheck tracks to change who is in the group. The tracks you selected are already checked.
 6. Click **OK**.
 
-![The Create Group dialog over the Edit window, with the Name Group 1, Edit group and Mix group both checked, and a Tracks list in which Kick, Snare and Hats are checked and Bass, Pad and Keys are not](/assets/uploads/soundcraft/tracks-group-dialog.webp)
+![The Create Group dialog over the Edit window, with the Name Group 1, Edit group and Mix group both checked, and a Tracks list in which Kick, Snare and Hats are checked and Bass, Pad and Keys are not](https://media.craft.wiki/soundcraft/tracks-group-dialog-9428a8349496.webp)
 
 The group appears under **GROUPS** in the **Tracks and Groups** panel at the left, with a letter beside its name. In the **Mix** window, each member shows the group's name in the menu above its pan control. Tracks outside a group show **no group** there.
 

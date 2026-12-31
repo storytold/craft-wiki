@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Customize and extend
 subcategory: Workspace
-cover: /assets/uploads/vectorcraft/work-on-a-touch-screen-workspace.webp
+cover: https://media.craft.wiki/vectorcraft/work-on-a-touch-screen-workspace-0d5ad9c82bde.webp
 summary: Use the Touch workspace, finger gestures and a pen.
 parent: workflows
 ---
@@ -20,7 +20,7 @@ The Touch workspace shows the Control bar at the top, the Tools panel with the A
 1. Choose **Window → Workspace**, or click the workspace switcher at the right end of the menu bar.
 2. Click **Touch**, the last of the built-in workspaces. The switcher now shows **Touch**.
 
-![VectorCraft in the Touch workspace, with the Control bar under the menu bar, the full Tools panel and the Align panel open. One fence post in a dusk garden scene is selected, and the Contextual Task Bar under it shows Edit Path, Offset Path, Simplify and Duplicate](/assets/uploads/vectorcraft/work-on-a-touch-screen-workspace.webp)
+![VectorCraft in the Touch workspace, with the Control bar under the menu bar, the full Tools panel and the Align panel open. One fence post in a dusk garden scene is selected, and the Contextual Task Bar under it shows Edit Path, Offset Path, Simplify and Duplicate](https://media.craft.wiki/vectorcraft/work-on-a-touch-screen-workspace-0d5ad9c82bde.webp)
 
 VectorCraft keeps the layout changes you make in Touch, as it does in every workspace. To go back to the saved layout, choose **Window → Workspace → Reset Touch**. To leave Touch, choose another workspace from the same list. [Switch workspaces](/apps/vectorcraft/customize-the-workspace/#switch-workspaces) lists what each workspace shows.
 
@@ -32,7 +32,7 @@ When **Enable Touch Workspace** is on, VectorCraft switches to the Touch workspa
 2. Check or clear **Enable Touch Workspace**.
 3. Click **OK**.
 
-![The Preferences dialog open on the Devices page over a scene of a heron in water at sunset. Enable Touch Workspace and Enable Touch Gestures are both checked](/assets/uploads/vectorcraft/work-on-a-touch-screen-devices.webp)
+![The Preferences dialog open on the Devices page over a scene of a heron in water at sunset. Enable Touch Workspace and Enable Touch Gestures are both checked](https://media.craft.wiki/vectorcraft/work-on-a-touch-screen-devices-fe958c5da1dd.webp)
 
 The Devices page has two settings:
 

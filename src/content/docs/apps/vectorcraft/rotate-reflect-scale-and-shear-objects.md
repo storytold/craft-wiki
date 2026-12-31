@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Select and transform
 subcategory: Transforming
-cover: /assets/uploads/vectorcraft/rotate-reflect-scale-and-shear-objects-rotate-corner.webp
+cover: https://media.craft.wiki/vectorcraft/rotate-reflect-scale-and-shear-objects-rotate-corner-d49e7eb4d698.webp
 summary: Rotate, mirror, resize and slant objects about a point you choose.
 parent: workflows
 ---
@@ -40,7 +40,7 @@ To turn a windmill sail about the hub:
 
 Press **Esc** before you release to cancel the drag. The **Transform Tools** setting in the Smart Guides [preferences](/apps/vectorcraft/preferences/) turns the readout on and off. It is on by default.
 
-![A windmill sail part way through a turn with the Rotate tool about the cyan reference point target on the hub. A dashed line runs from the hub to the pointer, the readout shows -32.5°, and the status bar shows the Rotate tool's hints.](/assets/uploads/vectorcraft/rotate-reflect-scale-and-shear-objects-rotate-corner.webp)
+![A windmill sail part way through a turn with the Rotate tool about the cyan reference point target on the hub. A dashed line runs from the hub to the pointer, the readout shows -32.5°, and the status bar shows the Rotate tool's hints.](https://media.craft.wiki/vectorcraft/rotate-reflect-scale-and-shear-objects-rotate-corner-d49e7eb4d698.webp)
 
 To rotate by an exact angle, Alt-click (Option-click on macOS) the hub instead of dragging. The **Rotate** dialog opens with the hub as the reference point. Type the **Angle**, which turns the selection counterclockwise, and click **OK**. **Object → Transform → Rotate…** opens the same dialog and rotates about the center of the selection.
 
@@ -55,7 +55,7 @@ To finish a symmetric drawing, draw one half and reflect a copy of it across the
 5. Select **Copy (make a transformed copy)**, then select **Preview** to see the mirrored half on the canvas. The preview selects the copy, so the cyan target moves to the center of the copy. The dialog still reflects across the point you clicked.
 6. Click **OK**. The copy is selected.
 
-![The Reflect dialog with Angle 90°, Axis Vertical, Copy (make a transformed copy) and Preview selected, over a butterfly whose left wings are mirrored into a selected copy on the right. The cyan target sits at the center of the selected copy.](/assets/uploads/vectorcraft/rotate-reflect-scale-and-shear-objects-reflect-copy.webp)
+![The Reflect dialog with Angle 90°, Axis Vertical, Copy (make a transformed copy) and Preview selected, over a butterfly whose left wings are mirrored into a selected copy on the right. The cyan target sits at the center of the selected copy.](https://media.craft.wiki/vectorcraft/rotate-reflect-scale-and-shear-objects-reflect-copy-db9e01ea00ee.webp)
 
 **Axis** also takes **Horizontal**, which flips the selection top to bottom, and **Angle**, which reflects across a line at the angle you type. To join the two halves into one path, see [Cut, join and refine paths](/apps/vectorcraft/cut-join-and-refine-paths/).
 
@@ -85,7 +85,7 @@ A cast shadow is a flattened copy of a figure, slanted along the ground:
 6. Drag the far end of the shadow sideways. A mostly horizontal drag shears horizontally, and a mostly vertical drag shears vertically. The readout shows the shear angle.
 7. Hold **Shift** to keep the drag on that axis and keep the height of the shadow (horizontal shear) or its width (vertical shear).
 
-![A dark shadow copy below a figure's feet, part way through a horizontal shear with the Shear tool that slants it to the right along the pavement. The readout shows -49.4°, the Properties panel shows Opacity 40%, and the status bar shows the Shear tool's hints.](/assets/uploads/vectorcraft/rotate-reflect-scale-and-shear-objects-shear-shadow.webp)
+![A dark shadow copy below a figure's feet, part way through a horizontal shear with the Shear tool that slants it to the right along the pavement. The readout shows -49.4°, the Properties panel shows Opacity 40%, and the status bar shows the Shear tool's hints.](https://media.craft.wiki/vectorcraft/rotate-reflect-scale-and-shear-objects-shear-shadow-74bcfc955b0d.webp)
 
 To shear by an exact angle, Alt-click with the Shear tool, or choose **Object → Transform → Shear…**. The **Shear** dialog has **Angle** and **Axis** (**Horizontal** or **Vertical**).
 
@@ -109,7 +109,7 @@ The Rotate, Reflect and Shear tools work on selected anchor points the same way.
 5. Select **Preview**, at the left of the buttons, to see the result.
 6. Click **OK**, or click **Copy** to transform a copy of each object and leave the originals in place.
 
-![The Transform Each dialog with Scale Horizontal and Vertical 140%, Rotate Angle 30°, and Random and Preview selected, over fifteen selected fireflies. Each previewed firefly shows its own size and angle.](/assets/uploads/vectorcraft/rotate-reflect-scale-and-shear-objects-transform-each.webp)
+![The Transform Each dialog with Scale Horizontal and Vertical 140%, Rotate Angle 30°, and Random and Preview selected, over fifteen selected fireflies. Each previewed firefly shows its own size and angle.](https://media.craft.wiki/vectorcraft/rotate-reflect-scale-and-shear-objects-transform-each-7a1752381611.webp)
 
 **Reflect X** flips each object left to right, and **Reflect Y** flips each one top to bottom. The **Reference Point** grid picks the point of each bounding box that the object transforms about. The dialog opens with the scale, move, rotate, reflect, **Random**, **Reference Point**, **Transform Objects** and **Preview** values you last confirmed with **OK** or **Copy**. **Transform Patterns**, **Scale Strokes & Effects** and **Scale Corners** start from the preferences each time it opens. The full list of options is in [Draw and transform shapes](/apps/vectorcraft/draw-and-transform-shapes/).
 

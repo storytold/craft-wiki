@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Build a graph
 summary: Find a noise or pattern in the Library, add it and tune it.
-cover: /assets/uploads/materialcraft/library-noises.webp
+cover: https://media.craft.wiki/materialcraft/library-noises-59929d70abc4.webp
 parent: workflows
 ---
 
@@ -21,7 +21,7 @@ The **Library** has a list of categories on the left and the entries of the sele
 - The two buttons at the right of the search row switch between **Icons** and **List**.
 - Drag the edge between the **Explorer** and the **Library**, or the right edge of the left column, to give the Library more room.
 
-![The Library panel, made wider, shows the Texture generators category open with Noises selected. Previews of 3D Perlin noise, 3D Voronoi, Anisotropic noise, BnW spots, Cells and other noises fill the right side. In the graph the Clouds 2 node is selected, the 2D View shows its cloudy gray image, and Properties lists its instance parameters: Scale, Disorder, Disorder speed, Disorder anisotropy, Disorder anisotropy angle, Tile offset and Non-square expansion](/assets/uploads/materialcraft/library-noises.webp)
+![The Library panel, made wider, shows the Texture generators category open with Noises selected. Previews of 3D Perlin noise, 3D Voronoi, Anisotropic noise, BnW spots, Cells and other noises fill the right side. In the graph the Clouds 2 node is selected, the 2D View shows its cloudy gray image, and Properties lists its instance parameters: Scale, Disorder, Disorder speed, Disorder anisotropy, Disorder anisotropy angle, Tile offset and Non-square expansion](https://media.craft.wiki/materialcraft/library-noises-59929d70abc4.webp)
 
 These are the categories you use most when you build a material:
 

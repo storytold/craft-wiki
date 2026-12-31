@@ -6,14 +6,14 @@ sidebar:
 type: guide
 category: Type
 subcategory: Setting type
-cover: /assets/uploads/vectorcraft/choose-fonts-menu-preview.webp
+cover: https://media.craft.wiki/vectorcraft/choose-fonts-menu-preview-7440022dfe5d.webp
 summary: Search, preview and apply fonts, and keep your favorites close.
 parent: workflows
 ---
 
 This guide shows how to pick a font family and style for your type from the font menu, narrow the list with search and filters, keep favorite and recent fonts at hand, and set the axes of a variable font.
 
-![The HARBOR JAZZ NIGHT concert poster with its headline selected and the Character panel's font menu open, with an empty search field, All Scripts, Any Kind and the star filter selected, Recent Fonts at the top of the list and a sample of HARBOR JAZZ in each row. A sans serif row lower in the list is highlighted, and the headline on the canvas is drawn in that font](/assets/uploads/vectorcraft/choose-fonts-menu-preview.webp)
+![The HARBOR JAZZ NIGHT concert poster with its headline selected and the Character panel's font menu open, with an empty search field, All Scripts, Any Kind and the star filter selected, Recent Fonts at the top of the list and a sample of HARBOR JAZZ in each row. A sans serif row lower in the list is highlighted, and the headline on the canvas is drawn in that font](https://media.craft.wiki/vectorcraft/choose-fonts-menu-preview-7440022dfe5d.webp)
 
 ## Pick a font from the font menu
 
@@ -33,7 +33,7 @@ You can also choose a family from **Type → Font**, which lists every available
 
 The search field has the keyboard focus when the menu opens. The list shows the families whose name contains the text you type, in any letter case. Each time the menu opens, the search field is empty. The filters stay as you last set them.
 
-![The font menu over the HARBOR JAZZ NIGHT poster with sans typed in the search field and the star filter and Sans Serif / Gothic turned on, so only starred sans serif families are listed. The family under Recent Fonts is expanded to show its Regular, Semibold, Bold and Italic styles, and the headline on the canvas is drawn in it](/assets/uploads/vectorcraft/choose-fonts-filters-favorites.webp)
+![The font menu over the HARBOR JAZZ NIGHT poster with sans typed in the search field and the star filter and Sans Serif / Gothic turned on, so only starred sans serif families are listed. The family under Recent Fonts is expanded to show its Regular, Semibold, Bold and Italic styles, and the headline on the canvas is drawn in it](https://media.craft.wiki/vectorcraft/choose-fonts-filters-favorites-cdbe3ddbdf66.webp)
 
 The rows under the search field hold the filters:
 
@@ -92,7 +92,7 @@ A variable font holds a range of designs along one or more axes, such as weight 
 2. Click **Variable Font**. A slider and a number field appear for each axis, with the axis names the font gives them.
 3. Drag a slider, or type a value in its field. A typed value is limited to the axis's range. The type on the canvas updates as you drag, and each drag is one undo step.
 
-![The HARBOR JAZZ NIGHT poster with the teal subtitle Live on the Pier · Saturday at 8 selected. The Character panel's Variable Font button is open below the font and style fields, with the Weight slider at 620 and the Width slider at 82, and the subtitle on the canvas is drawn narrow at those settings](/assets/uploads/vectorcraft/choose-fonts-variable-axes.webp)
+![The HARBOR JAZZ NIGHT poster with the teal subtitle Live on the Pier · Saturday at 8 selected. The Character panel's Variable Font button is open below the font and style fields, with the Weight slider at 620 and the Width slider at 82, and the subtitle on the canvas is drawn narrow at those settings](https://media.craft.wiki/vectorcraft/choose-fonts-variable-axes-92dc8d057342.webp)
 
 A blank field means the selected characters have different values for that axis. Axes that the font marks as hidden are not shown.
 

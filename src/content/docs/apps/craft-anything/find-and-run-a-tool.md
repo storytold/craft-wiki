@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Look inside
 summary: Search every tool by name, fill in its form and read the result.
-cover: /assets/uploads/craft-anything/palette-search.webp
+cover: https://media.craft.wiki/craft-anything/palette-search-fc588f60f2bb.webp
 parent: workflows
 ---
 
@@ -38,7 +38,7 @@ Below them is every tool. Each row has the tool's name, its id, the start of its
 3. Press **Enter** to choose the highlighted row, or click a row.
 4. Press **Esc** to close the search without running anything.
 
-![The search is open over the workbench with strings typed in its box. The list starts with Search strings and List strings, both tagged Programs (native code), followed by tools from other groups, and the last line reads arrows to move, Enter to run, Esc to close](/assets/uploads/craft-anything/palette-search.webp)
+![The search is open over the workbench with strings typed in its box. The list starts with Search strings and List strings, both tagged Programs (native code), followed by tools from other groups, and the last line reads arrows to move, Enter to run, Esc to close](https://media.craft.wiki/craft-anything/palette-search-fc588f60f2bb.webp)
 
 ## Fill in the form and run
 
@@ -66,7 +66,7 @@ The **Open** tool opens a file, app bundle or folder from a path you type, witho
 3. Type the full path in **path**. Leave the other fields empty unless the file is raw machine code; the lines under them say what raw code needs.
 4. Press **Run**.
 
-![The form of the Open tool. Its description says it opens a file, app bundle or folder as the active target, the required path field holds /tmp/sample/thermostat, and below it are the optional fields architecture, entry_point, format and language_id, then the Run and Back buttons](/assets/uploads/craft-anything/palette-tool-form.webp)
+![The form of the Open tool. Its description says it opens a file, app bundle or folder as the active target, the required path field holds /tmp/sample/thermostat, and below it are the optional fields architecture, entry_point, format and language_id, then the Run and Back buttons](https://media.craft.wiki/craft-anything/palette-tool-form-78cc8c8fd201.webp)
 
 The **Result** tab shows what was opened: its name, kind, size, path and SHA-256. The **Functions** list fills in.
 

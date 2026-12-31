@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Convert and compress
 summary: Turn pages into PNG, JPEG or TIFF files, pull out the pictures, or save the text.
-cover: /assets/uploads/pdfcraft/export-image-dialog.webp
+cover: https://media.craft.wiki/pdfcraft/export-image-dialog-0ce46165d1bf.webp
 parent: workflows
 ---
 
@@ -36,7 +36,7 @@ Items with a milestone badge instead of **Ready**, such as **Spreadsheet (.xlsx)
 
 PdfCraft writes one file per page, named after the document.
 
-![The Export to Image window with the resolution at 150 pixels/inch, the format set to JPEG, a Quality slider at 85, All pages selected and the note "One JPEG file per page, named after the document". The Export a PDF panel on the left lists the export formats](/assets/uploads/pdfcraft/export-image-dialog.webp)
+![The Export to Image window with the resolution at 150 pixels/inch, the format set to JPEG, a Quality slider at 85, All pages selected and the note "One JPEG file per page, named after the document". The Export a PDF panel on the left lists the export formats](https://media.craft.wiki/pdfcraft/export-image-dialog-0ce46165d1bf.webp)
 
 | For | Use |
 | --- | --- |

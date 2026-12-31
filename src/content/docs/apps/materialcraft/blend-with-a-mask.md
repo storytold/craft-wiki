@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Build a graph
 summary: Combine two images with a Blend node, a mode and a mask.
-cover: /assets/uploads/materialcraft/blend-mask-modes.webp
+cover: https://media.craft.wiki/materialcraft/blend-mask-modes-87f4ec92fc43.webp
 parent: workflows
 ---
 
@@ -43,7 +43,7 @@ To make a mask from a noise, put a **Levels** node after it and pull the input h
 
 Select the Blend node. Its settings are in **Properties**, under **Specific parameters**. If the long **Base parameters** section is in the way, click the arrow at the left of its header to fold it.
 
-![The Blend node that feeds the Basecolor output is selected in the Glazed_tiles graph. In Properties, the Blending mode list is open below the Opacity slider and shows Copy, checked, then Add (Linear dodge), Subtract, Multiply, Add Sub, Max (Lighten), Min (Darken), Switch, Divide, Overlay, Screen, Soft light and Difference. The 2D View shows the teal tiles with dark gaps](/assets/uploads/materialcraft/blend-mask-modes.webp)
+![The Blend node that feeds the Basecolor output is selected in the Glazed_tiles graph. In Properties, the Blending mode list is open below the Opacity slider and shows Copy, checked, then Add (Linear dodge), Subtract, Multiply, Add Sub, Max (Lighten), Min (Darken), Switch, Divide, Overlay, Screen, Soft light and Difference. The 2D View shows the teal tiles with dark gaps](https://media.craft.wiki/materialcraft/blend-mask-modes-87f4ec92fc43.webp)
 
 | Setting | What it does |
 | --- | --- |

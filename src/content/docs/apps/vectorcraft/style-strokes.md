@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Color and paint
 subcategory: Brushes
-cover: /assets/uploads/vectorcraft/style-strokes-dashes.webp
+cover: https://media.craft.wiki/vectorcraft/style-strokes-dashes-1b97fc8d4d9f.webp
 summary: Style strokes with weights, dashes, arrowheads and width profiles.
 parent: workflows
 ---
@@ -66,7 +66,7 @@ The first time you turn on **Dashed Line**, the stroke gets 12 pt dashes with 12
 
 A gap you leave empty takes the length of the dash before it. The pattern ends at the first empty dash field. When every value is 0, the stroke is drawn solid. A dash of 0 with a round cap draws a row of dots, and with a projecting cap it draws a row of squares.
 
-![The trail-map document with the main coral trail selected. In the Stroke panel, Weight is 4 pt, Round Cap and Round Join are on, Dashed Line is checked with a dash of 12 and a gap of 6, and Fit dashes to corners and ends is on](/assets/uploads/vectorcraft/style-strokes-dashes.webp)
+![The trail-map document with the main coral trail selected. In the Stroke panel, Weight is 4 pt, Round Cap and Round Join are on, Dashed Line is checked with a dash of 12 and a gap of 6, and Fit dashes to corners and ends is on](https://media.craft.wiki/vectorcraft/style-strokes-dashes-1b97fc8d4d9f.webp)
 
 ## Add arrowheads
 
@@ -85,7 +85,7 @@ Each menu starts with **None** and then lists 41 arrowheads, each with a drawn p
 | **Link start and end arrowhead scales** (link button) | Off | While it is on, a value you type in either **Scale** field sets both |
 | **Align** | Tip extends past the end point | **Tip extends past the end point** keeps the path's length and draws the arrowhead beyond it. **Tip on the end point** puts the tip on the end point and shortens the stroke. The buttons are dimmed while the stroke has no arrowhead |
 
-![The trail-map document with the yellow route from the car park selected. It has a circle at its start and an arrow at its end. The Stroke panel shows Weight 5 pt, and the end Arrowheads menu is open with drawn previews of None, Arrow, Arrow (open), Line Arrow, Barbed and more, with Arrow highlighted](/assets/uploads/vectorcraft/style-strokes-arrowheads.webp)
+![The trail-map document with the yellow route from the car park selected. It has a circle at its start and an arrow at its end. The Stroke panel shows Weight 5 pt, and the end Arrowheads menu is open with drawn previews of None, Arrow, Arrow (open), Line Arrow, Barbed and more, with Arrow highlighted](https://media.craft.wiki/vectorcraft/style-strokes-arrowheads-e9660bd45e30.webp)
 
 ## Shape a stroke with a width profile
 
@@ -100,7 +100,7 @@ The menu lists the built-in profiles first: **Uniform**, **Lens**, **Taper Start
 
 **Flip Along** and **Flip Across** are dimmed while the stroke has a uniform width. To make a shape of your own, drag points with the Width tool, as [Paint with brushes and variable widths](/apps/vectorcraft/paint-with-brushes/) describes.
 
-![The trail-map document with the cyan stream selected, narrow at its top and widest where it meets the amber lake. The Stroke panel's Profile menu is open on Uniform, Lens, Taper Start, Taper End, Pinch, Teardrop and Wave, with Taper Start highlighted](/assets/uploads/vectorcraft/style-strokes-profile.webp)
+![The trail-map document with the cyan stream selected, narrow at its top and widest where it meets the amber lake. The Stroke panel's Profile menu is open on Uniform, Lens, Taper Start, Taper End, Pinch, Teardrop and Wave, with Taper Start highlighted](https://media.craft.wiki/vectorcraft/style-strokes-profile-b957c285880e.webp)
 
 ## Save and reset width profiles
 

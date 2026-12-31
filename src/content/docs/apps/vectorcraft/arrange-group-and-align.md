@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Organize
 subcategory: Arrange and align
-cover: /assets/uploads/vectorcraft/stacking-order.webp
+cover: https://media.craft.wiki/vectorcraft/stacking-order-aee8a1ad4f6c.webp
 summary: Change the stacking order, and group, lock, hide and align objects.
 parent: workflows
 ---
@@ -17,7 +17,7 @@ This guide shows how to change which of several overlapping objects sits in fron
 
 Overlapping objects are drawn in stacking order. An object higher in the order covers the objects below it. In the following image, the square labeled Front is highest in the stacking order and covers the other two.
 
-![Three overlapping rounded squares labeled Back, Middle and Front, with Front covering the other two. The Middle square is selected and the Object → Arrange submenu is open with Bring Forward highlighted](/assets/uploads/vectorcraft/stacking-order.webp)
+![Three overlapping rounded squares labeled Back, Middle and Front, with Front covering the other two. The Middle square is selected and the Object → Arrange submenu is open with Bring Forward highlighted](https://media.craft.wiki/vectorcraft/stacking-order-aee8a1ad4f6c.webp)
 
 1. Select one or more objects with the Selection tool (V).
 2. Choose **Object → Arrange**, or right-click the selection and choose Arrange.
@@ -60,7 +60,7 @@ In isolation mode you edit the contents of one group, and you cannot select the 
 2. Select, move and edit the objects inside the group.
 3. Press Esc, or right-click and choose Exit Isolation Mode.
 
-![The night-market-stall document in isolation mode. The bar at the top of the canvas reads Layer 1 › Lantern Stall, the second stall and the night sky are dimmed, and the middle lantern inside the left stall, above its fruit crate and counter, is selected, with its position and size in the Properties panel](/assets/uploads/vectorcraft/isolation-mode.webp)
+![The night-market-stall document in isolation mode. The bar at the top of the canvas reads Layer 1 › Lantern Stall, the second stall and the night sky are dimmed, and the middle lantern inside the left stall, above its fruit crate and counter, is selected, with its position and size in the Properties panel](https://media.craft.wiki/vectorcraft/isolation-mode-83f101468cdd.webp)
 
 While a group is isolated, the artwork outside it is dimmed. A bar across the top of the canvas lists the layer and each group that holds the isolated group, then the isolated group's own name, with › between them.
 
@@ -85,7 +85,7 @@ The Lock submenu also has **All Artwork Above** and **Other Layers**. The Hide s
 
 To bring everything back, choose **Object → Unlock All** (**Ctrl+Alt+2**, or **Cmd+Option+2** on macOS) or **Object → Show All** (**Ctrl+Alt+3**, or **Cmd+Option+3** on macOS). Afterward, the objects that were locked or hidden are selected.
 
-![The Object menu open beside two market stalls at night, with the left stall's striped awning selected. The Hide submenu lists Selection, All Artwork Above, Other Layers and Unselected Artwork, with Unselected Artwork highlighted](/assets/uploads/vectorcraft/lock-hide-menu.webp)
+![The Object menu open beside two market stalls at night, with the left stall's striped awning selected. The Hide submenu lists Selection, All Artwork Above, Other Layers and Unselected Artwork, with Unselected Artwork highlighted](https://media.craft.wiki/vectorcraft/lock-hide-menu-8eb5fb3976fe.webp)
 
 | Command | What it does | Windows and Linux | macOS |
 |---|---|---|---|
@@ -137,9 +137,9 @@ The Align panel lines objects up along an edge or center line and spaces them ev
 
 In the following image, Vertical Align Center lines the circles up, and Horizontal Distribute Center spaces their centers evenly.
 
-![The lantern-festival document with four selected lantern circles in amber, coral, magenta and cyan, lined up on their centers along a thin white string and spaced evenly across a starry night sky above teal hills. The Align panel is docked at the right, with Align to Selection chosen](/assets/uploads/vectorcraft/align-before-after.webp)
+![The lantern-festival document with four selected lantern circles in amber, coral, magenta and cyan, lined up on their centers along a thin white string and spaced evenly across a starry night sky above teal hills. The Align panel is docked at the right, with Align to Selection chosen](https://media.craft.wiki/vectorcraft/align-before-after-bb923b749d73.webp)
 
-![Four selected lantern circles in amber, coral, magenta and cyan at different heights and uneven spacing in a starry night sky above teal hills, next to the Align panel. The pointer is on Vertical Align Center, its tooltip shows, and Align to Selection is chosen](/assets/uploads/vectorcraft/align-panel.webp)
+![Four selected lantern circles in amber, coral, magenta and cyan at different heights and uneven spacing in a starry night sky above teal hills, next to the Align panel. The pointer is on Vertical Align Center, its tooltip shows, and Align to Selection is chosen](https://media.craft.wiki/vectorcraft/align-panel-ac49f9dabc9c.webp)
 
 The panel has four sections:
 
@@ -208,7 +208,7 @@ By default the Align panel measures each object's path, without its stroke. Choo
 
 The Align panel menu holds the panel's settings. To open it, click the menu button at the right end of the panel's tab row.
 
-![The Align panel menu open over a festival poster, with the Lantern Night headline and a row of five lanterns selected. The menu lists Hide Options, Use Preview Bounds, a grayed-out Cancel Key Object, Align to Glyph Bounds and Float Panel, and the Align to Glyph Bounds submenu shows Point Text and Area Text](/assets/uploads/vectorcraft/align-options.webp)
+![The Align panel menu open over a festival poster, with the Lantern Night headline and a row of five lanterns selected. The menu lists Hide Options, Use Preview Bounds, a grayed-out Cancel Key Object, Align to Glyph Bounds and Float Panel, and the Align to Glyph Bounds submenu shows Point Text and Area Text](https://media.craft.wiki/vectorcraft/align-options-40b49867c805.webp)
 
 | Menu item | What it does | Default |
 |---|---|---|

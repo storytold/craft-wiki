@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Preview and export
 summary: Write a graph's outputs as image files, with the format and names you need.
-cover: /assets/uploads/materialcraft/export-outputs.webp
+cover: https://media.craft.wiki/materialcraft/export-outputs-7cb8880d6033.webp
 parent: workflows
 ---
 
@@ -23,7 +23,7 @@ On a Mac, use **⌘** in place of **Ctrl**.
 5. Under **Outputs**, clear the checkbox of any output you do not need.
 6. Choose **Export outputs**.
 
-![The Export window on its From graph tab. Destination holds a folder path, Format is PNG, Bit depth is Output's format, Pattern is $(graph)_$(identifier), and the Preview line reads Glazed_tiles_basecolor.png. The Outputs list shows the Glazed_tiles graph with basecolor, normal, roughness, metallic, height and ambientocclusion all checked, each with Automatic as its exported color space. Below are the All and None buttons, the Automatic export when outputs change checkbox, and the Save settings, Close and Export outputs buttons](/assets/uploads/materialcraft/export-outputs.webp)
+![The Export window on its From graph tab. Destination holds a folder path, Format is PNG, Bit depth is Output's format, Pattern is $(graph)_$(identifier), and the Preview line reads Glazed_tiles_basecolor.png. The Outputs list shows the Glazed_tiles graph with basecolor, normal, roughness, metallic, height and ambientocclusion all checked, each with Automatic as its exported color space. Below are the All and None buttons, the Automatic export when outputs change checkbox, and the Save settings, Close and Export outputs buttons](https://media.craft.wiki/materialcraft/export-outputs-7cb8880d6033.webp)
 
 MaterialCraft writes one file for each checked output. With the settings in the picture, the Glazed_tiles graph gives six files, from `Glazed_tiles_basecolor.png` to `Glazed_tiles_ambientocclusion.png`.
 

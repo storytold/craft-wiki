@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Reuse and share
 summary: Put a node's parameter on the graph itself, then save variations as presets.
-cover: /assets/uploads/materialcraft/expose-input-parameters.webp
+cover: https://media.craft.wiki/materialcraft/expose-input-parameters-65801c97f3e4.webp
 parent: workflows
 ---
 
@@ -19,7 +19,7 @@ A finished graph can have dozens of nodes, but only a few settings matter when y
 3. Click the **…** button at the right of the parameter and choose **Expose as new graph input**.
 4. Fill in the **Expose Parameter** window and choose **OK**.
 
-![The Expose Parameter window over the Glazed_tiles graph. Identifier holds glaze_amount and Label holds Glaze amount. Below are an empty Group list and Description field, the Type, which is Float, the Editor, set to Slider, a Default slider at 1.00, Min 0, Max 1, an unchecked Clamp box and Step 0.01, then the note "Changes take effect when the graph input is created" and the Cancel and OK buttons](/assets/uploads/materialcraft/expose-parameter-dialog.webp)
+![The Expose Parameter window over the Glazed_tiles graph. Identifier holds glaze_amount and Label holds Glaze amount. Below are an empty Group list and Description field, the Type, which is Float, the Editor, set to Slider, a Default slider at 1.00, Min 0, Max 1, an unchecked Clamp box and Step 0.01, then the note "Changes take effect when the graph input is created" and the Cancel and OK buttons](https://media.craft.wiki/materialcraft/expose-parameter-dialog-a7ff8ff4c333.webp)
 
 | Field | What it is for |
 | --- | --- |
@@ -61,7 +61,7 @@ The rest of this guide uses a second input, **Relief strength**, which sets how 
 1. Click the graph in the **Explorer**. **Properties** shows the graph's own settings.
 2. Under **Input parameters**, drag the slider of an input. Every node the input drives updates, and so do the 2D View and the 3D View.
 
-![Properties, made wider, shows the settings of the Glazed_tiles graph. Under Input parameters are the Presets list, the Preset name field with its save and delete buttons, and two inputs with sliders: Glaze amount at 0.60 and Relief strength at 7.00, each with an x at its right. Below them the Outputs list names the six outputs. The 2D View shows the base color with the tiles partly faded into the dark gaps](/assets/uploads/materialcraft/expose-input-parameters.webp)
+![Properties, made wider, shows the settings of the Glazed_tiles graph. Under Input parameters are the Presets list, the Preset name field with its save and delete buttons, and two inputs with sliders: Glaze amount at 0.60 and Relief strength at 7.00, each with an x at its right. Below them the Outputs list names the six outputs. The 2D View shows the base color with the tiles partly faded into the dark gaps](https://media.craft.wiki/materialcraft/expose-input-parameters-65801c97f3e4.webp)
 
 In the picture, **Glaze amount** drives the **Opacity** of the color Blend node, and **Relief strength** drives the **Intensity** of the Normal node. Lowering **Glaze amount** fades the tiles toward the dark background color.
 

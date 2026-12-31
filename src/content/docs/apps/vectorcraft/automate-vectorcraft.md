@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Automate
 subcategory: Automation
-cover: /assets/uploads/vectorcraft/search-commands.webp
+cover: https://media.craft.wiki/vectorcraft/search-commands-843b17e2d136.webp
 summary: Run commands by name, record actions and drive VectorCraft from the command line.
 parent: workflows
 ---
@@ -21,7 +21,7 @@ This guide shows you how to find any command by typing part of its name, give to
 
 The box searches every command and tool, shows up to 14 matches, and shows each match's keyboard shortcut beside it. Choosing a tool selects it, and choosing a command runs it.
 
-![The Search Commands box with "align" typed in over four selected lanterns in a night market scene, listing matches such as Window → Align → Align, which is highlighted, and Align left with its keyboard shortcut](/assets/uploads/vectorcraft/search-commands.webp)
+![The Search Commands box with "align" typed in over four selected lanterns in a night market scene, listing matches such as Window → Align → Align, which is highlighted, and Align left with its keyboard shortcut](https://media.craft.wiki/vectorcraft/search-commands-843b17e2d136.webp)
 
 ## Change keyboard shortcuts
 
@@ -31,7 +31,7 @@ The box searches every command and tool, shows up to 14 matches, and shows each 
 4. Click the shortcut next to an entry, then press the new keys. Press Esc to cancel.
 5. Click **OK** to keep the changes, or **Cancel** to discard them.
 
-![The Keyboard Shortcuts dialog over a night market scene. The Tools tab is filtered by "selection", the Set list shows Custom, and Group Selection Tool is selected with its new shortcut, Shift+A.](/assets/uploads/vectorcraft/keyboard-shortcuts-custom.webp)
+![The Keyboard Shortcuts dialog over a night market scene. The Tools tab is filtered by "selection", the Set list shows Custom, and Group Selection Tool is selected with its new shortcut, Shift+A.](https://media.craft.wiki/vectorcraft/keyboard-shortcuts-custom-18925987e3ea.webp)
 
 When you change a shortcut, the **Set** list shows **Custom**. The dialog also has these buttons:
 
@@ -62,9 +62,9 @@ An action is a list of recorded steps. Each step is a VectorCraft command with t
 5. Click **Stop Playing/Recording**.
 6. To play the action, select it in the panel and click **Play Current Selection**.
 
-![The New Action dialog over a night market scene with one lantern selected. The Name is Lantern Glow, the Action Set is Studio, the Function Key is F5 with Shift selected, and the Color is Yellow. The Actions panel on the right shows the Studio set below Default Actions.](/assets/uploads/vectorcraft/action-new-action-dialog.webp)
+![The New Action dialog over a night market scene with one lantern selected. The Name is Lantern Glow, the Action Set is Studio, the Function Key is F5 with Shift selected, and the Color is Yellow. The Actions panel on the right shows the Studio set below Default Actions.](https://media.craft.wiki/vectorcraft/action-new-action-dialog-d0e67ae55b6e.webp)
 
-![The Actions panel beside three star badges in a dusk scene, with a set named Studio holding an action named Badge, expanded to show its three recorded steps, shape.ellipse, paint.setFill and paint.setStroke, each with its check box selected](/assets/uploads/vectorcraft/actions-panel.webp)
+![The Actions panel beside three star badges in a dusk scene, with a set named Studio holding an action named Badge, expanded to show its three recorded steps, shape.ellipse, paint.setFill and paint.setStroke, each with its check box selected](https://media.craft.wiki/vectorcraft/actions-panel-e26b80b8bc74.webp)
 
 Expand an action to see its steps. Each step has a check box: clear it to leave that step out when the action plays, and select it again to include it.
 
@@ -74,7 +74,7 @@ In **New Action** and **Action Options…**, the **Function Key** list assigns a
 With the default **Accelerated** speed, the whole action plays as one step in the undo history, so one Undo reverses it. **Playback Options…** also offers **Step by Step** and **Pause For**, which play one step at a time and record each step as its own undo step.
 :::
 
-![The Actions panel menu open beside a strip of the night market scene, listing New Action, New Set, Duplicate, Delete, Set Options, Batch, Play Current Selection, Insert Stop, Action Options, Playback Options, Save Actions, Load Actions and Float Panel](/assets/uploads/vectorcraft/actions-panel-menu.webp)
+![The Actions panel menu open beside a strip of the night market scene, listing New Action, New Set, Duplicate, Delete, Set Options, Batch, Play Current Selection, Insert Stop, Action Options, Playback Options, Save Actions, Load Actions and Float Panel](https://media.craft.wiki/vectorcraft/actions-panel-menu-9e42c9055d37.webp)
 
 The panel menu holds these commands:
 
@@ -105,7 +105,7 @@ A stop makes a playing action wait and show a message, so you can check the resu
 4. Select **Allow Continue** to give the message box a **Continue** button.
 5. Click **OK**. In an existing action, the stop appears as **Stop:** followed by the message, and it is selected.
 
-![The Record Stop dialog over a sheet of dusk postcards, with the Message "Check the label before export" and Allow Continue selected. To the right, the docked Actions panel shows the Postcard Prep action in the Postcards set expanded to its four steps, select.all, object.scale, text.create and document.export, with text.create selected.](/assets/uploads/vectorcraft/actions-insert-stop.webp)
+![The Record Stop dialog over a sheet of dusk postcards, with the Message "Check the label before export" and Allow Continue selected. To the right, the docked Actions panel shows the Postcard Prep action in the Postcards set expanded to its four steps, select.all, object.scale, text.create and document.export, with text.create selected.](https://media.craft.wiki/vectorcraft/actions-insert-stop-356d5f5c33bf.webp)
 
 An action plays up to a stop whose check box is selected and waits there, at any speed. If you clear a stop's check box, playback skips the stop. A message box opens with the action's name as its heading, the message, and the line "Press Play Current Selection in the Actions panel to go on." With **Accelerated**, the steps between two stops are one step in the undo history.
 
@@ -129,7 +129,7 @@ An action plays up to a stop whose check box is selected and waits there, at any
 5. Choose one of the **Destination** options. For **Folder**, type a **Destination Folder** or click **Choose…**. With **Data Sets** and **Folder**, choose how the files are named in **File Name**, which appears below **Destination Folder**.
 6. Select or clear the options under **Overrides**, and click **OK**.
 
-![The Batch dialog for the Badge action over a dusk scene with three star badges, with Play set to Folder, Source Folder C:\Art\badges, Include All Subdirectories cleared, Destination set to Folder, Destination Folder C:\Art\badges-out, and all four Overrides options selected. The Actions panel on the right shows the Badge action, with 3 steps, selected in the Studio set.](/assets/uploads/vectorcraft/action-batch.webp)
+![The Batch dialog for the Badge action over a dusk scene with three star badges, with Play set to Folder, Source Folder C:\Art\badges, Include All Subdirectories cleared, Destination set to Folder, Destination Folder C:\Art\badges-out, and all four Overrides options selected. The Actions panel on the right shows the Badge action, with 3 steps, selected in the Studio set.](https://media.craft.wiki/vectorcraft/action-batch-cf43393fd15f.webp)
 
 When the batch ends, the status bar shows how many files or data sets were processed, for example "Batch: 3 processed," and how many failed. If the source holds more than 500 files or data sets, or if **Include All Subdirectories** finds a folder nested more than 8 levels deep, the batch stops with an error before it processes any file. The batch skips files whose names start with a dot and files VectorCraft cannot open.
 
@@ -166,7 +166,7 @@ To change an action, select it and choose **Action Options…**:
 | **Function Key** | **None**, or a key from F1 to F15 that plays the action, with **Ctrl** (**Cmd** on macOS) and **Shift** check boxes. The action's key takes priority over a command shortcut on the same keys. |
 | **Color** | **None**, **Red**, **Yellow**, **Green**, **Blue** or **Violet**. VectorCraft saves the color with the action, and the Actions panel does not display it. |
 
-![The Action Options dialog for the Lantern Glow action over the night market's lanterns, with the Name Lantern Glow, the Function Key F5 with Shift selected, and the Color Yellow](/assets/uploads/vectorcraft/action-options-dialog.webp)
+![The Action Options dialog for the Lantern Glow action over the night market's lanterns, with the Name Lantern Glow, the Function Key F5 with Shift selected, and the Color Yellow](https://media.craft.wiki/vectorcraft/action-options-dialog-79ab659900fb.webp)
 
 To set how fast actions play, choose **Playback Options…** from the panel menu, choose a speed and click **OK**:
 
@@ -176,7 +176,7 @@ To set how fast actions play, choose **Playback Options…** from the panel menu
 | **Step by Step** | One step runs at a time, and the window is redrawn after each step. Each step is its own undo step. |
 | **Pause For** | VectorCraft waits the number of seconds you enter, from 1 to 60, between steps. Each step is its own undo step. The field starts at 1. |
 
-![The Playback Options dialog over the night market's lanterns, with Pause For selected and 3 seconds entered](/assets/uploads/vectorcraft/action-playback-options.webp)
+![The Playback Options dialog over the night market's lanterns, with Pause For selected and 3 seconds entered](https://media.craft.wiki/vectorcraft/action-playback-options-91194670580f.webp)
 
 VectorCraft saves the playback speed with its preferences, and the speed stays set after a restart. An action that is already playing keeps the speed it started with, and while an action plays step by step or with pauses, VectorCraft does not start another one.
 
@@ -188,7 +188,7 @@ VectorCraft saves the playback speed with its preferences, and the speed stays s
 2. Choose a `.jsx`, `.jsxinc` or `.jsxbin` file. Opening one of these files with **File → Open…** shows the same report.
 3. Read the report, then click **Copy Report** to copy it to the clipboard as JSON, or **Close**.
 
-![The Check Script report for lantern-labels.jsx. It lists what the script needs, then the Outside the document section with "Writes, moves or deletes files" on lines 19 and 20, the Menu commands section with group and selectall, and the Document model section, above the Copy Report and Close buttons.](/assets/uploads/vectorcraft/check-script-report.webp)
+![The Check Script report for lantern-labels.jsx. It lists what the script needs, then the Outside the document section with "Writes, moves or deletes files" on lines 19 and 20, the Menu commands section with group and selectall, and the Document model section, above the Copy Report and Close buttons.](https://media.craft.wiki/vectorcraft/check-script-report-39fc557ecdfb.webp)
 
 The report lists what the script needs, then these sections. A section appears only when the script has something to list in it.
 
@@ -229,7 +229,7 @@ Each `--params` applies to the `--cmd` just before it. `run` prints one line of 
 
 The star in the following image was drawn, filled and exported by one `vectorcraft-cli run` command.
 
-<img src="/assets/uploads/vectorcraft/cli-star.webp" alt="An amber five-pointed star in a violet dusk sky above a coral sun and teal ground, drawn, filled and exported by one command-line run" width="360" style="display: block; margin-inline: auto;" />
+<img src="https://media.craft.wiki/vectorcraft/cli-star-c351ab9a4555.webp" alt="An amber five-pointed star in a violet dusk sky above a coral sun and teal ground, drawn, filled and exported by one command-line run" width="360" style="display: block; margin-inline: auto;" />
 
 A steps file for `--commands` holds a JSON array of steps, or one step per line. Each step is an object with `command`, the command's id, and optional `params`. A steps file can hold up to 64 MiB and 100,000 steps.
 

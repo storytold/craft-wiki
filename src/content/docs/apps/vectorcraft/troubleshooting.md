@@ -6,7 +6,7 @@ sidebar:
 type: troubleshooting
 category: Reference
 subcategory: Reference
-cover: /assets/uploads/vectorcraft/prefs-performance.webp
+cover: https://media.craft.wiki/vectorcraft/prefs-performance-34737de71bad.webp
 summary: Fix common problems, recover unsaved work and find the log for a bug report.
 ---
 
@@ -22,7 +22,7 @@ To choose the graphics processor yourself:
 2. Set **Graphics Processor** to **Power Saving (integrated)** or **High Performance (discrete)**. **Automatic** goes back to the default.
 3. Restart VectorCraft. The change takes effect the next time VectorCraft starts.
 
-![The Preferences dialog open on the Performance page over a dusk harbor poster titled Harbor Lights, with the Graphics Processor list open on Automatic, Power Saving (integrated) and High Performance (discrete), and the note that the setting applies the next time VectorCraft starts](/assets/uploads/vectorcraft/prefs-performance.webp)
+![The Preferences dialog open on the Performance page over a dusk harbor poster titled Harbor Lights, with the Graphics Processor list open on Automatic, Power Saving (integrated) and High Performance (discrete), and the note that the setting applies the next time VectorCraft starts](https://media.craft.wiki/vectorcraft/prefs-performance-34737de71bad.webp)
 
 If VectorCraft doesn't get far enough to open Preferences, choose the graphics processor when you start it. For example, in PowerShell, from the folder that contains `vectorcraft.exe`:
 
@@ -125,7 +125,7 @@ Open VectorCraft again. If it kept copies of unsaved documents, the **Recover Do
 1. Click **Restore** to open them. Each one opens with **[Recovered]** after its name.
 2. Save each restored document to keep it.
 
-![The Recover Documents dialog over a dusk harbor poster titled Harbor Lights, listing Harbor Lights and Lighthouse Card with the time of each recovery copy, and the Discard, Cancel and Restore buttons](/assets/uploads/vectorcraft/recover-documents.webp)
+![The Recover Documents dialog over a dusk harbor poster titled Harbor Lights, listing Harbor Lights and Lighthouse Card with the time of each recovery copy, and the Discard, Cancel and Restore buttons](https://media.craft.wiki/vectorcraft/recover-documents-01c9e29da754.webp)
 
 **Discard** deletes the copies. **Cancel** keeps them, and the dialog asks again the next time VectorCraft starts.
 
@@ -138,7 +138,7 @@ VectorCraft saves recovery copies of changed documents every two minutes by defa
 | **Folder** | Empty | The folder for the copies. When it is empty, VectorCraft uses the `Data Recovery` folder in its settings folder. |
 | **Turn off Data Recovery for complex documents** | Off | When on, VectorCraft keeps no copies of documents with more than 20,000 objects. |
 
-![The Preferences dialog on the File Handling page over a dusk harbor poster titled Harbor Lights, with Data Recovery showing Automatically Save Recovery Data on, Every (minutes) set to 2, an empty Folder field with a Choose… button, and Turn off Data Recovery for complex documents off](/assets/uploads/vectorcraft/prefs-data-recovery.webp)
+![The Preferences dialog on the File Handling page over a dusk harbor poster titled Harbor Lights, with Data Recovery showing Automatically Save Recovery Data on, Every (minutes) set to 2, an empty Folder field with a Choose… button, and Turn off Data Recovery for complex documents off](https://media.craft.wiki/vectorcraft/prefs-data-recovery-d9d02c7d0d2b.webp)
 
 ## Printing fails or the page comes out wrong
 
@@ -218,7 +218,7 @@ On Linux or macOS, start it with `VECTORCRAFT_NO_PREFS=1 vectorcraft`.
 
 Choose **Help → About VectorCraft** (**VectorCraft → About VectorCraft** on macOS). The **About** tab shows the version number and, on its last line, the graphics processor VectorCraft draws with. Put both in your bug report.
 
-![The About VectorCraft window over a dusk harbor poster titled Harbor Lights, on its About tab, showing Version 0.24.1, the Join our Discord button, the ArtCraft website, getartcraft.com and GitHub links, the license and fonts line, and the graphics processor in use](/assets/uploads/vectorcraft/about-vectorcraft.webp)
+![The About VectorCraft window over a dusk harbor poster titled Harbor Lights, on its About tab, showing Version 0.24.1, the Join our Discord button, the ArtCraft website, getartcraft.com and GitHub links, the license and fonts line, and the graphics processor in use](https://media.craft.wiki/vectorcraft/about-vectorcraft-f77e408a829b.webp)
 
 On macOS, Linux and FreeBSD, `vectorcraft --version` prints the version. [Install and update](/apps/vectorcraft/install-update/) shows how to get a newer version.
 

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Layout
 summary: Make frames, pin layers with constraints and add column grids.
-cover: /assets/uploads/figcraft/guide-layout-grid.webp
+cover: https://media.craft.wiki/figcraft/guide-layout-grid-de73b76fd787.webp
 parent: workflows
 ---
 
@@ -64,7 +64,7 @@ A layout grid draws columns, rows or squares over a frame, so you can line layer
 4. In the row's menu, choose **Grid**, **Columns** or **Rows**.
 5. Set the grid's values.
 
-![The Explore screen of the Mobile app template with four pale red columns over it. In the Design panel the Layout grid section shows a row named 4 columns, with Count 4, Type Stretch, Width Auto, Margin 16, Gutter 16 and the color FF0000 at 10%](/assets/uploads/figcraft/guide-layout-grid.webp)
+![The Explore screen of the Mobile app template with four pale red columns over it. In the Design panel the Layout grid section shows a row named 4 columns, with Count 4, Type Stretch, Width Auto, Margin 16, Gutter 16 and the color FF0000 at 10%](https://media.craft.wiki/figcraft/guide-layout-grid-de73b76fd787.webp)
 
 | Setting | Applies to | What it sets |
 | --- | --- | --- |

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Make beats
 summary: Build a drum pattern on the step grid and shape each hit.
-cover: /assets/uploads/loopcraft/program-drums-rack.webp
+cover: https://media.craft.wiki/loopcraft/program-drums-rack-64c043c1baf1.webp
 parent: workflows
 ---
 
@@ -22,7 +22,7 @@ This guide builds a one-bar drum pattern in the **Channel rack**, the step seque
 
 A row has sixteen steps for a bar in 4/4. For a basic beat, switch on steps 1, 5, 9 and 13 of **Kick** and steps 5 and 13 of **Clap**.
 
-![The channel rack of a new project: Kick, Clap, Hat and Snare rows with lit steps, the Hat channel selected, and under the rows the graph editor set to Velocity with a taller or shorter bar for each lit Hat step](/assets/uploads/loopcraft/program-drums-rack.webp)
+![The channel rack of a new project: Kick, Clap, Hat and Snare rows with lit steps, the Hat channel selected, and under the rows the graph editor set to Velocity with a taller or shorter bar for each lit Hat step](https://media.craft.wiki/loopcraft/program-drums-rack-64c043c1baf1.webp)
 
 ## The controls of a row
 
@@ -60,7 +60,7 @@ Lower every second hat step, as in the picture above, to give a row of hats a pu
 
 Right-click a channel's name for the row menu.
 
-![The row menu of a channel, open over the rack, from Rename… and Color… at the top to Save state… and Load state… at the bottom](/assets/uploads/loopcraft/program-drums-row-menu.webp)
+![The row menu of a channel, open over the rack, from Rename… and Color… at the top to Save state… and Load state… at the bottom](https://media.craft.wiki/loopcraft/program-drums-row-menu-00b82182cfa1.webp)
 
 | Item | What it does |
 |---|---|
@@ -95,7 +95,7 @@ This needs two hat channels. A new project has only **Hat**, so open the demo so
 
 A note of a channel with **Cut 1** now silences the channels with **Cut by 1**, so the closed hat chokes the ringing open hat.
 
-![The demo song's rack with the Open Hat channel selected and its Drum Synth window open: a PRESETS bar, the Drum, Tune, Decay and Tone controls, and the open CHANNEL bar with Cut by set to 1 among its knobs](/assets/uploads/loopcraft/program-drums-channel-settings.webp)
+![The demo song's rack with the Open Hat channel selected and its Drum Synth window open: a PRESETS bar, the Drum, Tune, Decay and Tone controls, and the open CHANNEL bar with Cut by set to 1 among its knobs](https://media.craft.wiki/loopcraft/program-drums-channel-settings-0c7b3a3025f7.webp)
 
 The same bar holds **Max poly**, **Mono** and **Porta ms**, an arpeggiator (**Arp**, **Arp range**, **Arp rate**, **Arp gate**, **Arp repeat**), note echoes (**Echoes**, **Echo time**, **Echo feed**, **Echo pitch**, **Ping-pong**), **Swing mix**, **Shift ms**, **Length**, **Transpose**, **Fine**, **Vel > vol**, **Key low**, **Key high**, **Fixed vel** and **Bend range**.
 

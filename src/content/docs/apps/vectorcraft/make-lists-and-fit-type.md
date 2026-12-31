@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Type
 subcategory: Type layout
-cover: /assets/uploads/vectorcraft/lists-numbered.webp
+cover: https://media.craft.wiki/vectorcraft/lists-numbered-4d8e46d94ca0.webp
 summary: Make bulleted and numbered lists, and fit headlines to their frames.
 parent: workflows
 ---
@@ -20,7 +20,7 @@ This guide shows how to turn paragraphs into bulleted and numbered lists, and ho
 3. Click **Bullets** to start each paragraph with a bullet, or **Numbered List** to number the paragraphs. A button shows pressed while every selected paragraph is in that kind of list.
 4. To use another marker, click the arrow beside the button and choose a preset. A check mark shows the preset that the paragraphs use. **None** takes the paragraphs out of the list.
 
-![The night market menu card at 132% with the Type tool's caret after Harbor Dumpling House in a numbered list of five stalls, above a bulleted list of opening hours. The Paragraph panel at the right shows Numbered List pressed, Left Indent 18 pt and First-line Left Indent -18 pt, and the Numbered List presets are open with 1, 2, 3 checked and highlighted](/assets/uploads/vectorcraft/lists-numbered.webp)
+![The night market menu card at 132% with the Type tool's caret after Harbor Dumpling House in a numbered list of five stalls, above a bulleted list of opening hours. The Paragraph panel at the right shows Numbered List pressed, Left Indent 18 pt and First-line Left Indent -18 pt, and the Numbered List presets are open with 1, 2, 3 checked and highlighted](https://media.craft.wiki/vectorcraft/lists-numbered-4d8e46d94ca0.webp)
 
 | Button | Presets |
 |---|---|
@@ -60,7 +60,7 @@ The setting is on by default. To turn it off, open Preferences with **Edit → P
 3. Set the options from the following table. The type shows each change while the dialog is open.
 4. Click **OK**. **Edit → Undo** (**Ctrl+Z**, or **Cmd+Z** on macOS) takes back all the changes in one step. **Cancel** puts the type back as it was.
 
-![The Bullets and Numbering dialog over part of the night market menu card, open on the Bullets tab with Level 2, the dash selected under Bullet Character, Alignment Left, Left Indent 36 pt and First Line Indent -18 pt. Below the dialog, the selected list of opening hours shows dash markers](/assets/uploads/vectorcraft/bullets-numbering-dialog.webp)
+![The Bullets and Numbering dialog over part of the night market menu card, open on the Bullets tab with Level 2, the dash selected under Bullet Character, Alignment Left, Left Indent 36 pt and First Line Indent -18 pt. Below the dialog, the selected list of opening hours shows dash markers](https://media.craft.wiki/vectorcraft/bullets-numbering-dialog-e567bf16bff6.webp)
 
 | Option | What it sets |
 |---|---|
@@ -101,7 +101,7 @@ Dynamic Text changes the font size of each line of area type so that the line fi
 3. Choose **Type → Dynamic Text**, click **Dynamic Text** in the Contextual Task Bar, or open the Properties panel and turn on **Dynamic Text** in the **Paragraph** section. A check mark appears next to the menu command.
 4. In the Properties panel, set **Word Gap** and **Line Gap**. The two fields show while Dynamic Text is on.
 
-![The pier concert poster at 102% with its headline frame selected: LIVE AT THE PIER, FRIDAY NIGHT and EIGHT PM in Inter Semi Bold, each line a different size so that it spans the frame's full width, above a teal skyline and a pier at sunset. The Contextual Task Bar under the frame offers Create Outlines, Convert To Point Type, Dynamic Text and Duplicate, and the Properties panel shows Dynamic Text checked, Word Gap 100% and Line Gap 4 pt](/assets/uploads/vectorcraft/dynamic-text.webp)
+![The pier concert poster at 102% with its headline frame selected: LIVE AT THE PIER, FRIDAY NIGHT and EIGHT PM in Inter Semi Bold, each line a different size so that it spans the frame's full width, above a teal skyline and a pier at sunset. The Contextual Task Bar under the frame offers Create Outlines, Convert To Point Type, Dynamic Text and Duplicate, and the Properties panel shows Dynamic Text checked, Word Gap 100% and Line Gap 4 pt](https://media.craft.wiki/vectorcraft/dynamic-text-7e8d893ef5f6.webp)
 
 | Setting | What it sets | Default |
 |---|---|---|

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Automate
 subcategory: Automation
-cover: /assets/uploads/vectorcraft/convert-files-from-the-command-line-artboards.webp
+cover: https://media.craft.wiki/vectorcraft/convert-files-from-the-command-line-artboards-c9b5dcb28f3b.webp
 summary: Convert files between formats with vectorcraft-cli, one file or a whole folder.
 parent: workflows
 ---
@@ -36,7 +36,7 @@ When a conversion fails, `vectorcraft-cli` prints the reason after `vectorcraft-
 
 Each artboard has a number in the **Artboards** panel. `--artboard` (`-a`) picks one artboard, counted from 0. `--range` (`-r`) picks artboards by the numbers the panel shows, counted from 1. A range can list single artboards and spans, such as `1-3,5`, or be `all`.
 
-![The festival-posters document with the Artboard tool active and three posters side by side, labeled 01 - Night Market, 02 - Lantern Walk and 03 - Harbor Fair. The Artboards panel on the right lists the same three artboards in order, and the status bar shows the Artboard tool hints.](/assets/uploads/vectorcraft/convert-files-from-the-command-line-artboards.webp)
+![The festival-posters document with the Artboard tool active and three posters side by side, labeled 01 - Night Market, 02 - Lantern Walk and 03 - Harbor Fair. The Artboards panel on the right lists the same three artboards in order, and the status bar shows the Artboard tool hints.](https://media.craft.wiki/vectorcraft/convert-files-from-the-command-line-artboards-c9b5dcb28f3b.webp)
 
 In this document, `--artboard 1` picks Lantern Walk, and `--range 2-3` picks Lantern Walk and Harbor Fair:
 
@@ -97,7 +97,7 @@ vectorcraft-cli convert festival-posters.vectorcraft night-market.svg --artboard
 
 When you open `night-market.svg` in VectorCraft, each title is a compound path instead of a type object, and the Direct Selection tool shows the anchor points of its letters.
 
-![The night-market.svg poster open in VectorCraft with the Direct Selection tool active and the NIGHT MARKET title selected, showing anchor points along every letter. The Layers panel lists the Titles layer holding two Compound Path rows, above the Lanterns and Background layers, and the status bar shows the Direct Selection tool hints.](/assets/uploads/vectorcraft/convert-files-from-the-command-line-outlined-svg.webp)
+![The night-market.svg poster open in VectorCraft with the Direct Selection tool active and the NIGHT MARKET title selected, showing anchor points along every letter. The Layers panel lists the Titles layer holding two Compound Path rows, above the Lanterns and Background layers, and the status bar shows the Direct Selection tool hints.](https://media.craft.wiki/vectorcraft/convert-files-from-the-command-line-outlined-svg-9e240e0be6ca.webp)
 
 ## Write a legacy .ai file
 
@@ -120,7 +120,7 @@ In the Harbor Fair file below, the lantern glows, the stars and the water lines 
 
 `--outline-text` works with version 7 files as it does with SVG: it writes type as outlines instead of text. Without it, an app that opens the version 7 file sets the text in the fonts the file names, so those fonts need to be installed.
 
-![The Layers panel of harbor-fair.ai, written as a version 7 file, beside the Harbor Fair poster, whose lantern glows, stars and water lines are now solid. Between the Titles and Lanterns layers is a layer named Lanterns (hidden), with its eye turned off, holding one path.](/assets/uploads/vectorcraft/convert-files-from-the-command-line-legacy-ai.webp)
+![The Layers panel of harbor-fair.ai, written as a version 7 file, beside the Harbor Fair poster, whose lantern glows, stars and water lines are now solid. Between the Titles and Lanterns layers is a layer named Lanterns (hidden), with its eye turned off, holding one path.](https://media.craft.wiki/vectorcraft/convert-files-from-the-command-line-legacy-ai-3f9289adc679.webp)
 
 To save a `.ai` file from the app with **File → Save As…**, see [Open and save files](/apps/vectorcraft/open-and-save-files/).
 

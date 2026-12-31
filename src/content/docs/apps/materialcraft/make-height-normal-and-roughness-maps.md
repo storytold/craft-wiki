@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Build a graph
 summary: Get height, normal and roughness from one grayscale pattern.
-cover: /assets/uploads/materialcraft/height-normal.webp
+cover: https://media.craft.wiki/materialcraft/height-normal-aeaba4dc0c76.webp
 parent: workflows
 ---
 
@@ -31,7 +31,7 @@ The **Normal** node converts a height map to a tangent-space normal map.
 3. Connect its output to the **Output** node whose usage is **Normal**.
 4. Select the Normal node and set **Intensity** in **Properties**. A higher value gives a stronger relief.
 
-![The Normal node is selected in the Glazed_tiles graph. Properties shows its three settings: Intensity at 4, OpenGL normals unchecked and Height in alpha checked. The 2D View shows the normal map: sixteen blue-violet tiles with lighter and darker edges](/assets/uploads/materialcraft/height-normal.webp)
+![The Normal node is selected in the Glazed_tiles graph. Properties shows its three settings: Intensity at 4, OpenGL normals unchecked and Height in alpha checked. The 2D View shows the normal map: sixteen blue-violet tiles with lighter and darker edges](https://media.craft.wiki/materialcraft/height-normal-aeaba4dc0c76.webp)
 
 | Setting | What it does |
 | --- | --- |

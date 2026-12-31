@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Pictures
 summary: Place a picture in a frame, choose how it fits, and check its link and resolution.
-cover: /assets/uploads/designcraft/picture-placed.webp
+cover: https://media.craft.wiki/designcraft/picture-placed-403990653873.webp
 parent: workflows
 ---
 
@@ -23,7 +23,7 @@ The picture goes into the frame and is scaled to fill it. Where the shape of the
 
 If no frame is selected, click the page to place the picture at its own size, or drag to draw its frame. The list of file types DesignCraft places is in [Workflows](/apps/designcraft/workflows/#place-pictures-and-other-files).
 
-![A newsletter spread with a selected picture frame across the top of page 3. A sunset over purple hills fills the frame, and its lower edge crops the picture. The frame has a small link badge at its top left corner, the Properties panel shows Image with its position and size, and the Layers panel highlights spring-cover.png](/assets/uploads/designcraft/picture-placed.webp)
+![A newsletter spread with a selected picture frame across the top of page 3. A sunset over purple hills fills the frame, and its lower edge crops the picture. The frame has a small link badge at its top left corner, the Properties panel shows Image with its position and size, and the Layers panel highlights spring-cover.png](https://media.craft.wiki/designcraft/picture-placed-403990653873.webp)
 
 With the picture selected, the **Properties** panel is headed **Image**. Its **Transform** section has the position and size of the frame, and its **Appearance** section has **Fill**, **Stroke**, **Corner** and **Opacity**.
 
@@ -41,7 +41,7 @@ Select the frame, then choose a command from **Object › Fitting**.
 
 The picture below shows **Fit Content Proportionally** on the same frame. The whole picture is visible, and the frame is empty on both sides of it.
 
-![The same spread after Fit Content Proportionally. The whole portrait picture, a magazine cover titled The Quiet Art of Layout, now stands in the middle of the wide frame with empty space to its left and right](/assets/uploads/designcraft/picture-fit.webp)
+![The same spread after Fit Content Proportionally. The whole portrait picture, a magazine cover titled The Quiet Art of Layout, now stands in the middle of the wide frame with empty space to its left and right](https://media.craft.wiki/designcraft/picture-fit-35856f5733cb.webp)
 
 ## Keep the fit when the frame changes
 
@@ -53,7 +53,7 @@ A fitting command works once. To make a frame fit its picture again each time yo
 4. Turn on **Auto-Fit**.
 5. Click **OK**.
 
-![The Frame Fitting Options dialog over the spread. It has an Auto-Fit checkbox, a Content Fitting section with Fitting set to None and a nine-point Align From grid with the center point selected, and a Crop Amount section with Top, Left, Bottom and Right all at 0p0](/assets/uploads/designcraft/frame-fitting-options.webp)
+![The Frame Fitting Options dialog over the spread. It has an Auto-Fit checkbox, a Content Fitting section with Fitting set to None and a nine-point Align From grid with the center point selected, and a Crop Amount section with Top, Left, Bottom and Right all at 0p0](https://media.craft.wiki/designcraft/frame-fitting-options-6e054f250388.webp)
 
 | Setting | What it does |
 | --- | --- |

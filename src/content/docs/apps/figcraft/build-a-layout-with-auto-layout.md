@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Layout
 summary: Stack layers in rows and columns that resize with their contents.
-cover: /assets/uploads/figcraft/guide-auto-layout.webp
+cover: https://media.craft.wiki/figcraft/guide-auto-layout-f7820c577552.webp
 parent: workflows
 ---
 
@@ -27,7 +27,7 @@ To take auto layout off again, press **Alt+Shift+A** (**Object › Remove auto l
 
 Select the auto layout frame and use the **Auto layout** section.
 
-![The Welcome screen's Content frame is selected on the canvas, with pink padding and gap handles and a Fill × Fill size label. The Auto layout section of the Design panel shows the vertical direction chosen, W 390 and H 404, both set to Fill, a 3 by 3 alignment box, an Auto gap set to Space between, and padding fields](/assets/uploads/figcraft/guide-auto-layout.webp)
+![The Welcome screen's Content frame is selected on the canvas, with pink padding and gap handles and a Fill × Fill size label. The Auto layout section of the Design panel shows the vertical direction chosen, W 390 and H 404, both set to Fill, a 3 by 3 alignment box, an Auto gap set to Space between, and padding fields](https://media.craft.wiki/figcraft/guide-auto-layout-f7820c577552.webp)
 
 | Control | What it sets |
 | --- | --- |
@@ -53,7 +53,7 @@ A horizontal layout also has **Align text baselines**, which lines the children 
 
 Each auto layout frame, and each child in one, has a sizing menu under its **W** and **H** fields.
 
-![The same Content frame with the width sizing menu open under the W field. The menu lists Fixed, Hug contents and Fill container, then Add min width and Add max width](/assets/uploads/figcraft/guide-auto-layout-sizing.webp)
+![The same Content frame with the width sizing menu open under the W field. The menu lists Fixed, Hug contents and Fill container, then Add min width and Add max width](https://media.craft.wiki/figcraft/guide-auto-layout-sizing-1aeac4209775.webp)
 
 | Sizing | What it does |
 | --- | --- |

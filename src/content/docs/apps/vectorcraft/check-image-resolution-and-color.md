@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Images and data
 subcategory: Images
-cover: /assets/uploads/vectorcraft/check-image-resolution-and-color-link-info.webp
+cover: https://media.craft.wiki/vectorcraft/check-image-resolution-and-color-link-info-b82aea622292.webp
 summary: Check each image's PPI and color space, and fix them before print.
 parent: workflows
 ---
@@ -33,7 +33,7 @@ Link Info shows the details of the first selected image. Its rows include these:
 
 Effective PPI changes when you resize the image. An image scaled to 150% has two thirds of its file's resolution, so a 72 ppi file scaled to 150% reads 48. An image scaled below 100% has a higher effective PPI than its file.
 
-![The dusk-festival-poster document with the lantern-crowd.jpg photo selected under the DUSK FESTIVAL title. The Links panel lists paper-texture.png, river-boats.png and lantern-crowd.jpg, and Link Info shows JPEG, RGB, PPI 72, Effective PPI 48, 260 × 180 px, Scale H: 150.0% V: 150.0% and Status Linked](/assets/uploads/vectorcraft/check-image-resolution-and-color-link-info.webp)
+![The dusk-festival-poster document with the lantern-crowd.jpg photo selected under the DUSK FESTIVAL title. The Links panel lists paper-texture.png, river-boats.png and lantern-crowd.jpg, and Link Info shows JPEG, RGB, PPI 72, Effective PPI 48, 260 × 180 px, Scale H: 150.0% V: 150.0% and Status Linked](https://media.craft.wiki/vectorcraft/check-image-resolution-and-color-link-info-b82aea622292.webp)
 
 For more about the Links panel and its commands, see [See every image in the Links panel](/apps/vectorcraft/work-with-placed-images/#see-every-image-in-the-links-panel).
 
@@ -49,7 +49,7 @@ For more about the Links panel and its commands, see [See every image in the Lin
 
 To show one of these categories alone, choose **Linked Images** or **Embedded Images** in the panel menu, and choose **All Categories** to show every category again. Choose **Selection Only** to list only the images in the selection, and **Save…** to write the list to a text file.
 
-![The Document Info panel beside the dusk-festival-poster canvas, scrolled to Linked Images (2), which lists lantern-crowd.jpg at 260 × 180 px and river-boats.png at 750 × 500 px with their file paths, and Embedded Images (1), which lists paper-texture.png at 360 × 360 px](/assets/uploads/vectorcraft/check-image-resolution-and-color-doc-info.webp)
+![The Document Info panel beside the dusk-festival-poster canvas, scrolled to Linked Images (2), which lists lantern-crowd.jpg at 260 × 180 px and river-boats.png at 750 × 500 px with their file paths, and Embedded Images (1), which lists paper-texture.png at 360 × 360 px](https://media.craft.wiki/vectorcraft/check-image-resolution-and-color-doc-info-ddf42681e87c.webp)
 
 For the other categories, see [List what a document holds with Document Info](/apps/vectorcraft/measure-and-dimension/#list-what-a-document-holds-with-document-info).
 
@@ -60,7 +60,7 @@ For the other categories, see [List what a document holds with Document Info](/a
 
 The command selects every linked or embedded image whose pixels are of that kind, including images inside groups. It leaves out locked and hidden objects. The same submenu has **Objects with Spot Colors** and **Objects with Color Effects**.
 
-![The Object menu open over the dusk-festival-poster document, with Plug-ins, Color Effects and Select by Color Kind open and RGB Images highlighted. The submenu also lists Objects with Spot Colors, Objects with Color Effects, CMYK Images and Grayscale Images](/assets/uploads/vectorcraft/check-image-resolution-and-color-select-kind.webp)
+![The Object menu open over the dusk-festival-poster document, with Plug-ins, Color Effects and Select by Color Kind open and RGB Images highlighted. The submenu also lists Objects with Spot Colors, Objects with Color Effects, CMYK Images and Grayscale Images](https://media.craft.wiki/vectorcraft/check-image-resolution-and-color-select-kind-990a7a036227.webp)
 
 To check the images one at a time after a selection, click each selected row in the Links panel and read its Link Info.
 
@@ -97,7 +97,7 @@ The image is stored with one gray channel, and Link Info reads **Grayscale**.
 
 The new image is embedded and its format is TIFF. Link Info reads **CMYK**, and the Links panel lists the image as `<Image>`. A rasterized image stores no resolution, so its **PPI** row reads 72. Its **Effective PPI** row shows the resolution you rasterized it at.
 
-![The dusk-festival-poster document in CMYK mode with both photos selected after Rasterize at 300 ppi. The Links panel lists the two new images without file names, and Link Info shows TIFF, CMYK, PPI 72, Effective PPI 300, 1626 × 1125 px, Scale H: 24.0% V: 24.0% and Status Embedded](/assets/uploads/vectorcraft/check-image-resolution-and-color-converted.webp)
+![The dusk-festival-poster document in CMYK mode with both photos selected after Rasterize at 300 ppi. The Links panel lists the two new images without file names, and Link Info shows TIFF, CMYK, PPI 72, Effective PPI 300, 1626 × 1125 px, Scale H: 24.0% V: 24.0% and Status Embedded](https://media.craft.wiki/vectorcraft/check-image-resolution-and-color-converted-2af13ca779e8.webp)
 
 ## Rasterize art at a set resolution
 

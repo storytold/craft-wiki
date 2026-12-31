@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Mix and export
 summary: Balance tracks, add effects and send tracks to a shared effect.
-cover: /assets/uploads/loopcraft/mix-mixer.webp
+cover: https://media.craft.wiki/loopcraft/mix-mixer-ac381798ece1.webp
 parent: workflows
 ---
 
@@ -16,7 +16,7 @@ The **Mixer** balances the sounds of a project and holds their effects. This gui
 
 Press **F9**. The first strip, **M**, is the master. The other strips are insert tracks, and a new project has twenty of them. The rack of effect slots at the right belongs to the selected track.
 
-![The mixer in its wide layout while the First Light demo song plays: the master and twenty numbered tracks, named Kick, Snare/Clap, Hats, Bass, Chords, Lead, Arp and Space, with level meters moving on the tracks that play, the Lead track selected, and its effect rack at the right holding Delay and Reverb above empty slots](/assets/uploads/loopcraft/mix-mixer.webp)
+![The mixer in its wide layout while the First Light demo song plays: the master and twenty numbered tracks, named Kick, Snare/Clap, Hats, Bass, Chords, Lead, Arp and Space, with level meters moving on the tracks that play, the Lead track selected, and its effect rack at the right holding Delay and Reverb above empty slots](https://media.craft.wiki/loopcraft/mix-mixer-ac381798ece1.webp)
 
 The button above the effect rack switches the strips between **Compact**, **Wide** and **Large**, which has taller meters. **+** beside it adds a mixer track after the selected one.
 
@@ -50,7 +50,7 @@ Play the loudest part of the song and watch the read-out of the master. If it go
 2. Click an empty slot in the rack at the right. A list of effects opens.
 3. Type in **Search effects…** to narrow the list, then click an effect. It lands in the slot.
 
-![The right side of the mixer with the list of effects open from an empty slot: Paste and a Search effects… field at the top, then Reverb, Delay, Equalizer, Compressor, Filter, Distortion, Limiter, Chorus, Flanger, Phaser and more, with an arrow at the bottom for the rest of the list](/assets/uploads/loopcraft/mix-effect-list.webp)
+![The right side of the mixer with the list of effects open from an empty slot: Paste and a Search effects… field at the top, then Reverb, Delay, Equalizer, Compressor, Filter, Distortion, Limiter, Chorus, Flanger, Phaser and more, with an arrow at the bottom for the rest of the list](https://media.craft.wiki/loopcraft/mix-effect-list-c5f36907c144.webp)
 
 The list holds more than thirty effects, among them **Equalizer** and **Parametric EQ**, **Compressor** and **Multiband Compressor**, **Noise Gate**, **Limiter** and **Maximizer**, **Reverb** and **Convolution Reverb**, **Delay**, **Chorus**, **Flanger**, **Phaser**, **Distortion**, **Stereo Imager**, **Spectrum Analyser**, a loudness meter and a tuner.
 

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Prepare for cutting
 summary: Split a large design into SVG sheets that fit your machine.
-cover: /assets/uploads/stencilcraft/tiled-svg-dialog.webp
+cover: https://media.craft.wiki/stencilcraft/tiled-svg-dialog-84eb2ea85006.webp
 parent: workflows
 ---
 
@@ -27,7 +27,7 @@ A design that is wider or taller than your material sheet or cutting mat can sti
 5. Leave **Include registration marks** ticked unless your material must stay free of extra marks.
 6. Choose **Export…**, then pick a folder.
 
-![The Export Tiled SVG Sheets dialog over a 500 by 350 mm design with a large star and two circles. The A4 preset has filled in 210 and 297 mm, the overlap is 10 mm, Page is selected and Include registration marks is ticked.](/assets/uploads/stencilcraft/tiled-svg-dialog.webp)
+![The Export Tiled SVG Sheets dialog over a 500 by 350 mm design with a large star and two circles. The A4 preset has filled in 210 and 297 mm, the overlap is 10 mm, Page is selected and Include registration marks is ticked.](https://media.craft.wiki/stencilcraft/tiled-svg-dialog-84eb2ea85006.webp)
 
 StencilCraft writes one file per sheet into the folder: `sheet_01.svg`, `sheet_02.svg` and so on. Files with these names that are already in the folder are replaced, so use an empty folder for each job.
 

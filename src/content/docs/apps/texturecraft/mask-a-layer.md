@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Layers and painting
 summary: Show a layer only where you want it, with generators, smart masks and paint.
-cover: /assets/uploads/texturecraft/mask-generator.webp
+cover: https://media.craft.wiki/texturecraft/mask-generator-4d99a46de531.webp
 parent: workflows
 ---
 
@@ -45,7 +45,7 @@ A generator makes a mask from the baked mesh maps, so it follows the edges and c
 3. In **Properties**, click the generator's name under **Generator** and pick one from the list.
 4. Adjust its **Parameters**.
 
-![Painting mode with the 3D view only: the crate's blue paint is worn off along the edges, where the oak shows through. In the Layers panel the fill layer Blue paint is open and shows its two mask effects, Invert above Edge wear, with Edge wear selected. The Properties panel shows the generator Worn Metal Edges with Seed, Invert, Wear Coverage, Wear Definition, Pattern Influence, Pattern Repeats, Edge Falloff and Keep Recesses Clean, and the Assets panel shows smart masks](/assets/uploads/texturecraft/mask-generator.webp)
+![Painting mode with the 3D view only: the crate's blue paint is worn off along the edges, where the oak shows through. In the Layers panel the fill layer Blue paint is open and shows its two mask effects, Invert above Edge wear, with Edge wear selected. The Properties panel shows the generator Worn Metal Edges with Seed, Invert, Wear Coverage, Wear Definition, Pattern Influence, Pattern Repeats, Edge Falloff and Keep Recesses Clean, and the Assets panel shows smart masks](https://media.craft.wiki/texturecraft/mask-generator-4d99a46de531.webp)
 
 TextureCraft 0.7.4 has these generators:
 
@@ -107,7 +107,7 @@ To keep a mask you built, right-click the layer and choose **Create smart mask**
 
 **Alt**+click the mask thumbnail. Both views show the mask in black and white, and a label at the bottom names the layer it belongs to. Press **M** to see the material again.
 
-![Painting mode with the 3D and 2D views side by side, both set to Layer mask: the crate body is white with black streaks along its edges, the six UV islands on the right show the same mask flat, and both views are labeled MASK: Blue paint. The Blue paint layer's mask thumbnail is selected in the Layers panel](/assets/uploads/texturecraft/mask-view.webp)
+![Painting mode with the 3D and 2D views side by side, both set to Layer mask: the crate body is white with black streaks along its edges, the six UV islands on the right show the same mask flat, and both views are labeled MASK: Blue paint. The Blue paint layer's mask thumbnail is selected in the Layers panel](https://media.craft.wiki/texturecraft/mask-view-49407a807afe.webp)
 
 ## Invert, copy and remove a mask
 

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Annotate and lay out
 summary: Dimension a part, add a leader note and set the dimension style.
-cover: /assets/uploads/cadcraft/guide-dimensions.webp
+cover: https://media.craft.wiki/cadcraft/guide-dimensions-519652b02a2a.webp
 parent: workflows
 ---
 
@@ -14,7 +14,7 @@ This guide dimensions the plate from the earlier guides: its width and height, t
 
 Make a layer for dimensions first and set it current, so that you can hide or recolor them all at once. See [Organize a drawing with layers](/apps/cadcraft/organize-with-layers/).
 
-![The plate with green dimensions: 90 and 30 in a row along the top, 80 down the left side, 120 along the bottom, a diameter of 28 across the center bore, R8 at the rounded corner, and a leader with the note 4 HOLES DIA 10 pointing at a hole](/assets/uploads/cadcraft/guide-dimensions.webp)
+![The plate with green dimensions: 90 and 30 in a row along the top, 80 down the left side, 120 along the bottom, a diameter of 28 across the center bore, R8 at the rounded corner, and a leader with the note 4 HOLES DIA 10 pointing at a hole](https://media.craft.wiki/cadcraft/guide-dimensions-519652b02a2a.webp)
 
 ## Dimension a length
 
@@ -71,7 +71,7 @@ A dimension style holds the sizes and formats that dimensions use. A new metric 
 2. Select a style and click **Modify...**. Or click **New...** to make another style, and **Set Current** to use a style for new dimensions.
 3. Change the values on the tabs, then click **OK**.
 
-![The Modify Dimension Style dialog for ISO-25 with its Lines, Symbols and Arrows, Text, Fit, Primary Units, Alternate Units and Tolerances tabs. The Text tab is open, with Text color, Text height 2.5, Text offset, Text style and a preview of sample dimensions](/assets/uploads/cadcraft/guide-dimension-style.webp)
+![The Modify Dimension Style dialog for ISO-25 with its Lines, Symbols and Arrows, Text, Fit, Primary Units, Alternate Units and Tolerances tabs. The Text tab is open, with Text color, Text height 2.5, Text offset, Text style and a preview of sample dimensions](https://media.craft.wiki/cadcraft/guide-dimension-style-c51e693cc46c.webp)
 
 | Tab | Some of what you can set |
 | --- | --- |

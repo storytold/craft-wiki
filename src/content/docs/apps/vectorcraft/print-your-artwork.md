@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Print and color management
 subcategory: Print
-cover: /assets/uploads/vectorcraft/print-general.webp
+cover: https://media.craft.wiki/vectorcraft/print-general-1716ac8140d4.webp
 summary: Print artboards with marks and bleed, and save your settings as presets.
 parent: workflows
 ---
@@ -23,7 +23,7 @@ This guide covers the Print dialog. It shows how to choose which artboards print
 
 VectorCraft saves the print settings with the document, and the dialog opens with the same choices next time.
 
-![The Print dialog on its General section with PDF File as the printer, one copy, All artboards, Media set to Letter and Auto-Rotate turned on. The preview shows a harbor poster at sunset on a letter page](/assets/uploads/vectorcraft/print-general.webp)
+![The Print dialog on its General section with PDF File as the printer, one copy, All artboards, Media set to Letter and Auto-Rotate turned on. The preview shows a harbor poster at sunset on a letter page](https://media.craft.wiki/vectorcraft/print-general-1716ac8140d4.webp)
 
 ## Choose what prints
 
@@ -79,7 +79,7 @@ If your system can't print, **Print** saves the job as a PDF and tells you in th
 3. Choose a **Printer mark type** (Roman or Japanese), a **Trim mark weight** (0.125 pt, 0.25 pt or 0.5 pt) and an **Offset** from the artboard edge. The defaults are Roman, 0.25 pt and 6 pt.
 4. Under **Bleeds**, leave **Use document bleed settings** on to print the bleed set for the document, or turn it off and type **Top**, **Bottom**, **Left** and **Right** values.
 
-![The Marks and Bleed section of the Print dialog with PDF File as the printer, all four printer's marks turned on, Roman marks at 0.25 pt and a 6 pt offset, and Use document bleed settings turned off with a 9 pt bleed on every side. The preview shows the harbor poster centered on a 792 × 1224 pt page](/assets/uploads/vectorcraft/print-marks.webp)
+![The Marks and Bleed section of the Print dialog with PDF File as the printer, all four printer's marks turned on, Roman marks at 0.25 pt and a 6 pt offset, and Use document bleed settings turned off with a 9 pt bleed on every side. The preview shows the harbor poster centered on a 792 × 1224 pt page](https://media.craft.wiki/vectorcraft/print-marks-73ea8f0c84e0.webp)
 
 :::caution
 The printed area is the artboard together with its bleed and marks. When that area is larger than the printable area of the paper, **Summary** shows a warning. Choose larger paper, or set **Scaling** to **Fit to Page** to size the art so it fits with its marks.
@@ -128,7 +128,7 @@ The **Color Management** section sets how VectorCraft converts colors for the pr
 | **Rendering intent** | Perceptual, Relative Colorimetric, Saturation, Absolute Colorimetric | Relative Colorimetric |
 | **Preserve CMYK Numbers** | On, off | On |
 
-![The Print dialog on its Color Management section, with Printer profile set to Same As Source, Rendering intent set to Relative Colorimetric and Preserve CMYK Numbers turned on. The preview shows a night market poster with lanterns and teal stalls under coral and amber awnings on a letter page](/assets/uploads/vectorcraft/print-color-management.webp)
+![The Print dialog on its Color Management section, with Printer profile set to Same As Source, Rendering intent set to Relative Colorimetric and Preserve CMYK Numbers turned on. The preview shows a night market poster with lanterns and teal stalls under coral and amber awnings on a letter page](https://media.craft.wiki/vectorcraft/print-color-management-8e1eef22683b.webp)
 
 [Manage color and proof for print](/apps/vectorcraft/manage-color-and-proof/) covers color settings, profiles and soft-proofing.
 
@@ -149,7 +149,7 @@ The **Advanced** section sets the printer's margin, bitmap printing, overprints 
 | **Overprints** | Preserve, Discard (overprinting objects knock out), Simulate (prints them as Overprint Preview shows them) | Preserve |
 | **Preset** | None (keep transparency), High Resolution, Medium Resolution, Low Resolution, and your saved flattener presets | None (keep transparency) |
 
-![The Print dialog on its Advanced section at the default settings: Unprintable margin 0 pt, Print as Bitmap turned off, Overprints set to Preserve and Preset set to None (keep transparency). The preview shows the night market poster on a letter page](/assets/uploads/vectorcraft/print-advanced.webp)
+![The Print dialog on its Advanced section at the default settings: Unprintable margin 0 pt, Print as Bitmap turned off, Overprints set to Preserve and Preset set to None (keep transparency). The preview shows the night market poster on a letter page](https://media.craft.wiki/vectorcraft/print-advanced-f14b1b0b78b0.webp)
 
 ## Scale or tile large art
 
@@ -168,7 +168,7 @@ When the art is larger than the paper, scale it down or split it across several 
 
 [Print a large poster](/apps/vectorcraft/print-tiling/) covers the two tiling choices step by step: the **Overlap** and **Tile Range** settings, how the tiles are numbered, **View → Show Print Tiling** and the **Print Tiling Tool**.
 
-![A wide night market banner split across three page outlines while a drag with the Print Tiling Tool is in progress. The crosshair pointer sits at the top-left corner of the first page, just above and to the left of the artboard, and a readout beside it shows dX -32 pt and dY -10 pt](/assets/uploads/vectorcraft/print-tiling-drag.webp)
+![A wide night market banner split across three page outlines while a drag with the Print Tiling Tool is in progress. The crosshair pointer sits at the top-left corner of the first page, just above and to the left of the artboard, and a readout beside it shows dX -32 pt and dY -10 pt](https://media.craft.wiki/vectorcraft/print-tiling-drag-979fde2c5638.webp)
 
 When you drag with the **Print Tiling Tool**, the pointer sets the top-left corner of the first page's printable area and snaps to the artboard's edges. Double-clicking the tool's button in the toolbar discards that position, as **Reset** does.
 
@@ -196,7 +196,7 @@ To manage presets without opening the Print dialog, use **Edit → Print Presets
 4. Press one of the buttons under the list, described in the following table.
 5. Press **Close** when you are done.
 
-![The Print Presets dialog with [Default], Night Market Tabloid and Proof Letter in the Presets list and Night Market Tabloid selected. Next to the list, Differences from [Default] shows Media set to tabloid, a bleed of 9.0 on every side with Use Document off, and Color Bars, Page Info, Registration and Trim marks on, with the New…, Edit…, Delete, Import… and Export… buttons under the list](/assets/uploads/vectorcraft/print-your-artwork-print-presets.webp)
+![The Print Presets dialog with [Default], Night Market Tabloid and Proof Letter in the Presets list and Night Market Tabloid selected. Next to the list, Differences from [Default] shows Media set to tabloid, a bleed of 9.0 on every side with Use Document off, and Color Bars, Page Info, Registration and Trim marks on, with the New…, Edit…, Delete, Import… and Export… buttons under the list](https://media.craft.wiki/vectorcraft/print-your-artwork-print-presets-525365993e1d.webp)
 
 | Button | What it does |
 |---|---|

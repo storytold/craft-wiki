@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Mix
 summary: Set levels and pan, and feed a shared reverb with sends.
-cover: /assets/uploads/soundcraft/mix-send-window.webp
+cover: https://media.craft.wiki/soundcraft/mix-send-window-d3bb13d41a95.webp
 parent: workflows
 ---
 
@@ -51,7 +51,7 @@ A send copies part of a track's signal to a bus. An aux input that listens to th
 3. The send's window opens. A new send starts at **-inf**, which is silent. Drag the fader in the window up until you hear enough of the effect.
 4. Close the window with the **×** in its title bar.
 
-![The Mix window with the send window titled Kick · Send A open over the first strips. It names the bus Verb and has PRE and M buttons, a pan knob and a fader at -14.0. The Kick strip now shows Verb in send slot a, and the Groups list shows a group called Drums](/assets/uploads/soundcraft/mix-send-window.webp)
+![The Mix window with the send window titled Kick · Send A open over the first strips. It names the bus Verb and has PRE and M buttons, a pan knob and a fader at -14.0. The Kick strip now shows Verb in send slot a, and the Groups list shows a group called Drums](https://media.craft.wiki/soundcraft/mix-send-window-d3bb13d41a95.webp)
 
 The send window has these controls:
 

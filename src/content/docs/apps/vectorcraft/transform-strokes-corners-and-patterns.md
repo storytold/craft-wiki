@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Select and transform
 subcategory: Transforming
-cover: /assets/uploads/vectorcraft/transform-strokes-corners-and-patterns-compare.webp
+cover: https://media.craft.wiki/vectorcraft/transform-strokes-corners-and-patterns-compare-eb836da37709.webp
 summary: Choose what scales and turns with an object, or transform only its pattern.
 parent: workflows
 ---
@@ -44,7 +44,7 @@ To scale an object and its strokes by an exact amount:
 5. Check **Preview** to see the result on the canvas before you confirm it.
 6. Click **OK**.
 
-![The Scale dialog over a dusk sticker sheet with coral badges on a violet background. Horizontal % and Vertical % read 50%, and Uniform, Scale Corners, Scale Strokes & Effects, Transform Objects and Preview are checked. On the left, the selected badge previews at half size with a thinner amber stroke and tighter corners](/assets/uploads/vectorcraft/transform-strokes-corners-and-patterns-scale-dialog.webp)
+![The Scale dialog over a dusk sticker sheet with coral badges on a violet background. Horizontal % and Vertical % read 50%, and Uniform, Scale Corners, Scale Strokes & Effects, Transform Objects and Preview are checked. On the left, the selected badge previews at half size with a thinner amber stroke and tighter corners](https://media.craft.wiki/vectorcraft/transform-strokes-corners-and-patterns-scale-dialog-a5a9f4a8a915.webp)
 
 The **Scale** and **Transform Each** dialogs open with **Scale Strokes & Effects** and **Scale Corners** set from the preferences. When you click **OK**, or **Copy** in **Transform Each**, the dialog saves both checkboxes back as the preferences, so the next drag with the Selection tool scales the same way.
 
@@ -67,7 +67,7 @@ Every one of these controls changes the same preference.
 
 You can change **Scale Corners** on the **General** page of Preferences, with the **Scale Corners** checkbox in the Transform panel, under **More Options** (…) in the **Transform** section of the Properties panel, and in the **Scale** and **Transform Each** dialogs.
 
-![The dusk sticker sheet with two small copies of a badge selected below three large coral badges. The left copy was scaled to 50% with both options off and keeps its thick amber stroke and round corners. The right copy was scaled with both options on and has a thinner stroke and tighter corners. The Transform panel shows W 300 pt, H 65 pt, Corner Radius 24 pt, and Scale Corners and Scale Strokes & Effects checked, and the status bar shows the Selection tool's hints](/assets/uploads/vectorcraft/transform-strokes-corners-and-patterns-compare.webp)
+![The dusk sticker sheet with two small copies of a badge selected below three large coral badges. The left copy was scaled to 50% with both options off and keeps its thick amber stroke and round corners. The right copy was scaled with both options on and has a thinner stroke and tighter corners. The Transform panel shows W 300 pt, H 65 pt, Corner Radius 24 pt, and Scale Corners and Scale Strokes & Effects checked, and the status bar shows the Selection tool's hints](https://media.craft.wiki/vectorcraft/transform-strokes-corners-and-patterns-compare-eb836da37709.webp)
 
 ## Transform patterns with the object or alone
 
@@ -109,7 +109,7 @@ The Transform panel menu sets what the panel's fields and flip buttons change.
 | **Transform Pattern Only** | The pattern tiles alone. The object keeps its shape and place. |
 | **Transform Both** | The object and its pattern tiles. |
 
-![The Transform panel menu open next to a pattern-filled tote bag. The menu lists Hide Options, Flip Horizontal, Flip Vertical, Scale Strokes & Effects (checked), Measure Type by Glyph Bounds, Transform Object Only, Transform Pattern Only (checked), Transform Both, Use Registration Point for Symbol and Float Panel. The panel shows X 480 pt, Y 360 pt, W 360 pt and H 280 pt](/assets/uploads/vectorcraft/transform-strokes-corners-and-patterns-panel-menu.webp)
+![The Transform panel menu open next to a pattern-filled tote bag. The menu lists Hide Options, Flip Horizontal, Flip Vertical, Scale Strokes & Effects (checked), Measure Type by Glyph Bounds, Transform Object Only, Transform Pattern Only (checked), Transform Both, Use Registration Point for Symbol and Float Panel. The panel shows X 480 pt, Y 360 pt, W 360 pt and H 280 pt](https://media.craft.wiki/vectorcraft/transform-strokes-corners-and-patterns-panel-menu-34682ac3d998.webp)
 
 Until you choose one, the panel follows the **Transform Pattern Tiles** preference. The menu then shows a check mark next to **Transform Both** when the preference is on, and next to **Transform Object Only** when it is off. The choice also applies to the **Transform** section of the Properties panel, and it stays set until you choose another item.
 
@@ -125,7 +125,7 @@ Hold the backtick key (`) while you drag with the Selection tool to change only 
    - from just outside a corner of the bounding box to rotate the tiles. Hold **Shift** as well to rotate in 45° steps.
 4. Release the mouse button while you still hold the backtick key, then release the key.
 
-![A tote bag filled with a pattern of amber stars and coral moons over a violet to coral sky, part way through a rotate drag with the backtick key held. The stars and moons have turned at an angle inside the bag while the bag's outline stays upright, and a readout near the bottom corner reads 23.8°. The status bar shows the Selection tool's hints](/assets/uploads/vectorcraft/transform-strokes-corners-and-patterns-pattern-only.webp)
+![A tote bag filled with a pattern of amber stars and coral moons over a violet to coral sky, part way through a rotate drag with the backtick key held. The stars and moons have turned at an angle inside the bag while the bag's outline stays upright, and a readout near the bottom corner reads 23.8°. The status bar shows the Selection tool's hints](https://media.craft.wiki/vectorcraft/transform-strokes-corners-and-patterns-pattern-only-e5b5642d6c59.webp)
 
 VectorCraft changes only the tiles when the backtick key is still down as you release the mouse button. If you press or release the backtick key part way through a drag, the preview switches at once between moving the tiles and moving the object.
 

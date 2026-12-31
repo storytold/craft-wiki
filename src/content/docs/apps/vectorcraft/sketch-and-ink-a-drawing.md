@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Draw and edit
 subcategory: Freehand
-cover: /assets/uploads/vectorcraft/sketch-and-ink-a-drawing-pencil.webp
+cover: https://media.craft.wiki/vectorcraft/sketch-and-ink-a-drawing-pencil-2528e3cfd7ea.webp
 summary: Turn a scanned sketch into clean inked paths with the freehand tools.
 parent: workflows
 ---
@@ -23,7 +23,7 @@ A template layer is locked, its images can be dimmed, and it is left out of prin
 4. To give the layer a shorter name, type one such as Sketch in **Name**.
 5. Turn on **Dim Images to**, enter a percentage such as 50%, and click **OK**.
 
-![Layer Options for the Sketch layer over a fox sketch on a violet-to-pink sky, with Template, Show, Preview and Dim Images to 50% turned on and Lock and Print checked but dimmed. The Layers panel behind it lists Ink, Sketch and Background, and the Sketch row shows the template icon and a lock](/assets/uploads/vectorcraft/sketch-and-ink-a-drawing-template.webp)
+![Layer Options for the Sketch layer over a fox sketch on a violet-to-pink sky, with Template, Show, Preview and Dim Images to 50% turned on and Lock and Print checked but dimmed. The Layers panel behind it lists Ink, Sketch and Background, and the Sketch row shows the template icon and a lock](https://media.craft.wiki/vectorcraft/sketch-and-ink-a-drawing-template-161a9c2ec4b6.webp)
 
 The template layer is locked, so you draw on layers above it.
 
@@ -37,7 +37,7 @@ You can also make an existing layer a template: open its **Layer Options** and t
 4. Drag along the lines of the sketch. While you drag, the Pencil shows the path it fits to the stroke, and VectorCraft keeps that path when you release the mouse button.
 5. To fix part of a line, keep the path selected and draw over that part again. A stroke that starts and ends near the selected path replaces the section between those two points.
 
-![An amber Pencil stroke still being drawn up the fox's right ear at 150% zoom, over the dimmed sketch. The stroke shows its fitted path with blue anchor points, and a magenta anchor label marks where its end meets the start of the line along the back. Earlier amber lines follow the left ear, the muzzle, the chest and the back, and the Layers panel shows the Rough layer current between Ink and the Sketch template layer](/assets/uploads/vectorcraft/sketch-and-ink-a-drawing-pencil.webp)
+![An amber Pencil stroke still being drawn up the fox's right ear at 150% zoom, over the dimmed sketch. The stroke shows its fitted path with blue anchor points, and a magenta anchor label marks where its end meets the start of the line along the back. Earlier amber lines follow the left ear, the muzzle, the chest and the back, and the Layers panel shows the Rough layer current between Ink and the Sketch template layer](https://media.craft.wiki/vectorcraft/sketch-and-ink-a-drawing-pencil-2528e3cfd7ea.webp)
 
 Double-click the Pencil tool to open **Pencil Tool Options**. Three options change how rough lines behave:
 
@@ -72,7 +72,7 @@ The Blob Brush paints filled shapes instead of stroked paths. A new shape that t
 3. Double-click the Blob Brush tool in the Tools panel to open its options, set **Size** to **Pressure**, enter a **Variation**, and click **OK**. With a Size of 7 pt and a Variation of 3 pt, the tip is 4 pt wide at the lightest pressure and 10 pt at the heaviest.
 4. Drag along the rough lines. Press [ or ] to make the tip 1 pt smaller or larger.
 
-![The fox outline inked in navy with the Blob Brush at 150% zoom, with the merged ink shape selected and outlined in green. A pressure stroke is part way along the underside of the tail: a blue outline shows the area being painted, the round tip outline sits at the end of the stroke, and a readout shows L: 90.87 pt. The Layers panel lists Ink, Rough, Sketch and Background, with Ink current](/assets/uploads/vectorcraft/sketch-and-ink-a-drawing-blob.webp)
+![The fox outline inked in navy with the Blob Brush at 150% zoom, with the merged ink shape selected and outlined in green. A pressure stroke is part way along the underside of the tail: a blue outline shows the area being painted, the round tip outline sits at the end of the stroke, and a readout shows L: 90.87 pt. The Layers panel lists Ink, Rough, Sketch and Background, with Ink current](https://media.craft.wiki/vectorcraft/sketch-and-ink-a-drawing-blob-3ff1d306f0d7.webp)
 
 The other Blob Brush options, including **Keep selected** and **Merge only with selection**, are in [Paint filled shapes with the Blob Brush](/apps/vectorcraft/paint-with-brushes/#paint-filled-shapes-with-the-blob-brush).
 
@@ -91,7 +91,7 @@ The Smooth and Path Eraser tools are in the Pencil tool's group and change only 
 - **Join** closes small gaps. Drag across the two open ends to join them into one path. When two open lines cross and their ends stick out past the crossing, drag over those ends, and the Join tool trims them and joins the lines where they cross. To join the selected ends without dragging, choose **Object → Path → Join** (**Ctrl+J**, or **Cmd+J** on macOS).
 - **Eraser** (Shift+E) cuts through filled shapes, which is how you trim Blob Brush ink. It erases from the selected shapes, or from every path it crosses when nothing is selected.
 
-![The fox's muzzle at 900% zoom, inked in navy over coral and cream fills, with the template layer hidden. A long zigzag whisker running from the muzzle is selected with its green anchor points showing, and a thin blue line along its middle shows the Smooth tool part way through a drag from the muzzle outward. Two smooth whiskers sit below it, and the Layers panel lists Ink, Color, Sketch and Background](/assets/uploads/vectorcraft/sketch-and-ink-a-drawing-cleanup.webp)
+![The fox's muzzle at 900% zoom, inked in navy over coral and cream fills, with the template layer hidden. A long zigzag whisker running from the muzzle is selected with its green anchor points showing, and a thin blue line along its middle shows the Smooth tool part way through a drag from the muzzle outward. Two smooth whiskers sit below it, and the Layers panel lists Ink, Color, Sketch and Background](https://media.craft.wiki/vectorcraft/sketch-and-ink-a-drawing-cleanup-0fa9a2f989e2.webp)
 
 For more on these tools, see [Smooth and erase parts of a path](/apps/vectorcraft/draw-and-edit-paths/#smooth-and-erase-parts-of-a-path), [Join open ends with the Join tool](/apps/vectorcraft/cut-join-and-refine-paths/#join-open-ends-with-the-join-tool) and [Erase parts of shapes with the Eraser](/apps/vectorcraft/cut-join-and-refine-paths/#erase-parts-of-shapes-with-the-eraser).
 

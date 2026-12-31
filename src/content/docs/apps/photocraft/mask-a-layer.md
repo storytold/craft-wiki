@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Layers and masks
 summary: Hide parts of a layer with a mask you can repaint or remove later.
-cover: /assets/uploads/photocraft/guide-mask-gradient.webp
+cover: https://media.craft.wiki/photocraft/guide-mask-gradient-f13444d3fd0a.webp
 parent: workflows
 ---
 
@@ -58,7 +58,7 @@ A gradient on a mask makes a layer, or an adjustment, fade out smoothly.
 2. Pick the **Gradient Tool** (**G**) and choose a black to white gradient.
 3. Drag across the image. The layer is hidden where the gradient is black and shows where it is white.
 
-![The harbor sample image with a Hue/Saturation 1 adjustment layer at the top of the Layers panel. Its mask thumbnail is a black to white gradient, so the left of the picture keeps its colors and the right fades to gray. The document tab reads Hue/Saturation 1, Layer Mask](/assets/uploads/photocraft/guide-mask-gradient.webp)
+![The harbor sample image with a Hue/Saturation 1 adjustment layer at the top of the Layers panel. Its mask thumbnail is a black to white gradient, so the left of the picture keeps its colors and the right fades to gray. The document tab reads Hue/Saturation 1, Layer Mask](https://media.craft.wiki/photocraft/guide-mask-gradient-f13444d3fd0a.webp)
 
 In the picture, a **Hue/Saturation** layer takes all the color out of the image. Its mask is black on the left and white on the right, so the adjustment only reaches the right side.
 

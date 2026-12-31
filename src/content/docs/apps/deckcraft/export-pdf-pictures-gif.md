@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Present and share
 summary: Save the slides as a PDF, handouts, pictures or an animated GIF.
-cover: /assets/uploads/deckcraft/export-dialog.webp
+cover: https://media.craft.wiki/deckcraft/export-dialog-3284521c0d51.webp
 parent: workflows
 ---
 
@@ -34,7 +34,7 @@ PNG keeps text and flat colors sharp. JPEG makes smaller files for slides that a
 4. Tick **Smaller PDF (150 DPI)** for a smaller file with less detailed pictures, such as one to send by email.
 5. Click **Create PDF**, then choose a name and a folder.
 
-![The Export page of the File tab. Create PDF Document is selected in a list with Create Handouts and Change File Type. To its right are a short description, the Include hidden slides and Smaller PDF (150 DPI) check boxes, and the Create PDF button](/assets/uploads/deckcraft/export-file-tab.webp)
+![The Export page of the File tab. Create PDF Document is selected in a list with Create Handouts and Change File Type. To its right are a short description, the Include hidden slides and Smaller PDF (150 DPI) check boxes, and the Create PDF button](https://media.craft.wiki/deckcraft/export-file-tab-852de6624d04.webp)
 
 Transitions and animations aren't in a PDF.
 
@@ -64,7 +64,7 @@ For all slides, DeckCraft writes one file per slide and adds the slide's number 
 2. Choose **Animated GIF (.gif)**.
 3. Set the options below, then click **Export**.
 
-![The Export dialog with Animated GIF (.gif) chosen from a list of formats. Below the list are Size set to Medium (960 px wide), Seconds per slide set to 5.0, From slide 1, To slide 10, a ticked Loop forever box and an unticked Include hidden slides box, then Cancel and Export](/assets/uploads/deckcraft/export-dialog.webp)
+![The Export dialog with Animated GIF (.gif) chosen from a list of formats. Below the list are Size set to Medium (960 px wide), Seconds per slide set to 5.0, From slide 1, To slide 10, a ticked Loop forever box and an unticked Include hidden slides box, then Cancel and Export](https://media.craft.wiki/deckcraft/export-dialog-3284521c0d51.webp)
 
 | Option | What it does |
 | --- | --- |

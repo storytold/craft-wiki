@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Draw and edit
 summary: Type exact coordinates and snap new points to existing geometry.
-cover: /assets/uploads/cadcraft/guide-snap-endpoint.webp
+cover: https://media.craft.wiki/cadcraft/guide-snap-endpoint-82b7d3a88255.webp
 parent: workflows
 ---
 
@@ -41,7 +41,7 @@ The status bar shows the coordinates of the crosshairs as you move them.
 
 An object snap puts the point you click exactly on a feature of an object, such as the end of a line or the center of a circle. While a command asks for a point, move the crosshairs near the feature. A green marker and the name of the snap appear, and a click lands on that point.
 
-![The LINE command asks for its first point. The crosshairs are near the lower right corner of the plate outline, where a green square marker and an Endpoint label show the snap, and the prompt at the crosshairs reads X 120](/assets/uploads/cadcraft/guide-snap-endpoint.webp)
+![The LINE command asks for its first point. The crosshairs are near the lower right corner of the plate outline, where a green square marker and an Endpoint label show the snap, and the prompt at the crosshairs reads X 120](https://media.craft.wiki/cadcraft/guide-snap-endpoint-82b7d3a88255.webp)
 
 **F3** turns object snaps on or off. So does the **Object Snap (F3)** button on the status bar.
 
@@ -51,7 +51,7 @@ An object snap puts the point you click exactly on a feature of an object, such 
 2. Under **Object Snap**, select the snaps you want. A new drawing starts with **Endpoint**, **Center**, **Intersection** and **Extension**.
 3. Close the dialog. Your choices apply at once.
 
-![The Drafting Settings dialog with its Snap and Grid, Polar Tracking and Object Snap sections. Under Object Snap, Endpoint, Center, Intersection and Extension are selected. Below are the Dynamic Input options and Ortho](/assets/uploads/cadcraft/guide-drafting-settings.webp)
+![The Drafting Settings dialog with its Snap and Grid, Polar Tracking and Object Snap sections. Under Object Snap, Endpoint, Center, Intersection and Extension are selected. Below are the Dynamic Input options and Ortho](https://media.craft.wiki/cadcraft/guide-drafting-settings-5f1528e4c01b.webp)
 
 The dialog lists these snaps: **Endpoint**, **Midpoint**, **Center**, **Geometric Center**, **Node**, **Quadrant**, **Intersection**, **Extension**, **Insertion**, **Perpendicular**, **Tangent**, **Nearest**, **Apparent Intersection** and **Parallel**.
 
@@ -62,7 +62,7 @@ To use a snap that isn't on, or to make sure you get one particular snap, ask fo
 - Hold **Shift** and right-click in the drawing, then choose the snap from the menu.
 - Or type its short name and press **Enter**. The prompt changes, for example to **Midpoint of**. Then click the object.
 
-![The object snap menu open over the drawing during the LINE command. It lists Temporary track point, From, Mid Between 2 Points, Point Filters, the snap modes from Endpoint to Nearest, None and Osnap Settings](/assets/uploads/cadcraft/guide-snap-menu.webp)
+![The object snap menu open over the drawing during the LINE command. It lists Temporary track point, From, Mid Between 2 Points, Point Filters, the snap modes from Endpoint to Nearest, None and Osnap Settings](https://media.craft.wiki/cadcraft/guide-snap-menu-09f508fbd398.webp)
 
 | Type | Snap |
 | --- | --- |

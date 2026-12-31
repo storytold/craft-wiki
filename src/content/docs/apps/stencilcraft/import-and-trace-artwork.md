@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Files and formats
 summary: Import vector files and turn a picture into cut paths.
-cover: /assets/uploads/stencilcraft/trace-area-preview.webp
+cover: https://media.craft.wiki/stencilcraft/trace-area-preview-aa6a835f9535.webp
 parent: workflows
 ---
 
@@ -43,7 +43,7 @@ For a clean trace, use a picture with strong contrast: a dark shape on a light, 
 4. Adjust **Threshold** and the other filters until the yellow area matches the shape you want.
 5. Choose **Trace**. The status bar shows `traced`.
 
-![A black leaf silhouette with a round hole, covered by the yellow trace preview inside a blue trace area box. The Trace panel shows Select Trace Area, Solid Fill preview, Quality 3, the Threshold slider, Despeckle, High Pass, Low Pass, and the Trace, Trace Outer Edge and Trace and Detach buttons.](/assets/uploads/stencilcraft/trace-area-preview.webp)
+![A black leaf silhouette with a round hole, covered by the yellow trace preview inside a blue trace area box. The Trace panel shows Select Trace Area, Solid Fill preview, Quality 3, the Threshold slider, Despeckle, High Pass, Low Pass, and the Trace, Trace Outer Edge and Trace and Detach buttons.](https://media.craft.wiki/stencilcraft/trace-area-preview-aa6a835f9535.webp)
 
 | Control | What it does |
 | --- | --- |
@@ -71,7 +71,7 @@ The traced paths are added as one shape in the cut operation, on top of the pict
 2. Zoom in and look at the outline. A trace follows the pixels, so curves can be slightly uneven.
 3. To smooth the outline, select the shape and choose **Object › Path › Simplify…** (**Ctrl+J**).
 
-![The traced leaf as a red cut outline with its round hole, after the picture was removed. The Geometry panel lists one shape with a cut badge and the status bar shows 1 shapes.](/assets/uploads/stencilcraft/trace-result.webp)
+![The traced leaf as a red cut outline with its round hole, after the picture was removed. The Geometry panel lists one shape with a cut badge and the status bar shows 1 shapes.](https://media.craft.wiki/stencilcraft/trace-result-58650a2376d0.webp)
 
 ## Trace a picture by colour
 

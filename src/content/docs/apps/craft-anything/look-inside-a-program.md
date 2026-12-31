@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Look inside
 summary: Read a program's functions, strings, pseudo-C and bytes in the workbench.
-cover: /assets/uploads/craft-anything/workbench-pseudo-c.webp
+cover: https://media.craft.wiki/craft-anything/workbench-pseudo-c-7a51dabf45d9.webp
 parent: workflows
 ---
 
@@ -54,7 +54,7 @@ A list that doesn't apply to the kind of target you opened stays empty.
 2. Click a function. The middle shows it in the open tab, and the **Inspector** on the right shows its details.
 3. Switch between the tabs above the middle panel to see the same function another way.
 
-![The workbench in Deep mode with the thermostat sample open. The Functions list shows eight functions, run_thermostat is selected, and the Pseudo-C tab shows a Best guess badge and the function's pseudo-code, which calls show_message, set_target, read_sensor and choose_action. The Inspector lists the function's address, size and name](/assets/uploads/craft-anything/workbench-pseudo-c.webp)
+![The workbench in Deep mode with the thermostat sample open. The Functions list shows eight functions, run_thermostat is selected, and the Pseudo-C tab shows a Best guess badge and the function's pseudo-code, which calls show_message, set_target, read_sensor and choose_action. The Inspector lists the function's address, size and name](https://media.craft.wiki/craft-anything/workbench-pseudo-c-7a51dabf45d9.webp)
 
 | Tab | What it shows for the selected item |
 |---|---|
@@ -67,7 +67,7 @@ A list that doesn't apply to the kind of target you opened stays empty.
 
 Every view starts with a badge that says how sure the result is, then one line that sums it up, then the result as a tree. Click the arrow beside a name in the tree to fold or unfold that part. [Check the evidence behind a finding](/apps/craft-anything/check-the-evidence/#how-sure-a-finding-is) explains the badges.
 
-![The Disassembly tab for run_thermostat with a Seen it badge and the line 33 instructions of run_thermostat. The listing shows addresses, bytes and instructions, and notes the text Thermostat 2.1 and the names show_message and set_target beside the calls](/assets/uploads/craft-anything/workbench-disassembly.webp)
+![The Disassembly tab for run_thermostat with a Seen it badge and the line 33 instructions of run_thermostat. The listing shows addresses, bytes and instructions, and notes the text Thermostat 2.1 and the names show_message and set_target beside the calls](https://media.craft.wiki/craft-anything/workbench-disassembly-bdcc879a46dd.webp)
 
 ### Pseudo-C without Ghidra
 
@@ -79,7 +79,7 @@ Craft Anything has its own decompiler. Its pseudo-C is marked **Best guess**, an
 2. Click a string. The Inspector shows its address, encoding, file offset, section and how many places refer to it.
 3. Choose the **Hex** tab to see the bytes around it.
 
-![The Strings list shows five strings of the thermostat sample, and the first one, a web address, is selected. The Hex tab shows 143 bytes at its address as text and as hexadecimal, and the Inspector shows the string's address, encoding, file offset, references and section](/assets/uploads/craft-anything/workbench-strings-hex.webp)
+![The Strings list shows five strings of the thermostat sample, and the first one, a web address, is selected. The Hex tab shows 143 bytes at its address as text and as hexadecimal, and the Inspector shows the string's address, encoding, file offset, references and section](https://media.craft.wiki/craft-anything/workbench-strings-hex-ddf3023574f0.webp)
 
 A string is data, not code, so **Pseudo-C** has nothing to show for it and says that no function is at that address.
 

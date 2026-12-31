@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Modes and settings
 summary: Change how closely Craft Anything may look, and see what Clean room refuses.
-cover: /assets/uploads/craft-anything/mode-clean-room.webp
+cover: https://media.craft.wiki/craft-anything/mode-clean-room-4f98735bc4d5.webp
 parent: workflows
 ---
 
@@ -39,7 +39,7 @@ The mode is one setting for the whole app. Any of these changes it:
 
 When you turn on Deep mode and Ghidra isn't installed, a window named **Get Ghidra for Deep mode** can open. Ghidra is a free reverse-engineering tool that gives Deep mode richer decompiled code and types. Without it, Deep mode uses Craft Anything's own decompiler, which is rougher.
 
-![The window Get Ghidra for Deep mode over the workbench, with the title bar switch on Deep. It says Ghidra isn't on this computer yet, that Craft Anything can download Ghidra and the Java runtime it needs, about 700 MB, check both against their publishers' checksums and set them up in its own folder, and it has the buttons Download and use Ghidra, I have Ghidra and Not now](/assets/uploads/craft-anything/mode-deep-ghidra-prompt.webp)
+![The window Get Ghidra for Deep mode over the workbench, with the title bar switch on Deep. It says Ghidra isn't on this computer yet, that Craft Anything can download Ghidra and the Java runtime it needs, about 700 MB, check both against their publishers' checksums and set them up in its own folder, and it has the buttons Download and use Ghidra, I have Ghidra and Not now](https://media.craft.wiki/craft-anything/mode-deep-ghidra-prompt-51e70c000d44.webp)
 
 | Button | What it does |
 |---|---|
@@ -56,7 +56,7 @@ In Clean room, anything that would read inside the original is refused. In the A
 > **Looking inside needs Deep mode**
 > Clean room never reads the original's code, files or page source. Deep mode reads them with every tool Craft Anything has.
 
-![The workbench in Clean room with the thermostat sample open. The Functions list and the Graph view both show the note Looking inside needs Deep mode with a Turn on Deep mode button, and the Target card in the Inspector reads Mode: Clean room](/assets/uploads/craft-anything/mode-clean-room.webp)
+![The workbench in Clean room with the thermostat sample open. The Functions list and the Graph view both show the note Looking inside needs Deep mode with a Turn on Deep mode button, and the Target card in the Inspector reads Mode: Clean room](https://media.craft.wiki/craft-anything/mode-clean-room-4f98735bc4d5.webp)
 
 The **Target** card in the **Inspector** shows the current mode in its **Mode** row.
 

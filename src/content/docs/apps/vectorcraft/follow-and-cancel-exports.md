@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Export
 subcategory: Export
-cover: /assets/uploads/vectorcraft/follow-and-cancel-exports-progress.webp
+cover: https://media.craft.wiki/vectorcraft/follow-and-cancel-exports-progress-d21521a52849.webp
 summary: Watch, cancel or hide an export while VectorCraft writes the files.
 parent: workflows
 ---
@@ -36,7 +36,7 @@ In the web version, exports are not written in the background. Each export downl
 2. When the export takes longer than 0.4 seconds, a progress window opens over the document. A quick export finishes without showing it.
 3. Read the window's heading and count. The heading names the file or folder being written, for example **Exporting app-icons…**.
 
-![The app-icon-set.vectorcraft document with twelve rounded app icons on dusk-sky artboards, with the Layers and Asset Export panels open on the right. A progress window in the middle reads Exporting app-icons… with File 18 of 48 and 35 % above a part-filled bar, and the Continue in Background and Cancel buttons](/assets/uploads/vectorcraft/follow-and-cancel-exports-progress.webp)
+![The app-icon-set.vectorcraft document with twelve rounded app icons on dusk-sky artboards, with the Layers and Asset Export panels open on the right. A progress window in the middle reads Exporting app-icons… with File 18 of 48 and 35 % above a part-filled bar, and the Continue in Background and Cancel buttons](https://media.craft.wiki/vectorcraft/follow-and-cancel-exports-progress-d21521a52849.webp)
 
 What the window counts depends on the export:
 
@@ -67,7 +67,7 @@ Cancel stops every export in progress, not only the one the window names. That i
 2. Keep editing. The status bar shows a spinner and the export's name, for example **Exporting app-icons…**. When saves or other exports also run, the line ends with a count such as **(+1)**.
 3. When the export finishes, the status bar reports it, for example **Exported 48 files to** followed by the folder, or **Exported** followed by the file's path. If **Open Location after Export** is on in Export for Screens, the folder opens when the export finishes, with the first file selected. If writing fails, the status bar shows the error.
 
-![The icon set with the progress window closed, while the Selection tool drags the Games icon with a dX -48.00 px, dY -32.72 px readout. The status bar at the bottom reads Exporting app-icons… next to a small spinner](/assets/uploads/vectorcraft/follow-and-cancel-exports-status-bar.webp)
+![The icon set with the progress window closed, while the Selection tool drags the Games icon with a dX -48.00 px, dY -32.72 px readout. The status bar at the bottom reads Exporting app-icons… next to a small spinner](https://media.craft.wiki/vectorcraft/follow-and-cancel-exports-status-bar-78acfc113fa8.webp)
 
 **File → Package…** shows its progress only in the status bar, as **Packaging** followed by the package name. It does not open the progress window.
 
@@ -79,7 +79,7 @@ When you quit VectorCraft or close the document, VectorCraft waits for the expor
 2. Click **File Handling**.
 3. Turn **Enable Background Export** off or on, then click **OK**.
 
-![The Preferences dialog on the File Handling page over the icon set, with Enable Background Save and Enable Background Export both checked at the top, followed by the Data Recovery and Files settings](/assets/uploads/vectorcraft/follow-and-cancel-exports-preference.webp)
+![The Preferences dialog on the File Handling page over the icon set, with Enable Background Save and Enable Background Export both checked at the top, followed by the Data Recovery and Files settings](https://media.craft.wiki/vectorcraft/follow-and-cancel-exports-preference-896dcb88b939.webp)
 
 | Setting | Default | What it does |
 |---|---|---|

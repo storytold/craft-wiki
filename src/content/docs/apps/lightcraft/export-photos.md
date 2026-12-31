@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Export
 summary: Choose format, size, metadata, names and destination, and save them as a preset.
-cover: /assets/uploads/lightcraft/export-window.webp
+cover: https://media.craft.wiki/lightcraft/export-window-b11a2703cb21.webp
 parent: workflows
 ---
 
@@ -19,7 +19,7 @@ This guide shows how to get finished pictures out of LightCraft. Your edits live
 
 The top line of the **Export** window counts the photos, and the button at the bottom right repeats it, for example **Export 3 Photos**.
 
-![The Export window for 3 photos. From the top: a Preset menu, Format JPEG, HDR output, Color space sRGB, Quality 90, Limit file size, Full size unchecked with Resize to Long Edge at 2048 pixels, Don't enlarge checked, Resolution 240 ppi, Sharpen None, Metadata All, Remove location info, Watermark, File name {name}, Export to set to Same folder as original photo, a Subfolder field, and If file exists set to Add number. The buttons at the bottom are Copy Active Photo, Cancel and Export 3 Photos](/assets/uploads/lightcraft/export-window.webp)
+![The Export window for 3 photos. From the top: a Preset menu, Format JPEG, HDR output, Color space sRGB, Quality 90, Limit file size, Full size unchecked with Resize to Long Edge at 2048 pixels, Don't enlarge checked, Resolution 240 ppi, Sharpen None, Metadata All, Remove location info, Watermark, File name {name}, Export to set to Same folder as original photo, a Subfolder field, and If file exists set to Add number. The buttons at the bottom are Copy Active Photo, Cancel and Export 3 Photos](https://media.craft.wiki/lightcraft/export-window-b11a2703cb21.webp)
 
 ## Start from a preset
 

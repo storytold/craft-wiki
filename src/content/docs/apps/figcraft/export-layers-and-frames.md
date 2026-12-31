@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Prototype and export
 summary: Give layers export settings and save them as PNG, JPG, WebP, SVG or PDF.
-cover: /assets/uploads/figcraft/guide-export-settings.webp
+cover: https://media.craft.wiki/figcraft/guide-export-settings-599af47be079.webp
 parent: workflows
 ---
 
@@ -20,7 +20,7 @@ FigCraft exports any layer or frame as an image, a vector file or a PDF. This gu
 
 Click **+** again for another row. Each row makes one file, so a layer with a 1x row and a 2x row exports two files. The first row is 1x. The next one is a step larger and gets a suffix such as `@2x`.
 
-![The Welcome screen of the Mobile app template is selected. The Export section of the Design panel has two rows, 2x with the suffix @2x as PNG, and one as SVG. Below them the Preview shows the screen on a checkered background, and a button reads Export Welcome](/assets/uploads/figcraft/guide-export-settings.webp)
+![The Welcome screen of the Mobile app template is selected. The Export section of the Design panel has two rows, 2x with the suffix @2x as PNG, and one as SVG. Below them the Preview shows the screen on a checkered background, and a button reads Export Welcome](https://media.craft.wiki/figcraft/guide-export-settings-599af47be079.webp)
 
 | Part of the row | What it sets |
 | --- | --- |

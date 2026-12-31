@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Organize
 subcategory: Layers and symbols
-cover: /assets/uploads/vectorcraft/layers-panel.webp
+cover: https://media.craft.wiki/vectorcraft/layers-panel-17a9c64098b1.webp
 summary: Keep artwork in layers and sublayers, and reuse it as symbols.
 parent: workflows
 ---
@@ -17,7 +17,7 @@ This guide shows how to sort a drawing into layers and sublayers, find a layer o
 
 Open the panel with **Window → Layers** (F7). The panel lists layers at the top level, with their sublayers, groups and objects inside them.
 
-![A harbor poster at sunset with the Layers panel listing three layers named Type, Artwork and Background. The Artwork layer is expanded to show its lighthouse, sea and sun, the lighthouse is selected, and the Background layer is locked](/assets/uploads/vectorcraft/layers-panel.webp)
+![A harbor poster at sunset with the Layers panel listing three layers named Type, Artwork and Background. The Artwork layer is expanded to show its lighthouse, sea and sun, the lighthouse is selected, and the Background layer is locked](https://media.craft.wiki/vectorcraft/layers-panel-17a9c64098b1.webp)
 
 Each row in the panel has these parts, from left to right:
 
@@ -89,7 +89,7 @@ When you target a layer, the appearance, effect and transparency commands change
 3. Choose an effect from the **Effect** menu, such as **Effect → Stylize → Feather…**, or set an opacity or a blend mode in the Transparency panel. The change goes onto the layer, and the target circle fills to show that the layer has an appearance of its own.
 4. To stop targeting the layer, select something else. Any other change to the selection ends the targeting.
 
-![The harbor-at-dusk poster with four coral and peach clouds over the violet sky. The Clouds layer is targeted in the Layers panel, with a filled target circle and a selection square, every cloud shows its selection outline, and the Appearance panel above the Layers panel lists Layer, Contents, Feather and Opacity: Default.](/assets/uploads/vectorcraft/organize-with-layers-and-symbols-target-layer.webp)
+![The harbor-at-dusk poster with four coral and peach clouds over the violet sky. The Clouds layer is targeted in the Layers panel, with a filled target circle and a selection square, every cloud shows its selection outline, and the Appearance panel above the Layers panel lists Layer, Contents, Feather and Opacity: Default.](https://media.craft.wiki/vectorcraft/organize-with-layers-and-symbols-target-layer-1f4f61b30be7.webp)
 
 You can also target a group or an object with its target circle. Shift-click a target circle to add that item to the selection, or to take it out when all of it is already selected. A Shift-click does not target anything.
 
@@ -110,7 +110,7 @@ A clipping layer shows its art only inside one shape, its clipping path. The ste
 3. Click **Make/Release Clipping Mask** at the bottom of the Layers panel, or choose **Make/Release Clipping Mask** from the panel menu. The top object becomes the clipping path: it loses its fill and stroke, moves to the bottom of the layer, and its name is underlined. The rest of the layer shows only inside it.
 4. To release the clipping mask, highlight the layer and click **Make/Release Clipping Mask** again. The layer stops clipping, and the clipping path stays in the layer without a fill or stroke.
 
-![A porthole view: a navy porthole frame with amber bolts on a teal hull, and inside the round window a dusk seascape with a violet sky, a coral sun, teal waves and a navy boat with an amber sail. The Layers panel shows the View layer open with Window, the underlined clipping path, at the bottom of the layer, and the tooltip Make/Release Clipping Mask shows over the button at the bottom of the panel.](/assets/uploads/vectorcraft/organize-with-layers-and-symbols-clip-layer.webp)
+![A porthole view: a navy porthole frame with amber bolts on a teal hull, and inside the round window a dusk seascape with a violet sky, a coral sun, teal waves and a navy boat with an amber sail. The Layers panel shows the View layer open with Window, the underlined clipping path, at the bottom of the layer, and the tooltip Make/Release Clipping Mask shows over the button at the bottom of the panel.](https://media.craft.wiki/vectorcraft/organize-with-layers-and-symbols-clip-layer-02941538682f.webp)
 
 The command acts on the one highlighted layer or group row. When no single layer or group row is highlighted, it acts on the one selected group, and otherwise on the current layer. Art you add to a clipping layer later is clipped too.
 
@@ -191,7 +191,7 @@ The panel menu holds commands that work on whole layers. Most of them act on the
 
 A symbol is art stored once in the document. Each copy of it on the canvas is an instance, and every instance changes when you edit the symbol. Open the panel with **Window → Symbols** (**Ctrl+Shift+F11**, or **Cmd+Shift+F11** on macOS).
 
-![Seven teal leaves of different sizes and angles along a branch with two glowing lanterns, all instances of one symbol. One leaf is selected, and the Symbols panel shows the leaf symbol's thumbnail](/assets/uploads/vectorcraft/symbols-panel.webp)
+![Seven teal leaves of different sizes and angles along a branch with two glowing lanterns, all instances of one symbol. One leaf is selected, and the Symbols panel shows the leaf symbol's thumbnail](https://media.craft.wiki/vectorcraft/symbols-panel-ae303d1d2109.webp)
 
 1. Select the art you want to reuse.
 2. Click **New Symbol** at the bottom of the Symbols panel, or press **F8**. In **Symbol Options**, enter a name and click **OK**. The art is saved as a symbol, and the selection on the canvas becomes its first instance. You can also drag selected art onto the panel. Alt-click (Option-click on macOS) **New Symbol** to skip **Symbol Options** and make a dynamic symbol under the next free name, such as **New Symbol 2**.
@@ -220,7 +220,7 @@ A symbol is art stored once in the document. Each copy of it on the canvas is an
 
 **Symbol Options** opens when you make a new symbol. To change the options of an existing symbol, click it in the Symbols panel and choose **Symbol Options…** from the panel menu.
 
-![The Symbol Options dialog over rounded plum, coral and teal buttons on a night sky. It shows the name Button, Export Type Graphic, Dynamic Symbol, the center registration point, and Enable Guides for 9-Slice Scaling turned on with Left 15%, Top 30%, Right 15% and Bottom 30%, while the wide Book a table button is selected behind it](/assets/uploads/vectorcraft/symbol-options.webp)
+![The Symbol Options dialog over rounded plum, coral and teal buttons on a night sky. It shows the name Button, Export Type Graphic, Dynamic Symbol, the center registration point, and Enable Guides for 9-Slice Scaling turned on with Left 15%, Top 30%, Right 15% and Bottom 30%, while the wide Book a table button is selected behind it](https://media.craft.wiki/vectorcraft/symbol-options-c9238b9178f3.webp)
 
 | Option | What it does |
 |---|---|
@@ -239,7 +239,7 @@ To move the 9-slice guides by hand, open the symbol in symbol editing mode. The 
 2. Change the art. Each change appears in every instance of the symbol.
 3. Click **Exit Symbol Editing Mode** on the Control bar to return to the document.
 
-![All seven Leaf instances on the teal branch are yellow after the Leaf symbol was edited, and the selected instance shows its bounding box. The Control bar shows Symbol with Replace set to Leaf, and the Symbols panel shows the yellow Leaf thumbnail.](/assets/uploads/vectorcraft/symbol-update.webp)
+![All seven Leaf instances on the teal branch are yellow after the Leaf symbol was edited, and the selected instance shows its bounding box. The Control bar shows Symbol with Replace set to Leaf, and the Symbols panel shows the yellow Leaf thumbnail.](https://media.craft.wiki/vectorcraft/symbol-update-94f846e67b2f.webp)
 
 :::tip
 To change one instance without changing the others, select it and click **Break Link to Symbol**. The instance becomes ordinary art that you can edit on its own.
@@ -285,7 +285,7 @@ To use a library:
 1. Choose **Window → Symbol Libraries**, then a built-in library such as **UI Frames**, or one of your libraries under **User Defined**. To use the symbols of another VectorCraft document, choose **Other Library…** and pick the file. You can also open a library with **Open Symbol Library** in the Symbols panel menu. The library opens in a panel of its own.
 2. Click a symbol in the library panel to add it to the document's Symbols panel. Or drag the symbol onto the canvas to add it and place an instance where you drop it. A symbol the document already has is not added again, and a symbol whose name another symbol already uses gets a number, such as **Star 2**.
 
-![Two phone screen mock-ups on a night indigo artboard, built from UI Frames symbols: teal, coral and lavender buttons of different widths, a purple top bar, dark tab bars with purple outlines, and a purple dialog card. The card is being dragged wider by its right handle with a W: 226.00 pt readout and keeps its rounded corners. The Symbols panel, docked above the Properties panel, is in Large List View and lists Panel, Button and Bar](/assets/uploads/vectorcraft/symbols-ui-frames.webp)
+![Two phone screen mock-ups on a night indigo artboard, built from UI Frames symbols: teal, coral and lavender buttons of different widths, a purple top bar, dark tab bars with purple outlines, and a purple dialog card. The card is being dragged wider by its right handle with a W: 226.00 pt readout and keeps its rounded corners. The Symbols panel, docked above the Properties panel, is in Large List View and lists Panel, Button and Bar](https://media.craft.wiki/vectorcraft/symbols-ui-frames-c070bd271d22.webp)
 
 :::tip
 The symbols in the built-in libraries are static. To give each instance its own colors, as the buttons above have, choose **Symbol Options…** for the symbol, set **Symbol Type** to **Dynamic Symbol**, and change each instance's parts as [Change a part of one instance](#change-a-part-of-one-instance) describes.
@@ -309,7 +309,7 @@ The Symbol Sprayer Tool (Shift+S) paints many instances of the symbol chosen in 
 4. To add instances to a set you already sprayed, select the set with the Selection Tool, switch back to the Symbol Sprayer Tool, and drag again.
 5. To remove instances of the chosen symbol, Alt-drag (Option-drag on macOS) over them. With a set selected, the tool removes instances from that set only.
 
-![A night field with a moonrise and a drifting band of glowing firefly symbols. The Symbol Sprayer's brush circle sits at the end of the band, where the newly sprayed fireflies show their selection boxes, and the Symbols panel shows the Firefly symbol](/assets/uploads/vectorcraft/symbol-sprayer.webp)
+![A night field with a moonrise and a drifting band of glowing firefly symbols. The Symbol Sprayer's brush circle sits at the end of the band, where the newly sprayed fireflies show their selection boxes, and the Symbols panel shows the Firefly symbol](https://media.craft.wiki/vectorcraft/symbol-sprayer-d8f6b289290c.webp)
 
 | Tool | What it does when you drag | With Alt (Option on macOS) |
 |---|---|---|

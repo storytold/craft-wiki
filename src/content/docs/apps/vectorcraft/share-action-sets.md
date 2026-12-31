@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Automate
 subcategory: Automation
-cover: /assets/uploads/vectorcraft/share-action-sets-default-actions.webp
+cover: https://media.craft.wiki/vectorcraft/share-action-sets-default-actions-5947a57af960.webp
 summary: Save action sets to files, load them on another computer and play them from the command line.
 parent: workflows
 ---
@@ -35,7 +35,7 @@ To play one of them:
 
 At the default **Accelerated** speed, the whole action is one undo step, so **Ctrl+Z** (**Cmd+Z** on macOS) reverses it. Click the arrow beside an action to see its steps. Each step shows the command it runs, for example `object.move`.
 
-![The harbor-sailboats.vectorcraft document at 340% zoom, with two overlapping amber sailboats whose masts and pennants stand side by side; the copy, down and to the right, is selected inside its bounding box. The Actions panel lists the six Default Actions, with Duplicate and Offset 10 pt selected and expanded to its one step, object.move.](/assets/uploads/vectorcraft/share-action-sets-default-actions.webp)
+![The harbor-sailboats.vectorcraft document at 340% zoom, with two overlapping amber sailboats whose masts and pennants stand side by side; the copy, down and to the right, is selected inside its bounding box. The Actions panel lists the six Default Actions, with Duplicate and Offset 10 pt selected and expanded to its one step, object.move.](https://media.craft.wiki/vectorcraft/share-action-sets-default-actions-5947a57af960.webp)
 
 To copy, rename or remove the Default Actions, click the **Default Actions** set name in the **Actions** panel, then choose **Duplicate**, **Set Options…** or **Delete** from the panel menu. **Duplicate** copies the whole set when no action in it is selected. A new profile starts with the Default Actions again.
 
@@ -80,7 +80,7 @@ VectorCraft adds the set below the other sets, with all its actions. The other s
 3. Read the status bar. When VectorCraft leaves steps out, it shows how many, for example "Loaded “Poster Prep”: 3 steps were left out". When it keeps every step, the status bar does not change.
 4. Expand each action in the new set and check its steps before you play it.
 
-![The harbor scene with the Actions panel showing the new Poster Prep set below the Stack Copy Below and Flip and Lock actions. Tidy Layers shows object.showAll, object.unlockAll and object.group, Ready to Print shows effect.expandAppearance and a cleared type.createOutlines, and the status bar reads "Loaded “Poster Prep”: 3 steps were left out".](/assets/uploads/vectorcraft/share-action-sets-loaded-set.webp)
+![The harbor scene with the Actions panel showing the new Poster Prep set below the Stack Copy Below and Flip and Lock actions. Tidy Layers shows object.showAll, object.unlockAll and object.group, Ready to Print shows effect.expandAppearance and a cleared type.createOutlines, and the status bar reads "Loaded “Poster Prep”: 3 steps were left out".](https://media.craft.wiki/vectorcraft/share-action-sets-loaded-set-5a2d15496419.webp)
 
 VectorCraft keeps a step when all of these are true:
 

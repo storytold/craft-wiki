@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Export
 subcategory: Export
-cover: /assets/uploads/vectorcraft/slices.webp
+cover: https://media.craft.wiki/vectorcraft/slices-c07087b366e4.webp
 summary: Cut a design into slices and save them with an HTML page.
 parent: workflows
 ---
@@ -31,7 +31,7 @@ VectorCraft numbers the slices by their top edges from the top down, and from le
 
 Each new slice is one undo step. A click without a drag does not make a slice.
 
-![The night-market-banner document, a violet to coral sky with a lantern string, the title Night Market Fridays and a coral Get Directions button, cut into red numbered slices: slice 02 covers the lanterns, slice 05 covers the title, and dashed auto slices fill the rest. The Slice tool, highlighted in the Advanced toolbar, is dragging a new slice, number 08, around the button, and a readout beside the pointer shows W 274.38 px and H 82.24 px](/assets/uploads/vectorcraft/slices.webp)
+![The night-market-banner document, a violet to coral sky with a lantern string, the title Night Market Fridays and a coral Get Directions button, cut into red numbered slices: slice 02 covers the lanterns, slice 05 covers the title, and dashed auto slices fill the rest. The Slice tool, highlighted in the Advanced toolbar, is dragging a new slice, number 08, around the button, and a readout beside the pointer shows W 274.38 px and H 82.24 px](https://media.craft.wiki/vectorcraft/slices-c07087b366e4.webp)
 
 To change slices after you draw them, select the **Slice Selection** tool. It has no shortcut: click **•••** at the bottom of the toolbar and choose **Slice Selection** under **Slices**, or pick it from the Artboard tool's group on the Advanced toolbar. Then:
 
@@ -41,7 +41,7 @@ To change slices after you draw them, select the **Slice Selection** tool. It ha
 - Double-click a slice to open **Slice Options**.
 - Press **Delete** to remove the selected slices. A user slice is deleted. An object slice is released, and its object stays.
 
-![The night-market banner with the Slice Selection tool active. User slice 08 around the Get Directions button is selected and shows eight blue handles, and its right edge is being dragged outward while a readout beside the pointer shows W 296.00 px and H 84.00 px](/assets/uploads/vectorcraft/slice-selection-tool.webp)
+![The night-market banner with the Slice Selection tool active. User slice 08 around the Get Directions button is selected and shows eight blue handles, and its right edge is being dragged outward while a readout beside the pointer shows W 296.00 px and H 84.00 px](https://media.craft.wiki/vectorcraft/slice-selection-tool-a0ea9326dd2e.webp)
 
 ## Make slices from objects or guides
 
@@ -51,7 +51,7 @@ To change slices after you draw them, select the **Slice Selection** tool. It ha
 
 Choose **Select → Object → Slices** to select every user and object slice in the document.
 
-![The night-market banner with the rulers showing and two vertical and two horizontal cyan ruler guides crossing it. After Create from Guides, the guides cut the banner into a grid of nine numbered red user slices, and the object slice on the Night Market Fridays title keeps its own outline inside the grid](/assets/uploads/vectorcraft/slices-from-guides.webp)
+![The night-market banner with the rulers showing and two vertical and two horizontal cyan ruler guides crossing it. After Create from Guides, the guides cut the banner into a grid of nine numbered red user slices, and the object slice on the Night Market Fridays title keeps its own outline inside the grid](https://media.craft.wiki/vectorcraft/slices-from-guides-ddce06c81e83.webp)
 
 ## Object → Slice commands
 
@@ -70,7 +70,7 @@ The **Object → Slice** commands act on the slices selected with the Slice Sele
 | **Slice Options…** | Opens the options of the selected slices. See [Set a slice's options](#set-a-slices-options). |
 | **Clip to Artboard** | When it is checked, slices are clipped to the artboards and auto slices fill the artboards. When it is unchecked, auto slices cover the art and the slices, including art outside the artboards. It is checked in a new document. |
 
-![The Object menu open over the sliced night-market banner, with its Slice submenu showing Make, Release, Create from Guides, Create from Selection, Duplicate Slice, Combine Slices, Divide Slices…, Delete All, Slice Options… and a checked Clip to Artboard. The button slice is selected with the Slice Selection tool, and Make and Create from Selection are dimmed](/assets/uploads/vectorcraft/slice-menu.webp)
+![The Object menu open over the sliced night-market banner, with its Slice submenu showing Make, Release, Create from Guides, Create from Selection, Duplicate Slice, Combine Slices, Divide Slices…, Delete All, Slice Options… and a checked Clip to Artboard. The button slice is selected with the Slice Selection tool, and Make and Create from Selection are dimmed](https://media.craft.wiki/vectorcraft/slice-menu-39faca86c27b.webp)
 
 **Divide Slices…** opens with both directions checked, at 2 slices down and 2 slices across:
 
@@ -79,7 +79,7 @@ The **Object → Slice** commands act on the slices selected with the Slice Sele
 
 When you divide by size, the last row or column is smaller if the slice does not divide evenly. The size fields start at half the size of the first selected slice. One divide makes at most 1000 slices.
 
-![The Divide Slices dialog over the night-market banner, set to cut the selected lantern slice into columns only: Divide Horizontally Into is unchecked, and Divide Vertically Into is checked with 4 slices across, evenly spaced. The per slice fields show 52 px and 601 px](/assets/uploads/vectorcraft/divide-slices.webp)
+![The Divide Slices dialog over the night-market banner, set to cut the selected lantern slice into columns only: Divide Horizontally Into is unchecked, and Divide Vertically Into is checked with 4 slices across, evenly spaced. The per slice fields show 52 px and 601 px](https://media.craft.wiki/vectorcraft/divide-slices-e1aa364eea94.webp)
 
 ## Hide and lock slices
 
@@ -88,7 +88,7 @@ When you divide by size, the last row or column is smaller if the slice does not
 
 Both commands deselect the slices in every open document, and turning them off does not select the slices again. While slices are hidden or locked, no command selects a slice, but you can still select the object of an object slice as ordinary art. Both settings last for the current session and are not saved with the document.
 
-![The View menu open over the sliced night-market banner, with Lock Slices highlighted and checked just below Hide Slices](/assets/uploads/vectorcraft/slices-view-menu.webp)
+![The View menu open over the sliced night-market banner, with Lock Slices highlighted and checked just below Hide Slices](https://media.craft.wiki/vectorcraft/slices-view-menu-7f21fdd00e82.webp)
 
 ## Slices preferences
 
@@ -101,7 +101,7 @@ The **Slices** page of **Edit → Preferences…** (**VectorCraft → Settings �
 
 User and object slices are outlined in the line color. Auto slices are drawn with a dimmer dashed line, and selected slices with a thicker line.
 
-![The Preferences dialog open on the Slices page, with Show Slice Numbers checked and a red Line Color swatch labeled #ff3f3f](/assets/uploads/vectorcraft/slices-preferences.webp)
+![The Preferences dialog open on the Slices page, with Show Slice Numbers checked and a red Line Color swatch labeled #ff3f3f](https://media.craft.wiki/vectorcraft/slices-preferences-653e0ebe7dba.webp)
 
 ## Set a slice's options
 
@@ -123,7 +123,7 @@ User and object slices are outlined in the line color. Auto slices are drawn wit
 | **Vertical** | No Image, HTML Text | Default, Top, Middle, Baseline or Bottom |
 | **Background** | All | None, Matte, White, Black or Other, which adds a color button. The color fills the cell of a No Image or HTML Text slice. Matte uses the matte color set in Save for Web. |
 
-![The Slice Options dialog over the night-market banner, with Slice Type Image, Name get-directions, URL https://nightmarket.example/map, Target _blank, Message Directions to River Road, Alt Get directions to the market and Background None, with Cancel and OK buttons](/assets/uploads/vectorcraft/slice-options.webp)
+![The Slice Options dialog over the night-market banner, with Slice Type Image, Name get-directions, URL https://nightmarket.example/map, Target _blank, Message Directions to River Road, Alt Get directions to the market and Background None, with Cancel and OK buttons](https://media.craft.wiki/vectorcraft/slice-options-bb90e023cc96.webp)
 
 ## Export the slices
 
@@ -141,7 +141,7 @@ Save for Web (Legacy) saves one image for each slice, and it can write an HTML p
 | **Slices** | **All Slices** (the default) saves every slice, auto slices included. **Selected Slices** saves the slices you selected before you opened the dialog, and **No Slices** saves one image of the whole area. |
 | **Output** | **Images Only** (the default) writes the images. **HTML and Images** also writes an HTML page, named after the file you save, that places each image at its position. |
 
-![The Save for Web dialog on the Optimized tab, showing the whole night-market banner as a 1200 by 400 px PNG-24 image. Under Image Size, Clip to Artboard is checked, Slices is set to All Slices and Output to HTML and Images, with the Preview in Browser, Done, Cancel and Save… buttons below](/assets/uploads/vectorcraft/save-for-web-slices.webp)
+![The Save for Web dialog on the Optimized tab, showing the whole night-market banner as a 1200 by 400 px PNG-24 image. Under Image Size, Clip to Artboard is checked, Slices is set to All Slices and Output to HTML and Images, with the Preview in Browser, Done, Cancel and Save… buttons below](https://media.craft.wiki/vectorcraft/save-for-web-slices-2389c5cdcd45.webp)
 
 Sliced output puts the images in an `images` folder next to the file you save. Each image is named after its slice. Characters other than letters, digits, `-`, `_` and `.` in a name become `-`. No Image and HTML Text slices do not get an image. In the HTML page, their cells hold the text instead. Each image in the page carries its slice's alt text, and an Image slice with a URL becomes a link with its target and message.
 
@@ -161,7 +161,7 @@ The CSS Properties panel shows the CSS that styles the selected objects in a web
 
 The rules can set `width` and `height`, a fill as `background-color` or a gradient, a stroke as `border`, rounded corners as `border-radius`, the font, color, spacing and alignment of type, opacity, `mix-blend-mode`, shadows and glows, and blur. One point is written as one pixel.
 
-![The night-market banner with the coral Get Directions button selected. The CSS Properties panel, docked under the Properties panel, shows the rule .get-directions with width 250px, height 64px, background-color #f97362 and border-radius 32px, and the copy and export buttons at the bottom right of the panel](/assets/uploads/vectorcraft/css-properties.webp)
+![The night-market banner with the coral Get Directions button selected. The CSS Properties panel, docked under the Properties panel, shows the rule .get-directions with width 250px, height 64px, background-color #f97362 and border-radius 32px, and the copy and export buttons at the bottom right of the panel](https://media.craft.wiki/vectorcraft/css-properties-348040885511.webp)
 
 With nothing selected, click the sparkles button at the bottom left of the panel (**Generate CSS**) to show the CSS of the whole document. The tooltips of the copy and save buttons then read **Copy All Styles** and **Export All…**. Click **Generate CSS** again to return the panel to the CSS of the selected objects. The button can be clicked only while nothing is selected. The panel shows the first 300 rules, and the export writes all of them.
 
@@ -184,7 +184,7 @@ The SVG Interactivity panel sets the JavaScript that an object runs on an event 
 3. Choose an event from **Event**. The list has onfocusin, onfocusout, onactivate, onmousedown, onmouseup, onclick, onmouseover, onmousemove, onmouseout, onkeydown, onkeypress, onkeyup, onload, onerror, onabort, onunload, onzoom, onresize and onscroll.
 4. Type the code in **JavaScript** and press **Enter**. The event and its code appear in the panel's list. Each change is one undo step.
 
-![The night-market banner with the Get Directions button selected and the SVG Interactivity panel docked under the Properties panel. The panel's list holds onmouseover: highlight(evt) and onclick: openMap('river-road'), the onclick row is highlighted, and the Event and JavaScript fields above it show onclick and openMap('river-road')](/assets/uploads/vectorcraft/svg-interactivity.webp)
+![The night-market banner with the Get Directions button selected and the SVG Interactivity panel docked under the Properties panel. The panel's list holds onmouseover: highlight(evt) and onclick: openMap('river-road'), the onclick row is highlighted, and the Event and JavaScript fields above it show onclick and openMap('river-road')](https://media.craft.wiki/vectorcraft/svg-interactivity-b9db12108099.webp)
 
 To change an event's code, click its row in the list, then edit the **JavaScript** field and press **Enter**. Clearing the field and pressing **Enter** removes the event. The trash button at the bottom right of the panel (**Remove Selected Entry**) removes the event chosen in **Event**, and **Clear Events** in the panel menu removes every event from the selected objects. When the selected objects have different events, the list is empty.
 

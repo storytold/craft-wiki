@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Edit
 summary: Apply a preset, save your own, and copy settings between photos.
-cover: /assets/uploads/lightcraft/presets-applied.webp
+cover: https://media.craft.wiki/lightcraft/presets-applied-48e9ccd78ff6.webp
 parent: workflows
 ---
 
@@ -20,7 +20,7 @@ This guide covers the two ways to reuse an edit. A preset is a saved set of edit
 4. Click the preset to apply it. Its row stays highlighted.
 5. Drag **Amount**, which appears at the top of the panel, to make the preset weaker or stronger. It starts at 100 and goes up to 200.
 
-![The Presets panel beside the Edit panel, on a photo of sand dunes. The Golden Hour preset is highlighted in the Landscape group, the Amount slider at the top of the panel reads 100, and the groups B&W, Color, Film, Food and Landscape are open](/assets/uploads/lightcraft/presets-applied.webp)
+![The Presets panel beside the Edit panel, on a photo of sand dunes. The Golden Hour preset is highlighted in the Landscape group, the Amount slider at the top of the panel reads 100, and the groups B&W, Color, Film, Food and Landscape are open](https://media.craft.wiki/lightcraft/presets-applied-48e9ccd78ff6.webp)
 
 LightCraft comes with 41 presets in ten groups: **B&W**, **Color**, **Film**, **Food**, **Landscape**, **Portrait**, **Seasons**, **Style**, **Urban** and **Vintage**. Click a group's name to open or close it.
 
@@ -52,7 +52,7 @@ A preset only changes the settings you checked. For example, a preset that holds
 
 To copy only some of the settings, choose **Edit › Choose Edit Settings to Copy…** (**Ctrl+Shift+C**, or **⌘⇧C**) instead. Check what to copy, and click **Copy**.
 
-![The Choose Edit Settings to Copy window, with two columns of checkboxes. Profile, Treatment, White Balance, Light, Tone Curve, Color, Color Mixer, Color Grading, Effects, Vignette, Grain, Detail, Optics, Geometry, Channel Mixer, Calibration, Convert Negative and Negative Measurement are checked, and Crop, Masking, Remove, Red Eye and Lens Blur are not. All, None, Cancel and Copy buttons are at the bottom](/assets/uploads/lightcraft/presets-copy-settings.webp)
+![The Choose Edit Settings to Copy window, with two columns of checkboxes. Profile, Treatment, White Balance, Light, Tone Curve, Color, Color Mixer, Color Grading, Effects, Vignette, Grain, Detail, Optics, Geometry, Channel Mixer, Calibration, Convert Negative and Negative Measurement are checked, and Crop, Masking, Remove, Red Eye and Lens Blur are not. All, None, Cancel and Copy buttons are at the bottom](https://media.craft.wiki/lightcraft/presets-copy-settings-f97e9d7dcf44.webp)
 
 You can make the same choice when you paste. **Edit › Paste Selected Settings…** (**Ctrl+Shift+V**, or **⌘⇧V**) shows the same list and says how many photos it will change. It only pastes settings that were copied.
 

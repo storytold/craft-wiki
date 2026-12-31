@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Draw and edit
 summary: Cut a notch, round a corner and bevel another with five Modify commands.
-cover: /assets/uploads/cadcraft/guide-trim-after.webp
+cover: https://media.craft.wiki/cadcraft/guide-trim-after-687db81d390f.webp
 parent: workflows
 ---
 
@@ -48,7 +48,7 @@ Trim starts in Quick mode: every object in the drawing acts as a cutting edge, s
 3. Click the long part of each new line, then the two short pieces of the outline at the corner.
 4. Press **Enter** to finish.
 
-![The plate outline with two offset lines crossing near its upper right corner. The TRIM command is active, and the part of the horizontal line to the left of the crossing is highlighted under the crosshairs](/assets/uploads/cadcraft/guide-trim-before.webp)
+![The plate outline with two offset lines crossing near its upper right corner. The TRIM command is active, and the part of the horizontal line to the left of the crossing is highlighted under the crosshairs](https://media.craft.wiki/cadcraft/guide-trim-before-782c2bd9b067.webp)
 
 The prompt offers **cuTting edges** to pick the cutting objects yourself, **Fence** and **Crossing** to trim several objects with one line or window, and **mOde** to switch between Quick and Standard. As the prompt says, hold **Shift** while you click to extend an object instead.
 
@@ -81,7 +81,7 @@ Two of the other options are **Polyline**, to round the corners of a polyline in
 
 CADCraft cuts each line back by its distance and joins the ends with a straight line. Instead of two distances, the **Angle** option takes a length and an angle.
 
-![The finished plate outline: a square notch cut from the upper right corner with a rounded inner corner, a rounded lower left corner, a beveled lower right corner, and the extended vertical line reaching the top edge](/assets/uploads/cadcraft/guide-trim-after.webp)
+![The finished plate outline: a square notch cut from the upper right corner with a rounded inner corner, a rounded lower left corner, a beveled lower right corner, and the extended vertical line reaching the top edge](https://media.craft.wiki/cadcraft/guide-trim-after-687db81d390f.webp)
 
 ## Related
 

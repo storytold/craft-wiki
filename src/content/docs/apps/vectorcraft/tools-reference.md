@@ -6,7 +6,7 @@ sidebar:
 type: reference
 category: Reference
 subcategory: Reference
-cover: /assets/uploads/vectorcraft/tools-reference-flyout.webp
+cover: https://media.craft.wiki/vectorcraft/tools-reference-flyout-6ea198052a9f.webp
 summary: Look up any tool's key, options and guide.
 parent: workflows
 ---
@@ -24,7 +24,7 @@ The Tools panel groups related tools under one button. The button shows the tool
 - Press a tool's key to choose it. The keys are the same on Windows, Linux and macOS. Tools without a key can be given one in **Edit → Keyboard Shortcuts…**, on the **Tools** tab.
 - Choose **Help → Search Commands…** (**Ctrl+Shift+/**, or **Cmd+Shift+/** on macOS) and type part of a tool's name to choose it from the list.
 
-![The Tools panel in two columns beside a mountain lake at dusk, with the Rectangle group's flyout open. The flyout lists Rectangle Tool (M), Rounded Rectangle Tool, Ellipse Tool (L), Polygon Tool, Star Tool and Flare Tool, and the Star Tool row is highlighted.](/assets/uploads/vectorcraft/tools-reference-flyout.webp)
+![The Tools panel in two columns beside a mountain lake at dusk, with the Rectangle group's flyout open. The flyout lists Rectangle Tool (M), Rounded Rectangle Tool, Ellipse Tool (L), Polygon Tool, Star Tool and Flare Tool, and the Star Tool row is highlighted.](https://media.craft.wiki/vectorcraft/tools-reference-flyout-6ea198052a9f.webp)
 
 ### Basic and Advanced layouts
 
@@ -114,7 +114,7 @@ The plug-in tools are also in **Object → Plug-ins**, in the submenu of the plu
 
 A double-click on the Pencil Tool button opens **Pencil Tool Options**.
 
-![The Pencil Tool Options dialog over a desert at dusk with teal cacti, the left cactus selected behind it. The dialog shows Fidelity at 1.5px, Close paths when ends are within 15px and Edit selected paths within 12px, with Keep selected, Live preview and Live curve fitting checked.](/assets/uploads/vectorcraft/tools-reference-tool-options.webp)
+![The Pencil Tool Options dialog over a desert at dusk with teal cacti, the left cactus selected behind it. The dialog shows Fidelity at 1.5px, Close paths when ends are within 15px and Edit selected paths within 12px, with Keep selected, Live preview and Live curve fitting checked.](https://media.craft.wiki/vectorcraft/tools-reference-tool-options-e9060e5fe1ca.webp)
 
 ## Type tools
 
@@ -198,7 +198,7 @@ The nine graph tools each draw one kind of graph: Column Graph Tool (**J**), Sta
 
 The built-in plug-ins add 11 tools. They are not in the Tools panel at first, and none of them has a key. Choose one from its submenu of **Object → Plug-ins**, for example **Object → Plug-ins → Smart Pen → Smart Pen Tool**, or drag it from the All Tools drawer into the Tools panel. [Use the built-in plug-ins](/apps/vectorcraft/built-in-plug-ins/) lists the plug-ins.
 
-![The All Tools drawer beside the Tools panel, scrolled to its end, with the Symbolism, Graph and Slices tools dimmed. Below them the drawer lists the seven Path Precision Tools, then Smart Pen Tool, Enclosing Lasso Tool, Contour Tool and 3D Box Tool under their own headings.](/assets/uploads/vectorcraft/tools-reference-all-tools.webp)
+![The All Tools drawer beside the Tools panel, scrolled to its end, with the Symbolism, Graph and Slices tools dimmed. Below them the drawer lists the seven Path Precision Tools, then Smart Pen Tool, Enclosing Lasso Tool, Contour Tool and 3D Box Tool under their own headings.](https://media.craft.wiki/vectorcraft/tools-reference-all-tools-6b1b0d281a6f.webp)
 
 | Plug-in | Tool | What it does | Double-click opens | Guide |
 |---|---|---|---|---|

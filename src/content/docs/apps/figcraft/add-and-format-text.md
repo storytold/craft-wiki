@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Draw and text
 summary: Set fonts, spacing, alignment, lists and truncation for text layers.
-cover: /assets/uploads/figcraft/guide-text-type-settings.webp
+cover: https://media.craft.wiki/figcraft/guide-text-type-settings-95e036d40159.webp
 parent: workflows
 ---
 
@@ -70,7 +70,7 @@ On a Mac, use **⌘** in place of **Ctrl** and **⌥** in place of **Alt**.
 
 Click **…** (**Type settings**) at the end of the **Typography** section. The window has a **Basics** tab and a **Details** tab.
 
-![A Poster frame with the heading Weekend trail guide and a four line body text, which is selected. The type settings window is open on its Basics tab, with Decoration, Letter case and List style button rows, List spacing and Paragraph indent fields, Hanging punctuation, Hanging list and Keep words whole (Korean) checkboxes, and Vertical trim, Wrap style and Truncate text choices](/assets/uploads/figcraft/guide-text-type-settings.webp)
+![A Poster frame with the heading Weekend trail guide and a four line body text, which is selected. The type settings window is open on its Basics tab, with Decoration, Letter case and List style button rows, List spacing and Paragraph indent fields, Hanging punctuation, Hanging list and Keep words whole (Korean) checkboxes, and Vertical trim, Wrap style and Truncate text choices](https://media.craft.wiki/figcraft/guide-text-type-settings-95e036d40159.webp)
 
 | Setting | What it does |
 | --- | --- |

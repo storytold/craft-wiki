@@ -6,7 +6,7 @@ sidebar:
 type: reference
 category: Reference
 subcategory: Reference
-cover: /assets/uploads/vectorcraft/right-click-menus-selection.webp
+cover: https://media.craft.wiki/vectorcraft/right-click-menus-selection-1b880996a9d7.webp
 summary: See what each right-click menu offers and where the same command sits in the menu bar.
 parent: workflows
 ---
@@ -25,7 +25,7 @@ The menu leaves out any item that cannot run on the current selection. Undo and 
 
 With nothing selected, right-click an empty part of the canvas, such as the area around the artboard, to get the menu for the view. A right-click on an empty area does not clear the selection, so while objects are selected the menu for the selection opens there instead.
 
-![The canvas menu open beside a mountain lake at dusk, listing Undo and Redo grayed out, then Paste, Zoom In, Zoom Out, Fit Artboard in Window, Show Rulers, Show Grid, Hide Guides, Lock Guides and Select All, each with its shortcut](/assets/uploads/vectorcraft/right-click-menus-empty-canvas.webp)
+![The canvas menu open beside a mountain lake at dusk, listing Undo and Redo grayed out, then Paste, Zoom In, Zoom Out, Fit Artboard in Window, Show Rulers, Show Grid, Hide Guides, Lock Guides and Select All, each with its shortcut](https://media.craft.wiki/vectorcraft/right-click-menus-empty-canvas-971418df2621.webp)
 
 | Item | Same as |
 |---|---|
@@ -43,7 +43,7 @@ The four view items change their names to match what they will do. When the rule
 
 With objects selected, the menu starts with **Cut**, **Copy** and **Paste** (**Edit → Cut**, **Copy** and **Paste**). The items after them depend on what is selected, and they appear in the order of this table.
 
-![Two sailboats selected in a harbor scene at dusk, with the canvas menu open at the first boat's flag. The menu lists Undo Move, Redo grayed out, Cut, Copy, Paste, Group, Ungroup, Make Clipping Mask, Objects on Path, Make Guides, Transform, Arrange, Select and Export Selection, and the Transform submenu shows Transform Again, Move, Rotate, Reflect, Scale, Shear, Transform Each and Reset Bounding Box](/assets/uploads/vectorcraft/right-click-menus-selection.webp)
+![Two sailboats selected in a harbor scene at dusk, with the canvas menu open at the first boat's flag. The menu lists Undo Move, Redo grayed out, Cut, Copy, Paste, Group, Ungroup, Make Clipping Mask, Objects on Path, Make Guides, Transform, Arrange, Select and Export Selection, and the Transform submenu shows Transform Again, Move, Rotate, Reflect, Scale, Shear, Transform Each and Reset Bounding Box](https://media.craft.wiki/vectorcraft/right-click-menus-selection-1b880996a9d7.webp)
 
 | Item | Shown when | Same as | Guide |
 |---|---|---|---|

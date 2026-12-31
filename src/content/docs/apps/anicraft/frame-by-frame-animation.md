@@ -13,7 +13,7 @@ AniCraft has a number of tools to help us create frame-by-frame, straight-ahead 
 
 First, draw a frame of your animation on Frame 1. You can use the Brush tool or the Pencil tool, or any other tool that strikes your fancy.
 
-![](/assets/uploads/stuff.png)
+![](https://media.craft.wiki/anicraft/stuff-dca67cf13c69.png)
 
 The image in Frame 1 changes to a filled dot to indicate that there's _stuff_ on the Stage at that point in time. Let's not confuse this with a [Keyframe](/apps/anicraft/keyframe-animation/), because AniCraft doesn't remember position/rotation/scale/colour effect parameters for raw artwork that hasn't been converted to a [Symbol](/apps/anicraft/symbols/).
 
@@ -25,11 +25,11 @@ Click on the empty cell in frame 2 and either:
 
 We see an unfilled circle on Frame 2. That means we have a blank slate to create an entirely new picture.
 
-![](/assets/uploads/unfilled.png)
+![](https://media.craft.wiki/anicraft/unfilled-7fd847715f4a.png)
 
 Now, draw something new on Frame 2.
 
-![](/assets/uploads/straightAhead2.png)
+![](https://media.craft.wiki/anicraft/straightahead2-c0aa4a5d00f9.png)
 
 Play your animation.
 
@@ -37,7 +37,7 @@ At the default 24 frames per second, your animation probably doesn't look very g
 
 We can improve the animation by adding Frames after Frame 1 and Frame 2 (shortcut: F5). In animation terms, when a single drawing lingers for more than a single frame, it's called a _held frame_.
 
-![](/assets/uploads/heldFrames.png)
+![](https://media.craft.wiki/anicraft/heldframes-f984d73d6485.png)
 
 With these held frames added, our animation looks much more visually appealing when we play it.
 
@@ -45,7 +45,7 @@ With these held frames added, our animation looks much more visually appealing w
 
 Classical animation was created by creating a single drawing on each page of a stack of pages, and then flipping between the pages quickly to preview the motion.
 
-![](/assets/uploads/1950s%20Animator%20Flipping%20Rabbit%20Frames.png)
+![](https://media.craft.wiki/anicraft/1950s-animator-flipping-rabbit-frames-49248011d22f.png)
 
 AniCraft gives us a fantastic tool called Onion-Skinning, where we can see through the "paper," to help us plan out our next drawing based on the previous one(s).
 
@@ -53,14 +53,14 @@ And because we're working on a magical computer, we can also use Onion-Skinning 
 
 Click the Onion Skin button at the top-right of the interface to enable Onion-Skinning.
 
-![](/assets/uploads/onionSkin1.png)
+![](https://media.craft.wiki/anicraft/onionskin1-4a413278409f.png)
 
 We can click and drag the envelope on the Timeline to specify the range of frames we can see.
 
-![](/assets/uploads/onionSkin2.png)
+![](https://media.craft.wiki/anicraft/onionskin2-7783f8189329.png)
 
 Drawings that appear on other frames show up semi-transparently on the Stage.
 
-![](/assets/uploads/onionSkin3.png)
+![](https://media.craft.wiki/anicraft/onionskin3-e03e69591a97.png)
 
 Using Onion-Skinning, we can produce amazing straight-ahead animations in AniCraft: even better than this one!

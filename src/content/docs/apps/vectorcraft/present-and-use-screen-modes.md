@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: View and navigate
 subcategory: Screen modes and windows
-cover: /assets/uploads/vectorcraft/present-and-use-screen-modes-full-screen.webp
+cover: https://media.craft.wiki/vectorcraft/present-and-use-screen-modes-full-screen-44fe92026e77.webp
 summary: Give the artwork more of the screen, or present your artboards one at a time.
 parent: workflows
 ---
@@ -18,7 +18,7 @@ This page shows how to change the screen mode to give the artwork more room, and
 1. Choose **View → Screen Mode**.
 2. Choose **Normal Screen Mode**, **Full Screen Mode with Menu Bar** or **Full Screen Mode**.
 
-![The lantern festival document with its three artboards in the VectorCraft window, the View menu open and the Screen Mode submenu showing Normal Screen Mode, Full Screen Mode with Menu Bar (highlighted) and Full Screen Mode](/assets/uploads/vectorcraft/present-and-use-screen-modes-full-screen.webp)
+![The lantern festival document with its three artboards in the VectorCraft window, the View menu open and the Screen Mode submenu showing Normal Screen Mode, Full Screen Mode with Menu Bar (highlighted) and Full Screen Mode](https://media.craft.wiki/vectorcraft/present-and-use-screen-modes-full-screen-44fe92026e77.webp)
 
 You can also press **F**, or click the **Change Screen Mode** button under the tools, to go to the next mode. The order is Normal Screen Mode, Full Screen Mode with Menu Bar, Full Screen Mode, and then Normal Screen Mode again.
 
@@ -59,7 +59,7 @@ Presentation Mode shows the active artboard on the whole screen and hides the re
 
 The artboards come in the same order as in the status bar's artboard navigator. On the last artboard, a click or **→** leaves the view as it is, and on the first artboard **←** leaves it as it is.
 
-![The second artboard of the lantern festival document, River of Light, fitted to the screen in Presentation Mode on a dark background, with parts of the first and third artboards at the left and right edges and no menus, tabs, panels, toolbars or status bar](/assets/uploads/vectorcraft/present-and-use-screen-modes-presentation.webp)
+![The second artboard of the lantern festival document, River of Light, fitted to the screen in Presentation Mode on a dark background, with parts of the first and third artboards at the left and right edges and no menus, tabs, panels, toolbars or status bar](https://media.craft.wiki/vectorcraft/present-and-use-screen-modes-presentation-b43b531d90fa.webp)
 
 ## What Presentation Mode shows and blocks
 

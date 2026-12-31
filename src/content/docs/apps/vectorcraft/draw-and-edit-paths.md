@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Draw and edit
 subcategory: Paths
-cover: /assets/uploads/vectorcraft/path-anatomy.webp
+cover: https://media.craft.wiki/vectorcraft/path-anatomy-8eb32297336f.webp
 summary: Draw with the Pen, Curvature and Pencil tools, then edit the anchor points.
 parent: workflows
 ---
@@ -19,7 +19,7 @@ A path is a line made of segments. Each segment runs between two anchor points. 
 
 A smooth anchor point has two handles that stay in line, so the path passes through it without a bend. A corner anchor point has no handles, or handles that move on their own, so the path changes direction there. The following image shows a path with a smooth anchor point in the middle and a corner anchor point at each end.
 
-![An amber ridge line curving across a violet sunset sky with the Direct Selection tool active. The middle anchor point is selected with its two direction handles in line, labels point to an anchor point, a direction handle and a segment, and the Properties panel shows the Anchor Point section with its Convert and Anchors buttons](/assets/uploads/vectorcraft/path-anatomy.webp)
+![An amber ridge line curving across a violet sunset sky with the Direct Selection tool active. The middle anchor point is selected with its two direction handles in line, labels point to an anchor point, a direction handle and a segment, and the Properties panel shows the Anchor Point section with its Convert and Anchors buttons](https://media.craft.wiki/vectorcraft/path-anatomy-8eb32297336f.webp)
 
 ## Path tools
 
@@ -51,7 +51,7 @@ The Add Anchor Point, Delete Anchor Point and Anchor Point tools are in the Pen 
 
 While you draw, a preview of the next segment follows the pointer. When you click the last anchor point you placed, the Pen tool removes its outgoing handle, so the next segment leaves that point as a corner.
 
-![The Pen tool part way through a mountain ridge over a sunset: a corner anchor, a smooth anchor with its handles pulled out, and the preview of the next segment following the pointer with its distance and angle readout. The status bar shows the Pen tool's hints](/assets/uploads/vectorcraft/pen-drawing.webp)
+![The Pen tool part way through a mountain ridge over a sunset: a corner anchor, a smooth anchor with its handles pulled out, and the preview of the next segment following the pointer with its distance and angle readout. The status bar shows the Pen tool's hints](https://media.craft.wiki/vectorcraft/pen-drawing-8c06cb93f055.webp)
 
 :::tip
 When a path is selected and you are not drawing one, the Pen tool adds an anchor point where you click one of its segments and deletes an anchor point you click. Hold Shift to start a new path instead. To turn this off, open **Edit → Preferences…**, choose General and turn on **Disable Auto Add/Delete**.
@@ -91,7 +91,7 @@ Two more tools in the Pencil tool's group change paths you have already drawn:
 
 Double-click the Pencil tool in the Tools panel to open **Pencil Tool Options**. VectorCraft keeps the options when you switch tools and saves them with your preferences.
 
-![Pencil Tool Options over a windy meadow at sunset with lavender wind curls, teal grass and amber flowers. Fidelity is 1.5 px on a slider from Accurate to Smooth, Fill new strokes and Alt key toggles to Smooth Tool are off, Keep selected is on, Close paths when ends are within is 15 px, Edit selected paths within is 12 px, and Live preview and Live curve fitting are on](/assets/uploads/vectorcraft/pencil-options.webp)
+![Pencil Tool Options over a windy meadow at sunset with lavender wind curls, teal grass and amber flowers. Fidelity is 1.5 px on a slider from Accurate to Smooth, Fill new strokes and Alt key toggles to Smooth Tool are off, Keep selected is on, Close paths when ends are within is 15 px, Edit selected paths within is 12 px, and Live preview and Live curve fitting are on](https://media.craft.wiki/vectorcraft/pencil-options-41d3362ff2db.webp)
 
 | Option | Default | What it does |
 |---|---|---|
@@ -134,7 +134,7 @@ With the Pencil tool, you can smooth without switching tools: turn on **Alt key 
 
 The following screenshot shows the anchor points and handles of a crescent selected with the Direct Selection tool.
 
-![A plum-to-magenta crescent moon and three amber stars over a night sky, where the Direct Selection tool has selected the crescent's left anchor point and the pointer drags the end of its upper handle up and out to the left, so the top of the outer curve bulges outward and the lower handle swings the other way. The Contextual Task Bar under the crescent offers Remove Anchor Points, Connect, Cut Path, Corner, Smooth and Duplicate, and the Properties panel shows the anchor point at X 520 px and Y 420 px, with Convert and Anchors rows in its Anchor Point section](/assets/uploads/vectorcraft/paths.webp)
+![A plum-to-magenta crescent moon and three amber stars over a night sky, where the Direct Selection tool has selected the crescent's left anchor point and the pointer drags the end of its upper handle up and out to the left, so the top of the outer curve bulges outward and the lower handle swings the other way. The Contextual Task Bar under the crescent offers Remove Anchor Points, Connect, Cut Path, Corner, Smooth and Duplicate, and the Properties panel shows the anchor point at X 520 px and Y 420 px, with Convert and Anchors rows in its Anchor Point section](https://media.craft.wiki/vectorcraft/paths-fd74ea815c60.webp)
 
 The Anchor Point tool (Shift+C) converts anchor points:
 
@@ -202,7 +202,7 @@ Select one or more paths, then choose a command from **Object → Path**. Clean 
 
 Offset Path… places the new path above the original. The dialog has **Offset**, **Joins** and **Miter Limit** fields. The following image shows, from left to right, a stroked path, the same path after Outline Stroke, and a path with a rounded offset path sent behind it.
 
-![Three stars on a night sky, labeled Stroked path, Outline Stroke and Offset Path: a plain amber stroked outline, the same star after Outline Stroke turned its stroke into a filled shape, selected so its new anchor points show, and a coral star with a rounded purple offset path behind it](/assets/uploads/vectorcraft/offset-and-outline.webp)
+![Three stars on a night sky, labeled Stroked path, Outline Stroke and Offset Path: a plain amber stroked outline, the same star after Outline Stroke turned its stroke into a filled shape, selected so its new anchor points show, and a coral star with a rounded purple offset path behind it](https://media.craft.wiki/vectorcraft/offset-and-outline-3dbb25b6ffc6.webp)
 
 :::caution
 Outline Stroke replaces the stroke with a filled shape. To change the stroke weight afterward, undo the command or start again from a copy of the original path.

@@ -6,14 +6,14 @@ sidebar:
 type: guide
 category: Images and data
 subcategory: Images
-cover: /assets/uploads/vectorcraft/trace-source.webp
+cover: https://media.craft.wiki/vectorcraft/trace-source-377c035fd484.webp
 summary: Turn a placed picture into editable paths with Image Trace.
 parent: workflows
 ---
 
 This guide shows how to place a raster image, such as a scan, a sketch or a flat-color logo, and trace it into paths you can edit. You pick a preset, adjust the tracing while the preview updates, save the settings you like as your own preset, and then expand the result into ordinary paths. The following image shows the picture traced in this guide, a flat-color landscape saved as a PNG file, placed in a document and selected.
 
-![A placed PNG of a dusk landscape selected in trace-dusk-hills.vectorcraft, with a violet sky, a coral band at the horizon, a yellow sun, two teal hills in different shades and a dark indigo hill in front. The Properties panel shows the linked file dusk-hills.png at 72 ppi with a Links button, and an Image Trace button under Quick Actions, and the Contextual Task Bar under the image offers Image Trace and Crop Image.](/assets/uploads/vectorcraft/trace-source.webp)
+![A placed PNG of a dusk landscape selected in trace-dusk-hills.vectorcraft, with a violet sky, a coral band at the horizon, a yellow sun, two teal hills in different shades and a dark indigo hill in front. The Properties panel shows the linked file dusk-hills.png at 72 ppi with a Links button, and an Image Trace button under Quick Actions, and the Contextual Task Bar under the image offers Image Trace and Crop Image.](https://media.craft.wiki/vectorcraft/trace-source-377c035fd484.webp)
 
 ## Place the image
 
@@ -86,7 +86,7 @@ To keep your own settings, click the **Manage Presets** button next to the Prese
 
 The following screenshot shows the Image Trace panel with the 6 Colors preset and the Advanced section open.
 
-![The traced dusk landscape selected, next to the Image Trace panel set to the 6 Colors preset with its Advanced section open showing the Paths, Corners and Noise sliders, the counts Paths 9, Anchors 139 and Colors 6, and Preview checked](/assets/uploads/vectorcraft/image-trace-panel.webp)
+![The traced dusk landscape selected, next to the Image Trace panel set to the 6 Colors preset with its Advanced section open showing the Paths, Corners and Noise sliders, the counts Paths 9, Anchors 139 and Colors 6, and Preview checked](https://media.craft.wiki/vectorcraft/image-trace-panel-1085221463ee.webp)
 
 1. Keep **Preview** checked at the bottom of the panel. Preview is on by default, and VectorCraft traces the selected object again each time you change a setting. A slider applies its value when you release it. With Preview off, your changes wait in the panel until you click **Trace** or turn Preview on again.
 2. Set **Mode** to Black and White, Grayscale, Color or Flat Logo. In Black and White mode, **Threshold** sets how dark a pixel must be to become black. In Color mode, **Palette** chooses where the colors come from: Limited, Full Tone, Automatic or Document Library.
@@ -134,7 +134,7 @@ To start over, choose **Reset to Default** from the Image Trace panel's menu. Wi
 
 When a set of panel settings works well for a kind of image, save it as a preset and choose it from the Preset list later. Saved presets are kept with your preferences, so they are available in every document.
 
-![The Image Trace tab active next to the Properties and Layers tabs, beside part of the traced dusk landscape. The panel is set to the 6 Colors preset with Palette Limited, Colors 6 and the counts Paths 9, Anchors 139 and Colors 6. The menu of the button next to the Preset list is open, with Save as New Preset… highlighted and Rename… and Delete dimmed.](/assets/uploads/vectorcraft/trace-presets-menu.webp)
+![The Image Trace tab active next to the Properties and Layers tabs, beside part of the traced dusk landscape. The panel is set to the 6 Colors preset with Palette Limited, Colors 6 and the counts Paths 9, Anchors 139 and Colors 6. The menu of the button next to the Preset list is open, with Save as New Preset… highlighted and Rename… and Delete dimmed.](https://media.craft.wiki/vectorcraft/trace-presets-menu-808fb97d257f.webp)
 
 1. Set up the panel the way you want to keep it.
 2. Click the **Manage Presets** button (**…**) next to the Preset list and choose **Save as New Preset…**.
@@ -180,7 +180,7 @@ The **View** list in the Image Trace panel and on the Control bar changes how th
 
 To compare the tracing with the original for a moment, press and hold the eye button next to the View list. The source image shows until you release the button. The button works when an Image Trace object is selected, and it does not change the document or add a step to the undo history.
 
-![The traced landscape shown two ways under the heading One tracing, two views: on the left filled in color, labeled Tracing Result, and on the right as thin outlines of the traced paths, labeled Outlines and selected, with the Image Trace panel's View list set to Outlines](/assets/uploads/vectorcraft/trace-views.webp)
+![The traced landscape shown two ways under the heading One tracing, two views: on the left filled in color, labeled Tracing Result, and on the right as thin outlines of the traced paths, labeled Outlines and selected, with the Image Trace panel's View list set to Outlines](https://media.craft.wiki/vectorcraft/trace-views-f29ef12754a2.webp)
 
 :::note
 The view changes only what you see on screen. Export, printing and Expand always use the tracing result.

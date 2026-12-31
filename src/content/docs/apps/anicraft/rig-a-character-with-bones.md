@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Rigging
 summary: Build an armature, pose and animate it, and bend a shape with bones.
-cover: /assets/uploads/anicraft/bones.webp
+cover: https://media.craft.wiki/anicraft/bones-0840fccf0b59.webp
 parent: workflows
 ---
 
@@ -24,7 +24,7 @@ On macOS, use **⌘** for **Ctrl**.
 
 Bones show on the stage as wedges, from a round joint to their end, in the armature layer's colour. Click a bone to select it.
 
-![An armature of three orange limb instances joined by two bones on the stage. The Armature_1 layer is at the top of the timeline, and Properties › Bone shows Angle 65.5°, Constrain rotation ticked with Limits min −30° and max 120°, Pin, X translation, Y translation and Spring](/assets/uploads/anicraft/bones.webp)
+![An armature of three orange limb instances joined by two bones on the stage. The Armature_1 layer is at the top of the timeline, and Properties › Bone shows Angle 65.5°, Constrain rotation ticked with Limits min −30° and max 120°, Pin, X translation, Y translation and Spring](https://media.craft.wiki/anicraft/bones-0840fccf0b59.webp)
 
 ## Pose the armature
 
@@ -74,7 +74,7 @@ A shape can have bones of its own, so the shape bends like a tail or a strand of
 
 Every point of the outline follows the bones nearest to it. Points near a joint are shared by the bones that meet there, so the shape bends smoothly.
 
-![An orange tail shape on the Armature_1 layer bends along a chain of three bones from the ball to the star. Properties › Bone shows Angle, Constrain rotation, Pin, X and Y translation, Spring, Damping, Springs Enable, and Points 2 / 7](/assets/uploads/anicraft/shape-bones.webp)
+![An orange tail shape on the Armature_1 layer bends along a chain of three bones from the ball to the star. Properties › Bone shows Angle, Constrain rotation, Pin, X and Y translation, Spring, Damping, Springs Enable, and Points 2 / 7](https://media.craft.wiki/anicraft/shape-bones-a68f34efb52b.webp)
 
 ## Change which points follow a bone
 

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Edit and arrange
 summary: Fade in, fade out, crossfade and level single clips.
-cover: /assets/uploads/soundcraft/fades-clip-gain.webp
+cover: https://media.craft.wiki/soundcraft/fades-clip-gain-913164cc6d3b.webp
 parent: workflows
 ---
 
@@ -29,7 +29,7 @@ Where the selection sits decides what kind of fade you get.
 3. Choose **Edit › Fades › Create...** (**⌘F**).
 4. Choose a shape and click **OK**.
 
-![The Fades dialog over the Edit window with five shapes, Linear, Equal Power, S-Curve, Exponential and Logarithmic, and Equal Power chosen. Behind it, a selection on the Bass track runs across the boundary between two clips](/assets/uploads/soundcraft/fades-dialog.webp)
+![The Fades dialog over the Edit window with five shapes, Linear, Equal Power, S-Curve, Exponential and Logarithmic, and Equal Power chosen. Behind it, a selection on the Bass track runs across the boundary between two clips](https://media.craft.wiki/soundcraft/fades-dialog-b9bf38600864.webp)
 
 The dialog offers **Linear**, **Equal Power**, **S-Curve**, **Exponential** and **Logarithmic**. **Equal Power** is chosen when it opens.
 
@@ -37,7 +37,7 @@ If the selection touches none of these, SoundCraft makes no fade.
 
 The fade is drawn on the clip as a curve. In the picture below, the first Bass clip fades in with an S-curve, and it crossfades into the next clip around bar 7.
 
-![The Edit window zoomed in on bars 5 to 7. The first Bass clip is selected, starts with a curved fade in, shows -4.0 dB at its lower left, and ends in a crossfade drawn as two crossing curves into the next Bass clip](/assets/uploads/soundcraft/fades-clip-gain.webp)
+![The Edit window zoomed in on bars 5 to 7. The first Bass clip is selected, starts with a curved fade in, shows -4.0 dB at its lower left, and ends in a crossfade drawn as two crossing curves into the next Bass clip](https://media.craft.wiki/soundcraft/fades-clip-gain-913164cc6d3b.webp)
 
 ## Fade from the insertion point
 

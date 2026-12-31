@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Build a graph
 summary: Start from the template, add nodes, wire them to the outputs.
-cover: /assets/uploads/materialcraft/first-graph-finished.webp
+cover: https://media.craft.wiki/materialcraft/first-graph-finished-2aabf92bb399.webp
 parent: workflows
 ---
 
@@ -33,7 +33,7 @@ There are three ways to add a node. All of them put the node in the open graph.
 | Quick nodes toolbar | Click a button in the second row of buttons above the graph. | One button for each atomic node and graph item |
 | **Library** panel | Double-click an entry, or drag it into the graph. | Everything in the node search, plus the noises, patterns, filters and ready-made materials |
 
-![The node search is open over the Glazed_tiles graph with "bl" typed in its field. It lists Blend, Blur and Directional blur, each marked Atomic nodes, and Blend is highlighted](/assets/uploads/materialcraft/first-graph-node-search.webp)
+![The node search is open over the Glazed_tiles graph with "bl" typed in its field. It lists Blend, Blur and Directional blur, each marked Atomic nodes, and Blend is highlighted](https://media.craft.wiki/materialcraft/first-graph-node-search-28d7b23676e0.webp)
 
 The node search does not list the noises and patterns. Add those from the **Library**, as described in [Add noises and patterns from the Library](/apps/materialcraft/add-noises-and-patterns/).
 
@@ -66,7 +66,7 @@ Every node shows a thumbnail of its image, so you can follow the material from l
 - The **3D View** shows the graph's outputs on a shape. It updates as you work. See [Preview a material in the 3D View](/apps/materialcraft/preview-in-the-3d-view/).
 - Click the graph in the **Explorer** to show the graph's own settings in **Properties**. The **Outputs** list at the bottom names each output as its usage and its identifier, for example **Base color | basecolor**. Click in the graph again to go back to the properties of the selected node.
 
-![The finished Glazed_tiles graph: Clouds 2 and Tile generator nodes on the left feed a Gradient map, two Blend nodes, a Normal node and a Levels node, which feed the Basecolor, Normal, Roughness and Height outputs. The 3D View shows teal tiles on a rounded cube, the 2D View shows the tiled base color, and Properties lists the graph's six outputs](/assets/uploads/materialcraft/first-graph-finished.webp)
+![The finished Glazed_tiles graph: Clouds 2 and Tile generator nodes on the left feed a Gradient map, two Blend nodes, a Normal node and a Levels node, which feed the Basecolor, Normal, Roughness and Height outputs. The 3D View shows teal tiles on a rounded cube, the 2D View shows the tiled base color, and Properties lists the graph's six outputs](https://media.craft.wiki/materialcraft/first-graph-finished-2aabf92bb399.webp)
 
 ## Set what an output is
 

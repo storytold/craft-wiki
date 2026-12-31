@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Design systems
 summary: Name your colors and type once, then switch a frame from Light to Dark.
-cover: /assets/uploads/figcraft/guide-variables-window.webp
+cover: https://media.craft.wiki/figcraft/guide-variables-window-7891af2c06c8.webp
 parent: workflows
 ---
 
@@ -51,7 +51,7 @@ To rename or change a style, open the picker and use **Edit style** on the style
 
 To add a mode, click **+** at the end of the column headers. Each mode is a column, and each variable has one value per mode.
 
-![The Local variables window over the Design system starter template. The Theme collection is selected and lists nine color variables, from Surface to Danger, with one column of values for the Light mode and one for the Dark mode. Import, Export and Create variable buttons are at the top](/assets/uploads/figcraft/guide-variables-window.webp)
+![The Local variables window over the Design system starter template. The Theme collection is selected and lists nine color variables, from Surface to Danger, with one column of values for the Light mode and one for the Dark mode. Import, Export and Create variable buttons are at the top](https://media.craft.wiki/figcraft/guide-variables-window-7891af2c06c8.webp)
 
 The menu above the list sorts the variables, and **Search** filters them. **Import…** and **Export…** are described in [Workflows](/apps/figcraft/workflows/#use-styles-and-variables).
 
@@ -64,7 +64,7 @@ The menu above the list sorts the variables, and **Search** filters them. **Impo
 
 A field that uses a variable shows the variable's name. To go back to a plain value, use **Detach variable**.
 
-![The Example · Dark frame is selected in the Design system starter template. The Color styles picker is open and lists color styles, then Color variables from the Theme collection with a check mark next to Surface. The Design panel behind it shows a Variable modes section with Theme set to Dark](/assets/uploads/figcraft/guide-styles-and-variables.webp)
+![The Example · Dark frame is selected in the Design system starter template. The Color styles picker is open and lists color styles, then Color variables from the Theme collection with a check mark next to Surface. The Design panel behind it shows a Variable modes section with Theme set to Dark](https://media.craft.wiki/figcraft/guide-styles-and-variables-5288f7c84c52.webp)
 
 ## Switch a frame's mode
 

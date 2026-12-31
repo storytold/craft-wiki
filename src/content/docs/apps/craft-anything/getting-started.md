@@ -44,7 +44,7 @@ If the second screen doesn't find Claude Code, see [Troubleshooting](/apps/craft
 3. Leave **Clean room** selected. It works from what a visitor sees and never reads the site's code.
 4. Type "Recreate this website" and press **Start**.
 
-![The Make screen on its Make my own version tab: A website is chosen, https://example.com is typed as the address, Clean room is selected, "Recreate this website" is in the request box, and Built by shows Automatic (Claude Code) beside the Start button](/assets/uploads/craft-anything/make.png)
+![The Make screen on its Make my own version tab: A website is chosen, https://example.com is typed as the address, Clean room is selected, "Recreate this website" is in the request box, and Built by shows Automatic (Claude Code) beside the Start button](https://media.craft.wiki/craft-anything/make-559a440a3a27.png)
 
 The project page opens. Its steps, **Study**, **Build**, **Check** and **Ready**, fill in as the run goes, and the feed says in plain words what the builder is doing.
 

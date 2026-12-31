@@ -6,7 +6,7 @@ sidebar:
 type: reference
 category: Reference
 subcategory: Reference
-cover: /assets/uploads/vectorcraft/file-and-edit-menus-file-export.webp
+cover: https://media.craft.wiki/vectorcraft/file-and-edit-menus-file-export-6247d2c30360.webp
 summary: Look up what each File and Edit menu item does and its shortcut.
 parent: workflows
 ---
@@ -19,7 +19,7 @@ An item that cannot run right now is grayed out. For example, **File → Save** 
 
 ## File menu
 
-![The File menu open over a mountain lake at dusk, with the Export submenu showing Export for Screens…, Export As…, Export As SVG…, Export As PNG… and Save for Web (Legacy)…, and Export As… highlighted. Save, Revert and Export Selection… are grayed out](/assets/uploads/vectorcraft/file-and-edit-menus-file-export.webp)
+![The File menu open over a mountain lake at dusk, with the Export submenu showing Export for Screens…, Export As…, Export As SVG…, Export As PNG… and Save for Web (Legacy)…, and Export As… highlighted. Save, Revert and Export Selection… are grayed out](https://media.craft.wiki/vectorcraft/file-and-edit-menus-file-export-6247d2c30360.webp)
 
 ### New and open
 
@@ -86,7 +86,7 @@ An item that cannot run right now is grayed out. For example, **File → Save** 
 
 ## Edit menu
 
-![The Edit menu open over a desert mesa at dusk with mesas and cacti selected. The Edit Colors submenu lists Recolor Artwork…, Recolor with Preset, Adjust Color Balance…, the three Blend commands, the three Convert commands, Invert Colors, Overprint Black… and Saturate…. Undo reads Undo Pen, and Redo and Edit Original are grayed out](/assets/uploads/vectorcraft/file-and-edit-menus-edit-colors.webp)
+![The Edit menu open over a desert mesa at dusk with mesas and cacti selected. The Edit Colors submenu lists Recolor Artwork…, Recolor with Preset, Adjust Color Balance…, the three Blend commands, the three Convert commands, Invert Colors, Overprint Black… and Saturate…. Undo reads Undo Pen, and Redo and Edit Original are grayed out](https://media.craft.wiki/vectorcraft/file-and-edit-menus-edit-colors-299d55471e04.webp)
 
 ### Undo and clipboard
 

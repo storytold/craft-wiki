@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Convert and compress
 summary: Audit what fills the file, then reduce it in one step or tune the optimizer.
-cover: /assets/uploads/pdfcraft/space-audit.webp
+cover: https://media.craft.wiki/pdfcraft/space-audit-1c30e182c692.webp
 parent: workflows
 ---
 
@@ -20,7 +20,7 @@ Both ways of compressing write a new file. The PDF you have open is not changed.
 2. The **Space Audit** window lists the kinds of content in the file with the bytes each one uses and its share of the total.
 3. Press **OK** to close it.
 
-![The Space Audit window over a sample handbook. A table lists Content Streams, Bookmarks and Document Overhead with their bytes and percentages, and a Total row. The Compress a PDF panel on the left lists Reduce file size, Advanced optimization and Audit space usage](/assets/uploads/pdfcraft/space-audit.webp)
+![The Space Audit window over a sample handbook. A table lists Content Streams, Bookmarks and Document Overhead with their bytes and percentages, and a Total row. The Compress a PDF panel on the left lists Reduce file size, Advanced optimization and Audit space usage](https://media.craft.wiki/pdfcraft/space-audit-1c30e182c692.webp)
 
 The rows depend on what the document holds. The sample file has only text, so most of it is **Content Streams**, the instructions that draw each page. The same table is on the **Space Audit** tab of **File › Document properties…**.
 
