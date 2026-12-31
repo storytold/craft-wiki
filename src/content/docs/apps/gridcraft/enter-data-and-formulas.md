@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Enter and format
 summary: Type values, write formulas, fill them down and add totals.
-cover: /assets/uploads/gridcraft/enter-formula.webp
+cover: https://media.craft.wiki/gridcraft/enter-formula-daa871559f4d.webp
 parent: workflows
 ---
 
@@ -43,11 +43,11 @@ A formula starts with `=` and can use the values of other cells.
 
 While you type, each reference gets its own color in the formula, and the cell it points to is outlined in the same color.
 
-![A list of orders with the formula =D2*E2 being typed into cell F2: D2 is outlined in blue and E2 in red, matching the colors of the two references in the cell and in the formula bar, and the status bar reads Enter](/assets/uploads/gridcraft/enter-formula.webp)
+![A list of orders with the formula =D2*E2 being typed into cell F2: D2 is outlined in blue and E2 in red, matching the colors of the two references in the cell and in the formula bar, and the status bar reads Enter](https://media.craft.wiki/gridcraft/enter-formula-daa871559f4d.webp)
 
 When you type a function name and its opening bracket, a hint under the cell lists the function's arguments and says what it does.
 
-![The formula =SUM(F2:F11 being typed into cell F13 with the Formulas tab open: the range F2 to F11 is outlined, and a hint under the cell shows SUM(number1, [number2], ...) and the text Adds all the numbers in the arguments](/assets/uploads/gridcraft/enter-sum-hint.webp)
+![The formula =SUM(F2:F11 being typed into cell F13 with the Formulas tab open: the range F2 to F11 is outlined, and a hint under the cell shows SUM(number1, [number2], ...) and the text Adds all the numbers in the arguments](https://media.craft.wiki/gridcraft/enter-sum-hint-81648c1fbfc6.webp)
 
 The cell shows the formula's result. Select the cell to see the formula itself in the formula bar.
 

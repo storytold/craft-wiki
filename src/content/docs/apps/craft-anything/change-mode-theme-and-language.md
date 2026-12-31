@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Modes and settings
 summary: Simple or Advanced, theme, language, text size and the projects folder.
-cover: /assets/uploads/craft-anything/settings-general.webp
+cover: https://media.craft.wiki/craft-anything/settings-general-96dda086c6f8.webp
 parent: workflows
 ---
 
@@ -22,7 +22,7 @@ Any of these opens Settings:
 
 Settings has the pages **General**, **Engines**, **AI**, **Builds**, **Plugins** and **Safety**, and **About** at the bottom. Close Settings with the **x** at its top right.
 
-![Settings open on the General page in the Studio theme. The rows are Mode with Simple and Advanced, New projects go in with a Change button and the sample folder /tmp/projects, Also list projects from with Add a folder, When a folder you pick has files set to Ask each time, Theme with System, Studio and Studio Light, Language set to English, and UI scale at 100%](/assets/uploads/craft-anything/settings-general.webp)
+![Settings open on the General page in the Studio theme. The rows are Mode with Simple and Advanced, New projects go in with a Change button and the sample folder /tmp/projects, Also list projects from with Add a folder, When a folder you pick has files set to Ask each time, Theme with System, Studio and Studio Light, Language set to English, and UI scale at 100%](https://media.craft.wiki/craft-anything/settings-general-96dda086c6f8.webp)
 
 ## Switch between Simple and Advanced
 

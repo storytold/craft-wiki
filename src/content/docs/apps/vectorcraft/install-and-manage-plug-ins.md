@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Customize and extend
 subcategory: Plug-ins
-cover: /assets/uploads/vectorcraft/safe-mode-dialog.webp
+cover: https://media.craft.wiki/vectorcraft/safe-mode-dialog-a02753159b6d.webp
 summary: Install plug-ins, approve what they ask for and start in Safe Mode.
 parent: workflows
 ---
@@ -23,7 +23,7 @@ A VectorCraft plug-in is a WebAssembly module in a single `.wasm` file. The same
 
 A plug-in installs at once when it lists no permissions that still need approval, is not a heavy filter and does not replace another plug-in. The status bar then shows **Installed plug-in** with its name. VectorCraft keeps each installed plug-in in the `Plug-ins` folder next to its preferences and installs it again each time it starts.
 
-![The Install Plug-in dialog over a night-violet sheet of coral, amber and teal star badges, asking "Install “Star Scatter”, which asks for these permissions?" with OK still dimmed. It lists ID org.example.star-scatter, Version 1.2.0, the file's SHA-256 and three permissions: Read the objects it is given, Change, add and delete objects in the document, and Keep settings of its own.](/assets/uploads/vectorcraft/plugin-install-approve.webp)
+![The Install Plug-in dialog over a night-violet sheet of coral, amber and teal star badges, asking "Install “Star Scatter”, which asks for these permissions?" with OK still dimmed. It lists ID org.example.star-scatter, Version 1.2.0, the file's SHA-256 and three permissions: Read the objects it is given, Change, add and delete objects in the document, and Keep settings of its own.](https://media.craft.wiki/vectorcraft/plugin-install-approve-bc99302a0646.webp)
 
 The **Install Plug-in** dialog opens in these cases:
 
@@ -113,7 +113,7 @@ More about where plug-ins appear:
 
 A filter without options runs as soon as you choose it. The run is one undo step named after the plug-in, so **Edit → Undo** (**Ctrl+Z**, or **Cmd+Z** on macOS) removes all of it. If a filter fails, the document stays as it was.
 
-![Star Scatter's dialog beside a dusk sky with the title Evening Stars, teal hills and a setting sun. The dialog shows Count 40, Spread 190 pt and Seed 42 with Preview selected, and the canvas previews forty small coral, amber, yellow, white and lavender stars scattered around three large selected stars.](/assets/uploads/vectorcraft/plugin-filter-dialog.webp)
+![Star Scatter's dialog beside a dusk sky with the title Evening Stars, teal hills and a setting sun. The dialog shows Count 40, Spread 190 pt and Seed 42 with Preview selected, and the canvas previews forty small coral, amber, yellow, white and lavender stars scattered around three large selected stars.](https://media.craft.wiki/vectorcraft/plugin-filter-dialog-3a0a9030f392.webp)
 
 The dialog has one field for each option the plug-in declares: numbers, whole numbers, checkboxes, lists to choose from, text, lists of numbers and colors. A plug-in can label its fields, add help that shows when the pointer rests on a label, and sort fields into sections that fold. When the fields do not fit the window, they scroll inside the dialog.
 
@@ -179,7 +179,7 @@ If VectorCraft stopped the last time while it was loading a plug-in, it starts i
 
 The plug-ins load again the next time VectorCraft starts. Installing a turned-off plug-in again also turns it back on. When VectorCraft found the same plug-in ID in several files, the plug-in appears once, and **Enable on Re-launch** turns all of the files back on.
 
-![The Safe Mode dialog over star-scatter.vectorcraft, a dusk scene titled Evening Stars with coral, amber and yellow stars, a setting sun and teal hills, and Safe Mode in orange in the top bar. Under Disabled plug-ins, Star Scatter has Enable on Re-launch selected and Tidy Paths has it cleared.](/assets/uploads/vectorcraft/safe-mode-dialog.webp)
+![The Safe Mode dialog over star-scatter.vectorcraft, a dusk scene titled Evening Stars with coral, amber and yellow stars, a setting sun and teal hills, and Safe Mode in orange in the top bar. Under Disabled plug-ins, Star Scatter has Enable on Re-launch selected and Tidy Paths has it cleared.](https://media.craft.wiki/vectorcraft/safe-mode-dialog-a02753159b6d.webp)
 
 When no plug-ins are turned off, the dialog says **No plug-ins are disabled.**
 

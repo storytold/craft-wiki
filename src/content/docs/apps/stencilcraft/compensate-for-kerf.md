@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Prepare for cutting
 summary: Set a kerf width, preview the offset and export with it applied.
-cover: /assets/uploads/stencilcraft/kerf-preview.webp
+cover: https://media.craft.wiki/stencilcraft/kerf-preview-0a0190cd13a0.webp
 parent: workflows
 ---
 
@@ -37,11 +37,11 @@ A kerf of `0` turns compensation off.
 
 With the preview off, the canvas shows your paths in the colour of their operation, as you drew them.
 
-![A rounded rectangle, a star and a circle drawn in red on a 30 by 20 mm page at high zoom. The Properties panel shows Kerf 0.000 mm and Preview kerf compensation is not ticked.](/assets/uploads/stencilcraft/kerf-off.webp)
+![A rounded rectangle, a star and a circle drawn in red on a 30 by 20 mm page at high zoom. The Properties panel shows Kerf 0.000 mm and Preview kerf compensation is not ticked.](https://media.craft.wiki/stencilcraft/kerf-off-5a997c459d56.webp)
 
 With the preview on, the canvas shows the compensated outlines in blue. Each closed outline in a cut operation is moved outward by half the kerf width, so the part that remains after the cut has the size you drew.
 
-![The same three shapes with Kerf set to 0.3 and Preview Kerf on. The outlines are blue and slightly larger than before, and the status bar shows kerf 0.300 mm.](/assets/uploads/stencilcraft/kerf-preview.webp)
+![The same three shapes with Kerf set to 0.3 and Preview Kerf on. The outlines are blue and slightly larger than before, and the status bar shows kerf 0.300 mm.](https://media.craft.wiki/stencilcraft/kerf-preview-0a0190cd13a0.webp)
 
 The preview does not change your shapes. Turn it off again and the original paths are still there.
 

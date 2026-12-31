@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Files and formats
 subcategory: Formats
-cover: /assets/uploads/vectorcraft/place-text-from-documents-placed.webp
+cover: https://media.craft.wiki/vectorcraft/place-text-from-documents-placed-aa0d0df3b985.webp
 summary: Bring the text of a .txt, .rtf, .docx or .doc file into a document as area type.
 parent: workflows
 ---
@@ -21,7 +21,7 @@ This guide covers placing the text of a plain text file (`.txt`), an RTF file (`
 4. Set the options described in the [Text Import Options](#text-import-options) table.
 5. Press **OK**.
 
-![The Text Import Options dialog over the night market menu card, with Platform set to Windows, Character Set set to Unicode, Join the lines of each paragraph and Remove blank lines between paragraphs checked, and Replace checked with 3 in its box](/assets/uploads/vectorcraft/place-text-from-documents-import-options.webp)
+![The Text Import Options dialog over the night market menu card, with Platform set to Windows, Character Set set to Unicode, Join the lines of each paragraph and Remove blank lines between paragraphs checked, and Replace checked with 3 in its box](https://media.craft.wiki/vectorcraft/place-text-from-documents-import-options-ef49a83d72d3.webp)
 
 VectorCraft places the text as one area type object, named after the file, and selects it. The text is set in Source Sans 3 Regular at 12 pt in black, and you can style it as described in [Add and style type](/apps/vectorcraft/add-and-style-type/).
 
@@ -55,7 +55,7 @@ VectorCraft treats CR LF, CR and LF line endings alike. It drops control charact
 
 These files have no import options. The text comes in as area type with the formatting the file gives it, and the frame follows the same rules as for a plain text file.
 
-![The night market menu card after placing stall-hours.docx in the teal panel: a bold Stall hours heading, four bold stall names with their hours in amber, and an italic description under each name. The Type tool's caret is in Lantern Noodles, the Character section of the Properties panel shows Source Sans 3 Bold at 16 pt, and the status bar shows the Type tool's hints](/assets/uploads/vectorcraft/place-text-from-documents-placed.webp)
+![The night market menu card after placing stall-hours.docx in the teal panel: a bold Stall hours heading, four bold stall names with their hours in amber, and an italic description under each name. The Type tool's caret is in Lantern Noodles, the Character section of the Properties panel shows Source Sans 3 Bold at 16 pt, and the status bar shows the Type tool's hints](https://media.craft.wiki/vectorcraft/place-text-from-documents-placed-aa0d0df3b985.webp)
 
 The placed text keeps this formatting:
 

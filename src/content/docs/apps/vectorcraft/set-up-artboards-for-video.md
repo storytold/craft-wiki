@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Documents and artboards
 subcategory: Artboards
-cover: /assets/uploads/vectorcraft/set-up-artboards-for-video-safe-areas.webp
+cover: https://media.craft.wiki/vectorcraft/set-up-artboards-for-video-safe-areas-e96c353e89ed.webp
 summary: Start a video-sized document and keep titles inside the safe areas.
 parent: workflows
 ---
@@ -33,7 +33,7 @@ The **Film & Video** tab has six presets:
 | **2K Cinema** | 2048 × 1080 | 2K digital cinema |
 | **4K Cinema** | 4096 × 2160 | 4K digital cinema |
 
-![The New Document dialog on the Film & Video tab, with six presets and the HDTV 1080p card selected. Preset Details shows 1920 px by 1080 px, RGB Color and Screen (72 ppi).](/assets/uploads/vectorcraft/set-up-artboards-for-video-presets.webp)
+![The New Document dialog on the Film & Video tab, with six presets and the HDTV 1080p card selected. Preset Details shows 1920 px by 1080 px, RGB Color and Screen (72 ppi).](https://media.craft.wiki/vectorcraft/set-up-artboards-for-video-presets-1cf5f56b968b.webp)
 
 The Film & Video presets use pixels as the unit and set **Advanced Options** to **RGB Color** and **Screen (72 ppi)** for raster effects. At 72 ppi, one pixel of the document is one pixel of the exported frame. If you change the units in **PRESET DETAILS**, the preset cards on the tab show their sizes in those units.
 
@@ -47,7 +47,7 @@ Each artboard has its own marks and safe areas, so set them on every artboard th
 4. Click **OK**. The marks appear on the canvas when the dialog closes.
 5. Keep titles and other text inside the inner rectangle, the title-safe area. Keep the rest of the important action inside the outer rectangle, the action-safe area.
 
-![A 1920 by 1080 px title card with two safe-area rectangles and cross hairs through its center. Artboard Options is open with Show Center Mark, Show Cross Hairs and Show Video Safe Areas turned on.](/assets/uploads/vectorcraft/set-up-artboards-for-video-safe-areas.webp)
+![A 1920 by 1080 px title card with two safe-area rectangles and cross hairs through its center. Artboard Options is open with Show Center Mark, Show Cross Hairs and Show Video Safe Areas turned on.](https://media.craft.wiki/vectorcraft/set-up-artboards-for-video-safe-areas-e96c353e89ed.webp)
 
 | Option | What it shows | Default |
 |---|---|---|
@@ -67,7 +67,7 @@ On a 1920 × 1080 artboard, the action-safe area starts 67.2 pixels in from the 
 3. Choose **View → Rulers → Show Video Rulers**. The menu item now reads **Hide Video Rulers**.
 4. Drag art with the **Selection** tool. With **View → Smart Guides** on (**Ctrl+U**, or **Cmd+U** on macOS), a label next to the pointer shows how far the art has moved, and the rulers show where it sits on the frame.
 
-![Video rulers count from 0 at the title card's top-left corner to 1900 near its right edge. The Selection tool drags the subtitle down, and a label reads dX 0.00 px and dY 32.58 px.](/assets/uploads/vectorcraft/set-up-artboards-for-video-rulers.webp)
+![Video rulers count from 0 at the title card's top-left corner to 1900 near its right edge. The Selection tool drags the subtitle down, and a label reads dX 0.00 px and dY 32.58 px.](https://media.craft.wiki/vectorcraft/set-up-artboards-for-video-rulers-73df3c815ce7.webp)
 
 Each video pixel is as many points wide as the ratio and one point tall. With a ratio of 0.5, a 400-point-wide artboard reads 800 at its right edge. With a ratio of 2, the same artboard reads 200.
 

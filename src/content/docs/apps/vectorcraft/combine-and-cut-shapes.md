@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Organize
 subcategory: Arrange and align
-cover: /assets/uploads/vectorcraft/pathfinder-grid.webp
+cover: https://media.craft.wiki/vectorcraft/pathfinder-grid-a168730fadc6.webp
 summary: Build shapes with Pathfinder and Shape Builder, and use masks and Live Paint.
 parent: workflows
 ---
@@ -23,7 +23,7 @@ This page shows how to make new shapes from shapes that overlap. You combine and
 
 Divide and Outline work on a single object. Every other operation needs two or more objects, or a group, and its button stays dimmed until the selection has them. The following image shows the same teal square and coral circle after each of the ten Pathfinder operations.
 
-![A grid of ten results from the same teal square and coral circle, one for each Pathfinder operation, labeled Unite, Minus Front, Intersect, Exclude, Divide, Trim, Merge, Crop, Outline and Minus Back. The Divide result is selected and the Pathfinder panel is open](/assets/uploads/vectorcraft/pathfinder-grid.webp)
+![A grid of ten results from the same teal square and coral circle, one for each Pathfinder operation, labeled Unite, Minus Front, Intersect, Exclude, Divide, Trim, Merge, Crop, Outline and Minus Back. The Divide result is selected and the Pathfinder panel is open](https://media.craft.wiki/vectorcraft/pathfinder-grid-a168730fadc6.webp)
 
 The operations treat the selection as a stack, from the back-most object to the front-most one.
 
@@ -76,7 +76,7 @@ The Pathfinder options change how closely the results follow the original paths 
 2. Change the options.
 3. Click **OK**.
 
-![A night sky logo with a yellow crescent moon and three overlapping amber and coral stars, with the stars selected. The Pathfinder panel is open, and the Pathfinder Options dialog below it shows Precision at 0.01 pt with Remove Redundant Points and Divide and Outline Will Remove Unpainted Artwork turned off](/assets/uploads/vectorcraft/pathfinder-options.webp)
+![A night sky logo with a yellow crescent moon and three overlapping amber and coral stars, with the stars selected. The Pathfinder panel is open, and the Pathfinder Options dialog below it shows Precision at 0.01 pt with Remove Redundant Points and Divide and Outline Will Remove Unpainted Artwork turned off](https://media.craft.wiki/vectorcraft/pathfinder-options-3817fc475280.webp)
 
 | Option | Default | What it does |
 |---|---|---|
@@ -95,11 +95,11 @@ The Shape Builder tool (Shift+M) merges and deletes the regions that overlapping
 
 If you hold Shift when you press the mouse button, the drag draws a rectangle instead of a line. The regions the rectangle reaches are merged, or deleted if you also hold **Alt** (**Option** on macOS). Press Escape during a drag to cancel it.
 
-![A cloud in a sunset sky built from three overlapping circles, coral, amber and pale peach, and a light coral rounded band across their lower halves, all four selected with the Shape Builder tool. A drag runs right from the coral circle through the amber circle into its overlap with the peach circle, then down into the band, with the pointer at its end; a hatch pattern covers each region it has crossed, while the right side of the peach circle and most of the band stay plain](/assets/uploads/vectorcraft/shape-builder.webp)
+![A cloud in a sunset sky built from three overlapping circles, coral, amber and pale peach, and a light coral rounded band across their lower halves, all four selected with the Shape Builder tool. A drag runs right from the coral circle through the amber circle into its overlap with the peach circle, then down into the band, with the pointer at its end; a hatch pattern covers each region it has crossed, while the right side of the peach circle and most of the band stay plain](https://media.craft.wiki/vectorcraft/shape-builder-d0c78e2add1d.webp)
 
 Double-click the tool to open **Shape Builder Tool Options**. These options change how it works. They stay set when you switch tools, and VectorCraft saves them with its preferences.
 
-![A mountain badge built from overlapping shapes, a ring, a gradient sun, two violet peaks and a teal lake band, selected with the Shape Builder tool, with a hatch over the region where the left peak overlaps the band. Shape Builder Tool Options is open beside it with Gap Detection on, Gap Length set to Small, Consider Open Filled Paths as Closed on, Pick Color From set to Artwork, Selection set to Freeform, and Highlight Fill and Stroke When Editable on in Red](/assets/uploads/vectorcraft/shape-builder-options.webp)
+![A mountain badge built from overlapping shapes, a ring, a gradient sun, two violet peaks and a teal lake band, selected with the Shape Builder tool, with a hatch over the region where the left peak overlaps the band. Shape Builder Tool Options is open beside it with Gap Detection on, Gap Length set to Small, Consider Open Filled Paths as Closed on, Pick Color From set to Artwork, Selection set to Freeform, and Highlight Fill and Stroke When Editable on in Red](https://media.craft.wiki/vectorcraft/shape-builder-options-37d863f60140.webp)
 
 | Option | Default | What it does |
 |---|---|---|
@@ -139,7 +139,7 @@ A new compound path, and a new path, use the non-zero rule. When you make a comp
 2. Open the Attributes panel. If the panel shows only the overprint options and the note, choose **Show Options** from the panel menu.
 3. Click **Use Even-Odd Fill Rule** or **Use Non-Zero Winding Fill Rule**. The button of the rule the selection uses is highlighted. The change is one step in the undo history.
 
-![A compass badge on a dusk background: a violet-to-coral sky disc with a sun and teal hills inside an amber rim, and in the middle an amber disc with an eight-point star cut out of it, so the sky and hills show through the star. The disc and star are one selected compound path. The Attributes panel is docked below Properties with Reverse Path Direction Off and Use Even-Odd Fill Rule highlighted, and the Use Even-Odd Fill Rule button shows its tooltip](/assets/uploads/vectorcraft/combine-and-cut-shapes-fill-rule.webp)
+![A compass badge on a dusk background: a violet-to-coral sky disc with a sun and teal hills inside an amber rim, and in the middle an amber disc with an eight-point star cut out of it, so the sky and hills show through the star. The disc and star are one selected compound path. The Attributes panel is docked below Properties with Reverse Path Direction Off and Use Even-Odd Fill Rule highlighted, and the Use Even-Odd Fill Rule button shows its tooltip](https://media.craft.wiki/vectorcraft/combine-and-cut-shapes-fill-rule-1a7a090a0ec1.webp)
 
 The two buttons to the left of the fill rules, **Reverse Path Direction Off** and **Reverse Path Direction On**, set the direction of the selected paths. Off makes every selected path run clockwise on screen, and On makes every one run counter-clockwise. A button is highlighted only when all the selected paths run that way. Right after **Make**, neither is highlighted, because the paths in front run against the back-most one.
 
@@ -162,7 +162,7 @@ A clipping mask shows the objects under it only where they fall inside its shape
 
 The top-most selected object becomes the clipping path, and it loses its own fill and stroke. The result is a clip group.
 
-<img src="/assets/uploads/vectorcraft/clipping-mask.webp" alt="A five-pointed star filled with stripes from violet through coral to pale yellow, over a sunset sky with teal hills, a lake and an amber crescent moon. The star's clip group is selected, the Layers panel shows it expanded with seven rectangles and the clipping path, and the Object menu's Clipping Mask submenu is open with the pointer on Edit Contents" width="360" style="display: block; margin-inline: auto;" />
+<img src="https://media.craft.wiki/vectorcraft/clipping-mask-4db8cbb9390e.webp" alt="A five-pointed star filled with stripes from violet through coral to pale yellow, over a sunset sky with teal hills, a lake and an amber crescent moon. The star's clip group is selected, the Layers panel shows it expanded with seven rectangles and the clipping path, and the Object menu's Clipping Mask submenu is open with the pointer on Edit Contents" width="360" style="display: block; margin-inline: auto;" />
 
 To work with a clip group, select it and use the other commands in **Object → Clipping Mask**:
 
@@ -238,7 +238,7 @@ When the paths of a Live Paint group do not meet, the area between them stays op
 5. Turn on **Preview** to apply the options to the groups while the dialog is open, and to show the gaps it finds in the preview color.
 6. Click **OK**. The change is one step in the undo history. **Cancel** puts the groups back as they were.
 
-![A close view of a sunset coloring page made into a Live Paint group, with a gradient sky, an amber sun, two teal bands of sea and a coral beach. Short red lines mark the gaps below both ends of the sun's arc and where the horizon and the wave line stop short of the frame on the left. Gap Options is open with Gap Detection on, Paint Stops At set to Medium Gaps (6 pt), Gap Preview Color set to Red and Preview on](/assets/uploads/vectorcraft/live-paint-gaps.webp)
+![A close view of a sunset coloring page made into a Live Paint group, with a gradient sky, an amber sun, two teal bands of sea and a coral beach. Short red lines mark the gaps below both ends of the sun's arc and where the horizon and the wave line stop short of the frame on the left. Gap Options is open with Gap Detection on, Paint Stops At set to Medium Gaps (6 pt), Gap Preview Color set to Red and Preview on](https://media.craft.wiki/vectorcraft/live-paint-gaps-e0a3c2f2307a.webp)
 
 | Option | Default | What it does |
 |---|---|---|

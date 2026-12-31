@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Type
 subcategory: Languages and spelling
-cover: /assets/uploads/vectorcraft/set-japanese-type-kinsoku.webp
+cover: https://media.craft.wiki/vectorcraft/set-japanese-type-kinsoku-5e4faf2926f9.webp
 summary: Set line breaks, punctuation spacing, leading and alignment for Japanese type.
 parent: workflows
 ---
@@ -42,7 +42,7 @@ Kinsoku rules stop certain Japanese characters from starting or ending a line in
 1. Select the type object, or click in the paragraph with the Type tool.
 2. In the Paragraph panel, choose a set from the **Kinsoku Set** menu.
 
-![The yuugure-teahouse menu card at dusk, with three lanterns, steaming teal cups and a paragraph of Japanese area type in which the Type tool's caret sits. The Paragraph panel on the right shows Mojikumi Set set to Line-end Punctuation Half Width, and the Kinsoku Set list is open with Hard highlighted between None and Soft](/assets/uploads/vectorcraft/set-japanese-type-kinsoku.webp)
+![The yuugure-teahouse menu card at dusk, with three lanterns, steaming teal cups and a paragraph of Japanese area type in which the Type tool's caret sits. The Paragraph panel on the right shows Mojikumi Set set to Line-end Punctuation Half Width, and the Kinsoku Set list is open with Hard highlighted between None and Soft](https://media.craft.wiki/vectorcraft/set-japanese-type-kinsoku-5e4faf2926f9.webp)
 
 | Kinsoku Set | What it does |
 |---|---|
@@ -83,7 +83,7 @@ Burasagari lets an East Asian comma or full stop (、。，．､｡) that ends 
 1. Select the type object, or click in the paragraph with the Type tool.
 2. Open the Paragraph panel menu and choose **Burasagari**, then choose **None**, **Regular** or **Force**.
 
-![The Paragraph panel menu open with Bottom-to-Bottom Leading checked and the Burasagari submenu showing None, Regular with a check mark, and Force. To the left, the full stop that ends the first line of the menu card's paragraph and the comma that ends its fourth line stand past the frame's right edge](/assets/uploads/vectorcraft/set-japanese-type-burasagari.webp)
+![The Paragraph panel menu open with Bottom-to-Bottom Leading checked and the Burasagari submenu showing None, Regular with a check mark, and Force. To the left, the full stop that ends the first line of the menu card's paragraph and the comma that ends its fourth line stand past the frame's right edge](https://media.craft.wiki/vectorcraft/set-japanese-type-burasagari-27e39d88c48b.webp)
 
 | Burasagari | What it does |
 |---|---|
@@ -114,7 +114,7 @@ Character Alignment sets how smaller characters line up with the largest charact
 1. With the Type tool, select the characters, or select the type object to set all of its text.
 2. Open the Character panel menu and choose **Character Alignment**, then choose an alignment.
 
-![The menu card's heading 茶のおしながき No.12 selected as a type object: a large yellow 茶 followed by smaller yellow kana and a coral No.12. The smaller characters are raised off the heading's baseline line so that they sit level with the middle of the large kanji. The Character panel menu is open with the Character Alignment submenu showing Em Box Center checked](/assets/uploads/vectorcraft/set-japanese-type-character-alignment.webp)
+![The menu card's heading 茶のおしながき No.12 selected as a type object: a large yellow 茶 followed by smaller yellow kana and a coral No.12. The smaller characters are raised off the heading's baseline line so that they sit level with the middle of the large kanji. The Character panel menu is open with the Character Alignment submenu showing Em Box Center checked](https://media.craft.wiki/vectorcraft/set-japanese-type-character-alignment-11741e886658.webp)
 
 | Character Alignment | Where smaller characters line up |
 |---|---|

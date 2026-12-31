@@ -58,7 +58,7 @@ A long story can flow through several text frames, across columns and pages.
 
 Hold **Shift** as you click to flow the rest of the story onto the pages that follow, adding pages as needed. To see how frames link, choose **View › Extras › Show/Hide Text Threads** (**Ctrl+Alt+Y**).
 
-![A page of justified, hyphenated body text in three columns. One story flows through all three and around a shaded pull quote that reads "The best layouts disappear. What remains is the story."](/assets/uploads/designcraft/threaded-columns.webp)
+![A page of justified, hyphenated body text in three columns. One story flows through all three and around a shaded pull quote that reads "The best layouts disappear. What remains is the story."](https://media.craft.wiki/designcraft/threaded-columns-97c47632ffdd.webp)
 
 ## Wrap text around objects
 
@@ -121,7 +121,7 @@ A placed picture is linked to its file on disk. **Window › Links** lists every
 
 **Window › Color › Swatches** lists the document's named colors. Add a swatch once, then use it everywhere, so a change to the swatch changes every object that uses it. Swatches can be RGB or CMYK colors, tints and gradients.
 
-![A page titled Color, Ink & Paper on a plum background, with four swatch circles below, labeled Ink Plum, Sunset, C=100 M=0 Y=0 K=0 and Paper Warm](/assets/uploads/designcraft/swatches.webp)
+![A page titled Color, Ink & Paper on a plum background, with four swatch circles below, labeled Ink Plum, Sunset, C=100 M=0 Y=0 K=0 and Paper Warm](https://media.craft.wiki/designcraft/swatches-6e7d431c489a.webp)
 
 Before you send a job to print, check it on screen with **View › Overprint Preview** and **View › Separations Preview**.
 

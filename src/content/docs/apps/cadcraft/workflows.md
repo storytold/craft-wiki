@@ -59,7 +59,7 @@ Layers group objects so you can show, hide, lock and color them together.
 - **Dimension › Dimension Style...** sets arrowheads, text and units for dimensions.
 - **Draw › Table...** inserts a table.
 
-![A mounting bracket part drawing: a front view with bolt holes, red center lines and cyan dimensions, a hatched section view, green notes and a title block](/assets/uploads/cadcraft/bracket.webp)
+![A mounting bracket part drawing: a front view with bolt holes, red center lines and cyan dimensions, a hatched section view, green notes and a title block](https://media.craft.wiki/cadcraft/bracket-0e922d82a66a.webp)
 
 ## Hatch areas
 

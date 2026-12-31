@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Layers and painting
 summary: Add, order and group layers, and blend them channel by channel.
-cover: /assets/uploads/texturecraft/layer-stack.webp
+cover: https://media.craft.wiki/texturecraft/layer-stack-511e03b714f1.webp
 parent: workflows
 ---
 
@@ -39,7 +39,7 @@ Point at a button to see its name.
 
 Under each layer's name the row says what kind it is, and how many effects it has.
 
-![Painting mode with the 3D view only: the crate with a blue painted body and two white strokes on its front. The Layers panel lists the paint layer Markings at the top and the selected folder Painted wood below it, open, with the fill layer Blue paint and its mask inside. Each row shows an eye, a thumbnail, the blend mode and 100% opacity, and the Properties panel shows the folder's Contents section](/assets/uploads/texturecraft/layer-stack.webp)
+![Painting mode with the 3D view only: the crate with a blue painted body and two white strokes on its front. The Layers panel lists the paint layer Markings at the top and the selected folder Painted wood below it, open, with the fill layer Blue paint and its mask inside. Each row shows an eye, a thumbnail, the blend mode and 100% opacity, and the Properties panel shows the folder's Contents section](https://media.craft.wiki/texturecraft/layer-stack-511e03b714f1.webp)
 
 ## Select, rename and reorder
 

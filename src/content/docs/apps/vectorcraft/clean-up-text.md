@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Type
 subcategory: Setting type
-cover: /assets/uploads/vectorcraft/clean-up-text-change-case.webp
+cover: https://media.craft.wiki/vectorcraft/clean-up-text-change-case-6108d6eefced.webp
 summary: Fix the case, punctuation and characters of type.
 parent: workflows
 ---
@@ -25,7 +25,7 @@ This guide shows how to change the case of type, replace typewriter punctuation 
 | **Title Case** | Capitalizes the first letter of each word and changes every other letter to lowercase. |
 | **Sentence case** | Capitalizes the first letter of each sentence and changes every other letter to lowercase. |
 
-![The coastline-poster document with the headline Sunset On The Coast selected over a violet dusk sky with a lighthouse beam. The Type menu is open on the Change Case submenu, which lists UPPERCASE, lowercase, Title Case and Sentence case, with UPPERCASE highlighted](/assets/uploads/vectorcraft/clean-up-text-change-case.webp)
+![The coastline-poster document with the headline Sunset On The Coast selected over a violet dusk sky with a lighthouse beam. The Type menu is open on the Change Case submenu, which lists UPPERCASE, lowercase, Title Case and Sentence case, with UPPERCASE highlighted](https://media.craft.wiki/vectorcraft/clean-up-text-change-case-6108d6eefced.webp)
 
 Change Case changes the whole text of each type object, even when you highlight only some of its words with the Type tool.
 
@@ -51,7 +51,7 @@ Smart Punctuation changes straight quotes into the document's quote characters, 
 | **Quotes** | Replaces straight double and single quotes with the quote characters set in Document Setup. | On |
 | **Scope** | Type `selection` to change the selected type objects, or `document` to change every type object in the document. Any other value shows an error. With nothing selected, either value changes every type object. | `selection` |
 
-![The Smart Punctuation dialog with Dashes, Ellipsis and Quotes turned on and Scope set to selection, over the coastline poster. Below the dialog, the selected paragraph reads The "Harbor Light" cafe stays open late -- every night in June... with straight quotes, double hyphens and three periods](/assets/uploads/vectorcraft/clean-up-text-smart-punctuation.webp)
+![The Smart Punctuation dialog with Dashes, Ellipsis and Quotes turned on and Scope set to selection, over the coastline poster. Below the dialog, the selected paragraph reads The "Harbor Light" cafe stays open late -- every night in June... with straight quotes, double hyphens and three periods](https://media.craft.wiki/vectorcraft/clean-up-text-smart-punctuation-323ef863e38c.webp)
 
 With **Quotes** on, each straight quote becomes an opening or a closing quote, depending on the character before it. A quote opens at the start of the text and after a space, an opening parenthesis, bracket or brace, an en or em dash or another opening quote. Every other quote closes. An apostrophe becomes a closing single quote, so "it's" becomes "it’s".
 
@@ -118,7 +118,7 @@ Choose **Type → Show Hidden Characters** (**Ctrl+Alt+I**, or **Cmd+Option+I** 
 | ¶ | After each line that ends a paragraph |
 | # | After the last character of the type object |
 
-![The coastline poster at 160% with Show Hidden Characters on, and the Type tool's insertion point after the comma that follows the word jacket. Blue dots mark each space in the two paragraphs, a pilcrow follows the word path at the end of the first paragraph, and a number sign follows the word entry at the end of the text](/assets/uploads/vectorcraft/clean-up-text-hidden-characters.webp)
+![The coastline poster at 160% with Show Hidden Characters on, and the Type tool's insertion point after the comma that follows the word jacket. Blue dots mark each space in the two paragraphs, a pilcrow follows the word path at the end of the first paragraph, and a number sign follows the word entry at the end of the text](https://media.craft.wiki/vectorcraft/clean-up-text-hidden-characters-0f1b7af0409b.webp)
 
 The markers show on every visible type object in the view, not only on the one you edit. Type on a path shows no markers. The markers appear only on the canvas. Printing and export leave them out.
 

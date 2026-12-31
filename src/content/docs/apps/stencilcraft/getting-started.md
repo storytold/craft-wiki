@@ -26,7 +26,7 @@ Expand the scissors row in **Operations** to see the shapes assigned to the cut.
 2. Check the sheet size and that the export includes all 33 visible paths.
 3. Choose **Export SVG**. Open the exported file to check its size and outlines before using it with your cutter.
 
-![Make in Design only mode, showing the sheet size, path count and export buttons.](/assets/uploads/stencilcraft/botanical-make.png)
+![Make in Design only mode, showing the sheet size, path count and export buttons.](https://media.craft.wiki/stencilcraft/botanical-make-49f3d881fa61.png)
 
 Use **File › Save As** if you want to keep an editable copy of your project. To start your own design, draw with the toolbar or use **File › Import**.
 

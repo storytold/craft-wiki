@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Documents and artboards
 subcategory: Rulers, grids and guides
-cover: /assets/uploads/vectorcraft/snap-with-smart-guides-alignment.webp
+cover: https://media.craft.wiki/vectorcraft/snap-with-smart-guides-alignment-29189c7e4699.webp
 summary: Line up, space and draw art with the temporary guides that snap as you work.
 parent: workflows
 ---
@@ -53,9 +53,9 @@ In a narrow window, the Control bar leaves the Snapping menu out while the Artbo
 4. To put the point you grabbed onto an anchor point or the center of another object, bring that point near it. The object lands there, and a label names the target, such as **anchor** or **center**. When the object lines up with a ruler guide, an **align** label appears.
 5. Release the mouse button where you want the object.
 
-![A dusk harbor with three sailboats, where the Selection tool drags the middle boat into line with the others. Magenta guides run down the boat's center through the sun and from the left boat's lantern along the tops of the boats, and a readout shows dX 44.00 pt and dY -60.00 pt.](/assets/uploads/vectorcraft/snap-with-smart-guides-alignment.webp)
+![A dusk harbor with three sailboats, where the Selection tool drags the middle boat into line with the others. Magenta guides run down the boat's center through the sun and from the left boat's lantern along the tops of the boats, and a readout shows dX 44.00 pt and dY -60.00 pt.](https://media.craft.wiki/vectorcraft/snap-with-smart-guides-alignment-29189c7e4699.webp)
 
-![The same harbor with the middle boat dragged by its hull and snapped to a center point. A magenta center label shows on the hull, and a readout below it shows dX 44.00 pt and dY -48.00 pt.](/assets/uploads/vectorcraft/snap-with-smart-guides-center.webp)
+![The same harbor with the middle boat dragged by its hull and snapped to a center point. A magenta center label shows on the hull, and a readout below it shows dX 44.00 pt and dY -48.00 pt.](https://media.craft.wiki/vectorcraft/snap-with-smart-guides-center-4381937e1def.webp)
 
 The guides use the Smart Guides color, magenta (#ff3dfc) by default. When **Alignment Guides** is off, the object still snaps into line, but the guide lines do not show.
 
@@ -74,7 +74,7 @@ Turn on **Snap to Last Location** in **Preferences → Smart Guides** to make a 
 3. Move it until its gap to its neighbor matches the gap between two other objects in the row, or until it sits halfway between its two neighbors. The object snaps to that spacing.
 4. Check the spacing guides: a line with end marks spans each of the equal gaps.
 
-![Four lanterns hang from a string across a violet night sky, and the Selection tool drags the fourth one. Magenta spacing guides span the three equal gaps between the lanterns, and a readout shows dX -30.00 pt and dY -8.00 pt.](/assets/uploads/vectorcraft/snap-with-smart-guides-spacing.webp)
+![Four lanterns hang from a string across a violet night sky, and the Selection tool drags the fourth one. Magenta spacing guides span the three equal gaps between the lanterns, and a readout shows dX -30.00 pt and dY -8.00 pt.](https://media.craft.wiki/vectorcraft/snap-with-smart-guides-spacing-091dcb34805d.webp)
 
 Spacing guides need **Spacing Guides** on in **Preferences → Smart Guides**. It is on by default.
 
@@ -93,7 +93,7 @@ Distance guides need **Invoke Distance Guides** on in **Preferences → Smart Gu
 3. When the pointer comes within the snapping tolerance of one of those angles, the next anchor point snaps onto it, and a construction guide runs from the last anchor point to the pointer. The readout shows the distance **D**, the **Angle**, **dX** and **dY** from the last anchor point. If the point also lines up with an anchor point, edge or center of other art, it slides into line with it, an alignment guide runs to that art, and an **align** label appears.
 4. Click to place the anchor point. Press **Enter** to finish the path, or click the first anchor point to close it.
 
-![A mountain range at dusk, where the Pen tool places the next anchor point on a magenta construction guide that rises at 45° from the last anchor point. An alignment guide with an align label runs from the pointer to the right edge of the artboard, and a readout shows D 169.71 pt, Angle 45.0°, dX 120.00 pt and dY -120.00 pt.](/assets/uploads/vectorcraft/snap-with-smart-guides-construction.webp)
+![A mountain range at dusk, where the Pen tool places the next anchor point on a magenta construction guide that rises at 45° from the last anchor point. An alignment guide with an align label runs from the pointer to the right edge of the artboard, and a readout shows D 169.71 pt, Angle 45.0°, dX 120.00 pt and dY -120.00 pt.](https://media.craft.wiki/vectorcraft/snap-with-smart-guides-construction-d517bc6a0666.webp)
 
 ### Snap to tangent and perpendicular points
 
@@ -118,9 +118,9 @@ The rotate widget of a live shape shows the same angle readout. Transform Tools 
 1. On Windows and Linux, choose **Edit → Preferences…** (**Ctrl+K**) and click **Smart Guides** in the list of pages. On macOS, choose **VectorCraft → Settings → Smart Guides…**, or press **Cmd+K** and click **Smart Guides**.
 2. Change the options, then click **OK**.
 
-![The upper part of the Preferences dialog on the Smart Guides page, from the Smart Guides checkbox down to Snapping Tolerance. Every display option is on, Angles is set to 90° & 45° & 30° Angles and Snapping Tolerance to 6 pt.](/assets/uploads/vectorcraft/snap-with-smart-guides-preferences.webp)
+![The upper part of the Preferences dialog on the Smart Guides page, from the Smart Guides checkbox down to Snapping Tolerance. Every display option is on, Angles is set to 90° & 45° & 30° Angles and Snapping Tolerance to 6 pt.](https://media.craft.wiki/vectorcraft/snap-with-smart-guides-preferences-19c45473a48a.webp)
 
-![The lower part of the same dialog, scrolled to the end, with Snap to Tangent and Snap to Perpendicular on under Geometric Guides.](/assets/uploads/vectorcraft/snap-with-smart-guides-geometric-guides.webp)
+![The lower part of the same dialog, scrolled to the end, with Snap to Tangent and Snap to Perpendicular on under Geometric Guides.](https://media.craft.wiki/vectorcraft/snap-with-smart-guides-geometric-guides-2baf1201d476.webp)
 
 | Option | Default | What it does |
 |---|---|---|

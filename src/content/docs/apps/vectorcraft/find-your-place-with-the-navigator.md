@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: View and navigate
 subcategory: Zoom and pan
-cover: /assets/uploads/vectorcraft/find-your-place-with-the-navigator-view-box.webp
+cover: https://media.craft.wiki/vectorcraft/find-your-place-with-the-navigator-view-box-76df62fb9d72.webp
 summary: See the whole document in a thumbnail and move the view by dragging its view box.
 parent: workflows
 ---
@@ -27,7 +27,7 @@ The red box in the thumbnail is the view box. It outlines the part of the docume
 1. Drag the view box in the thumbnail. The canvas follows the pointer and keeps the same zoom.
 2. To jump to another part of the document, click it in the thumbnail. The view centers on the point you click.
 
-![The skyline poster at 250%, with navy and teal towers in front of a coral sun filling the canvas. The Navigator panel beside the Properties panel shows the poster, the ticket artboard and spare towers, with the pointer dragging the red view box over the poster's towers](/assets/uploads/vectorcraft/find-your-place-with-the-navigator-view-box.webp)
+![The skyline poster at 250%, with navy and teal towers in front of a coral sun filling the canvas. The Navigator panel beside the Properties panel shows the poster, the ticket artboard and spare towers, with the pointer dragging the red view box over the poster's towers](https://media.craft.wiki/vectorcraft/find-your-place-with-the-navigator-view-box-76df62fb9d72.webp)
 
 When you rotate the view, the view box turns with it, so it still outlines what the canvas shows. The box is cut off at the edge of the thumbnail, and it is not drawn when the view lies wholly outside the thumbnail. To turn the view, see [Rotate the view](/apps/vectorcraft/rotate-the-view/).
 
@@ -53,7 +53,7 @@ By default the thumbnail takes in every artboard and all the artwork, with a sma
 
 The thumbnail now fits the outer edges of the artboards and does not show artwork that lies beyond them. Artwork between two artboards still shows, because it lies inside their outer edges. Choose **View Artboard Only** again to turn it off.
 
-![The Navigator panel menu open with a check mark next to View Artboard Only, above Panel Options and Float Panel. The thumbnail shows only the poster and ticket artboards, with the red view box around the towers in the lower half of the poster](/assets/uploads/vectorcraft/find-your-place-with-the-navigator-artboard-only.webp)
+![The Navigator panel menu open with a check mark next to View Artboard Only, above Panel Options and Float Panel. The thumbnail shows only the poster and ticket artboards, with the red view box around the towers in the lower half of the poster](https://media.craft.wiki/vectorcraft/find-your-place-with-the-navigator-artboard-only-776672ada085.webp)
 
 ## Change the panel options
 

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Mix
 summary: Insert, adjust, bypass and replace plugins on a track.
-cover: /assets/uploads/soundcraft/plugins-window.webp
+cover: https://media.craft.wiki/soundcraft/plugins-window-b26127f1b8c1.webp
 parent: workflows
 ---
 
@@ -20,7 +20,7 @@ On a Mac, the shortcuts on this page use **⌘**. On Windows and Linux, use **Ct
 2. On the track's strip, click an empty slot under **INSERTS A-E**.
 3. Open a category and choose a plugin, or type part of its name in **Search plugins...**.
 
-![The Mix window with the plugin menu open from the Snare strip's first insert slot. It has a Search plugins field and the categories Eq, Dynamics, Reverb, Delay, Modulation, Harmonic, PitchShift, Other, Dither, CLAP and VST3. Dynamics is open and lists Compressor/Limiter, Expander/Gate, De-Esser, Maximizer and Channel Strip](/assets/uploads/soundcraft/plugins-menu.webp)
+![The Mix window with the plugin menu open from the Snare strip's first insert slot. It has a Search plugins field and the categories Eq, Dynamics, Reverb, Delay, Modulation, Harmonic, PitchShift, Other, Dither, CLAP and VST3. Dynamics is open and lists Compressor/Limiter, Expander/Gate, De-Esser, Maximizer and Channel Strip](https://media.craft.wiki/soundcraft/plugins-menu-9d292b30ab66.webp)
 
 The plugin goes into the slot and its window opens.
 
@@ -44,7 +44,7 @@ The plugin goes into the slot and its window opens.
 
 The plugin window is named after the track, the slot and the plugin, for example **Snare · a · Compressor/Limiter**. Each setting is a slider with its value beside it.
 
-![The Mix window with the Compressor/Limiter window open at the right, titled Snare · a · Compressor/Li…. Under a row with factory default, Bypass and Presets, it has sliders for Threshold, Ratio, Attack, Release, Knee, Makeup, SC HPF, SC HPF Freq, Limit, Lookahead and Mix. The Snare strip shows Comp in its first insert slot](/assets/uploads/soundcraft/plugins-window.webp)
+![The Mix window with the Compressor/Limiter window open at the right, titled Snare · a · Compressor/Li…. Under a row with factory default, Bypass and Presets, it has sliders for Threshold, Ratio, Attack, Release, Knee, Makeup, SC HPF, SC HPF Freq, Limit, Lookahead and Mix. The Snare strip shows Comp in its first insert slot](https://media.craft.wiki/soundcraft/plugins-window-b26127f1b8c1.webp)
 
 1. Drag a slider to change a setting. The Compressor/Limiter starts at a **Threshold** of -20.0 dB and a **Ratio** of 4.0:1.
 2. Click **Bypass** to hear the track without the plugin, and again to bring it back.

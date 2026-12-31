@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Images and data
 subcategory: Images
-cover: /assets/uploads/vectorcraft/adjust-image-colors-colorize.webp
+cover: https://media.craft.wiki/vectorcraft/adjust-image-colors-colorize-b0ed4a39f403.webp
 summary: Colorize, adjust and recolor placed and embedded images.
 parent: workflows
 ---
@@ -33,7 +33,7 @@ A grayscale or 1-bit image takes the color of its fill. VectorCraft draws each p
 2. Make the fill active and pick a solid color: click a swatch in the Swatches panel, or set the color in the Color panel. The image redraws in that color, and the **Fill** box in the Properties panel's **Appearance** section shows it.
 3. To take the color off, set the fill to **None**.
 
-![The harbor-zine.vectorcraft document with lighthouse-gray.png selected, its lighthouse and rock shown in deep violet tints over a cream frame. The Properties panel shows the Embedded Image section with Grayscale and a violet Fill, and the Swatches panel shows the same violet in its fill box.](/assets/uploads/vectorcraft/adjust-image-colors-colorize.webp)
+![The harbor-zine.vectorcraft document with lighthouse-gray.png selected, its lighthouse and rock shown in deep violet tints over a cream frame. The Properties panel shows the Embedded Image section with Grayscale and a violet Fill, and the Swatches panel shows the same violet in its fill box.](https://media.craft.wiki/vectorcraft/adjust-image-colors-colorize-b0ed4a39f403.webp)
 
 Only a solid color colorizes an image. An RGB or CMYK image keeps its pixels when you set its fill. A grayscale image that has transparency takes only a spot color, black or white. With a process color, VectorCraft shows the error "a process color can't colorize a grayscale image with transparency: use a spot color, black or white".
 
@@ -48,7 +48,7 @@ The commands in **Effect → Color Adjustments** add a live effect to the select
 3. Set the values. **Preview** is on when the dialog opens, so the canvas shows the result as you change it.
 4. Click **OK**. The adjustment appears as a row in the Appearance panel.
 
-![The Levels dialog beside the selected dusk-pier.png image, with Input Black 24, Input White 230, Output Black 0, Output White 255, Channel RGB, Gamma 1.2 and Preview on. The pier image shows a coral sky with a setting sun over navy water.](/assets/uploads/vectorcraft/adjust-image-colors-levels.webp)
+![The Levels dialog beside the selected dusk-pier.png image, with Input Black 24, Input White 230, Output Black 0, Output White 255, Channel RGB, Gamma 1.2 and Preview on. The pier image shows a coral sky with a setting sun over navy water.](https://media.craft.wiki/vectorcraft/adjust-image-colors-levels-0b98a6096367.webp)
 
 ### Brightness/Contrast
 
@@ -73,7 +73,7 @@ The commands in **Effect → Color Adjustments** add a live effect to the select
 | **Lightness** | -100 to 100 | 0 | Lightens or darkens every color. |
 | **Colorize** | On or off | Off | Gives every color the same hue. With Colorize on, the Hue slider still runs from -180 to 180 and sets that hue directly. A negative value wraps around the color wheel, so -20 gives a hue of 340 degrees. The saturation is (100 + Saturation) / 2 percent. |
 
-![The Hue/Saturation dialog beside the selected dusk-pier.png image, with Hue -20, Saturation 30, Lightness 0, Colorize off and Preview on. The sky of the pier image previews in magenta and pink.](/assets/uploads/vectorcraft/adjust-image-colors-hue-saturation.webp)
+![The Hue/Saturation dialog beside the selected dusk-pier.png image, with Hue -20, Saturation 30, Lightness 0, Colorize off and Preview on. The sky of the pier image previews in magenta and pink.](https://media.craft.wiki/vectorcraft/adjust-image-colors-hue-saturation-e1056c1aaa41.webp)
 
 ### Levels
 
@@ -124,7 +124,7 @@ The **Duotone** dialog has these settings:
 
 The inks overprint, so where two tones overlap their tints multiply. A single tone of a swatch gives a tint of that swatch.
 
-![The Duotone dialog beside the selected dusk-pier.png image, with Tone 1 a navy process color 1e2a5a, Tone 2 an amber process color f59e0b and the Tone 2 curve set to 0,0 40,62 100,100. The pier image previews in brown and sepia tones.](/assets/uploads/vectorcraft/adjust-image-colors-duotone.webp)
+![The Duotone dialog beside the selected dusk-pier.png image, with Tone 1 a navy process color 1e2a5a, Tone 2 an amber process color f59e0b and the Tone 2 curve set to 0,0 40,62 100,100. The pier image previews in brown and sepia tones.](https://media.craft.wiki/vectorcraft/adjust-image-colors-duotone-a73184b1b11d.webp)
 
 ## Change or remove an adjustment in the Appearance panel
 
@@ -133,7 +133,7 @@ The inks overprint, so where two tones overlap their tints multiply. A single to
 3. Click the adjustment's name to open its dialog with the current values, change them, and click **OK**.
 4. To remove an adjustment, select its row and click **Delete Selected Item** at the bottom of the panel.
 
-![The harbor-zine.vectorcraft document with dusk-pier.png selected and the Appearance panel listing its Levels and Hue/Saturation rows, each with an eye icon. The Color Effects panel below shows the Adjustment menu, the Add as Effect, Apply as Filter and Reset buttons, and the Duotone… button under Inks.](/assets/uploads/vectorcraft/adjust-image-colors-appearance.webp)
+![The harbor-zine.vectorcraft document with dusk-pier.png selected and the Appearance panel listing its Levels and Hue/Saturation rows, each with an eye icon. The Color Effects panel below shows the Adjustment menu, the Add as Effect, Apply as Filter and Reset buttons, and the Duotone… button under Inks.](https://media.craft.wiki/vectorcraft/adjust-image-colors-appearance-6856f4584940.webp)
 
 For more on the Appearance panel, see [Apply effects and appearance](/apps/vectorcraft/apply-effects-and-appearance/).
 
@@ -161,7 +161,7 @@ In the same panel, **Add as Effect** adds the adjustment as a live effect, and *
 
 Most commands in **Edit → Edit Colors** recolor the selected objects, embedded images included, without adding an effect. VectorCraft makes a recolored copy of each image, and the original image stays for any other object that uses it. Each command is one undo step.
 
-![The Edit menu open over the harbor-zine.vectorcraft document with market-stall.png selected. The Edit Colors submenu lists its twelve commands, with Convert to Grayscale highlighted.](/assets/uploads/vectorcraft/adjust-image-colors-edit-colors.webp)
+![The Edit menu open over the harbor-zine.vectorcraft document with market-stall.png selected. The Edit Colors submenu lists its twelve commands, with Convert to Grayscale highlighted.](https://media.craft.wiki/vectorcraft/adjust-image-colors-edit-colors-f5c109094ef5.webp)
 
 | Command | What it does to an embedded image |
 |---|---|

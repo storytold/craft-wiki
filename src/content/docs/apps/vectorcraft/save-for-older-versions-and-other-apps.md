@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Files and formats
 subcategory: Formats
-cover: /assets/uploads/vectorcraft/save-for-older-versions-and-other-apps-vectorcraft-options.webp
+cover: https://media.craft.wiki/vectorcraft/save-for-older-versions-and-other-apps-vectorcraft-options-e7d6589f9678.webp
 summary: Pick the save options for VectorCraft, .ai, EPS and template files.
 parent: workflows
 ---
@@ -36,7 +36,7 @@ In a browser, **File → Save As…**, **File → Save a Copy…**, **File → S
 3. Open the **Version** menu and choose the oldest release that has to open the file.
 4. Set the other options (see the next section) and click **OK**.
 
-![The VectorCraft Options dialog over the Harbor Lights artboards, with Version set to VectorCraft 0.2 and later (version 3). Save each artboard to a separate file is checked with Range 1-2.](/assets/uploads/vectorcraft/save-for-older-versions-and-other-apps-vectorcraft-options.webp)
+![The VectorCraft Options dialog over the Harbor Lights artboards, with Version set to VectorCraft 0.2 and later (version 3). Save each artboard to a separate file is checked with Range 1-2.](https://media.craft.wiki/vectorcraft/save-for-older-versions-and-other-apps-vectorcraft-options-e7d6589f9678.webp)
 
 | Version | Opens in |
 |---|---|
@@ -68,7 +68,7 @@ The dialog opens with the options you last saved with. If the range names an art
 2. In the save panel, name the file with the `.ai` extension and click **Save**. The PDF-compatible .ai Options dialog opens.
 3. Leave **Version** set to **PDF-compatible**, set the options and click **OK**.
 
-![The PDF-compatible .ai Options dialog with Version set to PDF-compatible. The tooltip under Include Editing Data for Other Apps lists what the editing copy holds.](/assets/uploads/vectorcraft/save-for-older-versions-and-other-apps-ai-options.webp)
+![The PDF-compatible .ai Options dialog with Version set to PDF-compatible. The tooltip under Include Editing Data for Other Apps lists what the editing copy holds.](https://media.craft.wiki/vectorcraft/save-for-older-versions-and-other-apps-ai-options-8ee153d96480.webp)
 
 A PDF-compatible `.ai` file holds every artboard as a PDF page and carries the full VectorCraft document, so VectorCraft reopens it exactly as saved.
 
@@ -100,7 +100,7 @@ A legacy `.ai` file keeps layers, groups, compound paths and clipping groups in 
 4. If the document has several artboards, check the artboards to save. **Select All** checks every artboard, **Clear** unchecks them all, and the count shows how many are checked.
 5. Click **OK**. **OK** is unavailable until at least one artboard is checked.
 
-![The Legacy .ai Options dialog over the Harbor Lights document, with Version set to Legacy (version 7) and Text set to Outlines. The Poster and Banner artboards are checked, and their file names show under the thumbnails.](/assets/uploads/vectorcraft/save-for-older-versions-and-other-apps-legacy-ai.webp)
+![The Legacy .ai Options dialog over the Harbor Lights document, with Version set to Legacy (version 7) and Text set to Outlines. The Poster and Banner artboards are checked, and their file names show under the thumbnails.](https://media.craft.wiki/vectorcraft/save-for-older-versions-and-other-apps-legacy-ai-57f34e32e2f2.webp)
 
 | Option | Choices |
 |---|---|

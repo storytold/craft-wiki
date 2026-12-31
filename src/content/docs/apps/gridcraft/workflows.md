@@ -32,7 +32,7 @@ On the **Formulas** tab:
 
 Dynamic-array formulas, such as `=SORT(A2:A20)` or `=UNIQUE(B2:B50)`, spill their results into the cells below and to the right.
 
-![The Gradebook sample with the Formulas tab open, showing Insert Function, AutoSum, the function library, Name Manager and the formula auditing buttons, over a table of students with averages and letter grades](/assets/uploads/gridcraft/grades-formulas.webp)
+![The Gradebook sample with the Formulas tab open, showing Insert Function, AutoSum, the function library, Name Manager and the formula auditing buttons, over a table of students with averages and letter grades](https://media.craft.wiki/gridcraft/grades-formulas-7f5906a6031f.webp)
 
 ### Regional formats
 
@@ -82,13 +82,13 @@ Select your data, then on the **Insert** tab choose **Recommended Charts**, or o
 
 When you select a chart, GridCraft outlines its source data on the sheet and opens the **Chart Design** tab. From there you can add chart elements, switch rows and columns, change the chart type, or open the **Format Pane** to change the title, legend, series and colors.
 
-![The Quarterly Sales Dashboard with the column chart selected: its source data is outlined in the table, the Chart Design tab is open, and the Format Chart Area pane is on the right](/assets/uploads/gridcraft/format-chart.webp)
+![The Quarterly Sales Dashboard with the column chart selected: its source data is outlined in the table, the Chart Design tab is open, and the Format Chart Area pane is on the right](https://media.craft.wiki/gridcraft/format-chart-756bf0e76e04.webp)
 
 ## Summarize with a pivot table
 
 Click in a table or range, then choose **Insert › PivotTable**. In the **PivotTable Fields** pane, select the fields you want and move them between **Filters**, **Columns**, **Rows** and **Values**. Press **Refresh** after the source data changes. **Report Layout** changes how the table is laid out.
 
-![A pivot table summing revenue by region and product, with a Channel filter at the top and grand totals, next to the PivotTable Fields pane with Channel in Filters, Product in Columns, Region in Rows and Sum of Revenue in Values](/assets/uploads/gridcraft/pivot.webp)
+![A pivot table summing revenue by region and product, with a Channel filter at the top and grand totals, next to the PivotTable Fields pane with Channel in Filters, Product in Columns, Region in Rows and Sum of Revenue in Values](https://media.craft.wiki/gridcraft/pivot-cf8b8855aafd.webp)
 
 ## Add pictures, shapes and comments
 
@@ -121,7 +121,7 @@ On the **Page Layout** tab, set **Margins**, orientation, paper **Size**, the **
 
 **View › Page Break Preview** shows where each page starts and ends.
 
-![The Household Budget in Page Break Preview: the print area is outlined in blue, a dashed line splits it into Page 1 and Page 2, and the area outside it is grayed out](/assets/uploads/gridcraft/page-break.webp)
+![The Household Budget in Page Break Preview: the print area is outlined in blue, a dashed line splits it into Page 1 and Page 2, and the area outside it is grayed out](https://media.craft.wiki/gridcraft/page-break-b0a4e52218b5.webp)
 
 ### Print
 

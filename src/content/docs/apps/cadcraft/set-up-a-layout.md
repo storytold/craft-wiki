@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Annotate and lay out
 summary: Put a drawing on a sheet at an exact scale, ready to plot.
-cover: /assets/uploads/cadcraft/guide-layout-sheet.webp
+cover: https://media.craft.wiki/cadcraft/guide-layout-sheet-0250d524751d.webp
 parent: workflows
 ---
 
@@ -40,7 +40,7 @@ The first prompt also has **2**, **3** and **4** to make several viewports at on
 2. Click the scale and choose one from the list, such as **1:1** or **1:50**. In a metric drawing the list runs from **1:1** to **1:1000**, followed by enlargements such as **2:1**.
 3. Click the lock next to the scale to lock the viewport. Click it again to unlock it.
 
-![A layout with a selected viewport showing the dimensioned plate and the hatched gasket. The viewport scale list is open on the status bar, from 1:1 to 1:500, next to the lock and the PAPER button](/assets/uploads/cadcraft/guide-viewport-scale.webp)
+![A layout with a selected viewport showing the dimensioned plate and the hatched gasket. The viewport scale list is open on the status bar, from 1:1 to 1:500, next to the lock and the PAPER button](https://media.craft.wiki/cadcraft/guide-viewport-scale-90a3f12121a5.webp)
 
 A scale of 1:50 means 1 unit on paper for 50 units in the model. Dimensions and text drawn in model space shrink with it, so choose their sizes for the scale you plan to plot at.
 
@@ -62,7 +62,7 @@ Text and lines that belong to the sheet, such as a title block or a border, are 
 2. Choose **Draw › Text › Single Line Text**, or type `text`.
 3. Answer the prompts for the start point on the sheet, the height, such as `5`, and the rotation. Then type the text.
 
-![The finished A4 sheet: the plate and the gasket in a viewport at 1:1, and the title MOUNTING PLATE SCALE 1:1 in yellow at the lower left of the sheet](/assets/uploads/cadcraft/guide-layout-sheet.webp)
+![The finished A4 sheet: the plate and the gasket in a viewport at 1:1, and the title MOUNTING PLATE SCALE 1:1 in yellow at the lower left of the sheet](https://media.craft.wiki/cadcraft/guide-layout-sheet-0250d524751d.webp)
 
 ## Plot the sheet
 

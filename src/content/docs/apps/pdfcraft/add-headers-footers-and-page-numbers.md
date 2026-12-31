@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Edit pages
 summary: Add a running title, page numbers and the date, then update or remove them.
-cover: /assets/uploads/pdfcraft/header-footer-dialog.webp
+cover: https://media.craft.wiki/pdfcraft/header-footer-dialog-28b4e3648abf.webp
 parent: workflows
 ---
 
@@ -29,7 +29,7 @@ The six boxes in the middle of the window are the three header positions (left, 
 4. Look at the preview at the bottom left. The arrows next to **Preview: page 2 of 6** step through the pages.
 5. Press **OK**.
 
-![The Add Header and Footer window. The left header box holds "Harbor Lane Bakery staff handbook", the center footer box holds "Page" followed by a page number placeholder, and the right footer box holds a date placeholder. Below are the page number format, date format, page range options and a small preview of page 2](/assets/uploads/pdfcraft/header-footer-dialog.webp)
+![The Add Header and Footer window. The left header box holds "Harbor Lane Bakery staff handbook", the center footer box holds "Page" followed by a page number placeholder, and the right footer box holds a date placeholder. Below are the page number format, date format, page range options and a small preview of page 2](https://media.craft.wiki/pdfcraft/header-footer-dialog-28b4e3648abf.webp)
 
 **Page number format** and **Date format** set how the numbers and dates are written.
 
@@ -53,7 +53,7 @@ The six boxes in the middle of the window are the three header positions (left, 
 
 The margins use the unit set under **Units** in **Edit › Preferences…**. The line under the preview, such as **Applies to 6 pages**, confirms the page range.
 
-![A page of the sample handbook shown whole. The handbook's title is printed in small type at the top left, "Page 2" at the bottom center and the date at the bottom right](/assets/uploads/pdfcraft/header-footer-result.webp)
+![A page of the sample handbook shown whole. The handbook's title is printed in small type at the top left, "Page 2" at the bottom center and the date at the bottom right](https://media.craft.wiki/pdfcraft/header-footer-result-b265aa95dfbd.webp)
 
 ## Change or remove a header and footer
 

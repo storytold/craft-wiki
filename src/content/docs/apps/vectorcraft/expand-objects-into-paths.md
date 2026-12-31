@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Draw and edit
 subcategory: Paths
-cover: /assets/uploads/vectorcraft/expand-objects-into-paths-result.webp
+cover: https://media.craft.wiki/vectorcraft/expand-objects-into-paths-result-2530517b12ad.webp
 summary: Turn live objects, fills and strokes into plain art you can edit.
 parent: workflows
 ---
@@ -23,11 +23,11 @@ This guide covers **Object → Expand…**, **Object → Expand Appearance** for
 
 Expand is one undo step, so **Edit → Undo** (**Ctrl+Z**, or **Cmd+Z** on macOS) brings the objects back as they were. The expanded objects stay selected.
 
-![The Expand dialog over the desert poster, with Object, Fill and Stroke checked and Specify set to 12 objects under Expand Gradient To](/assets/uploads/vectorcraft/expand-objects-into-paths-dialog.webp)
+![The Expand dialog over the desert poster, with Object, Fill and Stroke checked and Specify set to 12 objects under Expand Gradient To](https://media.craft.wiki/vectorcraft/expand-objects-into-paths-dialog-9fcd2a8ad594.webp)
 
 In the following image, the sky rectangle had a violet-to-coral linear gradient and the sun had an amber fill with a thick coral stroke. With Specify set to 12 objects, the sky became 12 bands of solid color inside a clip group shaped like the rectangle. The sun's stroke became a filled ring, a compound path, grouped with the sun's fill path. In the Layers panel, the **Sky** clip group lists its 12 band paths and its clipping path, which is the underlined row at the bottom.
 
-![The desert poster after Expand, with the sky drawn as horizontal violet and magenta bands and anchor points along the inner and outer edges of the sun's coral ring. The Layers panel shows the Sun group holding a compound path and a path, and the Sky group holding 12 paths above an underlined path](/assets/uploads/vectorcraft/expand-objects-into-paths-result.webp)
+![The desert poster after Expand, with the sky drawn as horizontal violet and magenta bands and anchor points along the inner and outer edges of the sun's coral ring. The Layers panel shows the Sun group holding a compound path and a path, and the Sky group holding 12 paths above an underlined path](https://media.craft.wiki/vectorcraft/expand-objects-into-paths-result-2530517b12ad.webp)
 
 ## Expand options
 

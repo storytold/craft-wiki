@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Type
 subcategory: Type layout
-cover: /assets/uploads/vectorcraft/split-and-join-type-break-words.webp
+cover: https://media.craft.wiki/vectorcraft/split-and-join-type-break-words-3f643fda43f9.webp
 summary: Break type into separate objects and put pieces of type back together.
 parent: workflows
 ---
@@ -33,7 +33,7 @@ Break Text makes a separate point type object from each line, paragraph, word or
 
 The new objects take the original's place in the stacking order, and they are selected. Each piece keeps the character styles, paint and effects of the original, and its first letter stays where it was drawn. Spaces at the start and end of each piece are removed.
 
-![The night-ferry-title card at 93.5% after Break Text into Words. The title NIGHT FERRY TO THE ISLANDS still reads as one line across the violet-to-coral sky, with one bounding box around the five selected words and an anchor point under each word. The Layers panel lists NIGHT, FERRY, TO, THE and ISLANDS as separate type objects in the Type layer, above the caption and the Scene layer](/assets/uploads/vectorcraft/split-and-join-type-break-words.webp)
+![The night-ferry-title card at 93.5% after Break Text into Words. The title NIGHT FERRY TO THE ISLANDS still reads as one line across the violet-to-coral sky, with one bounding box around the five selected words and an anchor point under each word. The Layers panel lists NIGHT, FERRY, TO, THE and ISLANDS as separate type objects in the Type layer, above the caption and the Scene layer](https://media.craft.wiki/vectorcraft/split-and-join-type-break-words-3f643fda43f9.webp)
 
 - A justified paragraph becomes left, center or right aligned point type, to match its justification.
 - **Break Text into Paragraphs** keeps the bullet of a bulleted paragraph. Numbered paragraphs lose their numbers, and the pieces that the other three commands make have no list markers.
@@ -48,7 +48,7 @@ In the Artwork Cleanup panel, the **Lines**, **Words** and **Glyphs** buttons un
 1. Choose the Type tool (T) and click in horizontal point or area type where the type should split. To cut out a word or a phrase, drag across it instead.
 2. Choose **Object → Plug-ins → Artwork Cleanup → Split Text at Cursor**.
 
-![The title NIGHT FERRY TO THE ISLANDS being edited with the Type tool, with the cursor between FERRY and TO, above the open Plug-ins and Artwork Cleanup submenus. Split Text at Cursor is highlighted at the bottom of the Artwork Cleanup list, below the four Break Text commands](/assets/uploads/vectorcraft/split-and-join-type-split-cursor.webp)
+![The title NIGHT FERRY TO THE ISLANDS being edited with the Type tool, with the cursor between FERRY and TO, above the open Plug-ins and Artwork Cleanup submenus. Split Text at Cursor is highlighted at the bottom of the Artwork Cleanup list, below the four Break Text commands](https://media.craft.wiki/vectorcraft/split-and-join-type-split-cursor-8f7b765274e5.webp)
 
 With a cursor, the text before it and the text after it become two point type objects. With characters selected, the text before them, the selected characters and the text after them become three objects. Each object stays where its characters were, and spaces at its ends are removed. Editing ends, and the new objects are selected.
 
@@ -63,7 +63,7 @@ Type in a file from another app, for example a PDF file, can open as many small 
 1. Select the pieces with the Selection tool.
 2. Choose **Object → Plug-ins → Artwork Cleanup → Combine Point Text**.
 
-![The Object menu open on Plug-ins and Artwork Cleanup with Combine Point Text highlighted, over the night-ferry-title card. The caption Departs Pier 4 nightly at 9:40 pm is selected under the title, and the Layers panel lists its seven words, Departs, Pier, 4, nightly, at, 9:40 and pm, as separate type objects](/assets/uploads/vectorcraft/split-and-join-type-combine.webp)
+![The Object menu open on Plug-ins and Artwork Cleanup with Combine Point Text highlighted, over the night-ferry-title card. The caption Departs Pier 4 nightly at 9:40 pm is selected under the title, and the Layers panel lists its seven words, Departs, Pier, 4, nightly, at, 9:40 and pm, as separate type objects](https://media.craft.wiki/vectorcraft/split-and-join-type-combine-327812115ce6.webp)
 
 Combine Point Text joins the pieces on each baseline from left to right into as few objects as it can, and keeps every letter where it was:
 

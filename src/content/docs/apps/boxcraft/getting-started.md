@@ -31,7 +31,7 @@ If the panel says virtualization is not available, see [Troubleshooting](/apps/b
 1. Choose **Download ISO** to pick an installer from the built-in catalog. BoxCraft checks the download against a pinned SHA-256 checksum, and an interrupted download resumes. If you already have an installer, choose **New**, then **Choose ISO**.
 2. Review the suggested operating system, architecture, processors, memory and disk size, or open **Customize hardware** to change them.
 
-![BoxCraft suggesting editable hardware for a verified Debian installer](/assets/uploads/boxcraft/guided-setup.webp)
+![BoxCraft suggesting editable hardware for a verified Debian installer](https://media.craft.wiki/boxcraft/guided-setup-abab51beb7cc.webp)
 
 3. Choose how to start:
    - **Install OS**, then **Guided setup**: BoxCraft creates a disk and installs the system unattended. Enter a username, hostname and password. It is available for the catalog's recent Ubuntu, Debian, Fedora Server, Alpine, openSUSE Leap, Rocky Linux, AlmaLinux and FreeBSD images and for Windows 11, on a Linux `x86_64` host, and for Arm64 images on an Apple silicon Mac with QEMU.
@@ -41,7 +41,7 @@ If the panel says virtualization is not available, see [Troubleshooting](/apps/b
 
 ## 4. Use the console
 
-![The Debian 13 installer running in the BoxCraft console](/assets/uploads/boxcraft/guest-debian.webp)
+![The Debian 13 installer running in the BoxCraft console](https://media.craft.wiki/boxcraft/guest-debian-dea008fea02d.webp)
 
 - Click inside the guest display to type in the guest. Press **Ctrl+Alt** to release the keyboard and pointer.
 - The toolbar pauses and resumes the guest, sends **Ctrl+Alt+Del**, saves a screenshot and requests a shutdown. **Reset** and **Power off** ask first.

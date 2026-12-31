@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Automate
 subcategory: Automation
-cover: /assets/uploads/vectorcraft/write-a-script-console.webp
+cover: https://media.craft.wiki/vectorcraft/write-a-script-console-4d0b3c4e472f.webp
 summary: Write JavaScript files that run VectorCraft's commands.
 parent: workflows
 ---
@@ -34,7 +34,7 @@ The script draws an amber ellipse. A run that finishes adds one undo step, **Run
 
 In the following image, the script `lantern-row.jsx` copied a selected amber lantern and coral lantern along a string until eight lanterns hang across the document. It then selected the lanterns and wrote three lines to the Script Console.
 
-![The lantern-row.vectorcraft document at 125% zoom: a violet dusk sky with a pale moon over teal rooftops with lit windows, and eight amber and coral lanterns hanging from a lavender string, selected inside one bounding box. The Script Console is docked under the Properties panel in a wide right-hand column and shows run 3 of Lantern Row: the start line, "Drawing 8 lanterns", "Lantern 1 at x = 100", "Lantern 8 at x = 520", the Finished line, and the report line "0 ms, 19 host calls; slowest: edit.duplicate ×6 0 ms, select.set ×1 0 ms", above the Clear, Copy Selected and Copy All buttons.](/assets/uploads/vectorcraft/write-a-script-console.webp)
+![The lantern-row.vectorcraft document at 125% zoom: a violet dusk sky with a pale moon over teal rooftops with lit windows, and eight amber and coral lanterns hanging from a lavender string, selected inside one bounding box. The Script Console is docked under the Properties panel in a wide right-hand column and shows run 3 of Lantern Row: the start line, "Drawing 8 lanterns", "Lantern 1 at x = 100", "Lantern 8 at x = 520", the Finished line, and the report line "0 ms, 19 host calls; slowest: edit.duplicate ×6 0 ms, select.set ×1 0 ms", above the Clear, Copy Selected and Copy All buttons.](https://media.craft.wiki/vectorcraft/write-a-script-console-4d0b3c4e472f.webp)
 
 ## Run commands with vc.run
 
@@ -131,7 +131,7 @@ if (!confirm("Replace the 8 lanterns on this layer?", true, "Lantern Row")) {
 }
 ```
 
-![The VectorCraft window with a confirm dialog titled Lantern Row over the lantern row, asking "Replace the 8 lanterns on this layer?" with Stop on the left and No, highlighted in coral, and Yes on the right. The eight selected lanterns and the teal rooftops show around it, the Script Console shows the start line of run 4, and the status bar shows "Running a script..." with a Stop button.](/assets/uploads/vectorcraft/write-a-script-confirm.webp)
+![The VectorCraft window with a confirm dialog titled Lantern Row over the lantern row, asking "Replace the 8 lanterns on this layer?" with Stop on the left and No, highlighted in coral, and Yes on the right. The eight selected lanterns and the teal rooftops show around it, the Script Console shows the start line of run 4, and the status bar shows "Running a script..." with a Stop button.](https://media.craft.wiki/vectorcraft/write-a-script-confirm-b4f24a1fdb05.webp)
 
 ## Pass values to a script
 

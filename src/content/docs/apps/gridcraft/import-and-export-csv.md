@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Files and printing
 summary: Open CSV files, keep your work as .xlsx, and export a sheet as CSV.
-cover: /assets/uploads/gridcraft/csv-opened.webp
+cover: https://media.craft.wiki/gridcraft/csv-opened-5c0e534087ec.webp
 parent: workflows
 ---
 
@@ -21,7 +21,7 @@ A CSV file is plain text with one row per line and commas between the values. Ma
 
 The file opens as a workbook of its own with one sheet. The title bar shows the file's name, and the sheet is named after the file.
 
-![A CSV file named inventory.csv open in GridCraft with one sheet named inventory: the Code column holds 412, 77, 1530, 981 and 2204 as right-aligned numbers, the Received column holds dates, and the other columns hold text and numbers](/assets/uploads/gridcraft/csv-opened.webp)
+![A CSV file named inventory.csv open in GridCraft with one sheet named inventory: the Code column holds 412, 77, 1530, 981 and 2204 as right-aligned numbers, the Received column holds dates, and the other columns hold text and numbers](https://media.craft.wiki/gridcraft/csv-opened-5c0e534087ec.webp)
 
 ## Check how the values were converted
 
@@ -55,7 +55,7 @@ To keep them:
 3. Under **Change File Type**, choose **CSV (Comma delimited)**.
 4. Choose where to save.
 
-![The Export page of the File view: Create PDF at the top, and under Change File Type the choices CSV (Comma delimited), which saves the active sheet as comma-separated text, and Web Page (.html)](/assets/uploads/gridcraft/export-page.webp)
+![The Export page of the File view: Create PDF at the top, and under Change File Type the choices CSV (Comma delimited), which saves the active sheet as comma-separated text, and Web Page (.html)](https://media.craft.wiki/gridcraft/export-page-b262995cb162.webp)
 
 The export is a copy. Your workbook keeps its own file and stays open.
 

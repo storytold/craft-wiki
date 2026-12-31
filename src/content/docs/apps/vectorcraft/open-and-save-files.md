@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Files and formats
 subcategory: Open and save
-cover: /assets/uploads/vectorcraft/home-screen.webp
+cover: https://media.craft.wiki/vectorcraft/home-screen-dd9f4db43475.webp
 summary: Save, open and place files, and recover your work after a crash.
 parent: workflows
 ---
@@ -17,7 +17,7 @@ This guide covers the File menu commands that move work in and out of VectorCraf
 
 When no document is open, VectorCraft shows the Home screen. **New file** opens the New Document dialog, **Open** opens a file, **Recent Files** lists the files you opened last, and **Quickly start a new file** makes a document from a preset such as Letter, A4 or Web 1920×1080 in one click. The **Home** button (the house icon before the menus in the application bar) shows the Home screen over open documents, and choosing a document tab returns to that document.
 
-![The Home screen, shown when no document is open, with the New file and Open buttons, Recent Files listing five drawings by name with their folder, and the Quickly start a new file presets](/assets/uploads/vectorcraft/home-screen.webp)
+![The Home screen, shown when no document is open, with the New file and Open buttons, Recent Files listing five drawings by name with their folder, and the Quickly start a new file presets](https://media.craft.wiki/vectorcraft/home-screen-dd9f4db43475.webp)
 
 ## Save a document
 
@@ -38,7 +38,7 @@ The other save commands are on the same menu:
 | **Save for Office Documents…** | Saves one artboard as a PNG picture for office documents and slides. |
 | **Revert** | Discards the changes since the last save and reloads the saved file in the same tab. VectorCraft asks first. |
 
-![The File menu open over the harbor drawing, with Save As… highlighted among Save, Save a Copy…, Save as Template…, Save as PDF…, Save for Office Documents… and Revert, and the shortcuts of Save, Save As…, Save a Copy… and Revert](/assets/uploads/vectorcraft/file-menu-save-commands.webp)
+![The File menu open over the harbor drawing, with Save As… highlighted among Save, Save a Copy…, Save as Template…, Save as PDF…, Save for Office Documents… and Revert, and the shortcuts of Save, Save As…, Save a Copy… and Revert](https://media.craft.wiki/vectorcraft/file-menu-save-commands-138e53ebd540.webp)
 
 :::caution
 When a format cannot hold everything in the document, the save finishes with a warning that lists the content the file does not hold. Before you save over a file that did not open completely, VectorCraft asks whether to replace it.
@@ -78,7 +78,7 @@ Save As writes these formats: VectorCraft, VectorCraft Template, PDF, SVG, SVG C
 A `.ai` file that VectorCraft wrote, and a PDF or SVG file saved with its preserve editing option on, reopens in VectorCraft as the full VectorCraft document it carries. If the file was changed in another program since, VectorCraft opens its artwork instead, and the first warning gives the reason.
 :::
 
-![The SVG Options dialog over the harbor drawing, with SVG Profile set to SVG 1.1, Styling to Internal CSS, Images to Embed, Object IDs to Layer Names and Decimal to 3, and Responsive and Preserve Editing Capabilities turned on](/assets/uploads/vectorcraft/svg-options-preserve-editing.webp)
+![The SVG Options dialog over the harbor drawing, with SVG Profile set to SVG 1.1, Styling to Internal CSS, Images to Embed, Object IDs to Layer Names and Decimal to 3, and Responsive and Preserve Editing Capabilities turned on](https://media.craft.wiki/vectorcraft/svg-options-preserve-editing-b9ada08b6b57.webp)
 
 The options that `.ai`, EPS and template files take when you save them, including a legacy `.ai` save that writes each artboard to a file of its own, are in [Save for older versions and other apps](/apps/vectorcraft/save-for-older-versions-and-other-apps/).
 
@@ -89,7 +89,7 @@ The options that `.ai`, EPS and template files take when you save them, includin
 3. Under **Artboards**, choose **All** or enter a **Range**.
 4. Press **Save PDF**.
 
-![The Save PDF dialog over a sunset city drawing, with its Preset and Standard lists, the list of sections, and the General section, where Preserve editing capabilities is turned on and Artboards is set to All](/assets/uploads/vectorcraft/save-pdf-dialog.webp)
+![The Save PDF dialog over a sunset city drawing, with its Preset and Standard lists, the list of sections, and the General section, where Preserve editing capabilities is turned on and Artboards is set to All](https://media.craft.wiki/vectorcraft/save-pdf-dialog-74098d218c3f.webp)
 
 :::note
 Choosing a PDF standard under **Standard** turns off **Preserve editing capabilities** and clears any passwords.
@@ -105,7 +105,7 @@ To check colors, overprints and transparency before you send a PDF to a print sh
 2. Set the options from the following table. **Size** shows the width and height of the picture in pixels.
 3. Press **Save…**, then choose a name and a location for the PNG file.
 
-![The Save for Office Documents dialog over the harbor drawing, with Resolution set to Medium (150 ppi), Artboard set to Artboard 1, Size 3333 × 2083 px, and Transparent Background turned off](/assets/uploads/vectorcraft/save-for-office-dialog.webp)
+![The Save for Office Documents dialog over the harbor drawing, with Resolution set to Medium (150 ppi), Artboard set to Artboard 1, Size 3333 × 2083 px, and Transparent Background turned off](https://media.craft.wiki/vectorcraft/save-for-office-dialog-2c991a499fdc.webp)
 
 | Option | What it does | When the dialog opens |
 |---|---|---|
@@ -123,7 +123,7 @@ File Info stores a title, an author, keywords and copyright details in the docum
 2. Fill in the fields from the following table.
 3. Press **OK**. The change is one step in the undo history.
 
-![The File Info dialog over the harbor festival poster, with Document Title Harbor Lights, Author Dusk Bay Print Shop, Author Title Poster design, a two-line description, a four-star rating, the keywords harbor, lantern festival, poster and summer, Copyright Status set to Copyrighted with a copyright notice and URL, and the created and modified dates in UTC](/assets/uploads/vectorcraft/file-info.webp)
+![The File Info dialog over the harbor festival poster, with Document Title Harbor Lights, Author Dusk Bay Print Shop, Author Title Poster design, a two-line description, a four-star rating, the keywords harbor, lantern festival, poster and summer, Copyright Status set to Copyrighted with a copyright notice and URL, and the created and modified dates in UTC](https://media.craft.wiki/vectorcraft/file-info-866e51811674.webp)
 
 | Field | What it holds |
 |---|---|
@@ -144,7 +144,7 @@ PDF and PNG files that VectorCraft writes carry the File Info, and so do SVG fil
 2. Pick a file in any format that has Yes in the Open column of the format table.
 3. To open a file you used recently, choose it from **File → Open Recent Files**. **Clear Recent Files** at the end of that submenu empties the list.
 
-![The File menu open with the Open Recent Files submenu showing harbor-lights.vectorcraft and night-market.vectorcraft, and Clear Recent Files at the end of the submenu](/assets/uploads/vectorcraft/open-recent-files.webp)
+![The File menu open with the Open Recent Files submenu showing harbor-lights.vectorcraft and night-market.vectorcraft, and Clear Recent Files at the end of the submenu](https://media.craft.wiki/vectorcraft/open-recent-files-8451dd447171.webp)
 
 What you get depends on the file:
 
@@ -163,7 +163,7 @@ You can also drop files from your file manager on the VectorCraft window to open
 
 VectorCraft reads a file in the background when you open it with **File → Open…**, **File → Open Recent Files** or the Home screen. While it reads the file, the status bar shows **Opening** and the file name. When reading takes longer than 0.4 seconds, a progress window opens with the file's name and a moving bar. When more files are waiting to open, the window shows how many.
 
-![The progress window for city-at-dusk.pdf over the Harbor at Dusk poster, with Reading the file… above a moving bar and the Continue in Background and Cancel buttons](/assets/uploads/vectorcraft/open-progress.webp)
+![The progress window for city-at-dusk.pdf over the Harbor at Dusk poster, with Reading the file… above a moving bar and the Continue in Background and Cancel buttons](https://media.craft.wiki/vectorcraft/open-progress-889ab951d63b.webp)
 
 - Press **Continue in Background** to close the window and keep working. The status bar keeps showing the file name, and the file opens in a new tab when it is ready.
 - Press **Cancel** or **Esc** to stop. The file does not open.
@@ -181,7 +181,7 @@ VectorCraft reads a file in the background when you open it with **File → Open
 
 Adjustment layers, layer effects, knockouts and vector masks are not applied. The warnings after the file opens count them, together with the hidden layers that were left out.
 
-![The harbor-collage.psd document with a sunset harbor, three sailboats and the title Harbor Nights. The Layers panel lists the Title, Boats, Water and Sky layers, each holding an image of the same name, and the Boats image is selected on the canvas.](/assets/uploads/vectorcraft/open-psd-layers.webp)
+![The harbor-collage.psd document with a sunset harbor, three sailboats and the title Harbor Nights. The Layers panel lists the Title, Boats, Water and Sky layers, each holding an image of the same name, and the Boats image is selected on the canvas.](https://media.craft.wiki/vectorcraft/open-psd-layers-1cb11dd7f0a0.webp)
 
 PSD is not one of the formats Save writes, so the first **File → Save** asks for a name and a format.
 
@@ -205,7 +205,7 @@ VectorCraft looks for linked images at the path saved in the document, then at t
 
 When a document uses fonts that are not installed, the Missing Fonts dialog opens after the document opens, once any questions about missing linked images are answered. Each font in the list is marked **missing** when its family is not installed, or **substituted by** another style when the family is installed but the style is not. The text shows in another font until you add or replace the font. While **Highlight Substituted Fonts** is on in the Type section of Preferences, text set in a missing font is highlighted on the canvas.
 
-![The Missing Fonts dialog over the night market menu, with the tagline Riverside · Since 2019 highlighted above it. Shippori Mincho Regular is marked missing, with ShipporiMincho-Regular.ttf found and checked in the Fonts folder next to the document, and Source Serif 4 Bold is marked substituted by Regular and not found](/assets/uploads/vectorcraft/missing-fonts.webp)
+![The Missing Fonts dialog over the night market menu, with the tagline Riverside · Since 2019 highlighted above it. Shippori Mincho Regular is marked missing, with ShipporiMincho-Regular.ttf found and checked in the Fonts folder next to the document, and Source Serif 4 Bold is marked substituted by Regular and not found](https://media.craft.wiki/vectorcraft/missing-fonts-819bfe503548.webp)
 
 1. To look for the font files, press **Search Fonts Folder** or **Find in Folder…**:
    - **Search Fonts Folder** searches the `Fonts` folder next to the document. It appears only when that folder exists, for example in a folder that **File → Package…** made.
@@ -215,7 +215,7 @@ When a document uses fonts that are not installed, the Missing Fonts dialog open
 
 To use another font instead, press **Find Fonts**. It opens **Type → Find Font…** with the first missing font selected. Pick a replacement font, then press **Change** to change it in the selected objects or **Change All** to change it everywhere in the document. **Close** closes the dialog without changing the document. Later, **Find in Folder…** in the Find Font dialog asks for a folder and opens the Missing Fonts dialog with that folder's search results.
 
-![The Find Font dialog over the night market drawing, with Shippori Mincho Regular marked missing among the two fonts in the document, Replace With Font From set to Document, and Source Serif 4 Regular selected as the replacement above the Change and Change All buttons. The tagline Riverside · Since 2019, set in the missing font, is highlighted on the canvas.](/assets/uploads/vectorcraft/find-font-replace-missing.webp)
+![The Find Font dialog over the night market drawing, with Shippori Mincho Regular marked missing among the two fonts in the document, Replace With Font From set to Document, and Source Serif 4 Regular selected as the replacement above the Change and Change All buttons. The tagline Riverside · Since 2019, set in the missing font, is highlighted on the canvas.](https://media.craft.wiki/vectorcraft/find-font-replace-missing-d3221b275a68.webp)
 
 ## Recover work after a crash
 
@@ -223,7 +223,7 @@ VectorCraft keeps recovery copies of documents that have unsaved changes. By def
 
 When VectorCraft starts after it did not quit normally, the **Recover Documents** dialog lists the documents that had unsaved changes and the time of each copy.
 
-![The Recover Documents dialog over the harbor drawing, listing harbor-lights.vectorcraft and night-market.vectorcraft with the time of each recovery copy in UTC, and the Discard, Cancel and Restore buttons](/assets/uploads/vectorcraft/recover-documents-dialog.webp)
+![The Recover Documents dialog over the harbor drawing, listing harbor-lights.vectorcraft and night-market.vectorcraft with the time of each recovery copy in UTC, and the Discard, Cancel and Restore buttons](https://media.craft.wiki/vectorcraft/recover-documents-dialog-bb7dd41df3c4.webp)
 
 1. Press **Restore**. Each document opens in its own tab with **[Recovered]** after its name, as a document that has not been saved.
 2. Save each restored document to keep it. Save asks for a name and a location.
@@ -239,7 +239,7 @@ The recovery settings are under **Data Recovery** in **Edit → Preferences… �
 | **Folder** | The folder that holds the copies | The folder VectorCraft sets |
 | **Turn off Data Recovery for complex documents** | Skips the copies of documents with more than 20,000 objects | Off |
 
-![The File Handling section of Preferences, with Automatically Save Recovery Data turned on, Every (minutes) set to 2, an empty Folder field with a Choose… button, and Turn off Data Recovery for complex documents turned off under Data Recovery](/assets/uploads/vectorcraft/preferences-data-recovery.webp)
+![The File Handling section of Preferences, with Automatically Save Recovery Data turned on, Every (minutes) set to 2, an empty Folder field with a Choose… button, and Turn off Data Recovery for complex documents turned off under Data Recovery](https://media.craft.wiki/vectorcraft/preferences-data-recovery-ae0dd527b70d.webp)
 
 If VectorCraft keeps closing unexpectedly, [Troubleshooting](/apps/vectorcraft/troubleshooting/) shows where to find the log to send with a report.
 
@@ -247,7 +247,7 @@ If VectorCraft keeps closing unexpectedly, [Troubleshooting](/apps/vectorcraft/t
 
 **File → Place…** (**Ctrl+Shift+P**, or **Cmd+Shift+P** on macOS) brings a file into the open document instead of opening it in a new tab.
 
-![The Place dialog over the night market drawing, listing harbor-sunset.png and lantern-string.png with the size, resolution and color mode of each, with Link turned on, Template turned off and Replace unavailable](/assets/uploads/vectorcraft/place-dialog.webp)
+![The Place dialog over the night market drawing, listing harbor-sunset.png and lantern-string.png with the size, resolution and color mode of each, with Link turned on, Template turned off and Replace unavailable](https://media.craft.wiki/vectorcraft/place-dialog-c1d0a9170945.webp)
 
 1. Choose **File → Place…** and pick one or more files.
 2. In the Place dialog, turn on any of the options:
@@ -257,11 +257,11 @@ If VectorCraft keeps closing unexpectedly, [Troubleshooting](/apps/vectorcraft/t
 3. Press **Place**. A single file is placed in the center of the view.
 4. With several files, the pointer is loaded with them one at a time. Click on the canvas to place the current file at 100%, or drag to set its size. The arrow keys switch between files, and Esc skips one.
 
-![The night market drawing with the pointer loaded for placing: a thumbnail of the harbor picture, the first of the two files, and a badge with the number 2](/assets/uploads/vectorcraft/place-loaded-cursor.webp)
+![The night market drawing with the pointer loaded for placing: a thumbnail of the harbor picture, the first of the two files, and a badge with the number 2](https://media.craft.wiki/vectorcraft/place-loaded-cursor-f4e832dd1f72.webp)
 
 Place reads raster images, SVG, PDF and `.ai` pages, EPS, DXF, EMF, WMF and other VectorCraft documents. Text files (`.txt`, `.rtf`, `.docx` and `.doc`) are placed as area type. Raster images are placed at 100% of their physical size, using the resolution the file declares, or 72 ppi when it declares none. A PDF with several pages opens the Place PDF dialog first, where you pick the page.
 
-![The Place PDF dialog over the night market drawing, with a preview of page 1 of 3 showing the harbor drawing, the page number box with its arrows, and Crop To set to Crop](/assets/uploads/vectorcraft/place-pdf-dialog.webp)
+![The Place PDF dialog over the night market drawing, with a preview of page 1 of 3 showing the harbor drawing, the page number box with its arrows, and Crop To set to Crop](https://media.craft.wiki/vectorcraft/place-pdf-dialog-3c24484d3efe.webp)
 
 For the choices you make when you place a PDF or `.ai` page, a DXF drawing or a text file, see [Open and place PDF and .ai pages](/apps/vectorcraft/open-pdf-and-ai-pages/), [Open and place DXF drawings](/apps/vectorcraft/open-and-place-dxf-drawings/) and [Place text from text and word processor files](/apps/vectorcraft/place-text-from-documents/).
 
@@ -274,7 +274,7 @@ For the choices you make when you place a PDF or `.ai` page, a DXF drawing or a 
 3. Choose the options: **Copy Links**, **Collect Links in a Separate Folder**, **Relink Linked Files to the Document**, **Copy Fonts Used in the Document** and **Create Report**.
 4. Press **Package**.
 
-![The Package dialog over the night market drawing, with Location C:/Art/Print Jobs, Folder Name night-market Folder, and all five options turned on](/assets/uploads/vectorcraft/package-dialog.webp)
+![The Package dialog over the night market drawing, with Location C:/Art/Print Jobs, Folder Name night-market Folder, and all five options turned on](https://media.craft.wiki/vectorcraft/package-dialog-eae028927b02.webp)
 
 :::caution
 Package does not copy fonts whose license does not allow embedding.
@@ -286,7 +286,7 @@ Package does not copy fonts whose license does not allow embedding.
 
 **File → Close** (**Ctrl+W**, or **Cmd+W** on macOS) closes the active document, and **File → Close All** (**Ctrl+Alt+W**, or **Cmd+Option+W** on macOS) closes every open document. If a document has unsaved changes, VectorCraft asks whether to save them first.
 
-![The prompt that asks whether to save the changes made to harbor-lights.vectorcraft, with the Don't Save, Cancel and Save buttons, over the harbor drawing whose tab shows an asterisk for unsaved changes](/assets/uploads/vectorcraft/close-unsaved-changes.webp)
+![The prompt that asks whether to save the changes made to harbor-lights.vectorcraft, with the Don't Save, Cancel and Save buttons, over the harbor drawing whose tab shows an asterisk for unsaved changes](https://media.craft.wiki/vectorcraft/close-unsaved-changes-0c63b240bbd6.webp)
 
 ## File shortcuts
 

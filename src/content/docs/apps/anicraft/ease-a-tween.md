@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Tweens and easing
 summary: Pick an ease preset, shape your own curve, and reuse it on other tweens.
-cover: /assets/uploads/anicraft/custom-ease.webp
+cover: https://media.craft.wiki/anicraft/custom-ease-d6345359ad0c.webp
 parent: workflows
 ---
 
@@ -43,7 +43,7 @@ Each of the named eases from **Quad** to **Elastic** comes as **In** (starts slo
 4. Drag a point, or the handles of the selected point, to shape the curve. The curve may go above 100 % for an overshoot, or below 0 % for a wind-up.
 5. Close the window and play the tween.
 
-![The Custom Ease window over the sample animation. A curve with four points rises above the 100 % line and settles back, the selected point shows Time 38.0 % and Value 125.0 %, and a saved ease named Overshoot is listed at the bottom](/assets/uploads/anicraft/custom-ease.webp)
+![The Custom Ease window over the sample animation. A curve with four points rises above the 100 % line and settles back, the selected point shows Time 38.0 % and Value 125.0 %, and a saved ease named Overshoot is listed at the bottom](https://media.craft.wiki/anicraft/custom-ease-d6345359ad0c.webp)
 
 | To do this | Do this |
 |---|---|
@@ -69,7 +69,7 @@ A classic tween can use a different ease for each kind of change, for example a 
 
 Shape tweens have one ease.
 
-![The Custom Ease window with Ease each property separately ticked. The Position tab is selected, the Ease menu shows Elastic Out, and the curve swings past 100 % several times before it settles](/assets/uploads/anicraft/ease-menu.webp)
+![The Custom Ease window with Ease each property separately ticked. The Position tab is selected, the Ease menu shows Elastic Out, and the curve swings past 100 % several times before it settles](https://media.craft.wiki/anicraft/ease-menu-fe7fd8008139.webp)
 
 ## Save and reuse an ease
 

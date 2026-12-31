@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Look inside
 summary: See how sure each finding is, open its proof and record open questions.
-cover: /assets/uploads/craft-anything/evidence-ledger-proof.webp
+cover: https://media.craft.wiki/craft-anything/evidence-ledger-proof-456437f1aeb2.webp
 parent: workflows
 ---
 
@@ -41,7 +41,7 @@ A record in the **Result** tab starts with a card: the badge, the tool's name, t
    - How much was covered, such as **Looked at everything**, then the engine and the system it ran on, then the record's id, which starts with `ev_`.
 3. Click **The raw result** to see the full data the tool returned. The same data is shown as a tree below the card.
 
-![The Evidence tab lists five records with Seen it, Best guess and Worked it out badges, and the newest, Native bytes show, is selected. In the Result tab its card is open at Show me the proof, with Where we found it and an address, What we couldn't check and one limit, a Looked at everything label, the engine and the record's id](/assets/uploads/craft-anything/evidence-ledger-proof.webp)
+![The Evidence tab lists five records with Seen it, Best guess and Worked it out badges, and the newest, Native bytes show, is selected. In the Result tab its card is open at Show me the proof, with Where we found it and an address, What we couldn't check and one limit, a Looked at everything label, the engine and the record's id](https://media.craft.wiki/craft-anything/evidence-ledger-proof-456437f1aeb2.webp)
 
 ## See what was already found
 
@@ -72,7 +72,7 @@ The **Unknowns** tab on the right lists **Open questions**: things that are not 
 
 The question appears in the **Unknowns** tab with its severity, its status, **Open**, and its domain.
 
-![The Unknowns tab shows one open question, When does the program send a report?, marked Medium, Open and general. On the left the Saved findings list shows its groups with counts and one record of eight functions, and at the bottom the Jobs tab lists the tools that ran, each with a check mark and its time](/assets/uploads/craft-anything/evidence-open-questions.webp)
+![The Unknowns tab shows one open question, When does the program send a report?, marked Medium, Open and general. On the left the Saved findings list shows its groups with counts and one record of eight functions, and at the bottom the Jobs tab lists the tools that ran, each with a check mark and its time](https://media.craft.wiki/craft-anything/evidence-open-questions-63ccb9a37441.webp)
 
 ## Follow what ran
 

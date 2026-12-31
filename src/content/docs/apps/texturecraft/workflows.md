@@ -125,7 +125,7 @@ Baking uses your graphics card when it can, and your processor otherwise. You ca
 
 Choose **File › Export Textures...** (**Ctrl+Shift+E**).
 
-![The Export textures window on its Settings tab: the texture sets checked on the left, and the output directory, output template, file type, size, padding and normal map format on the right](/assets/uploads/texturecraft/export.webp)
+![The Export textures window on its Settings tab: the texture sets checked on the left, and the output directory, output template, file type, size, padding and normal map format on the right](https://media.craft.wiki/texturecraft/export-eda75842def0.webp)
 
 - **Settings**: pick the texture sets, the **Output directory**, the **Output template**, the **File type**, the **Size**, the **Padding** and the **Normal map format**.
 - **Output templates**: the built-in presets, and your own. A template says which channels go into which image, so you can pack, for example, roughness, metallic and ambient occlusion into one file.
@@ -155,7 +155,7 @@ If a texture set uses UDIM tiles, the export writes one file per tile, with the 
 
 Choose **Mode › Rendering (path traced)** (**F10**). TextureCraft traces light through the scene, so the image gets cleaner the longer you wait.
 
-![Rendering mode: the portable TV path traced at 256 samples with a denoiser, and the render settings in a card over the viewport](/assets/uploads/texturecraft/rendering.webp)
+![Rendering mode: the portable TV path traced at 256 samples with a denoiser, and the render settings in a card over the viewport](https://media.craft.wiki/texturecraft/rendering-b7534205abd4.webp)
 
 Set **Samples** and **Bounces**, select **Denoise** for a cleaner image, or select **Render on the CPU** if your graphics card can't do it. **Save render...** saves the image as PNG. **Back to painting** returns to Painting mode.
 

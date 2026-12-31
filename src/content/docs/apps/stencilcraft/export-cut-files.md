@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Files and formats
 summary: Check the sheet in Make and export SVG, DXF or G-code.
-cover: /assets/uploads/stencilcraft/make-design-only.webp
+cover: https://media.craft.wiki/stencilcraft/make-design-only-8e3d12a806d6.webp
 parent: workflows
 ---
 
@@ -29,7 +29,7 @@ A cut file contains the shapes that are assigned to an operation, such as **cut*
 5. Choose **Export SVG…** or **Export DXF…**, then pick a name and a folder.
 6. Choose **← Design** at the top right, or **← Back to canvas** in the panel, to go on editing.
 
-![The Make view with Design only selected. The panel shows Sheet size with Width 200 mm and Length 140 mm, the line Export includes 4 of 4 visible paths, and the buttons Export SVG, Export DXF and Back to canvas. The canvas shows a rounded frame, a star and two circles in red.](/assets/uploads/stencilcraft/make-design-only.webp)
+![The Make view with Design only selected. The panel shows Sheet size with Width 200 mm and Length 140 mm, the line Export includes 4 of 4 visible paths, and the buttons Export SVG, Export DXF and Back to canvas. The canvas shows a rounded frame, a star and two circles in red.](https://media.craft.wiki/stencilcraft/make-design-only-8e3d12a806d6.webp)
 
 The status bar confirms the export with the path of the file.
 
@@ -39,7 +39,7 @@ Choose a machine in the list only when you want to prepare a job for that machin
 
 **File › Export** holds every format.
 
-![The File menu with the Export submenu open. The submenu lists Export As SVG, Export Artwork SVG, Export As PNG, Export As JPEG, Export As PDF, Print & Cut SVG, DXF (R2000 ASCII), G-code (Grbl) and Tiled SVG Sheets.](/assets/uploads/stencilcraft/export-menu.webp)
+![The File menu with the Export submenu open. The submenu lists Export As SVG, Export Artwork SVG, Export As PNG, Export As JPEG, Export As PDF, Print & Cut SVG, DXF (R2000 ASCII), G-code (Grbl) and Tiled SVG Sheets.](https://media.craft.wiki/stencilcraft/export-menu-1dea84edaf9e.webp)
 
 | Command | Use it for |
 | --- | --- |

@@ -6,7 +6,7 @@ sidebar:
 type: reference
 category: Reference
 subcategory: Reference
-cover: /assets/uploads/vectorcraft/object-menu-path.webp
+cover: https://media.craft.wiki/vectorcraft/object-menu-path-731ff569f1c5.webp
 summary: Look up what each Object menu item does and its shortcut.
 parent: workflows
 ---
@@ -19,7 +19,7 @@ An item that cannot act on the current selection is grayed out. For example, **O
 
 Items that end in "…" open a dialog before they change anything. **Create Gradient Mesh…**, **Create Object Mosaic…** and **Path → Clean Up…** open a dialog filled in with their default values.
 
-![The Object menu scrolled to Expand… through Plug-ins over a harbor at dusk in Harbor Lights.vectorcraft, with the lighthouse tower selected and Offset Path… highlighted in the open Path submenu. Expand Appearance, Crop Image, Create Object Mosaic… and Remove Anchor Points are grayed out.](/assets/uploads/vectorcraft/object-menu-path.webp)
+![The Object menu scrolled to Expand… through Plug-ins over a harbor at dusk in Harbor Lights.vectorcraft, with the lighthouse tower selected and Offset Path… highlighted in the open Path submenu. Expand Appearance, Crop Image, Create Object Mosaic… and Remove Anchor Points are grayed out.](https://media.craft.wiki/vectorcraft/object-menu-path-731ff569f1c5.webp)
 
 ## Transform, Arrange and Align
 
@@ -120,7 +120,7 @@ None of the Slice items has a default shortcut. Each one is covered in [Slice ar
 
 Each of these items is covered in [Make patterns, blends and repeats](/apps/vectorcraft/make-patterns-blends-and-repeats/).
 
-![The Object menu over a city skyline at dusk in Skyline.vectorcraft, with two amber street lamps selected and Make highlighted in the open Blend submenu next to its shortcut Ctrl+Alt+B. Blend Options… is available, and Release, Expand, Replace Spine, Reverse Spine and Reverse Front to Back are grayed out.](/assets/uploads/vectorcraft/object-menu-blend.webp)
+![The Object menu over a city skyline at dusk in Skyline.vectorcraft, with two amber street lamps selected and Make highlighted in the open Blend submenu next to its shortcut Ctrl+Alt+B. Blend Options… is available, and Release, Expand, Replace Spine, Reverse Spine and Reverse Front to Back are grayed out.](https://media.craft.wiki/vectorcraft/object-menu-blend-d3f810f9eed3.webp)
 
 | Item | What it does | Windows and Linux | macOS |
 |---|---|---|---|

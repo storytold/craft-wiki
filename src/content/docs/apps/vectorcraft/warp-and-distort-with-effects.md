@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Effects and appearance
 subcategory: Effects
-cover: /assets/uploads/vectorcraft/warp-and-distort-with-effects-warp-dialog.webp
+cover: https://media.craft.wiki/vectorcraft/warp-and-distort-with-effects-warp-dialog-a2f6e3353134.webp
 summary: Warp, roughen, twist and copy objects with live effects.
 parent: workflows
 ---
@@ -25,7 +25,7 @@ A warp bends the whole object, type included, into a preset shape such as an arc
 
 The type inside a warped group stays editable, and VectorCraft redraws the warp when you change it.
 
-![The Warp Options dialog with Style set to Flag, Horizontal selected, Bend at 40%, Horizontal and Vertical distortion at 0% and Preview on. To the left, the selected amber HARBOR NIGHTS banner waves like a flag above teal hills and a navy harbor with two sailboats under a violet dusk sky, and the Properties panel lists Flag under Appearance](/assets/uploads/vectorcraft/warp-and-distort-with-effects-warp-dialog.webp)
+![The Warp Options dialog with Style set to Flag, Horizontal selected, Bend at 40%, Horizontal and Vertical distortion at 0% and Preview on. To the left, the selected amber HARBOR NIGHTS banner waves like a flag above teal hills and a navy harbor with two sailboats under a violet dusk sky, and the Properties panel lists Flag under Appearance](https://media.craft.wiki/vectorcraft/warp-and-distort-with-effects-warp-dialog-a2f6e3353134.webp)
 
 ## Warp options
 
@@ -50,7 +50,7 @@ These five effects move the points of an object's path. Each one has its own dia
 3. Set the values while the canvas previews the result.
 4. Click **OK**. The effect appears as a row in the Appearance panel.
 
-![Five coral shapes with yellow outlines in a row across a violet dusk sky above teal hills and a setting sun, each labeled in yellow with its effect: Pucker & Bloat gives four rounded lobes, Roughen a ragged edge, Tweak a lumpy circle, Twist a six-point star with curled arms and Zig Zag a spiky sun. The Roughen circle is selected, and the floating Appearance panel lists its Stroke, Fill and Roughen rows](/assets/uploads/vectorcraft/warp-and-distort-with-effects-distort-gallery.webp)
+![Five coral shapes with yellow outlines in a row across a violet dusk sky above teal hills and a setting sun, each labeled in yellow with its effect: Pucker & Bloat gives four rounded lobes, Roughen a ragged edge, Tweak a lumpy circle, Twist a six-point star with curled arms and Zig Zag a spiky sun. The Roughen circle is selected, and the floating Appearance panel lists its Stroke, Fill and Roughen rows](https://media.craft.wiki/vectorcraft/warp-and-distort-with-effects-distort-gallery-c1cf127600ca.webp)
 
 | Effect | Options and defaults |
 |---|---|
@@ -72,7 +72,7 @@ In the Roughen, Tweak and Zig Zag dialogs, the **Size**, **Horizontal** and **Ve
 4. To start again, click **Reset**.
 5. Click **OK**.
 
-![The Free Distort dialog with its preview box and grid, the top-right handle moved down and to the left. Beside it, the selected teal FERRY sign with its amber border leans the same way above teal hills at dusk](/assets/uploads/vectorcraft/warp-and-distort-with-effects-free-distort.webp)
+![The Free Distort dialog with its preview box and grid, the top-right handle moved down and to the left. Beside it, the selected teal FERRY sign with its amber border leans the same way above teal hills at dusk](https://media.craft.wiki/vectorcraft/warp-and-distort-with-effects-free-distort-89ae865d7d99.webp)
 
 ## Make rows and rings of copies with the Transform effect
 
@@ -89,7 +89,7 @@ To make a ring of stars around a badge:
 
 For a row instead of a ring, set **Move** values and leave the angle at 0°. Each copy moves by the same amount again.
 
-![The Transform dialog with Scale at 100% and 100%, Move at 0 pt and 0 pt, Angle 30°, Transform Objects on, Copies 11, the center reference point and Preview on. To the left, the selected group shows a ring of twelve amber stars inside a navy badge with an amber rim, in a starry night sky above a coral horizon](/assets/uploads/vectorcraft/warp-and-distort-with-effects-transform-copies.webp)
+![The Transform dialog with Scale at 100% and 100%, Move at 0 pt and 0 pt, Angle 30°, Transform Objects on, Copies 11, the center reference point and Preview on. To the left, the selected group shows a ring of twelve amber stars inside a navy badge with an amber rim, in a starry night sky above a coral horizon](https://media.craft.wiki/vectorcraft/warp-and-distort-with-effects-transform-copies-bc8dd7576721.webp)
 
 ## Transform effect options
 

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Color and paint
 subcategory: Color
-cover: /assets/uploads/vectorcraft/fill-stroke-boxes.webp
+cover: https://media.craft.wiki/vectorcraft/fill-stroke-boxes-e6aac77c2a68.webp
 summary: Paint fills and strokes with swatches, gradients, meshes and patterns.
 parent: workflows
 ---
@@ -24,7 +24,7 @@ Every object has a fill, which paints its inside, and a stroke, which paints its
 
 With nothing selected, the same steps set the paint for the next object you draw.
 
-![Three hot-air balloons over teal hills at sunset. The coral balloon in the middle is selected, its Stroke box sits in front of the Fill box at the bottom of the toolbar, and the Amber swatch of the Dusk color group is highlighted in the Swatches panel](/assets/uploads/vectorcraft/fill-stroke-boxes.webp)
+![Three hot-air balloons over teal hills at sunset. The coral balloon in the middle is selected, its Stroke box sits in front of the Fill box at the bottom of the toolbar, and the Amber swatch of the Dusk color group is highlighted in the Swatches panel](https://media.craft.wiki/vectorcraft/fill-stroke-boxes-e6aac77c2a68.webp)
 
 | Key | What it does |
 |---|---|
@@ -46,7 +46,7 @@ Choose **Window → Color** (F6) to open the Color panel. The panel shows slider
 2. Drag a slider, type a value, or click the spectrum.
 3. To keep the color, choose **Create New Swatch…** from the panel menu.
 
-![The magenta balloon on the left is selected, and the Color panel below Properties shows its fill in RGB mode with R 192, G 38 and B 211, the hex value C026D3, the None, Black and White chips and the spectrum bar](/assets/uploads/vectorcraft/color-panel-rgb.webp)
+![The magenta balloon on the left is selected, and the Color panel below Properties shows its fill in RGB mode with R 192, G 38 and B 211, the hex value C026D3, the None, Black and White chips and the spectrum bar](https://media.craft.wiki/vectorcraft/color-panel-rgb-ed4678cb13a7.webp)
 
 :::tip
 Alt-click (Option-click on macOS) the spectrum or a chip to paint the box that is not in front. In every mode except HSB and Grayscale, Shift-drag a slider to move the other sliders with it.
@@ -64,7 +64,7 @@ The Color Wheel panel sets the same color as the Color panel's sliders: the colo
 2. Drag on the ring to pick the hue. Hold Shift to move the hue in 45° steps.
 3. Drag in the square to pick the saturation and the brightness.
 
-![A sailboat at sunset with a coral main sail, an amber jib and a teal hull, under a violet sky. The main sail is selected, the Color Wheel panel shows the Fill box in front with the hue marker at coral and the square's marker near the top, right of center, and the Color panel below shows the same color as R 238, G 95 and B 77 (EE5F4D).](/assets/uploads/vectorcraft/color-wheel.webp)
+![A sailboat at sunset with a coral main sail, an amber jib and a teal hull, under a violet sky. The main sail is selected, the Color Wheel panel shows the Fill box in front with the hue marker at coral and the square's marker near the top, right of center, and the Color panel below shows the same color as R 238, G 95 and B 77 (EE5F4D).](https://media.craft.wiki/vectorcraft/color-wheel-d7699baf7ddc.webp)
 
 Each drag is one undo step. A drag changes only the part of the wheel where it started: a drag that starts on the ring changes only the hue, even when the pointer moves into the square. A press between the square and the ring picks the closest point of the square.
 
@@ -82,7 +82,7 @@ An RGB, CMYK or Lab color stays in its color model. A Gray color or a tint of a 
 
 Shift-click samples only the color under the pointer into the active Fill or Stroke box. On a gradient, Shift-click takes the gradient's color at that point. Alt-click (Option-click on macOS) copies the selection's attributes onto the object you click.
 
-![The Eyedropper Tool is selected over the balloon scene, and the Eyedropper Options dialog lists what the tool picks up and what it applies, with Appearance, Focal Fill, Focal Stroke, Character Style and Paragraph Style turned on in both columns. The status bar shows the tool's Click, Alt+Click and Shift+Click hints](/assets/uploads/vectorcraft/eyedropper-options.webp)
+![The Eyedropper Tool is selected over the balloon scene, and the Eyedropper Options dialog lists what the tool picks up and what it applies, with Appearance, Focal Fill, Focal Stroke, Character Style and Paragraph Style turned on in both columns. The status bar shows the tool's Click, Alt+Click and Shift+Click hints](https://media.craft.wiki/vectorcraft/eyedropper-options-ccb1aa6c6246.webp)
 
 For each Eyedropper Options setting, see [Pick and sample colors](/apps/vectorcraft/pick-and-sample-colors/).
 
@@ -95,11 +95,11 @@ Choose **Window → Swatches** to open the Swatches panel. Clicking a swatch pai
 3. In the New Swatch dialog, type a **Swatch Name**, choose a **Color Type**, and turn on **Global** if you want the swatch to stay linked to your art.
 4. Click **OK**.
 
-![The New Swatch dialog over the balloon scene, with Sky Cyan typed as the Swatch Name, Process Color as the Color Type, Global turned on, and the RGB sliders at 103, 232 and 249](/assets/uploads/vectorcraft/new-swatch-dialog.webp)
+![The New Swatch dialog over the balloon scene, with Sky Cyan typed as the Swatch Name, Process Color as the Color Type, Global turned on, and the RGB sliders at 103, 232 and 249](https://media.craft.wiki/vectorcraft/new-swatch-dialog-65ba0132662e.webp)
 
 For a gradient, a pattern or a tint of a global color, the dialog asks only for a name.
 
-![A skyline at sunset whose five buildings are each painted with a different global swatch. The amber building is selected, and the Swatches panel lists the new Dusk color group of five global swatches, Dusk Violet, Plum, Magenta, Sunset Coral and Amber, with Amber highlighted](/assets/uploads/vectorcraft/swatches-panel.webp)
+![A skyline at sunset whose five buildings are each painted with a different global swatch. The amber building is selected, and the Swatches panel lists the new Dusk color group of five global swatches, Dusk Violet, Plum, Magenta, Sunset Coral and Amber, with Amber highlighted](https://media.craft.wiki/vectorcraft/swatches-panel-45816743f348.webp)
 
 Art painted with a global swatch stays linked to it. When you edit the swatch with **Swatch Options…**, every object that uses it changes color. To group colors, click **New Color Group** at the bottom of the panel.
 
@@ -120,7 +120,7 @@ The Color Guide panel builds a set of colors from one base color by a harmony ru
 3. Select the objects you want to paint, and click a color in the strip or in the grid. The color goes to the active Fill or Stroke box, and the base color does not change.
 4. To keep colors, Shift-click or Ctrl-click (Cmd-click on macOS) the cells you want, then click **Save selected colors as swatches** at the bottom of the panel.
 
-![The dusk skyline of five buildings with the amber building selected. The Color Guide panel below Properties has amber as its base color and Analogous as its rule, with a strip of amber, yellow-green and red, and three rows that run from dark shades on the left to light tints on the right](/assets/uploads/vectorcraft/color-guide.webp)
+![The dusk skyline of five buildings with the amber building selected. The Color Guide panel below Properties has amber as its base color and Analogous as its rule, with a strip of amber, yellow-green and red, and three rows that run from dark shades on the left to light tints on the right](https://media.craft.wiki/vectorcraft/color-guide-11d0e3d81353.webp)
 
 The grid has one row for each color of the rule. The color itself sits in the middle column. The panel menu sets what the two sides show:
 
@@ -152,7 +152,7 @@ A color theme is a set of five colors that you build on a color wheel and keep f
 3. Type a name in **Name**. Unnamed themes are saved as Theme 1, Theme 2 and so on.
 4. Click **Save theme to My Themes** at the bottom of the panel. To put the colors in the document as well, click **Add to Swatches**, which adds them to the Swatches panel as a color group.
 
-![The Color Themes panel on its Create tab, with the Analogous 2 rule built from the coral of the selected balloon. Five color chips sit under the color wheel and its Brightness slider, and Balloon Glow is typed in the Name field](/assets/uploads/vectorcraft/color-themes-create.webp)
+![The Color Themes panel on its Create tab, with the Analogous 2 rule built from the coral of the selected balloon. Five color chips sit under the color wheel and its Brightness slider, and Balloon Glow is typed in the Name field](https://media.craft.wiki/vectorcraft/color-themes-create-54a11edf67df.webp)
 
 The **My Themes** tab lists the saved themes. Click a theme to select it, then use the buttons to edit it, add it to the Swatches panel or delete it. Double-click a theme to open it on the **Create** tab. **New theme from the current color** starts a new theme.
 
@@ -164,7 +164,7 @@ A library holds colors, gradients, patterns, character and paragraph styles, and
 2. Select art, click **+** (**Add Content**) at the bottom of the panel, and choose what to add: **Graphic**, **Fill Color**, **Stroke Color**, **Fill Pattern**, **Stroke Pattern**, **Fill Gradient**, **Stroke Gradient**, **Character Style** or **Paragraph Style**. You can also drag art from the canvas or swatches from the Swatches panel onto the library.
 3. To use an item, select your art and click a color, gradient or pattern. It paints the active Fill or Stroke box. Click a style to apply it to the selected type. Drag a graphic onto the canvas, or double-click it, to place a copy.
 
-![The Libraries panel in list view shows a Sunset Flight library with six colors, a Dusk Sky gradient and three balloon graphics. The coral balloon is selected on the canvas, and the Add Content menu is open with Graphic, Fill Color, Stroke Color, Fill Pattern, Stroke Pattern, Fill Gradient, Stroke Gradient, Character Style and Paragraph Style](/assets/uploads/vectorcraft/libraries-add-content.webp)
+![The Libraries panel in list view shows a Sunset Flight library with six colors, a Dusk Sky gradient and three balloon graphics. The coral balloon is selected on the canvas, and the Add Content menu is open with Graphic, Fill Color, Stroke Color, Fill Pattern, Stroke Pattern, Fill Gradient, Stroke Gradient, Character Style and Paragraph Style](https://media.craft.wiki/vectorcraft/libraries-add-content-7df267d2a00c.webp)
 
 Type in the search field to filter the items by name, and click **New Group** to sort them into groups. The panel menu also has **Create New Library…**, **Rename Library…**, **Delete Library**, **New Group…**, **Import Library…** and **Export Library…**. Export saves the library as a `.vclibrary` file, and Import adds such a file as a new library.
 
@@ -184,7 +184,7 @@ Choose **Window → Stroke** (**Ctrl+F10**, or **Cmd+F10** on macOS) to open the
 
 To change the weight of the selected strokes by one step, press **Ctrl+Alt+.** (**Cmd+Option+.** on macOS) to make them thicker and **Ctrl+Alt+,** (**Cmd+Option+,** on macOS) to make them thinner.
 
-![A dusk fairground with a string of round festival lights between two poles, a cyan fence rail with butt caps, a coral footpath with round caps, an amber signpost arrow and a lavender kite string with a circle and a triangle at its ends. The string of lights is selected, and the Stroke panel shows a 10 pt round-cap dashed line with a dash of 0 and a gap of 22](/assets/uploads/vectorcraft/stroke-styles.webp)
+![A dusk fairground with a string of round festival lights between two poles, a cyan fence rail with butt caps, a coral footpath with round caps, an amber signpost arrow and a lavender kite string with a circle and a triangle at its ends. The string of lights is selected, and the Stroke panel shows a 10 pt round-cap dashed line with a dash of 0 and a gap of 22](https://media.craft.wiki/vectorcraft/stroke-styles-027f2e8125a9.webp)
 
 :::tip
 A dash length of 0 with a round cap draws a row of dots.
@@ -216,7 +216,7 @@ A conic gradient sweeps its stops once around its center, clockwise from the gra
 
 To save the gradient as a swatch, choose **Add to Swatches** from the Gradient panel menu.
 
-![A Ferris wheel on teal hills under a violet-to-coral linear gradient sky, with a radial gradient sun behind it. The wheel's rim is selected, and the Gradient panel shows its thick stroke painted with a cyan-to-magenta gradient along the stroke](/assets/uploads/vectorcraft/gradient-types.webp)
+![A Ferris wheel on teal hills under a violet-to-coral linear gradient sky, with a radial gradient sun behind it. The wheel's rim is selected, and the Gradient panel shows its thick stroke painted with a cyan-to-magenta gradient along the stroke](https://media.craft.wiki/vectorcraft/gradient-types-339e97f5a26a.webp)
 
 To apply gradient presets, save your own, and edit stops and midpoints, see [Save and reuse gradients](/apps/vectorcraft/save-and-reuse-gradients/). To place color points anywhere in a shape, see [Paint with freeform gradients](/apps/vectorcraft/paint-with-freeform-gradients/).
 
@@ -233,7 +233,7 @@ Press G to choose the Gradient Tool. Drag across the selected objects to set whe
 
 Hold Shift while you drag a handle to keep the gradient at 45° steps. On a radial gradient, a ring marks the center, a dashed ellipse shows its extent, and you drag the dot on it to change the aspect ratio. A conic gradient shows the same ring, ellipse and dot. Its bar runs from the center to the point where the sweep starts.
 
-![A rounded rectangle with a violet-to-coral-to-yellow gradient behind a teal hill and the words Golden Hour. The Gradient tool's annotator bar runs down it from the start handle at the top to the end handle at the bottom, and the Gradient panel shows the three color stops with the middle coral stop selected at 55%](/assets/uploads/vectorcraft/gradient-tool.webp)
+![A rounded rectangle with a violet-to-coral-to-yellow gradient behind a teal hill and the words Golden Hour. The Gradient tool's annotator bar runs down it from the start handle at the top to the end handle at the bottom, and the Gradient panel shows the three color stops with the middle coral stop selected at 55%](https://media.craft.wiki/vectorcraft/gradient-tool-f46f9a4f19a4.webp)
 
 :::note
 **View → Hide Gradient Annotator** hides the bar while you work with the Gradient Tool.
@@ -249,7 +249,7 @@ A gradient mesh shades a shape smoothly between color points. Each mesh point ha
 2. Choose **Object → Create Gradient Mesh…**.
 3. Set the options and click **OK**.
 
-![The Create Gradient Mesh dialog over the selected coral balloon, with Appearance set to center, Cols set to 5, Highlight set to 60 and Rows set to 6](/assets/uploads/vectorcraft/create-gradient-mesh-dialog.webp)
+![The Create Gradient Mesh dialog over the selected coral balloon, with Appearance set to center, Cols set to 5, Highlight set to 60 and Rows set to 6](https://media.craft.wiki/vectorcraft/create-gradient-mesh-dialog-b3262f5e8314.webp)
 
 | Option | What it does |
 |---|---|
@@ -272,7 +272,7 @@ Press U to choose the Mesh Tool.
 
 Shift-click points to select several. Dragging one of them moves them all, and the arrow keys nudge them. Press Escape during a drag to cancel it. With mesh points selected, the opacity you set in the Transparency panel goes to those points, and only the mesh around them becomes transparent. The Direct Selection Tool also selects and moves mesh points.
 
-![A coral-to-yellow moon made as a four-by-four gradient mesh in a violet-to-coral dusk sky above a lit skyline and teal hills, with a mesh point near its top left being dragged by the Mesh Tool, its four handles showing and a readout of dX 22.63 px and dY 27.63 px. In the Swatches panel below Properties, a yellow swatch in the last color group is highlighted, and the point is painted with it](/assets/uploads/vectorcraft/gradient-mesh.webp)
+![A coral-to-yellow moon made as a four-by-four gradient mesh in a violet-to-coral dusk sky above a lit skyline and teal hills, with a mesh point near its top left being dragged by the Mesh Tool, its four handles showing and a readout of dX 22.63 px and dY 27.63 px. In the Swatches panel below Properties, a yellow swatch in the last color group is highlighted, and the point is painted with it](https://media.craft.wiki/vectorcraft/gradient-mesh-7e47867eee25.webp)
 
 ## Make a pattern
 
@@ -290,7 +290,7 @@ Choose **Window → Transparency** (**Ctrl+Shift+F10**, or **Cmd+Shift+F10** on 
 
 When the Appearance panel has a fill or a stroke selected, the opacity and the blend mode apply to that fill or stroke only, and the mask and knockout options are unavailable.
 
-![Three searchlight beams in cyan, magenta and amber cross above a violet skyline and the words Festival of Lights, and they turn lighter where they overlap. The magenta beam is selected, and the Transparency panel shows the Screen blend mode at 75% opacity](/assets/uploads/vectorcraft/blend-modes-screen.webp)
+![Three searchlight beams in cyan, magenta and amber cross above a violet skyline and the words Festival of Lights, and they turn lighter where they overlap. The magenta beam is selected, and the Transparency panel shows the Screen blend mode at 75% opacity](https://media.craft.wiki/vectorcraft/blend-modes-screen-9f3aa1ea9654.webp)
 
 ### Blend modes
 
@@ -325,7 +325,7 @@ An opacity mask uses the brightness of the mask art to set the opacity of the ar
 
 If you select only one object, **Make Mask** gives it an empty mask and starts mask editing, so you can draw the mask. Click the art thumbnail to stop editing the mask.
 
-![A city skyline of violet, magenta, coral and amber buildings fades into a starry night sky toward the top through a gradient opacity mask that runs from black at the top to white at the bottom. The Transparency panel shows Normal at 100%, the skyline and mask thumbnails, a Release button and Clip checked](/assets/uploads/vectorcraft/opacity-mask.webp)
+![A city skyline of violet, magenta, coral and amber buildings fades into a starry night sky toward the top through a gradient opacity mask that runs from black at the top to white at the bottom. The Transparency panel shows Normal at 100%, the skyline and mask thumbnails, a Release button and Clip checked](https://media.craft.wiki/vectorcraft/opacity-mask-b85750d4efb2.webp)
 
 | Control | What it does |
 |---|---|
@@ -363,7 +363,7 @@ Select the art, then choose a command from **Edit → Edit Colors**:
 | **Invert Colors** | Replaces each color with its RGB inverse. |
 | **Saturate…** | Raises or lowers the saturation of the colors by a percentage from −100 to 100. |
 
-![The Recolor Artwork dialog lists the nine current colors of the three selected balloons next to their new colors. The purple and magenta rows are set to two teals, and with Preview on, the balloon on the left shows them](/assets/uploads/vectorcraft/recolor-artwork.webp)
+![The Recolor Artwork dialog lists the nine current colors of the three selected balloons next to their new colors. The purple and magenta rows are set to two teals, and with Preview on, the balloon on the left shows them](https://media.craft.wiki/vectorcraft/recolor-artwork-dfd4cbdbe055.webp)
 
 For overprinting, spot colors, color settings and soft proofing, see [Manage color and proof](/apps/vectorcraft/manage-color-and-proof/).
 

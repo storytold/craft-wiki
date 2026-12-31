@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Set up machines
 summary: Fill in the New virtual machine form, then add an installer and a disk.
-cover: /assets/uploads/boxcraft/new-machine.webp
+cover: https://media.craft.wiki/boxcraft/new-machine-d1550d35875c.webp
 parent: workflows
 ---
 
@@ -22,11 +22,11 @@ Any of these opens **New virtual machine**:
 - **Machine › New…**.
 - **New machine** on the **Get started** page. That page shows when no machine is selected, and **File › Get started** brings it back.
 
-![The Get started page with the buttons New machine, Download an OS, Open appliance, Add existing and Remote host, each with a one-line explanation](/assets/uploads/boxcraft/get-started.webp)
+![The Get started page with the buttons New machine, Download an OS, Open appliance, Add existing and Remote host, each with a one-line explanation](https://media.craft.wiki/boxcraft/get-started-9564d89e5c5f.webp)
 
 ## Fill in the form
 
-![The New virtual machine form with the name Mail server, the guest OS Linux, and the architecture, firmware, machine type, virtual CPU and CPU model choices](/assets/uploads/boxcraft/new-machine.webp)
+![The New virtual machine form with the name Mail server, the guest OS Linux, and the architecture, firmware, machine type, virtual CPU and CPU model choices](https://media.craft.wiki/boxcraft/new-machine-d1550d35875c.webp)
 
 1. Optional: choose **Choose ISO** to pick an installer file you already have, or **Download ISO** to open the catalog. BoxCraft reads the installer and suggests a name, guest OS, processors, memory and disk size. You can also skip this and add the installer later.
 2. Under **Machine**, type a **Name** and pick the **Guest OS**. The guest OS is a label: it picks the icon and a few defaults, and installs nothing. No two machines share a name.

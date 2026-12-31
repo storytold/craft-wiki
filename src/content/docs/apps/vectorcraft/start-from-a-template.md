@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Documents and artboards
 subcategory: Documents
-cover: /assets/uploads/vectorcraft/start-from-a-template-new-untitled.webp
+cover: https://media.craft.wiki/vectorcraft/start-from-a-template-new-untitled-455ade482318.webp
 summary: Save a document as a template and start new documents from it.
 parent: workflows
 ---
@@ -29,7 +29,7 @@ A template is a saved document that you start new work from. Its artboards, laye
 
 VectorCraft does not show an options dialog for either kind of template. The document you saved from keeps its own file, name and unsaved changes.
 
-![The Save As dialog open in the VectorCraft Templates folder, with the file name Postcard set template.vctemplate and the type VectorCraft Template (*.vctemplate). Behind it are the dusk postcards, with a sun over teal hills on the front, Your message here on the back, and the address side below](/assets/uploads/vectorcraft/start-from-a-template-save-dialog.webp)
+![The Save As dialog open in the VectorCraft Templates folder, with the file name Postcard set template.vctemplate and the type VectorCraft Template (*.vctemplate). Behind it are the dusk postcards, with a sun over teal hills on the front, Your message here on the back, and the address side below](https://media.craft.wiki/vectorcraft/start-from-a-template-save-dialog-808c7a52486c.webp)
 
 If you type a name that ends in another format's extension, such as `card.png`, VectorCraft replaces that extension with the template's. A name without an extension gets one.
 
@@ -40,7 +40,7 @@ If you type a name that ends in another format's extension, such as `card.png`, 
 
 The template opens as a new document named Untitled and a number, for example Untitled-1. It has the template's artboards, layers, art, swatches and guides. Because the document has no file yet, **File → Save** asks for a name and a folder.
 
-![A new Untitled-1 tab beside the Postcard set.vectorcraft tab shows the Front, Back and Address postcards with their margin guides and placeholder text. The Layers panel lists Guides, Type, Art and Background, and the Swatches panel below it shows a group of dusk violets, corals, ambers and teals](/assets/uploads/vectorcraft/start-from-a-template-new-untitled.webp)
+![A new Untitled-1 tab beside the Postcard set.vectorcraft tab shows the Front, Back and Address postcards with their margin guides and placeholder text. The Layers panel lists Guides, Type, Art and Background, and the Swatches panel below it shows a group of dusk violets, corals, ambers and teals](https://media.craft.wiki/vectorcraft/start-from-a-template-new-untitled-455ade482318.webp)
 
 The open dialog's **Templates** file type lists `.vctemplate`, `.ait`, `.vectorcraft` and `.drawcraft` files. The other file types list every format VectorCraft opens. **New from Template…** opens any of these files as a new untitled document, an ordinary `.vectorcraft` document included.
 

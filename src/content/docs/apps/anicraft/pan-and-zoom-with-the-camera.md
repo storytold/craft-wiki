@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Layers and camera
 summary: Add a camera, animate pans and zooms, and set layer depth for parallax.
-cover: /assets/uploads/anicraft/camera.webp
+cover: https://media.craft.wiki/anicraft/camera-1776426eb88a.webp
 parent: workflows
 ---
 
@@ -42,7 +42,7 @@ For exact values, use **Properties › Camera**:
 | **Colour effect** | **Brightness**, **Tint** or **Advanced**, applied over the whole view |
 | **Reset** | Puts the camera back to the plain stage: centred, 100 %, no turn and no colour effect |
 
-![The Camera layer is at the top of the timeline with a classic tween. On the stage, an orange camera frame is zoomed in and turned slightly, with a round handle above it. Properties › Camera shows Position, Zoom 131 %, Rotation −4.2°, Colour effect, Preview through camera and Reset](/assets/uploads/anicraft/camera.webp)
+![The Camera layer is at the top of the timeline with a classic tween. On the stage, an orange camera frame is zoomed in and turned slightly, with a round handle above it. Properties › Camera shows Position, Zoom 131 %, Rotation −4.2°, Colour effect, Preview through camera and Reset](https://media.craft.wiki/anicraft/camera-1776426eb88a.webp)
 
 ## Animate the camera
 
@@ -59,7 +59,7 @@ Colour effects tween with the camera. In the **Motion Editor**, the camera's zoo
 
 While you edit, the stage stays in stage space, so your artwork does not jump around as the camera moves. To see the stage as the movie will look, choose **View › Preview Through Camera**. The same switch is in the Camera layer's right-click menu and in **Properties › Camera**.
 
-![Preview through camera is ticked in Properties › Camera. The stage is labelled Camera view and shows the scene zoomed in and tilted, as the movie will show it](/assets/uploads/anicraft/camera-preview.webp)
+![Preview through camera is ticked in Properties › Camera. The stage is labelled Camera view and shows the scene zoomed in and tilted, as the movie will show it](https://media.craft.wiki/anicraft/camera-preview-1c8f7b5e6684.webp)
 
 While you preview, the **Selection** tool still works: click artwork where you see it to select it, and drag it to move it. The drawing tools pause. Turn the preview off to draw.
 
@@ -83,7 +83,7 @@ Deeper layers are drawn behind nearer ones. Layers at the same depth keep their 
 
 To animate a depth, click the diamond beside it in the panel to key it on the current frame. The depth tweens evenly between keys. Click a filled diamond to remove that key.
 
-![The Layer Depth panel is open beside Library and Movie Explorer. It lists the Ball and Star layers with a depth of 0 px, a diamond and an Attach button each, and a handle on a track between Nearer and Farther. Attach is turned on for the Star layer](/assets/uploads/anicraft/layer-depth.webp)
+![The Layer Depth panel is open beside Library and Movie Explorer. It lists the Ball and Star layers with a depth of 0 px, a diamond and an Attach button each, and a handle on a track between Nearer and Farther. Attach is turned on for the Star layer](https://media.craft.wiki/anicraft/layer-depth-32cea2a887dd.webp)
 
 ## Keep a layer fixed to the screen
 

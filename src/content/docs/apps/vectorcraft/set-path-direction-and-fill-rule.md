@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Draw and edit
 subcategory: Paths
-cover: /assets/uploads/vectorcraft/set-path-direction-and-fill-rule-evenodd.webp
+cover: https://media.craft.wiki/vectorcraft/set-path-direction-and-fill-rule-evenodd-52f83e19e46f.webp
 summary: Choose which overlapping areas fill and which become holes.
 parent: workflows
 ---
@@ -34,7 +34,7 @@ The button for the selection's current rule is highlighted. When the selected pa
 
 A path inside a compound path has no fill rule of its own. If you select one with the Direct Selection tool and click a fill rule button, the rule changes for the whole compound path.
 
-![The harbor-lantern document at 200% with the Selection tool active. A navy lighthouse lantern room holds a round amber window made of three nested circles. The compound path is selected, and the Attributes panel docked above the Properties panel shows Use Even-Odd Fill Rule highlighted, so the window draws as an amber outer ring, a violet ring where the sky shows through, and a pale amber center](/assets/uploads/vectorcraft/set-path-direction-and-fill-rule-evenodd.webp)
+![The harbor-lantern document at 200% with the Selection tool active. A navy lighthouse lantern room holds a round amber window made of three nested circles. The compound path is selected, and the Attributes panel docked above the Properties panel shows Use Even-Odd Fill Rule highlighted, so the window draws as an amber outer ring, a violet ring where the sky shows through, and a pale amber center](https://media.craft.wiki/vectorcraft/set-path-direction-and-fill-rule-evenodd-52f83e19e46f.webp)
 
 The row of buttons in the Attributes panel holds these pairs:
 
@@ -59,7 +59,7 @@ The panel highlights **Reverse Path Direction On** when every selected path runs
 
 To flip the direction instead, select the paths and choose **Object → Path → Reverse Path Direction**. Every selected path then runs the other way. In a selected group or compound path, the command reverses each path inside it. The change is one undo step.
 
-![The Attributes panel beside the lighthouse lantern. The middle circle of the amber window is selected, with its anchor points showing. Reverse Path Direction On and Use Non-Zero Winding Fill Rule are highlighted, and the pointer rests on Reverse Path Direction On with its tooltip open. The band between the middle and inner circles shows the violet sky](/assets/uploads/vectorcraft/set-path-direction-and-fill-rule-reverse.webp)
+![The Attributes panel beside the lighthouse lantern. The middle circle of the amber window is selected, with its anchor points showing. Reverse Path Direction On and Use Non-Zero Winding Fill Rule are highlighted, and the pointer rests on Reverse Path Direction On with its tooltip open. The band between the middle and inner circles shows the violet sky](https://media.craft.wiki/vectorcraft/set-path-direction-and-fill-rule-reverse-64b513250824.webp)
 
 Under Even-Odd, reversing a path does not change which areas are filled.
 

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Compositions and layers
 summary: Draw vector shapes, then draw a line on over time or repeat a shape in a row.
-cover: /assets/uploads/effectcraft/shape-layers-trim-paths.webp
+cover: https://media.craft.wiki/effectcraft/shape-layers-trim-paths-6b242f106515.webp
 parent: workflows
 ---
 
@@ -47,7 +47,7 @@ Select several groups and choose **Layer › Group Shapes** (**Ctrl+G**) to put 
 
 Click **Add:** on the **Contents** row to add an item to the layer. A group has a **Contents** list of its own for its path and paint.
 
-![The Add menu open over the Timeline of the Shapes composition. It lists Group (empty), then Rectangle, Ellipse, Polystar and Path, then Fill, Stroke, Gradient Fill and Gradient Stroke, then Front, Bevel, Side and Back colors, then Merge Paths, Offset Paths, Pucker & Bloat, Repeater, Round Corners, Trim Paths, Twist, Wiggle Paths, Wiggle Transform and Zig Zag](/assets/uploads/effectcraft/shape-layers-add-menu.webp)
+![The Add menu open over the Timeline of the Shapes composition. It lists Group (empty), then Rectangle, Ellipse, Polystar and Path, then Fill, Stroke, Gradient Fill and Gradient Stroke, then Front, Bevel, Side and Back colors, then Merge Paths, Offset Paths, Pucker & Bloat, Repeater, Round Corners, Trim Paths, Twist, Wiggle Paths, Wiggle Transform and Zig Zag](https://media.craft.wiki/effectcraft/shape-layers-add-menu-818bc2f9483f.webp)
 
 | Part of the menu | Items |
 | --- | --- |
@@ -72,7 +72,7 @@ Trim Paths shows only part of a path. Animating it makes a line draw itself.
 | **Offset** | Shifts that part along the path, as an angle. |
 | **Trim Multiple Shapes** | **Simultaneously** trims every path at once. **Individually** trims them one after another. |
 
-![The Shapes composition at 0:00:01:12. The Route layer is twirled open to Trim Paths 1, with Start at 0, End animated at 70 between two keyframes, Offset at 0 and Trim Multiple Shapes set to Simultaneously. In the Composition panel the light blue zigzag line is drawn about two thirds of the way along its path, beside an orange star and a row of red dots that fade out](/assets/uploads/effectcraft/shape-layers-trim-paths.webp)
+![The Shapes composition at 0:00:01:12. The Route layer is twirled open to Trim Paths 1, with Start at 0, End animated at 70 between two keyframes, Offset at 0 and Trim Multiple Shapes set to Simultaneously. In the Composition panel the light blue zigzag line is drawn about two thirds of the way along its path, beside an orange star and a row of red dots that fade out](https://media.craft.wiki/effectcraft/shape-layers-trim-paths-6b242f106515.webp)
 
 ## Make a row of copies with Repeater
 

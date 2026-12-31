@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Documents and artboards
 subcategory: Rulers, grids and guides
-cover: /assets/uploads/vectorcraft/lay-out-pages-with-guides-split-grid.webp
+cover: https://media.craft.wiki/vectorcraft/lay-out-pages-with-guides-split-grid-b1ba52f5b083.webp
 summary: Build margin, column and row guides for a page layout.
 parent: workflows
 ---
@@ -23,7 +23,7 @@ To drag guides out of the rulers, see [Use rulers, guides and grids](/apps/vecto
 2. Place the rectangle at the margins. In the **Transform** panel (**Window → Transform**, or **Shift+F8**), set the top-left reference point and type the margin for **X** and **Y**, for example 36 pt.
 3. Choose **View → Guides → Make Guides** (**Ctrl+5**, or **Cmd+5** on macOS). You can also right-click the selected rectangle and choose **Make Guides**.
 
-![The View menu open over a square harbor post at dusk, with Guides highlighted and its submenu showing Hide Guides, Lock Guides, Make Guides, Release Guides and Clear Guides. Make Guides is highlighted with the shortcut Ctrl+5, and a rectangle inset from the artboard's edges is selected on the artwork](/assets/uploads/vectorcraft/lay-out-pages-with-guides-make-guides.webp)
+![The View menu open over a square harbor post at dusk, with Guides highlighted and its submenu showing Hide Guides, Lock Guides, Make Guides, Release Guides and Clear Guides. Make Guides is highlighted with the shortcut Ctrl+5, and a rectangle inset from the artboard's edges is selected on the artwork](https://media.craft.wiki/vectorcraft/lay-out-pages-with-guides-make-guides-05e376943e01.webp)
 
 The rectangle becomes a guide in the guide color, and nothing stays selected. **Make Guides** also converts the paths inside a selected group. It does not convert clipping paths or type. If the selection holds no path that it can convert, no guide is made.
 
@@ -39,7 +39,7 @@ The rectangle becomes a guide in the guide color, and nothing stays selected. **
 6. Click **OK**. The rectangle is replaced by one rectangle for each cell, and the cells are selected.
 7. To keep only the guides, press **Delete**. The cells are deleted and the guides stay.
 
-![Split Into Grid open beside a Night Market poster with two strings of amber lanterns above market stalls and a teal waterfront. The dialog shows 4 rows, 3 columns, 12 pt gutters, and Add Guides and Preview turned on, and the preview shows twelve cells with cyan guides along their edges across the whole canvas](/assets/uploads/vectorcraft/lay-out-pages-with-guides-split-grid.webp)
+![Split Into Grid open beside a Night Market poster with two strings of amber lanterns above market stalls and a teal waterfront. The dialog shows 4 rows, 3 columns, 12 pt gutters, and Add Guides and Preview turned on, and the preview shows twelve cells with cyan guides along their edges across the whole canvas](https://media.craft.wiki/vectorcraft/lay-out-pages-with-guides-split-grid-b1ba52f5b083.webp)
 
 | Option | Default | What it sets |
 |---|---|---|
@@ -95,7 +95,7 @@ For more about layers, see [Organize with layers and symbols](/apps/vectorcraft/
 
 By default, **View → Smart Guides** and **View → Snap to Point** are on and **View → Snap to Grid** is off. With these settings, the edges and the center of the dragged art snap to the guides, and the label **align** shows. If another object's edge lines up with the art at the same time, the art snaps to that object instead. If you turn **View → Smart Guides** off and leave **View → Snap to Point** on, the edges and center no longer snap. The point that you grab snaps to the guide instead. While **View → Snap to Grid** is on, art does not snap to the guides at all. Art still snaps to guides on a locked layer, but not to guides on a hidden layer. While **View → Guides → Lock Guides** is on, art does not snap to the guides. For more about snapping, see [Snap and align with Smart Guides](/apps/vectorcraft/snap-with-smart-guides/).
 
-![The Night Market poster on column and row guides, with the Selection tool dragging a coral GET TICKETS button until its bottom edge snaps to the bottom margin guide, with the label align and a readout of dX 0.00 pt and dY 12.00 pt beside it. The Layers panel shows the locked Guides layer open with eight Horizontal Guide rows and six Vertical Guide rows](/assets/uploads/vectorcraft/lay-out-pages-with-guides-columns.webp)
+![The Night Market poster on column and row guides, with the Selection tool dragging a coral GET TICKETS button until its bottom edge snaps to the bottom margin guide, with the label align and a readout of dX 0.00 pt and dY 12.00 pt beside it. The Layers panel shows the locked Guides layer open with eight Horizontal Guide rows and six Vertical Guide rows](https://media.craft.wiki/vectorcraft/lay-out-pages-with-guides-columns-e973ae222ae2.webp)
 
 ## Change the look of guides
 

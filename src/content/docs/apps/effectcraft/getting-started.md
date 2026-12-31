@@ -42,7 +42,7 @@ To use your own video or images, choose **File › Import › File...** (**Ctrl+
 6. Select both keyframes and press **F9** (**Easy Ease**), so the layer glides in and settles.
 7. Press **Space** to play it. Press it again to stop.
 
-![The Graph Editor under the Timeline, showing an eased curve between two keyframes of the title's text animator, with the Graph Editor's buttons for hold, linear, auto Bezier and Easy Ease along the bottom](/assets/uploads/effectcraft/graph-editor.webp)
+![The Graph Editor under the Timeline, showing an eased curve between two keyframes of the title's text animator, with the Graph Editor's buttons for hold, linear, auto Bezier and Easy Ease along the bottom](https://media.craft.wiki/effectcraft/graph-editor-2c973c9d5d6a.webp)
 
 ## 6. Add an effect
 

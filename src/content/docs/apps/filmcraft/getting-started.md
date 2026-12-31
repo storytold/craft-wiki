@@ -19,7 +19,7 @@ FilmCraft opens on a demo project, so you can look around before importing anyth
 
 The menus (**File**, **Edit**, **Clip**, **Sequence**, **Markers**, **Graphics and Titles**, **View**, **Window** and **Help**) sit next to the tabs. On a Mac they are in the menu bar at the top of the screen.
 
-![The Assembly workspace: the Project panel with clip thumbnails at the top left, Source and Program monitors at the top right, and a timeline with video on V1 and V2, dialogue on A1 and music on A2](/assets/uploads/filmcraft/assembly.webp)
+![The Assembly workspace: the Project panel with clip thumbnails at the top left, Source and Program monitors at the top right, and a timeline with video on V1 and V2, dialogue on A1 and music on A2](https://media.craft.wiki/filmcraft/assembly-7ed482092901.webp)
 
 ## 3. Start a project and import your media
 

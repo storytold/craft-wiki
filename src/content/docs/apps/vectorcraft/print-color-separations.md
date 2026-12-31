@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Print and color management
 subcategory: Print
-cover: /assets/uploads/vectorcraft/print-color-separations-preview-panel.webp
+cover: https://media.craft.wiki/vectorcraft/print-color-separations-preview-panel-984adebf57d3.webp
 summary: Print one page per ink and check each plate before the job goes out.
 parent: workflows
 ---
@@ -33,7 +33,7 @@ You can print an RGB document as separations without converting it. VectorCraft 
 
 When one plate shows, the canvas draws that ink's coverage in shades of gray, and full coverage shows as black. Spot plates appear after the process plates with "(spot)" after their name.
 
-![The Separations Preview panel with Overprint Preview (separations) checked and only the Magenta plate showing its eye. The canvas draws the harbor festival poster in grays: the violet sky prints almost black, the lanterns, sails and water print in lighter grays, and the title, the subtitle and the rounded band at the bottom, black in color, print white because they carry no magenta.](/assets/uploads/vectorcraft/print-color-separations-preview-panel.webp)
+![The Separations Preview panel with Overprint Preview (separations) checked and only the Magenta plate showing its eye. The canvas draws the harbor festival poster in grays: the violet sky prints almost black, the lanterns, sails and water print in lighter grays, and the title, the subtitle and the rounded band at the bottom, black in color, print white because they carry no magenta.](https://media.craft.wiki/vectorcraft/print-color-separations-preview-panel-984adebf57d3.webp)
 
 [Manage color and proof for print](/apps/vectorcraft/manage-color-and-proof/) covers Separations Preview, overprinting and soft proofing in more detail.
 
@@ -54,7 +54,7 @@ When one plate shows, the canvas draws that ink's coverage in shades of gray, an
 | **Image** | Prints the page as it is, or as a film negative with the page inverted | Positive, Negative | Positive |
 | **Convert All Spot Colors to Process** | Separates spot colors into the process inks, so no spot plates print. Available in **Separations** mode only | On, off | Off |
 
-![The Print dialog's Output section with PDF File as the printer, Mode set to Separations, Emulsion Up (right reading), Image Positive and Convert All Spot Colors to Process off. Document Ink Options lists Cyan, Magenta, Yellow, Black and Harbor Coral (spot), all checked at 60 lpi with angles of 15°, 75°, 0°, 45° and 45°, and the preview shows page 1 of 5, labeled Artboard 1 · Cyan](/assets/uploads/vectorcraft/print-color-separations-output.webp)
+![The Print dialog's Output section with PDF File as the printer, Mode set to Separations, Emulsion Up (right reading), Image Positive and Convert All Spot Colors to Process off. Document Ink Options lists Cyan, Magenta, Yellow, Black and Harbor Coral (spot), all checked at 60 lpi with angles of 15°, 75°, 0°, 45° and 45°, and the preview shows page 1 of 5, labeled Artboard 1 · Cyan](https://media.craft.wiki/vectorcraft/print-color-separations-output-eacb7dd4fa0b.webp)
 
 ## Choose which inks print
 
@@ -76,7 +76,7 @@ VectorCraft prints one page for each ink that prints, on each artboard. A one-ar
 
 The output device applies its own halftone screens. The note under the list reads "Frequencies and angles are the output device's to apply." When you change an ink's frequency or angle, **Summary** shows the warning "ink frequencies and angles are not written as halftone screens yet: the output device's screens apply".
 
-![The Output section of the Print dialog with Yellow cleared in Document Ink Options and the Black angle field selected for editing at 45°. The preview under the section list shows page 2 of 4, labeled Artboard 1 · Magenta](/assets/uploads/vectorcraft/print-color-separations-inks.webp)
+![The Output section of the Print dialog with Yellow cleared in Document Ink Options and the Black angle field selected for editing at 45°. The preview under the section list shows page 2 of 4, labeled Artboard 1 · Magenta](https://media.craft.wiki/vectorcraft/print-color-separations-inks-b676070e9236.webp)
 
 ## Use a press profile for separations
 

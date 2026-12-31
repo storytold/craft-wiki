@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: View and navigate
 subcategory: Screen modes and windows
-cover: /assets/uploads/vectorcraft/switch-outline-and-preview-modes-outline.webp
+cover: https://media.craft.wiki/vectorcraft/switch-outline-and-preview-modes-outline-6259abb8351a.webp
 summary: Show the artwork as outlines, as pixels or in full color.
 parent: workflows
 ---
@@ -23,7 +23,7 @@ Outline draws every path as a thin black line, without fills, strokes or raster 
 2. Work as usual. In Outline, a click selects a path on its outline. A click inside a shape does not select it. A click on the outline of a path behind a placed image selects that path, and a click on the image's frame selects the image.
 3. To go back, choose **View → Preview** (**Ctrl+Y**, or **Cmd+Y** on macOS). The same menu item reads **Outline** in Preview and **Preview** in Outline.
 
-![The mountain lake scene in Outline. Every path is a thin black line on a white canvas, the near mountain range is selected with its red anchor points and bounding box, the placed photo shows as an empty box in the lower-left corner, and the tab reads mountain-lake.vectorcraft @ 93.5 % (RGB/Outline)](/assets/uploads/vectorcraft/switch-outline-and-preview-modes-outline.webp)
+![The mountain lake scene in Outline. Every path is a thin black line on a white canvas, the near mountain range is selected with its red anchor points and bounding box, the placed photo shows as an empty box in the lower-left corner, and the tab reads mountain-lake.vectorcraft @ 93.5 % (RGB/Outline)](https://media.craft.wiki/vectorcraft/switch-outline-and-preview-modes-outline-6259abb8351a.webp)
 
 In Outline, a placed image shows as a box. A symbol instance shows the outlines of its art, type shows the outline of every character, and a gradient mesh shows its mesh lines. A template layer stays in Preview.
 
@@ -37,7 +37,7 @@ You can put single layers in Outline while the rest of the view stays in Preview
 2. Ctrl-click (Cmd-click on macOS) the eye of a layer. The layer's art draws as outlines, and its eye turns into a hollow eye with a ring around it.
 3. Ctrl-click (Cmd-click on macOS) the eye again to put the layer back in Preview.
 
-![The mountain lake scene in Preview with the Layers panel open. The Mountains layer shows a hollow eye, and its two mountain ranges and the pines draw as black outlines over the violet to coral sky, while the Sky, Lake and Moon layers draw in full color](/assets/uploads/vectorcraft/switch-outline-and-preview-modes-layer-outline.webp)
+![The mountain lake scene in Preview with the Layers panel open. The Mountains layer shows a hollow eye, and its two mountain ranges and the pines draw as black outlines over the violet to coral sky, while the Sky, Lake and Moon layers draw in full color](https://media.craft.wiki/vectorcraft/switch-outline-and-preview-modes-layer-outline-7b1430bbff54.webp)
 
 To work on one layer in color with the others as outlines, Ctrl+Alt-click (Cmd+Option-click on macOS) that layer's eye. This runs **Outline Others**: every other top-level layer goes to Outline, and the layer you clicked goes to Preview. Do the same again while all the other layers are in Outline to run **Preview All Layers**, which puts every layer and sublayer back in Preview. Each of these is one undo step.
 
@@ -63,7 +63,7 @@ Pixel Preview shows the artwork as it will look when it is written to pixels, fo
 2. Zoom in until each pixel shows as a square. At 600% and above, a line marks the edge of every pixel.
 3. Choose **View → Pixel Preview** again to turn it off.
 
-![The edge of the amber moon at 800% with Pixel Preview on. The round edge and the violet glow around it draw as steps of square pixels, a thin grid marks every pixel over the sky, and the status bar shows 800%](/assets/uploads/vectorcraft/switch-outline-and-preview-modes-pixel-preview.webp)
+![The edge of the amber moon at 800% with Pixel Preview on. The round edge and the violet glow around it draw as steps of square pixels, a thin grid marks every pixel over the sky, and the status bar shows 800%](https://media.craft.wiki/vectorcraft/switch-outline-and-preview-modes-pixel-preview-52db73cd07c4.webp)
 
 Pixel Preview applies to every open document and every view. While it is on, Smart Guides do not snap or highlight objects.
 

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Export
 subcategory: Export
-cover: /assets/uploads/vectorcraft/manage-pdf-presets-dialog.webp
+cover: https://media.craft.wiki/vectorcraft/manage-pdf-presets-dialog-ad727848e626.webp
 summary: Make, edit and share the presets that Save PDF uses.
 parent: workflows
 ---
@@ -19,7 +19,7 @@ This page covers **Edit → PDF Presets…**: reading the built-in presets, maki
 2. Click a preset in the **Presets** list to see its description and how its settings differ from VectorCraft Default.
 3. Press **Close** when you are done.
 
-![The PDF Presets dialog over the Harbor Lights poster, with the saved preset Harbor Print Shop selected below the seven bracketed built-in presets. Its description and Differences from VectorCraft Default list appear beside the list, and the New…, Edit…, Delete, Import… and Export… buttons are below it](/assets/uploads/vectorcraft/manage-pdf-presets-dialog.webp)
+![The PDF Presets dialog over the Harbor Lights poster, with the saved preset Harbor Print Shop selected below the seven bracketed built-in presets. Its description and Differences from VectorCraft Default list appear beside the list, and the New…, Edit…, Delete, Import… and Export… buttons are below it](https://media.craft.wiki/vectorcraft/manage-pdf-presets-dialog-ad727848e626.webp)
 
 The list shows the built-in presets first, each name in brackets, and then the presets you saved. VectorCraft has seven built-in presets:
 
@@ -45,7 +45,7 @@ When you select a preset, the dialog shows these details beside the list:
 
 Built-in presets cannot be changed. With a built-in preset selected, **Edit…** and **Delete** are dimmed, and the dialog shows the note "Built-in presets are read-only: New… starts an editable copy."
 
-![The PDF Presets dialog over the Harbor Lights poster, with [PDF/X-4:2010] selected and Edit… and Delete dimmed under the list. Beside the list, the Differences from VectorCraft Default list starts with Compatibility 1.6, Preserve Editing Off and Standard pdfX4, and a gray note below it says built-in presets are read-only](/assets/uploads/vectorcraft/manage-pdf-presets-builtin-note.webp)
+![The PDF Presets dialog over the Harbor Lights poster, with [PDF/X-4:2010] selected and Edit… and Delete dimmed under the list. Beside the list, the Differences from VectorCraft Default list starts with Compatibility 1.6, Preserve Editing Off and Standard pdfX4, and a gray note below it says built-in presets are read-only](https://media.craft.wiki/vectorcraft/manage-pdf-presets-builtin-note-5723ba0e7aed.webp)
 
 ## Make a new preset from an existing one
 
@@ -57,7 +57,7 @@ Built-in presets cannot be changed. With a built-in preset selected, **Edit…**
 6. Click **Summary** to check what you changed.
 7. Press **Save Preset**. VectorCraft saves the preset and returns to the PDF Presets dialog with the new preset selected.
 
-![The New PDF Preset dialog over the Harbor Lights poster, with Harbor Print Shop in Preset name and the Compression section open. Color and grayscale images are set to Bicubic at 300 ppi with ZIP compression, and monochrome images to 1200 ppi with CCITT Group 4](/assets/uploads/vectorcraft/manage-pdf-presets-new.webp)
+![The New PDF Preset dialog over the Harbor Lights poster, with Harbor Print Shop in Preset name and the Compression section open. Color and grayscale images are set to Bicubic at 300 ppi with ZIP compression, and monochrome images to 1200 ppi with CCITT Group 4](https://media.craft.wiki/vectorcraft/manage-pdf-presets-new-777697ea0b0f.webp)
 
 Each preset needs its own name. When you type a name that another preset already uses, with any mix of capital and small letters, the dialog stays open and the status bar reports that a preset with that name exists. The editor has no artboard choice: a preset does not store which artboards to save.
 

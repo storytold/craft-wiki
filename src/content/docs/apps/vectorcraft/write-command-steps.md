@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Automate
 subcategory: Automation
-cover: /assets/uploads/vectorcraft/write-command-steps-price-tags.webp
+cover: https://media.craft.wiki/vectorcraft/write-command-steps-price-tags-60f1581a5404.webp
 summary: Build artwork from a file of commands that vectorcraft-cli runs in order.
 parent: workflows
 ---
@@ -15,7 +15,7 @@ This guide shows you how to write a steps file, a list of VectorCraft commands t
 
 The four price tags in the following image were drawn, named and saved by one steps file. The file has 89 steps. Each tag, its hole, its label and its price got its name from a step that referred back to the step that drew it.
 
-![Four coral and amber price tags hang from a string over a navy to violet backdrop, and the second tag, PEARS at $2.75, is selected. The Layers panel lists the objects by the names the steps gave them, such as Price 4, Tag 1 and Backdrop.](/assets/uploads/vectorcraft/write-command-steps-price-tags.webp)
+![Four coral and amber price tags hang from a string over a navy to violet backdrop, and the second tag, PEARS at $2.75, is selected. The Layers panel lists the objects by the names the steps gave them, such as Price 4, Tag 1 and Backdrop.](https://media.craft.wiki/vectorcraft/write-command-steps-price-tags-60f1581a5404.webp)
 
 ## Find a command and its settings
 
@@ -24,7 +24,7 @@ Every step names a command by its id, such as `shape.rectangle`, and gives the c
 1. In VectorCraft, choose **Help → Search Commands…**, or press **Ctrl+Shift+/** (**Cmd+Shift+/** on macOS).
 2. Type a word from the command's name, for example `rectangle`. Each result shows the command's menu path, when it has one, and its label. A label can belong to more than one command: in VectorCraft 0.24.1, `shape.rectangle` and `addon.shapes.rectangle` are both labeled Rectangle, so the list shows Rectangle twice.
 
-   ![Search Commands open over the price tags with "rectangle" typed in. The results are Rectangle, which is highlighted, Set Slice Rectangle, Rectangle Cut, Rectangle, Rectangle Tool with its shortcut M, Rounded Rectangle Tool and Rectangle Cut Tool.](/assets/uploads/vectorcraft/write-command-steps-search-commands.webp)
+   ![Search Commands open over the price tags with "rectangle" typed in. The results are Rectangle, which is highlighted, Set Slice Rectangle, Rectangle Cut, Rectangle, Rectangle Tool with its shortcut M, Rounded Rectangle Tool and Rectangle Cut Tool.](https://media.craft.wiki/vectorcraft/write-command-steps-search-commands-eba36ed7a3f9.webp)
 
 3. Press Escape to close the box without running anything.
 4. In a terminal, run `vectorcraft-cli commands` and save the output, which is the full command catalog as JSON:

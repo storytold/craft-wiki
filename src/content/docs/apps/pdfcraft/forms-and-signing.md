@@ -11,7 +11,7 @@ When a PDF has form fields, a bar above the page says how many it has. Click **H
 
 The **Fields** panel on the right lists every field and what's in it. **Edit › Clear form** empties them all.
 
-![A form open in PdfCraft with its fields highlighted in blue: text boxes for a name, email, date and amount, checkboxes, radio buttons, a list and a signature box. The Fields panel on the right lists each field with its value](/assets/uploads/pdfcraft/forms.webp)
+![A form open in PdfCraft with its fields highlighted in blue: text boxes for a name, email, date and amount, checkboxes, radio buttons, a list and a signature box. The Fields panel on the right lists each field with its value](https://media.craft.wiki/pdfcraft/forms-fe35068802f8.webp)
 
 ## Fill and sign a form that has no fields
 

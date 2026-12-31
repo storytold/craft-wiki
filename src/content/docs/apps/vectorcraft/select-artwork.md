@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Select and transform
 subcategory: Selecting
-cover: /assets/uploads/vectorcraft/group-selection.webp
+cover: https://media.craft.wiki/vectorcraft/group-selection-f42110ddb8c1.webp
 summary: Select inside groups, by color or with a lasso, and save selections for later.
 parent: workflows
 ---
@@ -22,7 +22,7 @@ The Group Selection tool selects an object inside a group without ungrouping it,
 3. Click the same object again. The group that holds it is added to the selection.
 4. Keep clicking to add the next group up each time.
 
-![The night market scene at 150% zoom with the Group Selection tool chosen. After two clicks on the middle amber lantern, every part of the lantern's group, from the string to the tassel, shows cyan outlines and anchor points. The Properties panel reads 2 Objects](/assets/uploads/vectorcraft/group-selection.webp)
+![The night market scene at 150% zoom with the Group Selection tool chosen. After two clicks on the middle amber lantern, every part of the lantern's group, from the string to the tassel, shows cyan outlines and anchor points. The Properties panel reads 2 Objects](https://media.craft.wiki/vectorcraft/group-selection-f42110ddb8c1.webp)
 
 Shift-click a selected object to deselect it.
 
@@ -42,7 +42,7 @@ The Lasso tool selects the anchor points inside a freehand loop that you draw. I
 
 The Lasso also picks the gradient mesh points inside the loop and selects the meshes they belong to. To add anchor points to the selection, hold Shift as you drag. To remove them, hold **Alt** (**Option** on macOS). Press Esc during the drag to cancel the loop. A click or a very short drag without Shift or Alt deselects everything. The Lasso does not select anchor points on hidden or locked objects.
 
-![The lantern string of the night market at 300% zoom, where the string's anchor points at the two left lanterns are selected and drawn as solid yellow squares with their direction handles. A dashed Lasso loop runs most of the way around the anchor point at the right lantern, which is not selected yet](/assets/uploads/vectorcraft/lasso-select.webp)
+![The lantern string of the night market at 300% zoom, where the string's anchor points at the two left lanterns are selected and drawn as solid yellow squares with their direction handles. A dashed Lasso loop runs most of the way around the anchor point at the right lantern, which is not selected yet](https://media.craft.wiki/vectorcraft/lasso-select-1fd7f43a1431.webp)
 
 :::tip
 To make anchor points larger, open **Edit → Preferences…** on Windows and Linux, or **VectorCraft → Settings → Selection & Anchor Display…** on macOS. On the Selection & Anchor Display page, raise **Size** under Anchor Points, Handle, and Bounding Box Display. Size runs from 1 to 7, and the default is 3. Selected anchor points are drawn in their layer's color. To change that color, double-click the layer's thumbnail in the Layers panel to open **Layer Options**, as described in [Set layer options](/apps/vectorcraft/organize-with-layers-and-symbols/#set-layer-options).
@@ -58,7 +58,7 @@ The Magic Wand tool selects every object that looks like the one you click: by d
 
 Every visible, unlocked object that matches on all the attributes you turned on is selected, including objects inside groups. Hold Shift as you click to add the matches to the selection, or **Alt** (**Option** on macOS) to remove them. Click an empty part of the canvas without Shift or Alt to deselect everything.
 
-![The night market scene at 110% zoom with eight lanterns on a string, where the Magic Wand tool has selected the bodies of the five amber lanterns, each outlined in dark blue with large dark blue anchor points, and left the three yellow ones unselected. The Magic Wand panel below the Properties panel has Fill Color turned on with a Tolerance of 20, and the Properties panel reads 5 Objects](/assets/uploads/vectorcraft/magic-wand.webp)
+![The night market scene at 110% zoom with eight lanterns on a string, where the Magic Wand tool has selected the bodies of the five amber lanterns, each outlined in dark blue with large dark blue anchor points, and left the three yellow ones unselected. The Magic Wand panel below the Properties panel has Fill Color turned on with a Tolerance of 20, and the Properties panel reads 5 Objects](https://media.craft.wiki/vectorcraft/magic-wand-49f6e79b1a5a.webp)
 
 In the image, Fill Color has a Tolerance of 20. The yellow lanterns are too far from amber to match, so the click on one amber lantern selects only the bodies of the five amber ones.
 
@@ -82,13 +82,13 @@ The Enclosing Lasso tool is a built-in plug-in. Like the Lasso, it draws a freeh
 2. Drag a loop around the objects.
 3. Release the mouse button.
 
-![The night market scene at 150% zoom with the Enclosing Lasso tool chosen. One amber lantern is selected, each of its parts outlined in cyan, and a second loop drawn with Shift held runs most of the way around the next amber lantern, from the string to the tassel. The Properties panel reads 8 Objects](/assets/uploads/vectorcraft/enclosing-lasso.webp)
+![The night market scene at 150% zoom with the Enclosing Lasso tool chosen. One amber lantern is selected, each of its parts outlined in cyan, and a second loop drawn with Shift held runs most of the way around the next amber lantern, from the string to the tassel. The Properties panel reads 8 Objects](https://media.craft.wiki/vectorcraft/enclosing-lasso-58407b89328a.webp)
 
 The tool measures each path without its stroke width or effects. Inside a group, it selects each fully enclosed object on its own. A compound path counts as one object. Hold Shift to add to the selection, or **Alt** (**Option** on macOS) to deselect the selected objects inside the loop. Press Esc during the drag to cancel.
 
 ## Use the Select menu
 
-![The Select menu open over the night market scene, listing All, All on Active Artboard, Deselect, Reselect, Inverse, Next Object Above and Next Object Below with their shortcuts, then Same, Object, Start Global Edit, Save Selection, Update Selection and Edit Selection, and the saved selections Lanterns and Amber Lanterns at the bottom](/assets/uploads/vectorcraft/select-menu.webp)
+![The Select menu open over the night market scene, listing All, All on Active Artboard, Deselect, Reselect, Inverse, Next Object Above and Next Object Below with their shortcuts, then Same, Object, Start Global Edit, Save Selection, Update Selection and Edit Selection, and the saved selections Lanterns and Amber Lanterns at the bottom](https://media.craft.wiki/vectorcraft/select-menu-fe60afc39409.webp)
 
 | Command | Windows and Linux | macOS | What it does |
 |---|---|---|---|
@@ -106,7 +106,7 @@ Next Object Above and Next Object Below pass over hidden and locked objects. The
 
 The **Select → Object** submenu selects every object of one kind in the document. Hidden and locked objects are left out.
 
-![The night market scene with the Select menu open and its Object submenu showing All on Same Layers, Direction Handles, Brush Strokes, Bristle Brush Strokes, Clipping Masks, Slices, Stray Points, Open Paths, All Text Objects, Point Text Objects and Area Text Objects](/assets/uploads/vectorcraft/select-object-menu.webp)
+![The night market scene with the Select menu open and its Object submenu showing All on Same Layers, Direction Handles, Brush Strokes, Bristle Brush Strokes, Clipping Masks, Slices, Stray Points, Open Paths, All Text Objects, Point Text Objects and Area Text Objects](https://media.craft.wiki/vectorcraft/select-object-menu-a9fa883cadcb.webp)
 
 | Command | Selects |
 |---|---|
@@ -146,7 +146,7 @@ Global Edit finds the objects that have the same shape as the selected object, w
 3. Edit the selected object. Each match changes in proportion to its own size, so halving the height of a 100 pt object halves a 20 pt match to 10 pt.
 4. To finish, choose **Select → Stop Global Edit** or press Esc.
 
-![The night market scene at 150% zoom during Global Edit. The yellow body of one lantern is being dragged taller by its bottom handle to a height of 110 px, the bodies of the other lanterns stretch with it inside thin cyan outlines, and the Properties panel shows Stop Global Edit](/assets/uploads/vectorcraft/global-edit.webp)
+![The night market scene at 150% zoom during Global Edit. The yellow body of one lantern is being dragged taller by its bottom handle to a height of 110 px, the bodies of the other lanterns stretch with it inside thin cyan outlines, and the Properties panel shows Stop Global Edit](https://media.craft.wiki/vectorcraft/global-edit-30ddd564a6f9.webp)
 
 To leave one of the highlighted objects out, Shift-click it with the Selection tool. Hidden and locked matches are not changed. Global Edit includes at most 10,000 objects.
 
@@ -154,7 +154,7 @@ For a group, Global Edit finds the groups that hold the same kinds of objects in
 
 The Global Edit Options narrow the search. Open them with the arrow beside **Start Global Edit** in the Quick Actions section of the Properties panel, or on the Control bar.
 
-![The Quick Actions section of the Properties panel with the Global Edit Options open below Start Global Edit. Appearance and Size are off, All Artboards and Include Objects On Canvas are on, and the Results line reads 8](/assets/uploads/vectorcraft/global-edit-options.webp)
+![The Quick Actions section of the Properties panel with the Global Edit Options open below Start Global Edit. Appearance and Size are off, All Artboards and Include Objects On Canvas are on, and the Results line reads 8](https://media.craft.wiki/vectorcraft/global-edit-options-9aa9353ffc42.webp)
 
 | Option | Default | What it does |
 |---|---|---|
@@ -173,14 +173,14 @@ A saved selection stores a set of objects under a name, so you can select them a
 2. Choose **Select → Save Selection…**.
 3. Type a name and click **OK**. If you leave the suggested name, it is Selection 1, Selection 2 and so on.
 
-![The Save Selection dialog with Lanterns typed in the Name field and the Cancel and OK buttons, over the night market scene with the lanterns selected](/assets/uploads/vectorcraft/saved-selection.webp)
+![The Save Selection dialog with Lanterns typed in the Name field and the Cancel and OK buttons, over the night market scene with the lanterns selected](https://media.craft.wiki/vectorcraft/saved-selection-077b9bc231c3.webp)
 
 The saved selections are listed by name at the bottom of the **Select** menu. Choose one to select its objects again. Objects that were deleted, hidden or locked since are left out.
 
 - To change what a saved selection holds, first choose it from the **Select** menu, change the selection, then choose **Select → Update Selection**.
 - To rename or delete saved selections, choose **Select → Edit Selection…**, pick a selection in the list, then change its **Name** or click **Delete**. Click **OK** to apply all the changes as one undo step.
 
-![The Edit Selection dialog over the night market scene. The Saved Selections list holds Lanterns and Amber Lantern Bodies, the second one is picked, and its Name field reads Amber Lantern Bodies above the Delete button](/assets/uploads/vectorcraft/edit-selection.webp)
+![The Edit Selection dialog over the night market scene. The Saved Selections list holds Lanterns and Amber Lantern Bodies, the second one is picked, and its Name field reads Amber Lantern Bodies above the Delete button](https://media.craft.wiki/vectorcraft/edit-selection-88cc05078a7c.webp)
 
 A document keeps up to 25 saved selections, with names up to 255 characters. Saving under a name that already exists replaces that saved selection. The Layers panel menu has the same commands under Save Selection.
 
@@ -197,7 +197,7 @@ The Select by Artboards plug-in selects the objects on, inside or outside the ar
 3. In **Select**, choose how the objects relate to the chosen artboards.
 4. Click **OK**.
 
-![The Select by Artboards dialog listing the artboards Poster, Flyer, Ticket, Badge and Banner with their sizes in pixels. Poster, Flyer and Badge are chosen, the line beside Select All and None reads Chosen: 3 of 5, and Select is set to Fully Inside. Below the dialog, the five artboards, labeled 01 - Poster to 05 - Banner, each show a dusk scene with lanterns and a setting sun](/assets/uploads/vectorcraft/select-by-artboards.webp)
+![The Select by Artboards dialog listing the artboards Poster, Flyer, Ticket, Badge and Banner with their sizes in pixels. Poster, Flyer and Badge are chosen, the line beside Select All and None reads Chosen: 3 of 5, and Select is set to Fully Inside. Below the dialog, the five artboards, labeled 01 - Poster to 05 - Banner, each show a dusk scene with lanterns and a setting sun](https://media.craft.wiki/vectorcraft/select-by-artboards-5589e06375d0.webp)
 
 | Select | Selects the objects that |
 |---|---|

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Pages and layout
 summary: Put page numbers and running footers on a parent page, and apply it to pages.
-cover: /assets/uploads/designcraft/parent-page.webp
+cover: https://media.craft.wiki/designcraft/parent-page-500b895ef3bc.webp
 parent: workflows
 ---
 
@@ -26,7 +26,7 @@ In a document with **Facing Pages** on, a parent is a spread with a left page an
 2. Draw on the parent as you would on any page. Everything you put here shows on each page that uses the parent.
 3. To go back to your document, double-click a page thumbnail in the **Pages** panel.
 
-![The A-Parent spread on the canvas with empty two-column guides on both pages. A selected text frame under the left page reads A, Harbor Lines, and a frame under the right page reads Spring issue, A. In the Pages panel A-Parent is highlighted, and the page box in the status bar says A-Parent](/assets/uploads/designcraft/parent-page.webp)
+![The A-Parent spread on the canvas with empty two-column guides on both pages. A selected text frame under the left page reads A, Harbor Lines, and a frame under the right page reads Spring issue, A. In the Pages panel A-Parent is highlighted, and the page box in the status bar says A-Parent](https://media.craft.wiki/designcraft/parent-page-500b895ef3bc.webp)
 
 ## Add page numbers
 
@@ -53,7 +53,7 @@ Use a second parent when some pages need a different frame, such as a chapter op
 
 For a quick start, click **New Parent** in the **Pages** panel. It adds an empty parent with the next free prefix, such as **B-Parent**, without a dialog.
 
-![The New Parent dialog over the A-Parent spread. It has Prefix B, Name Parent, Based on Parent set to None, Number of Pages 2, and Page Size Letter at 51p0 by 66p0 with a portrait orientation](/assets/uploads/designcraft/new-parent.webp)
+![The New Parent dialog over the A-Parent spread. It has Prefix B, Name Parent, Based on Parent set to None, Number of Pages 2, and Page Size Letter at 51p0 by 66p0 with a portrait orientation](https://media.craft.wiki/designcraft/new-parent-1c653aa4f3d4.webp)
 
 | Field | What it sets |
 | --- | --- |

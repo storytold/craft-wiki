@@ -7,7 +7,7 @@ type: guide
 category: Print and color management
 subcategory: Print
 parent: workflows
-cover: /assets/uploads/vectorcraft/print-tiling.webp
+cover: https://media.craft.wiki/vectorcraft/print-tiling-c596046d7834.webp
 summary: Print a poster or a sign across several sheets of paper.
 ---
 
@@ -49,7 +49,7 @@ At a **Scale** of `100%`, each inch of the artboard prints as an inch on paper. 
 
 With **Unprintable margin** set to zero, both modes make the same tiles. **Fit to Page** shrinks the whole artboard onto one sheet instead.
 
-![A 30 by 20 inch night market banner with View → Show Print Tiling on, split into nine landscape letter sheets in three rows of three. Each sheet shows the paper edge as a solid line, its printable area as a dashed line inside it and its number in the top-left corner, and neighboring sheets overlap.](/assets/uploads/vectorcraft/print-tiling.webp)
+![A 30 by 20 inch night market banner with View → Show Print Tiling on, split into nine landscape letter sheets in three rows of three. Each sheet shows the paper edge as a solid line, its printable area as a dashed line inside it and its number in the top-left corner, and neighboring sheets overlap.](https://media.craft.wiki/vectorcraft/print-tiling-c596046d7834.webp)
 
 ## Tiling options
 
@@ -65,7 +65,7 @@ The tiling options are in the **General** section of the Print dialog, under **O
 
 **Overlap** and **Unprintable margin** show lengths in the document's units. You can type another unit, for example `10 mm`, and VectorCraft converts it. One artboard can print on at most 1,000 tiles, and one job on at most 2,000 pages.
 
-![The Print dialog on its General section with PDF File as the printer, Size set to Letter with a Width of 8.5 in and Height of 11 in, Scaling set to Tile Imageable Areas, Scale 100% in both boxes and Overlap 0.3937 in. Placement is grayed out, and the preview shows tile 5 of 12 of a mountain sunrise poster, with arrows on each side of the page count](/assets/uploads/vectorcraft/poster-print-general.webp)
+![The Print dialog on its General section with PDF File as the printer, Size set to Letter with a Width of 8.5 in and Height of 11 in, Scaling set to Tile Imageable Areas, Scale 100% in both boxes and Overlap 0.3937 in. Placement is grayed out, and the preview shows tile 5 of 12 of a mountain sunrise poster, with arrows on each side of the page count](https://media.craft.wiki/vectorcraft/poster-print-general-5ebd5f8a98c8.webp)
 
 ## See the tiles on the canvas
 
@@ -77,7 +77,7 @@ The tiling options are in the **General** section of the Print dialog, under **O
 4. Release the mouse button to place the grid. To cancel the drag, press **Esc** before you release.
 5. To put the grid back at the top-left corner of the artboard, outside any bleed and marks, double-click on the canvas with the tool, or double-click the tool's button in the toolbar.
 
-![A 24 by 36 inch mountain sunrise poster at 32% zoom, with letter-size sheet outlines over it in three columns and four rows and tiles 1 to 12 numbered in their top-left corners. The Print Tiling Tool is part way through a drag that moves the grid up and to the left, with a readout of dX -0.50 in and dY -0.75 in at the first sheet's corner](/assets/uploads/vectorcraft/poster-tiling-tool.webp)
+![A 24 by 36 inch mountain sunrise poster at 32% zoom, with letter-size sheet outlines over it in three columns and four rows and tiles 1 to 12 numbered in their top-left corners. The Print Tiling Tool is part way through a drag that moves the grid up and to the left, with a readout of dX -0.50 in and dY -0.75 in at the first sheet's corner](https://media.craft.wiki/vectorcraft/poster-tiling-tool-5c0edf58cc95.webp)
 
 The grid position is saved with the print settings. While **Scaling** is a tile mode, **Placement** in the Print dialog is grayed out. After the tool places the sheets, the **General** section shows the note "The Print Tiling tool placed the pages." with a **Reset** button. **Reset** puts the grid back at the top-left corner of the artboard, outside any bleed and marks. When **Scaling** is not a tile mode, **Reset** also makes **Placement** available again.
 

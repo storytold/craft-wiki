@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Print and color management
 subcategory: Color management
-cover: /assets/uploads/vectorcraft/color-settings-intent.webp
+cover: https://media.craft.wiki/vectorcraft/color-settings-intent-a35d9a668c7f.webp
 summary: Choose color settings, soft-proof on screen and check separations before printing.
 parent: workflows
 ---
@@ -23,7 +23,7 @@ The color settings choose the RGB and CMYK working spaces that VectorCraft conve
 4. Under **Intent**, pick how colors convert between spaces: **Perceptual**, **Relative Colorimetric**, **Saturation** or **Absolute Colorimetric**.
 5. Leave **Use Black Point Compensation** on, or turn it off.
 
-![The Separations Preview panel beside the harbor festival poster, with the Intent list open under Color Settings. The list shows Perceptual, Relative Colorimetric, Saturation and Absolute Colorimetric, with Relative Colorimetric highlighted. RGB is set to sRGB IEC61966-2.1 and CMYK to VectorCraft Generic CMYK (SWOP-like)](/assets/uploads/vectorcraft/color-settings-intent.webp)
+![The Separations Preview panel beside the harbor festival poster, with the Intent list open under Color Settings. The list shows Perceptual, Relative Colorimetric, Saturation and Absolute Colorimetric, with Relative Colorimetric highlighted. RGB is set to sRGB IEC61966-2.1 and CMYK to VectorCraft Generic CMYK (SWOP-like)](https://media.craft.wiki/vectorcraft/color-settings-intent-a35d9a668c7f.webp)
 
 | Setting | Built-in choices | Default |
 |---|---|---|
@@ -36,14 +36,14 @@ To use the profile your print shop sends, press **Load Profile…** and pick the
 
 To check whether the colors in a document can be printed, press **Gamut Check**. It checks the selected objects, or the whole document when nothing is selected. The status bar shows how many colors are out of the CMYK gamut, or "All colors are within the CMYK gamut."
 
-![The lantern group selected on the harbor festival poster after a gamut check. The status bar reads "All colors are within the CMYK gamut", and the Separations Preview panel shows the Gamut Check button under Color Settings](/assets/uploads/vectorcraft/gamut-check-status.webp)
+![The lantern group selected on the harbor festival poster after a gamut check. The status bar reads "All colors are within the CMYK gamut", and the Separations Preview panel shows the Gamut Check button under Color Settings](https://media.craft.wiki/vectorcraft/gamut-check-status-d0219034e85e.webp)
 
 ### Assign a profile to one document
 
 1. Open the document and choose **Edit → Assign Profile…**. The Separations Preview panel opens.
 2. In the **Color Settings** section, pick a CMYK profile under **Assign**. **Working CMYK (don't tag)** removes the tag.
 
-![The Assign list open at the bottom of the Color Settings section, showing Working CMYK (don't tag), VectorCraft Generic CMYK (SWOP-like) and Device CMYK (uncalibrated), next to the harbor festival poster](/assets/uploads/vectorcraft/assign-profile-list.webp)
+![The Assign list open at the bottom of the Color Settings section, showing Working CMYK (don't tag), VectorCraft Generic CMYK (SWOP-like) and Device CMYK (uncalibrated), next to the harbor festival poster](https://media.craft.wiki/vectorcraft/assign-profile-list-d89c3539a51f.webp)
 
 Assigning a profile keeps the color numbers of the art as they are. Only the way the colors display and convert changes. The assigned profile also becomes the CMYK working space.
 
@@ -67,7 +67,7 @@ Proof Colors shows on screen how the art will look on another device or to a vie
 
 **Simulate Paper** is available only for a CMYK target.
 
-![The View menu open with the Proof Setup submenu showing, and Color blindness – Deuteranopia-type checked and highlighted. Behind it, the harbor festival poster shows in the deuteranopia proof, with the coral title turned olive and the purple sky turned blue, and the Separations Preview panel shows the same target with Proof Colors checked](/assets/uploads/vectorcraft/proof-setup.webp)
+![The View menu open with the Proof Setup submenu showing, and Color blindness – Deuteranopia-type checked and highlighted. Behind it, the harbor festival poster shows in the deuteranopia proof, with the coral title turned olive and the purple sky turned blue, and the Separations Preview panel shows the same target with Proof Colors checked](https://media.craft.wiki/vectorcraft/proof-setup-6d535ee7572b.webp)
 
 ## Check how inks overprint
 
@@ -78,7 +78,7 @@ By default, an object knocks out the inks under it, so only its own ink prints t
 3. Choose **Window → Attributes**.
 4. Turn on **Overprint Fill**, **Overprint Stroke** or both.
 
-![The Attributes panel with Overprint Fill checked for the selected HARBOR LIGHTS title. With Overprint Preview on, the coral title mixes with the violet sky behind it, and its letters show dark and faint inside the blue selection box](/assets/uploads/vectorcraft/overprint-fill-attributes.webp)
+![The Attributes panel with Overprint Fill checked for the selected HARBOR LIGHTS title. With Overprint Preview on, the coral title mixes with the violet sky behind it, and its letters show dark and faint inside the blue selection box](https://media.craft.wiki/vectorcraft/overprint-fill-attributes-7e42818d90f9.webp)
 
 ### Overprint black
 
@@ -88,7 +88,7 @@ Overprint Black finds the black fills and strokes in the selection and sets them
 2. Choose **Edit → Edit Colors → Overprint Black…**.
 3. Set the options from the following table and press **OK**.
 
-![The Overprint Black dialog over the harbor festival poster, with Fill and Stroke checked, Percentage at 100, and Include Blacks with CMY, Include Spot Blacks and Remove unchecked](/assets/uploads/vectorcraft/overprint-black-dialog.webp)
+![The Overprint Black dialog over the harbor festival poster, with Fill and Stroke checked, Percentage at 100, and Include Blacks with CMY, Include Spot Blacks and Remove unchecked](https://media.craft.wiki/vectorcraft/overprint-black-dialog-dd29db2ea00d.webp)
 
 | Option | What it does | Default |
 |---|---|---|
@@ -112,7 +112,7 @@ Separations Preview shows the art one ink plate at a time: cyan, magenta, yellow
 
 When only one plate shows, the canvas draws that ink's coverage in shades of gray. Spot plates appear at the end of the list with "(spot)" after their name.
 
-![The Separations Preview panel with Overprint Preview (separations) checked and only the Black and Harbor Coral (spot) plates showing. On the canvas, the harbor festival poster shows its black plate in shades of gray, with the HARBOR LIGHTS title and the FREE ENTRY line in coral from the spot plate](/assets/uploads/vectorcraft/separations-preview.webp)
+![The Separations Preview panel with Overprint Preview (separations) checked and only the Black and Harbor Coral (spot) plates showing. On the canvas, the harbor festival poster shows its black plate in shades of gray, with the HARBOR LIGHTS title and the FREE ENTRY line in coral from the spot plate](https://media.craft.wiki/vectorcraft/separations-preview-5ab90f89acc7.webp)
 
 ## Work with spot colors
 
@@ -123,7 +123,7 @@ A spot color prints with its own premixed ink on its own plate, instead of being
 3. Type a **Swatch Name**. The name becomes the plate name in Separations Preview and in printed separations.
 4. Pick the color and press **OK**.
 
-![The Swatch Options dialog for the Harbor Coral swatch, with Color Type set to Spot Color, Global checked and grayed out, Color Mode CMYK at 0, 65, 52 and 0 percent, and Preview checked. The selected HARBOR LIGHTS title uses the swatch, and the swatch is selected in the Swatches panel](/assets/uploads/vectorcraft/spot-color-swatch-options.webp)
+![The Swatch Options dialog for the Harbor Coral swatch, with Color Type set to Spot Color, Global checked and grayed out, Color Mode CMYK at 0, 65, 52 and 0 percent, and Preview checked. The selected HARBOR LIGHTS title uses the swatch, and the swatch is selected in the Swatches panel](https://media.craft.wiki/vectorcraft/spot-color-swatch-options-edd18d985987.webp)
 
 Ctrl-click (Cmd-click on macOS) **New Swatch** to open the dialog with **Spot Color** already chosen.
 
@@ -134,7 +134,7 @@ Spot colors defined in Lab values can display and separate in two ways. Choose *
 - **Lab Values** shows and prints the color from its Lab definition. PDF files carry the Lab definition as the ink's alternate color. This is the default.
 - **CMYK Equivalents** shows and separates the color through the CMYK working space, as older documents did.
 
-![The Spot Colors dialog with Lab Values chosen under Lab Spot Colors and CMYK Equivalents below it, each with a one-line description](/assets/uploads/vectorcraft/spot-colors-lab-dialog.webp)
+![The Spot Colors dialog with Lab Values chosen under Lab Spot Colors and CMYK Equivalents below it, each with a one-line description](https://media.craft.wiki/vectorcraft/spot-colors-lab-dialog-b8392ebeb1bf.webp)
 
 To print spot colors with the process inks instead of their own plates, go to the Output section of the Print dialog, set **Mode** to Separations and turn on **Convert All Spot Colors to Process**. [Print your artwork](/apps/vectorcraft/print-your-artwork/) covers that section.
 
@@ -151,7 +151,7 @@ Flattening turns the transparent parts of the selection into opaque vector shape
 
 To keep the options for later, press **Save Preset…**, type a **Name** and press **Save**.
 
-![The Flatten Transparency dialog over the harbor festival poster, with the High Resolution preset, the Raster/Vector Balance slider at 100, Line Art and Text Resolution at 1200 ppi, Gradient and Mesh Resolution at 300 ppi, and Clip Complex Regions and Preserve Overprints and Spot Colors checked. The selected lanterns show their green selection outlines and anchor points behind the dialog](/assets/uploads/vectorcraft/flatten-transparency.webp)
+![The Flatten Transparency dialog over the harbor festival poster, with the High Resolution preset, the Raster/Vector Balance slider at 100, Line Art and Text Resolution at 1200 ppi, Gradient and Mesh Resolution at 300 ppi, and Clip Complex Regions and Preserve Overprints and Spot Colors checked. The selected lanterns show their green selection outlines and anchor points behind the dialog](https://media.craft.wiki/vectorcraft/flatten-transparency-143add267961.webp)
 
 | Option | What it does | Range |
 |---|---|---|
@@ -185,7 +185,7 @@ All three presets leave both outline options and **Preserve Alpha Transparency**
 4. Edit the name and options of a saved preset beside the list. Each change is saved as you make it.
 5. Press **Close**.
 
-![The Transparency Flattener Presets dialog with the built-in High Resolution, Medium Resolution and Low Resolution presets in brackets and a saved preset named Harbor Poster Print selected. Beside the list, the preset's name and options can be edited: Raster/Vector Balance 100, Line Art and Text Resolution 1200 ppi, Gradient and Mesh Resolution 300 ppi](/assets/uploads/vectorcraft/flattener-presets-dialog.webp)
+![The Transparency Flattener Presets dialog with the built-in High Resolution, Medium Resolution and Low Resolution presets in brackets and a saved preset named Harbor Poster Print selected. Beside the list, the preset's name and options can be edited: Raster/Vector Balance 100, Line Art and Text Resolution 1200 ppi, Gradient and Mesh Resolution 300 ppi](https://media.craft.wiki/vectorcraft/flattener-presets-dialog-05550852ef20.webp)
 
 The built-in presets cannot be changed.
 
@@ -198,7 +198,7 @@ The Flattener Preview panel shows which parts of the document flattening would c
 3. Set **Overprints** to **Preserve**, **Simulate** or **Discard**, and pick a **Preset**. To change single options, choose **Show Options** from the panel menu.
 4. Press **Refresh** to preview the document as it is now. When the document or the settings change, the panel shows "Changed since the last Refresh."
 
-![The Flattener Preview panel with Transparent Objects chosen in the highlight list, Overprints set to Preserve and the Medium Resolution preset. The gray preview of the harbor festival poster shows the lantern glows in red, and the panel reads "1 object highlighted"](/assets/uploads/vectorcraft/flattener-preview-panel.webp)
+![The Flattener Preview panel with Transparent Objects chosen in the highlight list, Overprints set to Preserve and the Medium Resolution preset. The gray preview of the harbor festival poster shows the lantern glows in red, and the panel reads "1 object highlighted"](https://media.craft.wiki/vectorcraft/flattener-preview-panel-e48a334400fa.webp)
 
 Click the preview to zoom in, Alt-click (Option-click on macOS) to zoom out, drag to pan, and double-click to fit. While a highlight is chosen, the panel shows how many objects or areas it highlights.
 
@@ -222,7 +222,7 @@ Trim marks show the printer where to cut the page.
 
 VectorCraft draws one group of marks for each artboard, or one group around the selection, and you can undo them in one step. The marks are 0.3 pt lines in the [Registration] color, which prints on every plate. Roman marks start 9 pt from the edge and are 18 pt long.
 
-![The top-left corner of the harbor festival poster at 800% zoom with the trim mark group selected. A horizontal and a vertical mark sit in the pasteboard outside the artboard corner, set off from its edges, and the Properties panel shows the group with a 0.3 pt stroke](/assets/uploads/vectorcraft/trim-marks-corner.webp)
+![The top-left corner of the harbor festival poster at 800% zoom with the trim mark group selected. A horizontal and a vertical mark sit in the pasteboard outside the artboard corner, set off from its edges, and the Properties panel shows the group with a 0.3 pt stroke](https://media.craft.wiki/vectorcraft/trim-marks-corner-4bd568ca27b0.webp)
 
 To draw Japanese marks instead, turn on **Use Japanese Crop Marks** in **Edit → Preferences… → General** (**Ctrl+K**) on Windows and Linux, and in **VectorCraft → Settings → General…** (**Cmd+K**) on macOS. Japanese marks add double lines at the trim and bleed edges, and center marks.
 

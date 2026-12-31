@@ -6,14 +6,14 @@ sidebar:
 type: guide
 category: Type
 subcategory: Setting type
-cover: /assets/uploads/vectorcraft/find-and-replace-fonts-dialog.webp
+cover: https://media.craft.wiki/vectorcraft/find-and-replace-fonts-dialog-2f1968e343e8.webp
 summary: List, select and replace the fonts a document uses.
 parent: workflows
 ---
 
 This guide shows how to use **Type → Find Font…** to see every font in a document, select the type set in one font, and change that font to another one, including a font that is not installed, and how to select type by its font from the Select menu.
 
-![The Find Font dialog over the LANTERN STREET night market flyer, with Inter Medium picked among the three fonts in the document. Replace With Font From is set to System, source is typed in the search field, and Source Sans 3 Semibold is picked](/assets/uploads/vectorcraft/find-and-replace-fonts-dialog.webp)
+![The Find Font dialog over the LANTERN STREET night market flyer, with Inter Medium picked among the three fonts in the document. Replace With Font From is set to System, source is typed in the search field, and Source Sans 3 Semibold is picked](https://media.craft.wiki/vectorcraft/find-and-replace-fonts-dialog-2f1968e343e8.webp)
 
 ## See the fonts a document uses
 
@@ -47,7 +47,7 @@ The dialog opens with the first font in the list picked. To close it, press **Do
 
 Find does not select type that is hidden or locked, type in a hidden or locked group or layer, or type on a locked artboard. **Find In** keeps your last choice the next time you open the dialog. A document without artboards is searched whole when **Find In** is **Artboard**.
 
-![The LANTERN STREET flyer with the Find Font dialog moved to the right, Inter Medium picked and Find In set to Artboard. After Find, the four menu text objects on the Front artboard are selected with one bounding box, while the stall list, the row labels and Cash and cards welcome on the Back artboard, also set in Inter Medium, stay unselected](/assets/uploads/vectorcraft/find-and-replace-fonts-find-in.webp)
+![The LANTERN STREET flyer with the Find Font dialog moved to the right, Inter Medium picked and Find In set to Artboard. After Find, the four menu text objects on the Front artboard are selected with one bounding box, while the stall list, the row labels and Cash and cards welcome on the Back artboard, also set in Inter Medium, stay unselected](https://media.craft.wiki/vectorcraft/find-and-replace-fonts-find-in-e600c39e5f6e.webp)
 
 ## Replace a font
 
@@ -79,7 +79,7 @@ After a change, **Fonts in Document** updates. When you change only the selectio
 
 When you open a document whose fonts are not installed, the Missing Fonts dialog opens first. [Add or replace missing fonts](/apps/vectorcraft/open-and-save-files/#add-or-replace-missing-fonts) describes that dialog. Its **Find Fonts** button opens **Type → Find Font…** with the first missing or substituted font picked. You can also open Find Font yourself at any time.
 
-![The Find Font dialog with Playfair Display Italic picked and marked missing in red, and the Find in Folder… button under the list. Replace With Font From is set to Document with Source Serif 4 Regular picked, and the flyer's tagline below the dialog is highlighted in pink](/assets/uploads/vectorcraft/find-and-replace-fonts-missing.webp)
+![The Find Font dialog with Playfair Display Italic picked and marked missing in red, and the Find in Folder… button under the list. Replace With Font From is set to Document with Source Serif 4 Regular picked, and the flyer's tagline below the dialog is highlighted in pink](https://media.craft.wiki/vectorcraft/find-and-replace-fonts-missing-0bc9603de035.webp)
 
 While **Highlight Substituted Fonts** is on, type in a missing or substituted font is highlighted in pink on the canvas. The setting is on by default. To change it, choose **Edit → Preferences…**, choose Type and clear or select **Highlight Substituted Fonts**.
 

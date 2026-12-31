@@ -19,15 +19,15 @@ While Google reviews MailCraft, **Sign in with Google** works only for invited t
 
 1. Go to [myaccount.google.com/apppasswords](https://myaccount.google.com/apppasswords) and sign in to the Google account you're adding. Google may ask for your password again.
 
-   ![Google's App passwords page, with a box for the app name and a Create button](/assets/uploads/mailcraft/google-app-passwords-page.webp)
+   ![Google's App passwords page, with a box for the app name and a Create button](https://media.craft.wiki/mailcraft/google-app-passwords-page-bc863d3a30e2.webp)
 
 2. Under **App name**, type a name you'll recognise later, such as `MailCraft`, and choose **Create**.
 
-   ![The App name box with MailCraft typed in it](/assets/uploads/mailcraft/google-app-password-name.webp)
+   ![The App name box with MailCraft typed in it](https://media.craft.wiki/mailcraft/google-app-password-name-d8ac04a29752.webp)
 
 3. Google shows the app password as four groups of four letters. Copy it. Google shows it only once: if you lose it, delete it and make another.
 
-   ![The Generated app password dialog, with a 16-letter password and a Done button](/assets/uploads/mailcraft/google-app-password-generated.webp)
+   ![The Generated app password dialog, with a 16-letter password and a Done button](https://media.craft.wiki/mailcraft/google-app-password-generated-8f7153788f8d.webp)
 
 4. Choose **Done**.
 
@@ -37,7 +37,7 @@ While Google reviews MailCraft, **Sign in with Google** works only for invited t
 2. MailCraft asks for an app password. If it shows **Sign in with Google** instead, choose **Use an app password instead**.
 3. Paste the app password into the **Password** box and choose **Connect**.
 
-   ![MailCraft's Add Account window for a Gmail account, asking for an app password, with a Use Google sign-in instead button above the Password box](/assets/uploads/mailcraft/mailcraft-app-password.webp)
+   ![MailCraft's Add Account window for a Gmail account, asking for an app password, with a Use Google sign-in instead button above the Password box](https://media.craft.wiki/mailcraft/mailcraft-app-password-b990dcebac27.webp)
 
 4. Finish the wizard. Mail starts downloading, Inbox first.
 

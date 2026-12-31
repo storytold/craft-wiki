@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Add content
 summary: Insert a table, fill it in, change its rows and columns and pick a style.
-cover: /assets/uploads/deckcraft/table-design-tab.webp
+cover: https://media.craft.wiki/deckcraft/table-design-tab-89671de146a6.webp
 parent: workflows
 ---
 
@@ -18,7 +18,7 @@ This guide shows how to add a table to a slide, type in its cells, change its ro
 2. On the **Insert** tab, click **Table**.
 3. Move the pointer over the grid until it covers the number of columns and rows you want, and click. The grid goes up to 10 columns by 8 rows.
 
-![The Table menu open on the Insert tab: a grid of small squares under the heading Insert Table, and below it the commands Insert Table… and Draw Table](/assets/uploads/deckcraft/table-insert-grid.webp)
+![The Table menu open on the Insert tab: a grid of small squares under the heading Insert Table, and below it the commands Insert Table… and Draw Table](https://media.craft.wiki/deckcraft/table-insert-grid-d9b40440f3f0.webp)
 
 The menu has two other ways to make a table:
 
@@ -36,7 +36,7 @@ Format the text in cells with the **Home** tab, as for any other text.
 
 Click the table. Two tabs appear at the right end of the ribbon, **Table Design** and **Layout**. Click one to open it.
 
-![A table of three columns and four rows selected on a slide titled Aurora forecast. The Table Design tab is open, with the Header Row and Banded Rows boxes ticked, a row of table styles with the blue one selected, and the Borders, Draw Table and Table Eraser buttons](/assets/uploads/deckcraft/table-design-tab.webp)
+![A table of three columns and four rows selected on a slide titled Aurora forecast. The Table Design tab is open, with the Header Row and Banded Rows boxes ticked, a row of table styles with the blue one selected, and the Borders, Draw Table and Table Eraser buttons](https://media.craft.wiki/deckcraft/table-design-tab-89671de146a6.webp)
 
 On the **Table Design** tab:
 

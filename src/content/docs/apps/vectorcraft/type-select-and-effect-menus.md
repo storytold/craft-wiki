@@ -6,7 +6,7 @@ sidebar:
 type: reference
 category: Reference
 subcategory: Reference
-cover: /assets/uploads/vectorcraft/type-select-and-effect-menus-select-same.webp
+cover: https://media.craft.wiki/vectorcraft/type-select-and-effect-menus-select-same-c8bdea60f6b7.webp
 summary: Look up what each Type, Select and Effect menu item does and its shortcut.
 parent: workflows
 ---
@@ -72,7 +72,7 @@ The spelling commands are on the Edit menu, under **Edit → Spelling**. [Check 
 
 ## Select menu
 
-![The Select menu open over a desert mesa at dusk in Desert Mesa.vectorcraft, with the large teal cactus on the right selected. The Same submenu is open and Fill Color is highlighted. Update Selection, Edit Selection… and Link Block Series are grayed out.](/assets/uploads/vectorcraft/type-select-and-effect-menus-select-same.webp)
+![The Select menu open over a desert mesa at dusk in Desert Mesa.vectorcraft, with the large teal cactus on the right selected. The Same submenu is open and Fill Color is highlighted. Update Selection, Edit Selection… and Link Block Series are grayed out.](https://media.craft.wiki/vectorcraft/type-select-and-effect-menus-select-same-c8bdea60f6b7.webp)
 
 | Item | What it does | Windows and Linux | macOS | Guide |
 |---|---|---|---|---|
@@ -150,7 +150,7 @@ The Effect menu starts with four items:
 
 Apply Last Effect and Last Effect… are grayed out while nothing is selected, and until you have applied an effect. The effects themselves have no default shortcuts. [The Effect menu](/apps/vectorcraft/apply-effects-and-appearance/#the-effect-menu) describes these four items in more detail.
 
-![The Effect menu over a mountain lake at dusk, with the amber sun selected. Under Vector Effects, Stylize is open and lists Round Corners…, Scribble…, Drop Shadow…, Inner Glow…, Outer Glow… and Feather…, with Drop Shadow… highlighted. Apply Last Effect, Last Effect… and Refresh Deferred Effects are grayed out, and the Raster Effects heading below lists Effect Gallery… and its submenus.](/assets/uploads/vectorcraft/type-select-and-effect-menus-effect.webp)
+![The Effect menu over a mountain lake at dusk, with the amber sun selected. Under Vector Effects, Stylize is open and lists Round Corners…, Scribble…, Drop Shadow…, Inner Glow…, Outer Glow… and Feather…, with Drop Shadow… highlighted. Apply Last Effect, Last Effect… and Refresh Deferred Effects are grayed out, and the Raster Effects heading below lists Effect Gallery… and its submenus.](https://media.craft.wiki/vectorcraft/type-select-and-effect-menus-effect-d755eecd2c58.webp)
 
 ### Vector effects
 

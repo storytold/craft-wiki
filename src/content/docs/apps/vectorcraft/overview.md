@@ -46,7 +46,7 @@ VectorCraft is in alpha. Everyday illustration works, but some tools don't yet b
 
 ## Basic ideas
 
-![The Harbor at Dusk poster in VectorCraft: a striped lighthouse on a dark rock, two purple sailboats and amber reflections on teal water under a violet-to-coral sky with the headline Harbor Lights. The Lighthouse group is selected with its bounding box, the Contextual Task Bar under it offers Ungroup, Isolate and Duplicate, and the Layers panel lists the Type, Harbor and Background layers with Harbor open to show two Sailboat groups and the Lighthouse group](/assets/uploads/vectorcraft/overview-illustration.webp)
+![The Harbor at Dusk poster in VectorCraft: a striped lighthouse on a dark rock, two purple sailboats and amber reflections on teal water under a violet-to-coral sky with the headline Harbor Lights. The Lighthouse group is selected with its bounding box, the Contextual Task Bar under it offers Ungroup, Isolate and Duplicate, and the Layers panel lists the Type, Harbor and Background layers with Harbor open to show two Sailboat groups and the Lighthouse group](https://media.craft.wiki/vectorcraft/overview-illustration-6782c88b15c8.webp)
 
 - Paths, anchor points and segments: every shape, line and letter outline is a path. A path runs through anchor points, and the segments between them are straight or curved. The Pen Tool (**P**) places anchor points, and the Direct Selection Tool (**A**) moves one anchor point or one segment. [Draw and edit paths](/apps/vectorcraft/draw-and-edit-paths/) covers both.
 - Fill and stroke: the fill paints the inside of a path, and the stroke paints its outline. **X** switches which of the two you are editing, **Shift+X** swaps their colors, and **D** sets a white fill and a 1 pt black stroke. [Fill, stroke and color](/apps/vectorcraft/fill-stroke-and-color/) covers colors, gradients and patterns.
@@ -83,7 +83,7 @@ The **Help** menu links to the ArtCraft community and to VectorCraft's pages:
 
 **VectorCraft Help…** (**F1**) is in the menu but grayed out, because it is not built yet. The web version does not check for updates.
 
-![The Help menu open over the Harbor at Dusk poster, listing Join Our Discord, ArtCraft Website, VectorCraft on getartcraft.com, VectorCraft on GitHub, Search Commands (highlighted, shortcut Ctrl+Shift+/), a grayed VectorCraft Help with F1, Safe Mode, Check for Updates and About VectorCraft](/assets/uploads/vectorcraft/overview-help-menu.webp)
+![The Help menu open over the Harbor at Dusk poster, listing Join Our Discord, ArtCraft Website, VectorCraft on getartcraft.com, VectorCraft on GitHub, Search Commands (highlighted, shortcut Ctrl+Shift+/), a grayed VectorCraft Help with F1, Safe Mode, Check for Updates and About VectorCraft](https://media.craft.wiki/vectorcraft/overview-help-menu-7ce8ff409cab.webp)
 
 On macOS, **About VectorCraft** is in the **VectorCraft** menu instead of the **Help** menu, together with **Settings**, **Language**, **Appearance** and **Quit VectorCraft**. **Join Our Discord** stays in the **Help** menu.
 

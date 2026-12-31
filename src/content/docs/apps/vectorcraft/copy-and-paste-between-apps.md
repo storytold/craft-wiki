@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Files and formats
 subcategory: Open and save
-cover: /assets/uploads/vectorcraft/paste-in-place-artboards.webp
+cover: https://media.craft.wiki/vectorcraft/paste-in-place-artboards-5a8b0e315972.webp
 summary: Paste art, pictures, text and tables between VectorCraft and other apps.
 parent: workflows
 ---
@@ -35,7 +35,7 @@ F2, F3 and F4 are extra shortcuts for Cut, Copy and Paste on Windows and Linux. 
 
 To put the same art on several artboards, select the artboards with the **Artboard** tool before you choose **Paste in Place**, **Paste in Front** or **Paste in Back**. VectorCraft puts a copy on each selected artboard. [Manage artboards](/apps/vectorcraft/manage-artboards/#put-a-copy-of-art-on-several-artboards) has the steps.
 
-![Three jar label artboards, Sea Salt and Night Tea above Ember Spice, each with a coral logo circle and a teal Harbor Pantry band, all selected with the Artboard tool, and an amber NEW badge on the first label. The Edit menu is open with Paste in Place highlighted, and the Artboards panel above the Layers panel shows all three artboards selected](/assets/uploads/vectorcraft/paste-in-place-artboards.webp)
+![Three jar label artboards, Sea Salt and Night Tea above Ember Spice, each with a coral logo circle and a teal Harbor Pantry band, all selected with the Artboard tool, and an amber NEW badge on the first label. The Edit menu is open with Paste in Place highlighted, and the Artboards panel above the Layers panel shows all three artboards selected](https://media.craft.wiki/vectorcraft/paste-in-place-artboards-5a8b0e315972.webp)
 
 ## Copy art into another app
 
@@ -91,7 +91,7 @@ Cells copied from a spreadsheet paste as a table you can restyle.
 
 VectorCraft pastes a group named **Table**. It holds one point type object for each cell that has text, and a group named **Gridlines** of 0.5 pt black lines around every cell. Each column is as wide as its widest cell, and each row is as tall as its tallest cell. The text sits 4 pt inside its gridlines.
 
-![A tide times poster with a violet to coral sky, a sun setting on the horizon and teal waves. The pasted table of Day, High, Low and Sunset for Monday to Friday is selected on an off-white card, with night indigo type over thin gridlines, all outlined in the blue selection highlight, and the Layers panel shows the Table group open with its type objects and the Gridlines group](/assets/uploads/vectorcraft/paste-spreadsheet-table.webp)
+![A tide times poster with a violet to coral sky, a sun setting on the horizon and teal waves. The pasted table of Day, High, Low and Sunset for Monday to Friday is selected on an off-white card, with night indigo type over thin gridlines, all outlined in the blue selection highlight, and the Layers panel shows the Table group open with its type objects and the Gridlines group](https://media.craft.wiki/vectorcraft/paste-spreadsheet-table-5c47539e7884.webp)
 
 VectorCraft treats copied text as a table when all of these are true:
 

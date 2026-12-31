@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Connect and share
 summary: Mount a host folder in a Linux guest and allow clipboard text each way.
-cover: /assets/uploads/boxcraft/shared-folders.webp
+cover: https://media.craft.wiki/boxcraft/shared-folders-d51d3edc79ba.webp
 parent: workflows
 ---
 
@@ -23,7 +23,7 @@ Both work for a machine that runs from a disk, on Linux `x86_64` and on an Apple
 5. Leave **Read-only** ticked unless the guest must write to the folder.
 6. Choose **Save folders**.
 
-![The Shared folders page of a machine with one folder: the tag docs, the path /var/tmp/demo/Shared and a ticked Read-only box. Below the row is the mount command to run in the guest, with Copy command and Remove](/assets/uploads/boxcraft/shared-folders.webp)
+![The Shared folders page of a machine with one folder: the tag docs, the path /var/tmp/demo/Shared and a ticked Read-only box. Below the row is the mount command to run in the guest, with Copy command and Remove](https://media.craft.wiki/boxcraft/shared-folders-d51d3edc79ba.webp)
 
 A machine can have up to 8 folders. Tags and folders must be unique within the machine, and `/` cannot be shared. BoxCraft stores the real folder, so a link is saved as the folder it points to. The picture is the BoxCraft project's own, from a test library under `/var/tmp/demo`.
 
@@ -59,7 +59,7 @@ Clipboard sharing is text only, up to 64 KiB each way, and off in both direction
 2. Open **Settings** (**Ctrl+S**, or **⌘S** on a Mac). The boxes are under **Clipboard** in **General**.
 3. Tick the directions you want, then choose **Save changes**.
 
-![The General category of Machine settings. Under Clipboard are three boxes: Allow sending host clipboard text to the guest, Allow copying guest clipboard text to the host, and Keep the clipboards in step automatically](/assets/uploads/boxcraft/settings-general.webp)
+![The General category of Machine settings. Under Clipboard are three boxes: Allow sending host clipboard text to the guest, Allow copying guest clipboard text to the host, and Keep the clipboards in step automatically](https://media.craft.wiki/boxcraft/settings-general-334f6992953c.webp)
 
 | Box | What it allows |
 | --- | --- |

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Select and transform
 subcategory: Selecting
-cover: /assets/uploads/vectorcraft/select-and-move-objects-marquee.webp
+cover: https://media.craft.wiki/vectorcraft/select-and-move-objects-marquee-6d91db75b1e6.webp
 summary: Select with clicks and marquees, then move by drag, arrow key or exact distance.
 parent: workflows
 ---
@@ -31,7 +31,7 @@ By default, a click anywhere inside a filled object selects it. Turn on **Object
 2. Drag a rectangle over the objects. A label next to the pointer shows which rule the marquee uses, for example "Touching · E: Fully Enclosed".
 3. Release the mouse button. The objects that match the rule are selected.
 
-![The Selection tool part way through a marquee over a lakeside village at dusk. The dashed rectangle encloses three houses and reaches into a fourth, and the label beside the pointer reads Touching · E: Fully Enclosed. The status bar shows the Selection tool's hints and the Properties panel is open](/assets/uploads/vectorcraft/select-and-move-objects-marquee.webp)
+![The Selection tool part way through a marquee over a lakeside village at dusk. The dashed rectangle encloses three houses and reaches into a fourth, and the label beside the pointer reads Touching · E: Fully Enclosed. The status bar shows the Selection tool's hints and the Properties panel is open](https://media.craft.wiki/vectorcraft/select-and-move-objects-marquee-6d91db75b1e6.webp)
 
 The **Marquee Selection** preference on the **Selection & Anchor Display** page sets the rule:
 
@@ -75,7 +75,7 @@ The selection snaps as it moves. With **View → Smart Guides** (**Ctrl+U**, **C
 
 Pink guides and labels show the distance from the selection to that object. Over an empty part of an artboard, they show the distance from the selection to the artboard's edges. The **Invoke Distance Guides** setting on the **Smart Guides** page of Preferences turns this on or off. It is on by default.
 
-![A house in the lakeside village selected at 150% zoom with Alt held over the neighboring house. Pink distance guides show 39.00 pt between the two houses and 10.80 pt between their roof lines. The Properties panel shows the group's X, Y, W and H, and the status bar shows the Selection tool's hints](/assets/uploads/vectorcraft/select-and-move-objects-distance-guides.webp)
+![A house in the lakeside village selected at 150% zoom with Alt held over the neighboring house. Pink distance guides show 39.00 pt between the two houses and 10.80 pt between their roof lines. The Properties panel shows the group's X, Y, W and H, and the status bar shows the Selection tool's hints](https://media.craft.wiki/vectorcraft/select-and-move-objects-distance-guides-62b55eb8892d.webp)
 
 ## Nudge with the arrow keys
 
@@ -97,7 +97,7 @@ When the **Constrain Angle** is not 0°, the arrow keys move the selection along
 4. Turn on **Preview** to see the result on the canvas as you type.
 5. Click **OK** to move the objects, or turn on **Copy** first to move a copy and leave the originals in place.
 
-![The Move dialog over the lakeside village with Horizontal 160 pt, Vertical 0 pt, Distance 160 pt and Angle 0°. Transform Objects, Copy and Preview are checked, and the preview shows the selected copy of the rowboat 160 pt to the right of the original](/assets/uploads/vectorcraft/select-and-move-objects-move-dialog.webp)
+![The Move dialog over the lakeside village with Horizontal 160 pt, Vertical 0 pt, Distance 160 pt and Angle 0°. Transform Objects, Copy and Preview are checked, and the preview shows the selected copy of the rowboat 160 pt to the right of the original](https://media.craft.wiki/vectorcraft/select-and-move-objects-move-dialog-a2cb575b3ac1.webp)
 
 | Option | What it does |
 |---|---|
@@ -123,7 +123,7 @@ If you made the first copy in the **Move** dialog, you can also press **Enter** 
 
 **Transform Again** repeats the last transform of any kind, so the same steps also work with a rotation or a scale.
 
-![Six amber lanterns on posts spaced evenly along the pier of the lakeside village, with the last lantern selected. The Object menu is open on Transform, and Transform Again is highlighted with its shortcut Ctrl+D](/assets/uploads/vectorcraft/select-and-move-objects-spaced-copies.webp)
+![Six amber lanterns on posts spaced evenly along the pier of the lakeside village, with the last lantern selected. The Object menu is open on Transform, and Transform Again is highlighted with its shortcut Ctrl+D](https://media.craft.wiki/vectorcraft/select-and-move-objects-spaced-copies-89f9d5bfd5a7.webp)
 
 ## Shortcuts
 

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Print and color management
 subcategory: Print
-cover: /assets/uploads/vectorcraft/trap-colors-between-inks-result.webp
+cover: https://media.craft.wiki/vectorcraft/trap-colors-between-inks-result-75ddc97290d7.webp
 summary: Add overprinting traps where colors meet so misregistration leaves no gaps.
 parent: workflows
 ---
@@ -23,7 +23,7 @@ On a printing press, each ink prints from its own plate. When the plates land sl
 4. Set the options in the Trap dialog. See [Trap options](#trap-options).
 5. Press **OK**.
 
-![The Trap dialog over the lighthouse sticker, with Thickness 0.25 pt, Height/Width 100, Tint Reduction 40, and Traps with Process Color and Reverse Traps unchecked. Behind it, the lighthouse and the teal sea are selected, and the Pathfinder panel is open on the right](/assets/uploads/vectorcraft/trap-colors-between-inks-dialog.webp)
+![The Trap dialog over the lighthouse sticker, with Thickness 0.25 pt, Height/Width 100, Tint Reduction 40, and Traps with Process Color and Reverse Traps unchecked. Behind it, the lighthouse and the teal sea are selected, and the Pathfinder panel is open on the right](https://media.craft.wiki/vectorcraft/trap-colors-between-inks-dialog-f79b16f71d7a.webp)
 
 VectorCraft adds the traps as one new group directly above the topmost selected object and selects the group. The objects you selected do not change. **Edit → Undo** removes the whole group in one step, named Trap.
 
@@ -33,7 +33,7 @@ To decide which color spreads, VectorCraft compares the lightness of the two col
 
 In the picture below, the traps were made with **Thickness** 1 pt and **Tint Reduction** 100 so that they are easy to see at 1000%.
 
-![The lighthouse sticker at 1000%, where a selected green trap band runs down each side of the amber tower against the teal sea, and the View menu is open with Overprint Preview checked. The Layers panel shows the new group above the Lighthouse group, expanded to its eight paths](/assets/uploads/vectorcraft/trap-colors-between-inks-result.webp)
+![The lighthouse sticker at 1000%, where a selected green trap band runs down each side of the amber tower against the teal sea, and the View menu is open with Overprint Preview checked. The Layers panel shows the new group above the Lighthouse group, expanded to its eight paths](https://media.craft.wiki/vectorcraft/trap-colors-between-inks-result-75ddc97290d7.webp)
 
 :::tip
 **Trap…** does not change which operation **Repeat Pathfinder** runs. See [Combine and cut shapes](/apps/vectorcraft/combine-and-cut-shapes/#use-the-pathfinder-panel-menu).
@@ -74,7 +74,7 @@ The Trap effect builds the traps among the members of a group or a layer each ti
    - **Remove Redundant Points**: removes anchor points that do not change the trap's shape. It is on by default.
 4. Leave **Preview** on to see the traps on the canvas while you change the values, then press **OK**.
 
-![The Trap effect dialog over the lighthouse sticker, whose art is selected as one group. The dialog shows Thickness 0.25 pt, Height/Width 100, Tint Reduction 40, Traps with Process Color and Reverse Traps unchecked, Precision 0.01 pt, and Remove Redundant Points and Preview checked. The Appearance panel on the right lists the Group with Contents, Trap and Opacity rows](/assets/uploads/vectorcraft/trap-colors-between-inks-effect.webp)
+![The Trap effect dialog over the lighthouse sticker, whose art is selected as one group. The dialog shows Thickness 0.25 pt, Height/Width 100, Tint Reduction 40, Traps with Process Color and Reverse Traps unchecked, Precision 0.01 pt, and Remove Redundant Points and Preview checked. The Appearance panel on the right lists the Group with Contents, Trap and Opacity rows](https://media.craft.wiki/vectorcraft/trap-colors-between-inks-effect-0d4704b279ee.webp)
 
 The effect appears as a Trap row in the Appearance panel. To change its options, double-click the row.
 

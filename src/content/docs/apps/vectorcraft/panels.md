@@ -6,7 +6,7 @@ sidebar:
 type: reference
 category: Reference
 subcategory: Reference
-cover: /assets/uploads/vectorcraft/panels-window-menu.webp
+cover: https://media.craft.wiki/vectorcraft/panels-window-menu-174c3fe7bdda.webp
 summary: Find out what each panel in the Window menu does.
 parent: workflows
 ---
@@ -15,7 +15,7 @@ This page lists every panel, library and bar that the **Window** menu opens, wit
 
 Choose a panel in the **Window** menu to show it, and choose it again to hide it. The menu lists the panels in alphabetical order in your interface language. To find a panel by name, choose **Help → Search Commands…** (**Ctrl+Shift+/**, or **Cmd+Shift+/** on macOS) and type part of its name. A panel with no default shortcut can be given one in **Edit → Keyboard Shortcuts…**, where the panels are listed under Window on the **Menu Commands** tab.
 
-![The Window menu open over a city skyline at dusk, with Help Bar, Contextual Task Bar and Tools checked, the panels listed alphabetically with their shortcuts, and the pointer on Layers, which is checked and shows F7.](/assets/uploads/vectorcraft/panels-window-menu.webp)
+![The Window menu open over a city skyline at dusk, with Help Bar, Contextual Task Bar and Tools checked, the panels listed alphabetically with their shortcuts, and the pointer on Layers, which is checked and shows F7.](https://media.craft.wiki/vectorcraft/panels-window-menu-174c3fe7bdda.webp)
 
 The [View, Window and Help menus](/apps/vectorcraft/view-window-and-help-menus/) page covers the other items of the **Window** menu, such as **New Window**, **Arrange** and **Workspace**.
 
@@ -35,7 +35,7 @@ In the Essentials workspace, the dock at the right edge of the window holds the 
 
 When you choose a panel in the **Window** menu that sits in the icon column, its group opens as a flyout panel beside the column. Choose the panel again to put the flyout away. The » button next to the flyout's ≡ button also collapses it back to icons.
 
-![The Essentials dock with the Layers panel in front, listing the Type, Harbor and Background layers of a harbor scene, and the Swatches panel open as a flyout from the icon column with its Brushes, Symbols and Pattern Options tabs beside it.](/assets/uploads/vectorcraft/panels-dock-groups.webp)
+![The Essentials dock with the Layers panel in front, listing the Type, Harbor and Background layers of a harbor scene, and the Swatches panel open as a flyout from the icon column with its Brushes, Symbols and Pattern Options tabs beside it.](https://media.craft.wiki/vectorcraft/panels-dock-groups-37398a616996.webp)
 
 ## Panels
 
@@ -125,7 +125,7 @@ These items are at the top of the **Window** menu, under **Workspace**. None of 
 
 Click the ≡ button at the right end of a panel's tab strip to open its panel menu. Every panel menu ends with **Float Panel**, which moves the panel out of the dock into a window of its own. In a floating panel, the item reads **Dock Panel** and puts the panel back in the dock. Items that cannot run on the current document, selection or panel rows are dimmed.
 
-![The Layers panel menu open beside the Layers panel, listing New Layer… through Panel Options… and Float Panel, with Merge Selected, Reverse Order and Template dimmed.](/assets/uploads/vectorcraft/panels-layers-menu.webp)
+![The Layers panel menu open beside the Layers panel, listing New Layer… through Panel Options… and Float Panel, with Merge Selected, Reverse Order and Template dimmed.](https://media.craft.wiki/vectorcraft/panels-layers-menu-3607850d2edf.webp)
 
 The table lists each menu's items from top to bottom, with each group between separators on its own line. Where an item's name changes with the state, both names are given.
 

@@ -5,11 +5,11 @@ description: Learn the basics of keyframe animation and interpolation
 
 In classical animation, an animation Director draws a character in a series of poses, called "key" poses:
 
-![](/assets/uploads/keys1.png)
+![](https://media.craft.wiki/anicraft/keys1-061ae6c9c798.png)
 
 A junior animator then fills in the drawings between each pose. These drawings are called "in-betweens."
 
-![](/assets/uploads/keys2.png)
+![](https://media.craft.wiki/anicraft/keys2-5619bc950e5f.png)
 
 In-betweening is seen as lower-skilled work. Often, in-betweening tasks were [offshored](https://en.wikipedia.org/wiki/Outsourcing_of_animation) from the United States to other countries, where labour was less expensive.
 
@@ -28,7 +28,7 @@ If we have a Symbol Instance on the Stage, AniCraft is remembering a number of d
 
 On a different Frame on the timeline, we can change one or all of these parameters. But that will change them across the whole span of frames.
 
-![](/assets/uploads/sameFrames.png)
+![](https://media.craft.wiki/anicraft/sameframes-6ba395abc773.png)
 
 We need to specifically tell the computer to remember our changed parameters. We do this by creating a _Keyframe_.
 
@@ -42,7 +42,7 @@ With our Symbol instance on the Stage, click on a frame cell in the Timeline. To
 
 The frame visual on the timeline changes to a filled dot.
 
-![](/assets/uploads/filledDot.png)
+![](https://media.craft.wiki/anicraft/filleddot-447b55cc1860.png)
 
 _Note:_ This can be very misleading! Any time the Stage has _stuff_ on it, we see this filled dot. But AniCraft can't animate raw artwork that we haven't converted into a Symbol, because it doesn't know anything about that artwork's position/rotation/scale/colour effect. AniCraft doesn't store those values unless 1) the artwork is converted to a Symbol, and 2) we have an Instance of that Symbol on the Stage.
 
@@ -50,11 +50,11 @@ _Note:_ This can be very misleading! Any time the Stage has _stuff_ on it, we se
 
 Let's start with an Instance of our [red box symbol](/apps/anicraft/symbols/) on the Stage on Frame 1.
 
-![](/assets/uploads/keyframeAnimation1.png)
+![](https://media.craft.wiki/anicraft/keyframeanimation1-04f4e0b2be15.png)
 
 Click on Frame 12 and add a Keyframe.
 
-![](/assets/uploads/keyframeAnimation2.png)
+![](https://media.craft.wiki/anicraft/keyframeanimation2-b7476b6edaf0.png)
 
 Then, click and drag to move the box across the Stage.
 
@@ -78,7 +78,7 @@ To get AniCraft to interpolate between our keyframes, we have to select the firs
 
 Now, the first Keyframe changes colour, and we see an arrow extend all the way to the next Keyframe.
 
-![](/assets/uploads/classicTween1.png)
+![](https://media.craft.wiki/anicraft/classictween1-cce2b2a57edc.png)
 
 If we scrub the Timeline by clicking and dragging the Playhead, or if we play our animation by pressing Enter or clicking the Play button, we see the red box Symbol Instance move between the first keyframe position and the next.
 

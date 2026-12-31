@@ -24,7 +24,7 @@ Use the mouse wheel or the canvas zoom control to see the whole composition when
 
 ## Exercise 1: Art Deco rosette
 
-![StencilCraft displaying the original teal, jade, ivory and gold rosette, with repeated petals around a circular centre.](/assets/uploads/stencilcraft/art-deco-rosette.png)
+![StencilCraft displaying the original teal, jade, ivory and gold rosette, with repeated petals around a circular centre.](https://media.craft.wiki/stencilcraft/art-deco-rosette-04969a01676a.png)
 
 ### 1. Establish the centre and background
 
@@ -62,7 +62,7 @@ Save, close and reopen your project. Verify that the individual shapes remain se
 
 Choose **File › New** to start a separate blank document, then use **File › Save As** to give the new project its own name, such as `fresh-herbs.stencilcraft`. Keep the rosette project unchanged.
 
-![StencilCraft displaying the original Fresh Herbs label, with cream lettering, gold borders, a forest-green base and sage-green decorative leaves.](/assets/uploads/stencilcraft/fresh-herbs-label.png)
+![StencilCraft displaying the original Fresh Herbs label, with cream lettering, gold borders, a forest-green base and sage-green decorative leaves.](https://media.craft.wiki/stencilcraft/fresh-herbs-label-4538d30909a1.png)
 
 ### 1. Draw the label face
 

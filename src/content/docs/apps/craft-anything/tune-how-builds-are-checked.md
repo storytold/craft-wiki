@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Modes and settings
 summary: Set the likeness goal, the rounds of fixes, parallel builds and the art budget.
-cover: /assets/uploads/craft-anything/settings-builds.webp
+cover: https://media.craft.wiki/craft-anything/settings-builds-fcb17661eca1.webp
 parent: workflows
 ---
 
@@ -17,7 +17,7 @@ After the first build, Craft Anything checks the result against the original and
 1. Open Settings: **Settings** at the bottom of the sidebar, the gear in the title bar in Advanced mode, or **Ctrl+K** (**Cmd+K** on a Mac) and then **Settings**.
 2. Choose **Builds** on the left.
 
-![Settings open on the Builds page: Good enough at 90 %, Refining rounds at 6, Website pages at 4, Match my pictures with the switch Use as a goal off, Accessibility floor with the switch Hold to the floor off, and Builds at once at 2](/assets/uploads/craft-anything/settings-builds.webp)
+![Settings open on the Builds page: Good enough at 90 %, Refining rounds at 6, Website pages at 4, Match my pictures with the switch Use as a goal off, Accessibility floor with the switch Hold to the floor off, and Builds at once at 2](https://media.craft.wiki/craft-anything/settings-builds-fcb17661eca1.webp)
 
 ## Decide when a build is done
 

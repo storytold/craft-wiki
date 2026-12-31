@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Color and paint
 subcategory: Color
-cover: /assets/uploads/vectorcraft/adjust-artwork-colors-balance.webp
+cover: https://media.craft.wiki/vectorcraft/adjust-artwork-colors-balance-986c37a83c61.webp
 summary: Shift, saturate, convert, invert and blend the colors of selected art.
 parent: workflows
 ---
@@ -45,7 +45,7 @@ Adjust Color Balance adds the same amount to one or more color channels of every
 6. Watch the canvas. With **Preview** on, the art shows the result as you drag. Clear **Preview** to see the art as it was.
 7. Click **OK** to keep the change, or **Cancel** to leave the art as it was.
 
-![The Night Market poster with all 297 objects selected and the Adjust Colors dialog open in the middle of the window, set to RGB with Red at 20%, Green at 0% and Blue at -15%, Fill and Stroke ticked and Convert clear. With Preview on, the sky has turned magenta to coral, the river green and the quay dark red](/assets/uploads/vectorcraft/adjust-artwork-colors-balance.webp)
+![The Night Market poster with all 297 objects selected and the Adjust Colors dialog open in the middle of the window, set to RGB with Red at 20%, Green at 0% and Blue at -15%, Fill and Stroke ticked and Convert clear. With Preview on, the sky has turned magenta to coral, the river green and the quay dark red](https://media.craft.wiki/vectorcraft/adjust-artwork-colors-balance-986c37a83c61.webp)
 
 The dialog opens with these values each time:
 
@@ -74,7 +74,7 @@ In **Grayscale** mode, every color becomes a gray. The **Black** slider adds to 
 | **Intensity** | 0% | Changes the saturation of every selected color, from -100% to 100% |
 | **Preview** | On | Shows the result on the canvas while the dialog is open |
 
-![The Saturate dialog over the Night Market poster with all art selected. Intensity reads -45% and Preview is ticked, so the poster's violet sky, plum towers, teal river and coral and amber stalls show as muted lavender, dusty teal and pale peach](/assets/uploads/vectorcraft/adjust-artwork-colors-saturate.webp)
+![The Saturate dialog over the Night Market poster with all art selected. Intensity reads -45% and Preview is ticked, so the poster's violet sky, plum towers, teal river and coral and amber stalls show as muted lavender, dusty teal and pale peach](https://media.craft.wiki/vectorcraft/adjust-artwork-colors-saturate-fd07ba08a2ce.webp)
 
 Saturate multiplies each color's saturation by 100% plus the **Intensity** value, so -45% keeps 55% of it and 50% raises it by half. A color that is already muted changes less than a vivid one, and no color goes past full saturation. Grays, white and black do not change, and colors keep their color model. A color whose saturation does not change keeps its swatch link.
 
@@ -112,7 +112,7 @@ The Blend commands give a row or stack of objects an even run of fills between t
 
 The two end objects keep their fills, and every object between them gets a color evenly spaced between the two. **Blend Horizontally** and **Blend Vertically** order the objects by the centers of their bounding boxes.
 
-![Seven paper lanterns on a string above the Night Market river, selected with their bounding box showing after Edit → Edit Colors → Blend Horizontally. The fills grade from violet on the left lantern through mauve and coral to amber on the right, and the Properties panel shows 7 Objects](/assets/uploads/vectorcraft/adjust-artwork-colors-blend.webp)
+![Seven paper lanterns on a string above the Night Market river, selected with their bounding box showing after Edit → Edit Colors → Blend Horizontally. The fills grade from violet on the left lantern through mauve and coral to amber on the right, and the Properties panel shows 7 Objects](https://media.craft.wiki/vectorcraft/adjust-artwork-colors-blend-933227c3ca82.webp)
 
 The Blend commands change fills only, so strokes stay as they are. When both end colors are in the same color model, the new colors are in that model; otherwise they are in the document's color mode. For a gradient mesh, the command shifts every mesh point by the same amount, so the mesh's average color becomes the new color and its shading stays the same. With fewer than three filled objects selected, the status bar shows an error and nothing changes.
 

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Add content
 summary: Draw shapes and text boxes, then style them from the Shape Format tab.
-cover: /assets/uploads/deckcraft/shapes-format-tab.webp
+cover: https://media.craft.wiki/deckcraft/shapes-format-tab-e874fa6625b5.webp
 parent: workflows
 ---
 
@@ -18,7 +18,7 @@ This guide shows how to put shapes and text boxes on a slide, type in them, and 
 2. Click a shape in the gallery.
 3. Drag on the slide to draw it. The new shape is selected when you let go.
 
-![The Shapes gallery open on the Insert tab, with groups named Lines, Rectangles, Basic Shapes, Block Arrows and Equation Shapes, each a grid of small shape outlines](/assets/uploads/deckcraft/shapes-gallery.webp)
+![The Shapes gallery open on the Insert tab, with groups named Lines, Rectangles, Basic Shapes, Block Arrows and Equation Shapes, each a grid of small shape outlines](https://media.craft.wiki/deckcraft/shapes-gallery-abc4eaf34bdf.webp)
 
 The gallery is grouped by kind, starting with **Lines**, **Rectangles**, **Basic Shapes**, **Block Arrows** and **Equation Shapes**. Scroll it for more.
 
@@ -46,7 +46,7 @@ On a Mac, use **⌘** in place of **Ctrl**.
 
 Select a shape. The **Shape Format** tab appears at the right end of the ribbon: click it.
 
-![Slide 4 with the blue Magnetosphere shape selected, showing its resize handles, rotate handle and yellow adjust handle. The Shape Format tab is open with Shape Styles, Shape Fill, Shape Outline, Shape Effects, the Text buttons, the arrange buttons and Height and Width boxes](/assets/uploads/deckcraft/shapes-format-tab.webp)
+![Slide 4 with the blue Magnetosphere shape selected, showing its resize handles, rotate handle and yellow adjust handle. The Shape Format tab is open with Shape Styles, Shape Fill, Shape Outline, Shape Effects, the Text buttons, the arrange buttons and Height and Width boxes](https://media.craft.wiki/deckcraft/shapes-format-tab-e874fa6625b5.webp)
 
 | Button | What it does |
 | --- | --- |

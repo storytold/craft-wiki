@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Effects and appearance
 subcategory: Effects
-cover: /assets/uploads/vectorcraft/appearance-panel.webp
+cover: https://media.craft.wiki/vectorcraft/appearance-panel-1b0d6a886401.webp
 summary: Stack fills, strokes and live effects, and save the look as a graphic style.
 parent: workflows
 ---
@@ -25,7 +25,7 @@ An object in VectorCraft can have more than one fill and stroke, and live effect
 
 The following screenshot shows a teal badge with a thin dark stroke, a wide yellow stroke behind it and a drop shadow, as the Appearance panel lists them.
 
-![A teal badge reading OPEN LATE with a thin dark stroke, a wide yellow stroke behind it and a drop shadow. It is selected, and the Appearance panel lists its two strokes, its fill, the Drop Shadow effect and its opacity](/assets/uploads/vectorcraft/appearance-panel.webp)
+![A teal badge reading OPEN LATE with a thin dark stroke, a wide yellow stroke behind it and a drop shadow. It is selected, and the Appearance panel lists its two strokes, its fill, the Drop Shadow effect and its opacity](https://media.craft.wiki/vectorcraft/appearance-panel-1b0d6a886401.webp)
 
 The buttons at the bottom of the panel act on the selected object or row:
 
@@ -38,11 +38,11 @@ The buttons at the bottom of the panel act on the selected object or row:
 | **Duplicate Selected Item** | Copies the selected fill or stroke row with its effects, or the selected effect row |
 | **Delete Selected Item** | Removes the selected fill, stroke or effect row |
 
-![The Appearance panel for the selected FERRY sign, with the Add New Effect menu open below its buttons. Stylize is highlighted in the list of effect groups, and its submenu lists Round Corners, Scribble, Drop Shadow, Inner Glow, Outer Glow, Feather and Glowing Edges, with Drop Shadow highlighted](/assets/uploads/vectorcraft/appearance-add-effect-menu.webp)
+![The Appearance panel for the selected FERRY sign, with the Add New Effect menu open below its buttons. Stylize is highlighted in the list of effect groups, and its submenu lists Round Corners, Scribble, Drop Shadow, Inner Glow, Outer Glow, Feather and Glowing Edges, with Drop Shadow highlighted](https://media.craft.wiki/vectorcraft/appearance-add-effect-menu-6730f51dc212.webp)
 
 The panel menu has **Reduce to Basic Appearance**, which keeps one fill and one stroke and removes every effect.
 
-![The Appearance panel menu open beside the selected FERRY sign, with Reduce to Basic Appearance highlighted. The menu also lists Add New Fill, Add New Stroke, Duplicate Item, Remove Item, Clear Appearance, New Art Has Basic Appearance (checked), Hide Thumbnail, Redefine Graphic Style, Show All Hidden Attributes and Float Panel](/assets/uploads/vectorcraft/appearance-panel-menu.webp)
+![The Appearance panel menu open beside the selected FERRY sign, with Reduce to Basic Appearance highlighted. The menu also lists Add New Fill, Add New Stroke, Duplicate Item, Remove Item, Clear Appearance, New Art Has Basic Appearance (checked), Hide Thumbnail, Redefine Graphic Style, Show All Hidden Attributes and Float Panel](https://media.craft.wiki/vectorcraft/appearance-panel-menu-52ac6722d4d1.webp)
 
 :::tip
 Ctrl-click (Cmd-click on macOS) or Shift-click rows to select several fills and strokes, then click **Duplicate Selected Item** or **Delete Selected Item** once for all of them.
@@ -57,7 +57,7 @@ Effects in VectorCraft stay live. The object keeps its original path, and Vector
 3. Change the settings in the dialog. **Preview** is on when the dialog opens, so the canvas shows the result while you change the values.
 4. Press **OK**.
 
-![A teal FERRY sign selected over a lighthouse harbor at dusk, with a drop shadow previewed below and to the right of it. The Drop Shadow dialog shows Multiply mode, opacity 75, X and Y 14 px, blur 10 px, the color #000000 with a black swatch beside the field, and Preview turned on](/assets/uploads/vectorcraft/drop-shadow-dialog.webp)
+![A teal FERRY sign selected over a lighthouse harbor at dusk, with a drop shadow previewed below and to the right of it. The Drop Shadow dialog shows Multiply mode, opacity 75, X and Y 14 px, blur 10 px, the color #000000 with a black swatch beside the field, and Preview turned on](https://media.craft.wiki/vectorcraft/drop-shadow-dialog-5b422f1282b2.webp)
 
 In the Drop Shadow dialog, choose **Color** or **Darkness** for the shadow. With **Color**, the shadow is the color in the field beside it, black by default. Double-click the swatch next to the field to open the Color Picker over the dialog; its **OK** puts the picked color in the field. With **Darkness**, the shadow uses the object's own colors darkened by the percentage you set, from 0% to 100%, and the swatch is dimmed. Outer Glow and the other effects with a color field have the same swatch.
 
@@ -65,17 +65,17 @@ To change an effect later, select the object and double-click the effect's row i
 
 To apply an effect to one fill or stroke only, click that row in the Appearance panel first, then choose the effect. Without a selected row, the effect applies to the whole object.
 
-![A sun badge in the harbor sky whose wide amber stroke is cut into zigzag rays. In the Appearance panel, the 34 pt amber stroke row is selected and expanded with Zig Zag listed under it, between the thin dark stroke above and the fill below](/assets/uploads/vectorcraft/effect-on-stroke.webp)
+![A sun badge in the harbor sky whose wide amber stroke is cut into zigzag rays. In the Appearance panel, the 34 pt amber stroke row is selected and expanded with Zig Zag listed under it, between the thin dark stroke above and the fill below](https://media.craft.wiki/vectorcraft/effect-on-stroke-5c69dcd16408.webp)
 
 :::note
 If you choose an effect that the object already has, VectorCraft asks whether to edit the applied effect or add another one. **Edit** opens the existing effect; **Add New** applies a second copy.
 :::
 
-![The prompt "Drop Shadow is already applied" with the buttons Add New, Cancel and Edit, over the selected FERRY sign](/assets/uploads/vectorcraft/effect-already-applied.webp)
+![The prompt "Drop Shadow is already applied" with the buttons Add New, Cancel and Edit, over the selected FERRY sign](https://media.craft.wiki/vectorcraft/effect-already-applied-0c2e7c99c520.webp)
 
 The following image shows the same star with six different live effects. Each star still has its original five-point path.
 
-![Six copies of the same coral star in a dusk sky above teal hills and a harbor, each labeled with its one live effect: a drop shadow, rounded corners, a zigzag edge, a bloated shape, an arc warp and a Gaussian blur. The zigzag star is selected with its original five-point path showing, and the Appearance panel lists its stroke, fill, Zig Zag effect and opacity](/assets/uploads/vectorcraft/effects-gallery.webp)
+![Six copies of the same coral star in a dusk sky above teal hills and a harbor, each labeled with its one live effect: a drop shadow, rounded corners, a zigzag edge, a bloated shape, an arc warp and a Gaussian blur. The zigzag star is selected with its original five-point path showing, and the Appearance panel lists its stroke, fill, Zig Zag effect and opacity](https://media.craft.wiki/vectorcraft/effects-gallery-7e6a6de521e0.webp)
 
 ### The Effect menu
 
@@ -90,7 +90,7 @@ Under the **Vector Effects** heading, the menu lists 3D and Materials, Color Adj
 
 The **Stylize** group under Vector Effects holds **Round Corners…**, **Scribble…**, **Drop Shadow…**, **Inner Glow…**, **Outer Glow…** and **Feather…**.
 
-![The Effect menu open over a harbor scene with a teal FERRY sign selected. At the top are the dimmed Apply Last Effect and Last Effect…, then Document Raster Effects Settings… and the dimmed Refresh Deferred Effects. Under Vector Effects, Stylize is highlighted and its submenu lists Round Corners, Scribble, Drop Shadow, Inner Glow, Outer Glow and Feather, with Drop Shadow highlighted](/assets/uploads/vectorcraft/effect-menu.webp)
+![The Effect menu open over a harbor scene with a teal FERRY sign selected. At the top are the dimmed Apply Last Effect and Last Effect…, then Document Raster Effects Settings… and the dimmed Refresh Deferred Effects. Under Vector Effects, Stylize is highlighted and its submenu lists Round Corners, Scribble, Drop Shadow, Inner Glow, Outer Glow and Feather, with Drop Shadow highlighted](https://media.craft.wiki/vectorcraft/effect-menu-995b5f7e766c.webp)
 
 ### Vector effects at a glance
 
@@ -132,7 +132,7 @@ When you add one of these effects, its dialog opens with these values. After you
 When you export a PDF or expand the appearance, VectorCraft draws Drop Shadow, Outer Glow, Feather and Gaussian Blur as images. **Effect → Document Raster Effects Settings…** sets the resolution they use: Screen (72 ppi), Medium (150 ppi), High (300 ppi), or Other for any value from 1 to 2400 ppi.
 :::
 
-![The Document Raster Effects Settings dialog with the Resolution list open on Screen (72 ppi), Medium (150 ppi), High (300 ppi) and Other. Below it are Color Model, Background, Anti-alias, Create Clipping Mask, Add 0 px Around Object and Preserve Spot Colors](/assets/uploads/vectorcraft/raster-effects-settings.webp)
+![The Document Raster Effects Settings dialog with the Resolution list open on Screen (72 ppi), Medium (150 ppi), High (300 ppi) and Other. Below it are Color Model, Background, Anti-alias, Create Clipping Mask, Add 0 px Around Object and Preserve Spot Colors](https://media.craft.wiki/vectorcraft/raster-effects-settings-5b19bfdbb916.webp)
 
 ## Apply raster effects with the Effect Gallery
 
@@ -165,11 +165,11 @@ You can choose any of these from its group in the menu. To try several filters t
 
 Each thumbnail in the **Filters** list shows the filter with its default settings on a small sample landscape. The **Preview** area at the top of the dialog shows the same landscape at a larger size, with the filters in the stack that are not hidden. While the stack is empty, it shows the filter you clicked in the list. The names of the filters it shows are listed under it.
 
-![The Effect Gallery open over a harbor with a white and coral sailboat and a pier under a violet sky, the art's edges rippled by the preview. The Preview area shows a small sample landscape with Ocean Ripple, Settings shows Ripple Size 9 and Ripple Magnitude 9, and the Distort filters Diffuse Glow, Glass and Ocean Ripple are listed with a thumbnail each, with Ocean Ripple selected and the one row under Applied Filters](/assets/uploads/vectorcraft/effect-gallery-thumbs.webp)
+![The Effect Gallery open over a harbor with a white and coral sailboat and a pier under a violet sky, the art's edges rippled by the preview. The Preview area shows a small sample landscape with Ocean Ripple, Settings shows Ripple Size 9 and Ripple Magnitude 9, and the Distort filters Diffuse Glow, Glass and Ocean Ripple are listed with a thumbnail each, with Ocean Ripple selected and the one row under Applied Filters](https://media.craft.wiki/vectorcraft/effect-gallery-thumbs-807a676f7af3.webp)
 
 The following screenshot shows the Effect Gallery beside a harbor illustration, with Watercolor added to the stack and previewed on the art.
 
-![A harbor at dusk with a striped lighthouse, a light beam, a setting sun, teal hills and blue water, softened and grainy from the Watercolor preview. The Effect Gallery at the right shows the sample landscape in its Preview area with Watercolor named under it, Brush Detail 3, Shadow Intensity 4 and Texture 3 under Settings, the Artistic filters with a thumbnail each and Watercolor selected, Watercolor as the one row under Applied Filters, and Preview turned on at the bottom](/assets/uploads/vectorcraft/effect-gallery.webp)
+![A harbor at dusk with a striped lighthouse, a light beam, a setting sun, teal hills and blue water, softened and grainy from the Watercolor preview. The Effect Gallery at the right shows the sample landscape in its Preview area with Watercolor named under it, Brush Detail 3, Shadow Intensity 4 and Texture 3 under Settings, the Artistic filters with a thumbnail each and Watercolor selected, Watercolor as the one row under Applied Filters, and Preview turned on at the bottom](https://media.craft.wiki/vectorcraft/effect-gallery-cd9c09c05d80.webp)
 
 To paint strokes with brushes instead of a filter, see [Paint with brushes](/apps/vectorcraft/paint-with-brushes/).
 
@@ -192,7 +192,7 @@ To write or change a filter:
 
 While the code box is open, **New**, **Edit**, **Delete**, **Import…** and **OK** are dimmed.
 
-![The Apply SVG Filter dialog spans the window over a night poster titled NIGHT STAR, listing Night Haze, Paper Grain, Ripple, Shadow Lift and Soft Glow with Soft Glow selected and its filter code open above Save and Cancel, while New, Edit, Delete, Import… and OK are dimmed. Below the dialog, the large coral star is selected between an amber star with a shadow and a glowing magenta star over teal hills](/assets/uploads/vectorcraft/svg-filter-dialog.webp)
+![The Apply SVG Filter dialog spans the window over a night poster titled NIGHT STAR, listing Night Haze, Paper Grain, Ripple, Shadow Lift and Soft Glow with Soft Glow selected and its filter code open above Save and Cancel, while New, Edit, Delete, Import… and OK are dimmed. Below the dialog, the large coral star is selected between an amber star with a shadow and a glowing magenta star over teal hills](https://media.craft.wiki/vectorcraft/svg-filter-dialog-75535bff0df0.webp)
 
 | Button | What it does |
 |---|---|
@@ -222,13 +222,13 @@ Blends, repeats and envelopes stay live in the same way as effects: you can chan
 
 The following screenshot shows three ribbons made with blends. One blend is selected with its two key paths showing.
 
-![Three wide ribbons blended across a dusk sky over a harbor: amber to coral, teal to violet, and coral to gold. The teal ribbon is selected with its two key paths showing, and the Layers panel lists the three blends in the Ribbons layer above the Hills and Sky layers](/assets/uploads/vectorcraft/blends.webp)
+![Three wide ribbons blended across a dusk sky over a harbor: amber to coral, teal to violet, and coral to gold. The teal ribbon is selected with its two key paths showing, and the Layers panel lists the three blends in the Ribbons layer above the Hills and Sky layers](https://media.craft.wiki/vectorcraft/blends-23c4ea6425a6.webp)
 
 ## Add 3D
 
 **Effect → 3D and Materials** has **Extrude & Bevel…**, **Revolve…**, **Inflate…** and **Rotate…**. **Revolve…** spins a profile around an axis, so the outline of half a vase becomes a whole vase. While the dialog is open, drag the rings on the canvas to turn the object, and use the **Lighting** tab to light it.
 
-![A still life of a teal vase, a coral bowl, a lavender sphere and an amber bottle made with Revolve, on a navy table against a dusk sky. The vase is selected with rotation rings drawn over it, and the Revolve dialog shows its Rotation tab with the revolve angle, axis side, offset, cap and view settings](/assets/uploads/vectorcraft/revolve.webp)
+![A still life of a teal vase, a coral bowl, a lavender sphere and an amber bottle made with Revolve, on a navy table against a dusk sky. The vase is selected with rotation rings drawn over it, and the Revolve dialog shows its Rotation tab with the revolve angle, axis side, offset, cap and view settings](https://media.craft.wiki/vectorcraft/revolve-908f5abd5762.webp)
 
 The other three commands work on the object's own outline:
 
@@ -236,7 +236,7 @@ The other three commands work on the object's own outline:
 - **Inflate…** rounds the shape outward, so its edges curve like the edges of a cushion.
 - **Rotate…** turns the flat art in 3D without adding depth. Every fill and stroke keeps its paint.
 
-![A lavender cloud over the harbor, rounded into a puffy 3D shape with rotation rings drawn over it. The Inflate dialog shows its Object tab with Depth 0.0 px, Twist 0.0°, Taper 100.0%, Cap Solid, Volume 50.0% and Both sides turned off](/assets/uploads/vectorcraft/inflate.webp)
+![A lavender cloud over the harbor, rounded into a puffy 3D shape with rotation rings drawn over it. The Inflate dialog shows its Object tab with Depth 0.0 px, Twist 0.0°, Taper 100.0%, Cap Solid, Volume 50.0% and Both sides turned off](https://media.craft.wiki/vectorcraft/inflate-69e21cc202ff.webp)
 
 To extrude an object:
 
@@ -249,7 +249,7 @@ To extrude an object:
 
 The following screenshot shows the word LANTERN extruded 50 px deep with a Classic bevel, over a night skyline.
 
-![The word LANTERN in heavy amber letters, extruded into solid blocks and turned in 3D over a night sky with stars, a pale moon and a purple skyline of lit windows. Rotation rings are drawn over the selected type, and the Extrude & Bevel dialog shows its Object tab with Depth 50.0 px, Twist 0.0°, Taper 100.0%, Cap Solid and Bevel Shape Classic](/assets/uploads/vectorcraft/extrude-bevel.webp)
+![The word LANTERN in heavy amber letters, extruded into solid blocks and turned in 3D over a night sky with stars, a pale moon and a purple skyline of lit windows. Rotation rings are drawn over the selected type, and the Extrude & Bevel dialog shows its Object tab with Depth 50.0 px, Twist 0.0°, Taper 100.0%, Cap Solid and Bevel Shape Classic](https://media.craft.wiki/vectorcraft/extrude-bevel-d7d9306fb53a.webp)
 
 Extrude & Bevel and Inflate have three tabs: **Object**, **Rotation** and **Lighting**. Rotate has only **Rotation** and **Lighting**. **Reset all**, at the bottom of the dialog, puts every setting back to its default.
 
@@ -287,7 +287,7 @@ Extrude & Bevel and Inflate have three tabs: **Object**, **Rotation** and **Ligh
 - Raster effects such as shadows, glows and blurs become embedded images.
 - Hidden fills, strokes and effects are dropped.
 
-![The FERRY sign after Expand Appearance, with its yellow outer stroke and its dark shadow now separate objects. The selection box is larger than the sign because it includes the margin around the shadow image. The Layers panel shows the Sign layer holding a selected group of three paths and a Raster effect image](/assets/uploads/vectorcraft/expand-appearance.webp)
+![The FERRY sign after Expand Appearance, with its yellow outer stroke and its dark shadow now separate objects. The selection box is larger than the sign because it includes the margin around the shadow image. The Layers panel shows the Sign layer holding a selected group of three paths and a Raster effect image](https://media.craft.wiki/vectorcraft/expand-appearance-3cebdaadfd0e.webp)
 
 :::caution
 After Expand Appearance, the effects are no longer live and you cannot change their settings in the Appearance panel. Keep a copy of the object, for example on a hidden layer, if you may need to edit the effects later.
@@ -305,11 +305,11 @@ An object that you apply a style to stays linked to that style. Alt-click a styl
 
 The following image shows a style saved from one rectangle and applied to the other two.
 
-![Three teal buttons labeled Tickets, Map and Food under the heading Harbor Night Market, sharing the same strokes and shadow. The Food button is selected, and the Graphic Styles panel shows the new style as its last, highlighted thumbnail](/assets/uploads/vectorcraft/graphic-styles.webp)
+![Three teal buttons labeled Tickets, Map and Food under the heading Harbor Night Market, sharing the same strokes and shadow. The Food button is selected, and the Graphic Styles panel shows the new style as its last, highlighted thumbnail](https://media.craft.wiki/vectorcraft/graphic-styles-ff46cc454627.webp)
 
 **Window → Graphic Style Libraries** opens the bundled sets of styles. The panel menu also has **Open Graphic Style Library** and **Save Graphic Style Library…**.
 
-![The Shadows and Glows library open below the Graphic Styles panel, beside the selected FERRY sign. It lists Soft Shadow, Hard Shadow, Lifted Card, Halo, Neon Tube, Inner Light, Ember, Feathered and Haze](/assets/uploads/vectorcraft/graphic-style-library.webp)
+![The Shadows and Glows library open below the Graphic Styles panel, beside the selected FERRY sign. It lists Soft Shadow, Hard Shadow, Lifted Card, Halo, Neon Tube, Inner Light, Ember, Feathered and Haze](https://media.craft.wiki/vectorcraft/graphic-style-library-9637c3befd66.webp)
 
 :::tip
 If you click a style while nothing is selected, VectorCraft uses that style for the next object you draw.

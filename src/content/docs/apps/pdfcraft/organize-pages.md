@@ -12,7 +12,7 @@ Choose **Organize pages** in the tools panel. Every page of the document appears
 - Click a page to select it. **Ctrl**-click (**⌘**-click on a Mac) adds pages one at a time, and **Shift**-click selects a run of pages.
 - Use the panel's **Page options** to rotate the selected pages either way, delete them, insert pages, extract them to a new document, or split the document.
 
-![The Organize pages view: the pages of a 13-page document as thumbnails, three of them selected and outlined in blue, with "3 pages selected" and the page tools in the toolbar above](/assets/uploads/pdfcraft/organize.webp)
+![The Organize pages view: the pages of a 13-page document as thumbnails, three of them selected and outlined in blue, with "3 pages selected" and the page tools in the toolbar above](https://media.craft.wiki/pdfcraft/organize-579b770a106d.webp)
 
 The same commands are in **Edit › Pages**, and work on the current page without opening the grid:
 

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Layers and painting
 summary: Drag a material or a smart material onto the model and adjust it.
-cover: /assets/uploads/texturecraft/smart-material.webp
+cover: https://media.craft.wiki/texturecraft/smart-material-8dc3a0ed570a.webp
 parent: workflows
 ---
 
@@ -52,7 +52,7 @@ You can also add one from the **Layers** panel: choose **Add smart material** in
 
 In the picture below the lid has the smart material **Steel Painted Worn**. Its folder holds a **Dirt** layer and a **Paint** layer over the steel, and the masks on those layers show the steel through the paint along the edges. The crate body has the simple material **Oak** and the handle has **Brass**.
 
-![Painting mode with the 3D view only: a crate with an oak body, a brass handle and a red painted steel lid that is worn along its edges. The Assets panel shows smart materials, the Lid texture set is selected, the Layers panel shows the Steel Painted Worn folder open with the fill layers Dirt and Paint and their masks, and the Properties panel of the folder shows Scale, Rotation and Randomize seeds](/assets/uploads/texturecraft/smart-material.webp)
+![Painting mode with the 3D view only: a crate with an oak body, a brass handle and a red painted steel lid that is worn along its edges. The Assets panel shows smart materials, the Lid texture set is selected, the Layers panel shows the Steel Painted Worn folder open with the fill layers Dirt and Paint and their masks, and the Properties panel of the folder shows Scale, Rotation and Randomize seeds](https://media.craft.wiki/texturecraft/smart-material-8dc3a0ed570a.webp)
 
 ## Adjust a material
 

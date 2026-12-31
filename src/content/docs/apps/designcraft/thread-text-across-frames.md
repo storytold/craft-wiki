@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Text and tables
 summary: Flow one story through several frames, across columns and pages.
-cover: /assets/uploads/designcraft/text-threaded.webp
+cover: https://media.craft.wiki/designcraft/text-threaded-d50c50ec057e.webp
 parent: workflows
 ---
 
@@ -23,7 +23,7 @@ Select a text frame with the **Selection Tool** (**V**). The frame shows two sma
 
 The status bar counts overset text as an error. Its light turns red and it shows the number of errors.
 
-![A two-page spread with a headline, A working harbor, mapped, and one selected text frame in the left column of page 2, filled with body text under bold subheads. The out port at the bottom right of the frame shows a red plus, and the status bar shows a red light and 1 error](/assets/uploads/designcraft/text-overset.webp)
+![A two-page spread with a headline, A working harbor, mapped, and one selected text frame in the left column of page 2, filled with body text under bold subheads. The out port at the bottom right of the frame shows a red plus, and the status bar shows a red light and 1 error](https://media.craft.wiki/designcraft/text-overset-7f418806c8e0.webp)
 
 ## Thread the text into another frame
 
@@ -46,7 +46,7 @@ Threading doesn't depend on where the frames are. A story can run down the colum
 
 DesignCraft draws a line from the out port of each frame to the in port of the next. Choose the command again to hide the lines.
 
-![The same spread with the story threaded through three frames: two columns on page 2 and the lower left column of page 3. The middle frame is selected, and a thin blue line runs from its out port at the bottom of page 2 to the in port of the frame on page 3. The status bar shows a green light and No errors](/assets/uploads/designcraft/text-threaded.webp)
+![The same spread with the story threaded through three frames: two columns on page 2 and the lower left column of page 3. The middle frame is selected, and a thin blue line runs from its out port at the bottom of page 2 to the in port of the frame on page 3. The status bar shows a green light and No errors](https://media.craft.wiki/designcraft/text-threaded-d50c50ec057e.webp)
 
 The **Layers** panel lists each frame of a threaded story as its own object, named after the start of the story.
 

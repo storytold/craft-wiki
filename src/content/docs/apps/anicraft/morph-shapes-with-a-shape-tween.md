@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Tweens and easing
 summary: Morph a square into a circle and fix a twisting morph with shape hints.
-cover: /assets/uploads/anicraft/shape-hints.webp
+cover: https://media.craft.wiki/anicraft/shape-hints-15961ca78063.webp
 parent: workflows
 ---
 
@@ -47,7 +47,7 @@ A shape hint is a lettered marker that you place on the same spot of both shapes
 5. Add more hints in the same way, working round the shape in order. The letters go up to **z**.
 6. Play the tween and check the morph.
 
-![The first keyframe of a shape tween on the Morph layer. An orange square has hint a on its top left corner and hint b on its right edge in amber, and hint c in rose at its centre, not yet placed](/assets/uploads/anicraft/shape-hints.webp)
+![The first keyframe of a shape tween on the Morph layer. An orange square has hint a on its top left corner and hint b on its right edge in amber, and hint c in rose at its centre, not yet placed](https://media.craft.wiki/anicraft/shape-hints-15961ca78063.webp)
 
 The colour of a hint tells you where it stands:
 
@@ -57,7 +57,7 @@ The colour of a hint tells you where it stands:
 | Amber | The hint is placed on the first keyframe. |
 | Mint | The hint is placed on the last keyframe. |
 
-![The last keyframe of the same shape tween. The square has become an orange circle, hint a sits on the upper left of the circle in mint, and hint c is still rose at the centre](/assets/uploads/anicraft/shape-hints-end.webp)
+![The last keyframe of the same shape tween. The square has become an orange circle, hint a sits on the upper left of the circle in mint, and hint c is still rose at the centre](https://media.craft.wiki/anicraft/shape-hints-end-85a03bb5e67e.webp)
 
 ## Remove hints
 

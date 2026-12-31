@@ -27,7 +27,7 @@ Select the **Pencil** or **Pen** tool from the toolbar:
 - **Subselection tool**: Select and edit individual anchor points and curve handles.
 - **Paint Bucket**: Fill enclosed vector contours with solid colors or gradients.
 
-![Editing Bézier anchors and paths with the Subselection tool](/assets/uploads/anicraft/subselection.webp)
+![Editing Bézier anchors and paths with the Subselection tool](https://media.craft.wiki/anicraft/subselection-c13d16655840.webp)
 
 ## 4. Work with layers and frames
 
@@ -37,7 +37,7 @@ The timeline sits below the stage:
 - Press **F6** to insert a **Keyframe**, copying the previous drawing to a new editable point.
 - Press **F7** to insert a **Blank Keyframe**.
 
-![Selecting frame ranges across layers in the timeline](/assets/uploads/anicraft/frames.webp)
+![Selecting frame ranges across layers in the timeline](https://media.craft.wiki/anicraft/frames-96e75fcfcc79.webp)
 
 ## 5. Add a classic tween
 

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Organize
 summary: Mark photos with stars, flags and labels, then show only the ones that match.
-cover: /assets/uploads/lightcraft/rate-filter-bar.webp
+cover: https://media.craft.wiki/lightcraft/rate-filter-bar-50ae15f1a561.webp
 parent: workflows
 ---
 
@@ -35,7 +35,7 @@ Ratings and flags show on the thumbnails: stars at the bottom left, and a small 
 2. Choose **View › Filter Bar** (**Shift+F**), or click the funnel icon to the right of **Search Photos**.
 3. Click the controls in the bar. Each one narrows the photos in view, and several controls combine.
 
-![The grid filtered to three stars or more. A Rating ≥ 3★ chip and Clear all sit under the All Photos heading, the Filter Bar below shows three filled stars, flag icons, five label colors and menus for type, edits, Camera, Lens, Keyword and Missing, and the count at the top right reads 15 of 24 photos](/assets/uploads/lightcraft/rate-filter-bar.webp)
+![The grid filtered to three stars or more. A Rating ≥ 3★ chip and Clear all sit under the All Photos heading, the Filter Bar below shows three filled stars, flag icons, five label colors and menus for type, edits, Camera, Lens, Keyword and Missing, and the count at the top right reads 15 of 24 photos](https://media.craft.wiki/lightcraft/rate-filter-bar-50ae15f1a561.webp)
 
 | Control | What it filters by |
 | --- | --- |

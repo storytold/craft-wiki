@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Organize
 subcategory: Arrange and align
-cover: /assets/uploads/vectorcraft/align-anchor-points-and-guides-anchors.webp
+cover: https://media.craft.wiki/vectorcraft/align-anchor-points-and-guides-anchors-207fdeb62209.webp
 summary: Line up anchor points, and align objects to guides or the guides themselves.
 parent: workflows
 ---
@@ -26,7 +26,7 @@ Only the selected points move. Each point goes to the edge or center line of the
 
 In the following image, the top-left corners of five rooftops on one skyline path are selected at different heights, and the pointer is on **Vertical Align Top**.
 
-![A navy skyline path of rooftops against a violet-to-coral sunset over a teal sea, with the top-left corners of five rooftops at different heights selected with the Direct Selection tool. The Align panel shows Align to Selection, and the pointer rests on Vertical Align Top with its tooltip showing](/assets/uploads/vectorcraft/align-anchor-points-and-guides-anchors.webp)
+![A navy skyline path of rooftops against a violet-to-coral sunset over a teal sea, with the top-left corners of five rooftops at different heights selected with the Direct Selection tool. The Align panel shows Align to Selection, and the pointer rests on Vertical Align Top with its tooltip showing](https://media.craft.wiki/vectorcraft/align-anchor-points-and-guides-anchors-207fdeb62209.webp)
 
 How the points line up depends on what is selected and on the Align To choice:
 
@@ -63,7 +63,7 @@ A vertical guide sets where the objects go across: **Horizontal Align Left** put
 
 In the following image, the three signs moved left until their left edges touched the key guide. They kept their heights.
 
-![Three selected wooden trail signs on teal hills under a violet dusk sky, with their left edges on a vertical key guide at 300 px that is drawn thicker than other guides. The Align panel shows Align to Key Object, and the pointer rests on Horizontal Align Left](/assets/uploads/vectorcraft/align-anchor-points-and-guides-key-guide.webp)
+![Three selected wooden trail signs on teal hills under a violet dusk sky, with their left edges on a vertical key guide at 300 px that is drawn thicker than other guides. The Align panel shows Align to Key Object, and the pointer rests on Horizontal Align Left](https://media.craft.wiki/vectorcraft/align-anchor-points-and-guides-key-guide-9502f1cb5933.webp)
 
 When exactly one object is selected with a guide, you can also click **Align to Key Object** in the Align panel to make the first selected guide the key. With two or more objects selected, that button makes the topmost object the key object instead.
 
@@ -113,7 +113,7 @@ Only the guides that run across the axis are spaced: vertical guides for the hor
 
 In the following image, four vertical guides that were unevenly placed are spaced evenly across a poster artboard. The outer two now lie on the artboard's left and right edges.
 
-![A festival poster with a violet-to-coral background and an amber Summer Lights headline, with four selected vertical guides evenly spaced at 0, 300, 600 and 900 px across the 900 px artboard. The Align panel shows Align to Artboard, and the pointer rests on Horizontal Distribute Center with its tooltip showing](/assets/uploads/vectorcraft/align-anchor-points-and-guides-distribute-guides.webp)
+![A festival poster with a violet-to-coral background and an amber Summer Lights headline, with four selected vertical guides evenly spaced at 0, 300, 600 and 900 px across the 900 px artboard. The Align panel shows Align to Artboard, and the pointer rests on Horizontal Distribute Center with its tooltip showing](https://media.craft.wiki/vectorcraft/align-anchor-points-and-guides-distribute-guides-782db6e1e6d3.webp)
 
 **Horizontal Distribute Space** and **Vertical Distribute Space** treat each guide as an item with no width, and make the gaps between all the items equal. If only guides that run along the axis are selected, nothing moves.
 

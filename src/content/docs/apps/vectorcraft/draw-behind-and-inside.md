@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Draw and edit
 subcategory: Drawing aids
-cover: /assets/uploads/vectorcraft/draw-behind-and-inside-inside.webp
+cover: https://media.craft.wiki/vectorcraft/draw-behind-and-inside-inside-32b95f572034.webp
 summary: Put new art behind an object, or clip it inside a shape or type as you draw.
 parent: workflows
 ---
@@ -38,7 +38,7 @@ The drawing mode buttons sit at the bottom of the Tools panel, below the fill an
 
 To switch between one and two columns, click the double arrow in the Tools panel's title bar, or choose **Window → Toolbars → Double Column**. If the buttons are missing, click the **•••** button at the bottom of the Tools panel and turn on **Draw Mode Controls** in the drawer's **Show** section. [Customize the workspace](/apps/vectorcraft/customize-the-workspace/) describes the drawer.
 
-<img src="/assets/uploads/vectorcraft/draw-behind-and-inside-modes.webp" alt="The lower half of the Tools panel in two columns beside a violet dusk sky with a small lavender balloon. Below the fill and stroke colors, the Draw Normal, Draw Behind and Draw Inside buttons sit side by side, Draw Inside is highlighted, and its tooltip reads Draw Inside (Shift+D)" width="335" style="display: block; margin-inline: auto;" />
+<img src="https://media.craft.wiki/vectorcraft/draw-behind-and-inside-modes-9f3b46954d62.webp" alt="The lower half of the Tools panel in two columns beside a violet dusk sky with a small lavender balloon. Below the fill and stroke colors, the Draw Normal, Draw Behind and Draw Inside buttons sit side by side, Draw Inside is highlighted, and its tooltip reads Draw Inside (Shift+D)" width="335" style="display: block; margin-inline: auto;" />
 
 Press **Shift+D** to step through the modes in the order Draw Normal, Draw Behind, Draw Inside, and back to Draw Normal. When the selection is not one path, compound path or type object, Shift+D goes from Draw Behind straight back to Draw Normal.
 
@@ -55,7 +55,7 @@ The new object becomes the selection, as in Draw Normal. The next object that yo
 
 New art takes the current fill and stroke. While **New Art Has Basic Appearance** is on in the Appearance panel menu (the default), selecting an object makes its fill, stroke and stroke weight the current ones, so the new object behind it takes the same colors. To give the new object other colors, change its fill and stroke after you draw it.
 
-![A balloon festival at nightfall with an amber moon over violet sky, navy and teal hills, and coral, amber and lavender balloons. Draw Behind is highlighted in the two-column Tools panel, the Ellipse tool is dragging a lavender circle around the moon that shows behind it with a W and H readout, the Layers panel lists the new Ellipse directly under the Moon group, and the hint line shows the Ellipse tool's keys](/assets/uploads/vectorcraft/draw-behind-and-inside-behind.webp)
+![A balloon festival at nightfall with an amber moon over violet sky, navy and teal hills, and coral, amber and lavender balloons. Draw Behind is highlighted in the two-column Tools panel, the Ellipse tool is dragging a lavender circle around the moon that shows behind it with a W and H readout, the Layers panel lists the new Ellipse directly under the Moon group, and the hint line shows the Ellipse tool's keys](https://media.craft.wiki/vectorcraft/draw-behind-and-inside-behind-dfbc3103613c.webp)
 
 ## Draw inside a shape or type
 
@@ -73,7 +73,7 @@ The first object that you draw inside makes a clip group in the object's place. 
 
 If the object that you draw into is in isolation mode, isolation mode moves to its clip group, so the new art is in isolation mode with it. [Arrange, group and align](/apps/vectorcraft/arrange-group-and-align/) describes isolation mode.
 
-![The balloon-festival document at 150 percent with the coral balloon envelope as the Draw Inside target, marked by a dotted open rectangle at its corners. Two wavy amber stripes already cross the envelope, the Paintbrush tool is part way through a third stripe whose path starts outside the envelope and shows only inside its edge, and the Layers panel shows the expanded Clip Group with three paths, the Coral envelope and its underlined clipping path](/assets/uploads/vectorcraft/draw-behind-and-inside-inside.webp)
+![The balloon-festival document at 150 percent with the coral balloon envelope as the Draw Inside target, marked by a dotted open rectangle at its corners. Two wavy amber stripes already cross the envelope, the Paintbrush tool is part way through a third stripe whose path starts outside the envelope and shows only inside its edge, and the Layers panel shows the expanded Clip Group with three paths, the Coral envelope and its underlined clipping path](https://media.craft.wiki/vectorcraft/draw-behind-and-inside-inside-32b95f572034.webp)
 
 ## Paste behind or inside
 

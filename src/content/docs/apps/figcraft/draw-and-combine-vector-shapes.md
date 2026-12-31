@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Draw and text
 summary: Build icons from simple shapes with boolean groups and point editing.
-cover: /assets/uploads/figcraft/guide-vector-boolean.webp
+cover: https://media.craft.wiki/figcraft/guide-vector-boolean-0bf4290ee846.webp
 parent: workflows
 ---
 
@@ -44,7 +44,7 @@ A boolean group combines the shapes inside it into one outline. The shapes stay 
 
 The new layer is named after its operation, such as **Union** or **Subtract**, and holds the shapes.
 
-![A new file with an Icons frame. On the left an orange crescent moon, made by a Subtract group: its Cutout ellipse is selected and shows as a thin circle outline over the moon. On the right a green speech bubble made by a Union group. The Layers panel shows the Subtract group open with the Cutout and Moon ellipses inside it](/assets/uploads/figcraft/guide-vector-boolean.webp)
+![A new file with an Icons frame. On the left an orange crescent moon, made by a Subtract group: its Cutout ellipse is selected and shows as a thin circle outline over the moon. On the right a green speech bubble made by a Union group. The Layers panel shows the Subtract group open with the Cutout and Moon ellipses inside it](https://media.craft.wiki/figcraft/guide-vector-boolean-0bf4290ee846.webp)
 
 To change the result later:
 
@@ -59,7 +59,7 @@ To change the result later:
 3. Drag the points, or use the **Point** section of the Design panel.
 4. Click **Done**, or press **Esc**, to leave vector edit mode.
 
-![The Ridge path is in vector edit mode, with a point on each corner and one point selected. The toolbar at the bottom shows the editing tools and a Done button. The Point section of the Design panel shows the point's X 150 and Y 310, a Corner radius of 0, Mirroring set to No mirroring, and End point and Join menus](/assets/uploads/figcraft/guide-vector-edit.webp)
+![The Ridge path is in vector edit mode, with a point on each corner and one point selected. The toolbar at the bottom shows the editing tools and a Done button. The Point section of the Design panel shows the point's X 150 and Y 310, a Corner radius of 0, Mirroring set to No mirroring, and End point and Join menus](https://media.craft.wiki/figcraft/guide-vector-edit-309fc30aa54d.webp)
 
 | Editing tool | Key | Use it to |
 | --- | --- | --- |

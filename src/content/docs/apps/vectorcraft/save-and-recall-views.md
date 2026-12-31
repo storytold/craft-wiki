@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: View and navigate
 subcategory: Zoom and pan
-cover: /assets/uploads/vectorcraft/save-and-recall-views-new-view.webp
+cover: https://media.craft.wiki/vectorcraft/save-and-recall-views-new-view-d991a57d381d.webp
 summary: Name the parts of a document you return to and jump back to them from the View menu.
 parent: workflows
 ---
@@ -19,7 +19,7 @@ A saved view stores the position, zoom and rotation of the canvas under a name i
 2. Choose **View → New View…**. The New View dialog opens. Its **Name** field holds the first free name of the form View 1, View 2 and so on.
 3. Type a name for the view, such as Flower Bed, and click **OK**.
 
-![The New View dialog over the dusk garden zoomed to 200%, with Flower Bed typed in the Name field and Cancel and OK buttons. Behind the dialog, a navy picket fence stands above coral, amber and magenta flowers with teal leaves, and the document tab reads dusk-garden.vectorcraft* @ 200 %](/assets/uploads/vectorcraft/save-and-recall-views-new-view.webp)
+![The New View dialog over the dusk garden zoomed to 200%, with Flower Bed typed in the Name field and Cancel and OK buttons. Behind the dialog, a navy picket fence stands above coral, amber and magenta flowers with teal leaves, and the document tab reads dusk-garden.vectorcraft* @ 200 %](https://media.craft.wiki/vectorcraft/save-and-recall-views-new-view-d991a57d381d.webp)
 
 VectorCraft adds the view to the list at the bottom of the **View** menu. These rules apply to names and to the number of views:
 
@@ -36,7 +36,7 @@ Saving a view changes the document, so its tab shows an asterisk until you save 
 
 The canvas moves to the position, zoom and rotation stored in the view. When the document is open in more than one window, only the window you are working in changes. To open another window on the same document, choose **Window → New Window**. See [Work in several windows](/apps/vectorcraft/work-in-several-windows/).
 
-![The bottom of the View menu over the whole dusk garden at 70.12%, with New View… and Edit Views… above the saved views Whole Garden, Flower Bed, Fence and Moon. The pointer rests on Flower Bed](/assets/uploads/vectorcraft/save-and-recall-views-menu.webp)
+![The bottom of the View menu over the whole dusk garden at 70.12%, with New View… and Edit Views… above the saved views Whole Garden, Flower Bed, Fence and Moon. The pointer rests on Flower Bed](https://media.craft.wiki/vectorcraft/save-and-recall-views-menu-3d331b6119df.webp)
 
 When the document has no saved views, nothing is listed below **Edit Views…**.
 

@@ -33,7 +33,7 @@ The same list is behind the **Create new fill or adjustment layer** button at th
 
 The adjustments are **Brightness/Contrast**, **Levels**, **Curves**, **Exposure**, **Vibrance**, **Hue/Saturation**, **Color Balance**, **Black & White**, **Photo Filter**, **Channel Mixer**, **Color Lookup**, **Invert**, **Posterize**, **Threshold**, **Gradient Map** and **Selective Color**.
 
-![Monet's Impression, Sunrise with Levels 1 and Vibrance 1 adjustment layers. The Properties panel shows the Levels settings over a histogram, and the Histogram panel below lists the mean, standard deviation and median](/assets/uploads/photocraft/adjustments.webp)
+![Monet's Impression, Sunrise with Levels 1 and Vibrance 1 adjustment layers. The Properties panel shows the Levels settings over a histogram, and the Histogram panel below lists the mean, standard deviation and median](https://media.craft.wiki/photocraft/adjustments-a0389745514f.webp)
 
 If you don't need to change it later, use **Image › Adjustments** instead, for example **Image › Adjustments › Curves…** (**Ctrl+M**). This changes the layer's pixels directly.
 
@@ -65,7 +65,7 @@ A mask hides part of a layer without erasing it.
 
 This works on adjustment layers too, so you can limit an adjustment to one area.
 
-![Vermeer's Girl with a Pearl Earring with an elliptical selection around her face. A Hue/Saturation 1 layer with Saturation at -100 has a mask that leaves the face in color and turns the rest of the painting gray](/assets/uploads/photocraft/masks.webp)
+![Vermeer's Girl with a Pearl Earring with an elliptical selection around her face. A Hue/Saturation 1 layer with Saturation at -100 has a mask that leaves the face in color and turns the rest of the painting gray](https://media.craft.wiki/photocraft/masks-4df265c0b7fa.webp)
 
 **Layer › Layer Mask** also has **Reveal All** and **Hide All** (to paint the mask yourself), **Delete**, **Apply**, and **Disable Layer Mask** (**Enable Layer Mask** while it is off) to switch the mask on and off.
 
@@ -75,7 +75,7 @@ This works on adjustment layers too, so you can limit an adjustment to one area.
 2. Click on the canvas for a single line of text, or drag a box for a paragraph.
 3. Type. Set the font, size, leading, tracking, alignment and color in the options bar or the **Properties** panel.
 
-![A landscape with the headline SIERRA NEVADA being edited on the canvas, a byline below it and a paragraph of body text. The Properties panel shows the Character and Paragraph settings for the Georgia font](/assets/uploads/photocraft/type.webp)
+![A landscape with the headline SIERRA NEVADA being edited on the canvas, a byline below it and a paragraph of body text. The Properties panel shows the Character and Paragraph settings for the Georgia font](https://media.craft.wiki/photocraft/type-1ff8777b57fa.webp)
 
 Text stays editable: click it with the Type tool to change it. Text layers from PSD files stay editable too. To start new text on top of an existing text layer, hold **Shift** as you click.
 
@@ -87,7 +87,7 @@ The **Type** menu has **Convert to Paragraph Text** and **Convert to Point Text*
 2. Choose **Layer › Layer Style**, then an effect: **Bevel & Emboss…**, **Stroke…**, **Inner Shadow…**, **Inner Glow…**, **Satin…**, **Color Overlay…**, **Gradient Overlay…**, **Pattern Overlay…**, **Outer Glow…** or **Drop Shadow…**.
 3. Adjust it in the **Layer Style** dialog and click **OK**. Select more effects in the list on the left to combine them.
 
-![The Layer Style dialog over a poster with the word EARTHRISE in glowing letters. Stroke and Outer Glow are checked, and the Outer Glow settings show the blend mode, opacity, color, spread, size and range](/assets/uploads/photocraft/layer-styles.webp)
+![The Layer Style dialog over a poster with the word EARTHRISE in glowing letters. Stroke and Outer Glow are checked, and the Outer Glow settings show the blend mode, opacity, color, spread, size and range](https://media.craft.wiki/photocraft/layer-styles-28689246f520.webp)
 
 Effects are listed under the layer in the **Layers** panel. **Layer › Layer Style** also has **Copy Layer Style**, **Paste Layer Style**, **Clear Layer Style** and **Hide All Effects**.
 
@@ -95,7 +95,7 @@ Effects are listed under the layer in the **Layers** panel. **Layer › Layer St
 
 The **Filter** menu has blurs, sharpening, noise, distortions such as **Twirl** and **Wave**, pixelate, stylize and render filters. Filter dialogs preview on the canvas as you change them. If there is a selection, the filter only changes the selected area.
 
-![The Twirl filter dialog with Angle set to 320 and Preview checked. On Van Gogh's The Starry Night, the twirl shows live only inside a circular selection](/assets/uploads/photocraft/filters.webp)
+![The Twirl filter dialog with Angle set to 320 and Preview checked. On Van Gogh's The Starry Night, the twirl shows live only inside a circular selection](https://media.craft.wiki/photocraft/filters-c4fac2927cf6.webp)
 
 To keep a filter editable, run it on a smart object. You can then change, hide or remove it later.
 
@@ -114,7 +114,7 @@ To change the size of the whole image, use **Image › Image Size…**. To add s
 3. Under **Image Size**, set **Scale** in percent. The size in pixels shows below.
 4. Check the preview and the estimated file size, then click **Export**.
 
-![The Export As dialog in the light theme over Klimt's The Kiss. Format is JPG at Quality 90 and Scale 50%, giving 1199 × 1200 px, and the preview reads JPG ≈ 684K](/assets/uploads/photocraft/export.webp)
+![The Export As dialog in the light theme over Klimt's The Kiss. Format is JPG at Quality 90 and Scale 50%, giving 1199 × 1200 px, and the preview reads JPG ≈ 684K](https://media.craft.wiki/photocraft/export-d5df9d351349.webp)
 
 **File › Export › Quick Export as PNG** exports right away, using the settings in **File › Export › Export Preferences…**.
 

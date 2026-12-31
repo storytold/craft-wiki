@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Effects and appearance
 subcategory: Effects
-cover: /assets/uploads/vectorcraft/adjust-colors-with-effects-hue-saturation.webp
+cover: https://media.craft.wiki/vectorcraft/adjust-colors-with-effects-hue-saturation-76769a60cc38.webp
 summary: Recolor art with live Color Adjustments and Color Effects.
 parent: workflows
 ---
@@ -20,7 +20,7 @@ This guide covers the live color effects in VectorCraft: the six effects under *
 3. Drag the sliders or type values in the fields. **Preview** is on when the dialog opens, so the canvas shows the new colors while you work.
 4. Press **OK**. The effect appears as its own row in the Appearance panel and in the Appearance section of the Properties panel.
 
-![A dusk harbor illustration selected as one group, with the Hue/Saturation dialog set to Hue 40 and Saturation -10. The preview has turned the violet sky magenta and the teal hill blue.](/assets/uploads/vectorcraft/adjust-colors-with-effects-hue-saturation.webp)
+![A dusk harbor illustration selected as one group, with the Hue/Saturation dialog set to Hue 40 and Saturation -10. The preview has turned the violet sky magenta and the teal hill blue.](https://media.craft.wiki/vectorcraft/adjust-colors-with-effects-hue-saturation-76769a60cc38.webp)
 
 Each color keeps its color model: a CMYK color stays CMYK and an RGB color stays RGB.
 
@@ -75,7 +75,7 @@ Each color keeps its color model: a CMYK color stays CMYK and an RGB color stays
 4. Turn on **Skip Objects with Spot Colors** to leave colors that use a spot swatch as they are.
 5. Press **OK**.
 
-![Two copies of the dusk harbor illustration, one above the other, with the lower copy selected and drawn in pale pink, dusty rose and brown. The Duotone dialog beside them has a navy Tone 1 and a coral Tone 2 turned on, with the Tone 1 curve bending down through the point 50,15.](/assets/uploads/vectorcraft/adjust-colors-with-effects-duotone.webp)
+![Two copies of the dusk harbor illustration, one above the other, with the lower copy selected and drawn in pale pink, dusty rose and brown. The Duotone dialog beside them has a navy Tone 1 and a coral Tone 2 turned on, with the Tone 1 curve bending down through the point 50,15.](https://media.craft.wiki/vectorcraft/adjust-colors-with-effects-duotone-bf41680255c5.webp)
 
 ### Duotone options
 
@@ -99,7 +99,7 @@ The inks overprint, so where two inks meet their tints multiply. With one tone t
 2. Set the options below. While **Preview** is on, the canvas shows the dots as you change the options.
 3. Press **OK**.
 
-![A coral-to-amber sun drawn as rows of round dots in its own colors, over a violet sky and teal hills. The Vector Halftone dialog beside it is set to Circle at 8 lpi and 45°, with Dot Color from Art, Invert, Clip to Art and Preview on.](/assets/uploads/vectorcraft/adjust-colors-with-effects-vector-halftone.webp)
+![A coral-to-amber sun drawn as rows of round dots in its own colors, over a violet sky and teal hills. The Vector Halftone dialog beside it is set to Circle at 8 lpi and 45°, with Dot Color from Art, Invert, Clip to Art and Preview on.](https://media.craft.wiki/vectorcraft/adjust-colors-with-effects-vector-halftone-4da911313f60.webp)
 
 | Option | Default | What it does |
 |---|---|---|
@@ -126,7 +126,7 @@ A color effect can recolor a single fill or stroke and leave the rest of the obj
 3. Choose the effect from **Effect → Color Adjustments** or **Effect → Color Effects**.
 4. Click the arrow at the left of the row to expand it. The effect is listed under that row.
 
-![A teal OPEN LATE badge whose wide outer stroke draws bright blue, shown with selection edges hidden. In the Appearance panel, the 18 pt stroke row with its amber color chip is expanded and lists Invert Colors under it.](/assets/uploads/vectorcraft/adjust-colors-with-effects-appearance-row.webp)
+![A teal OPEN LATE badge whose wide outer stroke draws bright blue, shown with selection edges hidden. In the Appearance panel, the 18 pt stroke row with its amber color chip is expanded and lists Invert Colors under it.](https://media.craft.wiki/vectorcraft/adjust-colors-with-effects-appearance-row-1f99a609a2c7.webp)
 
 In this example only the wide stroke changes. Its color chip in the Appearance panel keeps the stroke's own amber, while the canvas draws the inverted color, a bright blue. The fill and the thin stroke keep their colors. Without a selected row, the effect applies to the whole object.
 

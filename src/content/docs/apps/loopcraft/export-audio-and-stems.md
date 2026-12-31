@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Mix and export
 summary: Render the song to one audio file, or to a folder of stems.
-cover: /assets/uploads/loopcraft/export-dialog.webp
+cover: https://media.craft.wiki/loopcraft/export-dialog-7230200acc87.webp
 parent: workflows
 ---
 
@@ -23,7 +23,7 @@ The other items of **File › Export** (**FLAC file…**, **MP3 file…**, **OGG
 
 The line at the bottom of the dialog gives the length of the export and an estimate of its size.
 
-![The Export dialog set to WAV, Full song and Mixer tracks: rows of buttons for Format, Range, Files, Channels, Sample rate, Bit depth, Tail, Longest tail and Normalise, switches for Include master, Insert effects, Master effects and Markers, the line Length 0:30.5 + up to 4 s tail, up to 9.1 MB per file, and the Cancel and Export… buttons](/assets/uploads/loopcraft/export-dialog.webp)
+![The Export dialog set to WAV, Full song and Mixer tracks: rows of buttons for Format, Range, Files, Channels, Sample rate, Bit depth, Tail, Longest tail and Normalise, switches for Include master, Insert effects, Master effects and Markers, the line Length 0:30.5 + up to 4 s tail, up to 9.1 MB per file, and the Cancel and Export… buttons](https://media.craft.wiki/loopcraft/export-dialog-7230200acc87.webp)
 
 ## Choose the options
 

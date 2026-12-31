@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Adjust and finish
 summary: Fix brightness, contrast and color, for the whole image or one layer.
-cover: /assets/uploads/photocraft/guide-adjustments-curves.webp
+cover: https://media.craft.wiki/photocraft/guide-adjustments-curves-4737ee6b1f71.webp
 parent: workflows
 ---
 
@@ -53,7 +53,7 @@ The curve starts as a straight line from the bottom left (black) to the top righ
 3. For more contrast, add one point in the lower left quarter and drag it down a little, then one in the upper right quarter and drag it up a little. The line becomes a gentle S.
 4. To remove a point, drag it off the graph, or **Ctrl**-click it.
 
-![The Curves dialog over the harbor sample image. The curve is a gentle S with one point below the diagonal in the shadows and one above it in the highlights, drawn over the histogram. Input reads 157 and Output 172, Channel is RGB and Preview is checked](/assets/uploads/photocraft/guide-adjustments-curves.webp)
+![The Curves dialog over the harbor sample image. The curve is a gentle S with one point below the diagonal in the shadows and one above it in the highlights, drawn over the histogram. Input reads 157 and Output 172, Channel is RGB and Preview is checked](https://media.craft.wiki/photocraft/guide-adjustments-curves-4737ee6b1f71.webp)
 
 Other controls:
 
@@ -76,7 +76,7 @@ An adjustment layer changes every layer below it. To change only one layer:
 2. Add the adjustment layer. It goes directly above the active layer.
 3. Choose **Layer › Create Clipping Mask** (**Ctrl+Alt+G**).
 
-![The harbor sample image with a Curves 1 layer at the top of the Layers panel and a Hue/Saturation 1 layer clipped to the Boat layer below it, shown by an arrow on its row and the underlined Boat name. The Properties panel shows Hue at -150, and only the boat's colors have changed: its red sail is now blue](/assets/uploads/photocraft/guide-adjustments-clipped.webp)
+![The harbor sample image with a Curves 1 layer at the top of the Layers panel and a Hue/Saturation 1 layer clipped to the Boat layer below it, shown by an arrow on its row and the underlined Boat name. The Properties panel shows Hue at -150, and only the boat's colors have changed: its red sail is now blue](https://media.craft.wiki/photocraft/guide-adjustments-clipped-72166c54f33e.webp)
 
 In the picture, **Curves 1** adds contrast to the whole image. **Hue/Saturation 1** is clipped to **Boat**, so it changes the color of the boat and nothing else.
 

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Edit
 summary: Set exposure, tone and white balance with the Light and Color sliders.
-cover: /assets/uploads/lightcraft/adjust-light.webp
+cover: https://media.craft.wiki/lightcraft/adjust-light-e25f94512dff.webp
 parent: workflows
 ---
 
@@ -42,7 +42,7 @@ Start in **Light**. A good order is exposure first, then the bright and dark end
 
 Watch the histogram while you drag. Press **J** to mark clipped highlights and shadows on the photo itself.
 
-![The Detail View with a photo of a lavender field at sunset. The Light section of the Edit panel is open with Exposure 0.4, Contrast 18, Highlights -45, Shadows 35, Whites 10 and Blacks -8, and a blue dot beside the Light heading](/assets/uploads/lightcraft/adjust-light.webp)
+![The Detail View with a photo of a lavender field at sunset. The Light section of the Edit panel is open with Exposure 0.4, Contrast 18, Highlights -45, Shadows 35, Whites 10 and Blacks -8, and a blue dot beside the Light heading](https://media.craft.wiki/lightcraft/adjust-light-e25f94512dff.webp)
 
 A blue dot beside a section's name means the section holds a change. In the picture, **Light** has one and **Color** does not.
 
@@ -59,7 +59,7 @@ Open **Color**.
 3. Fine-tune with **Temp**, toward blue or yellow, and **Tint**, toward green or magenta. The menu changes to **Custom** as soon as you move either one.
 4. Raise **Vibrance** or **Saturation** for stronger color, or lower them for a quieter look.
 
-![The same photo with the Light section closed and the Color section open. White Balance reads Custom, with Temp 23, Tint 8, Vibrance 25 and Saturation 5, above the Color Mixer and Color Grading rows](/assets/uploads/lightcraft/adjust-color.webp)
+![The same photo with the Light section closed and the Color section open. White Balance reads Custom, with Temp 23, Tint 8, Vibrance 25 and Saturation 5, above the Color Mixer and Color Grading rows](https://media.craft.wiki/lightcraft/adjust-color-98da9b8d2fff.webp)
 
 **Color Mixer** and **Color Grading**, below the sliders, open controls for single color ranges and for tinting shadows, midtones and highlights.
 

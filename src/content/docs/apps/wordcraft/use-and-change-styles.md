@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Format and layout
 summary: Apply, create and change styles in the Styles pane.
-cover: /assets/uploads/wordcraft/guide-styles-pane.webp
+cover: https://media.craft.wiki/wordcraft/guide-styles-pane-6ef947c7de23.webp
 parent: workflows
 ---
 
@@ -24,7 +24,7 @@ The gallery shows a few styles. The **Styles** pane lists the rest:
 
 At the top, **Current style** names the style of the paragraph the cursor is in. In the list, **¶** marks a style that formats a whole paragraph and **a** marks one that formats characters.
 
-![The Styles pane open at the right of the Studio handbook sample. The cursor is in a bold, dark blue quotation, the pane reads Current style: Pull quote, and under the New Style, Update to Match, Clear, Manage Styles and Style Inspector buttons is the list of styles from Book Title to Heading 9](/assets/uploads/wordcraft/guide-styles-pane.webp)
+![The Styles pane open at the right of the Studio handbook sample. The cursor is in a bold, dark blue quotation, the pane reads Current style: Pull quote, and under the New Style, Update to Match, Clear, Manage Styles and Style Inspector buttons is the list of styles from Book Title to Heading 9](https://media.craft.wiki/wordcraft/guide-styles-pane-6ef947c7de23.webp)
 
 **Clear** in the pane does the same as **Clear All Formatting** on the **Home** tab.
 
@@ -52,7 +52,7 @@ Changing a style updates every paragraph that uses it, in one step. There are tw
 3. On the **Paragraph** tab, set the **Alignment**, the **Left**, **Right** and **First line** indents, and the space **Before** and **After**.
 4. Click **OK**.
 
-![The Modify Style dialog for Heading 1, with a Name box, Font and Paragraph tabs, Font, Size and Color boxes, Bold and Italic check boxes, and a check box labeled New documents based on this template](/assets/uploads/wordcraft/guide-styles-modify.webp)
+![The Modify Style dialog for Heading 1, with a Name box, Font and Paragraph tabs, Font, Size and Color boxes, Bold and Italic check boxes, and a check box labeled New documents based on this template](https://media.craft.wiki/wordcraft/guide-styles-modify-0ae653901562.webp)
 
 The menu on a style's row has three commands:
 

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Analyze data
 summary: Total a list by rows and columns, and change how values are summarized.
-cover: /assets/uploads/gridcraft/pivot-fields.webp
+cover: https://media.craft.wiki/gridcraft/pivot-fields-db4a0a545ec4.webp
 parent: workflows
 ---
 
@@ -38,7 +38,7 @@ The top of the pane lists the fields under **Choose fields to add to report**. T
 2. To move a field, click it in its area and choose **Move to Row Labels**, **Move to Column Labels**, **Move to Report Filter** or **Move to Values**.
 3. To take a field out, clear its check box, or choose **Remove Field** in its menu.
 
-![A pivot table on a new sheet with regions down the side, products across the top, a sum of the totals in the cells and grand totals. The PivotTable Fields pane at the right has Region, Product and Total selected, with Product in Columns, Region in Rows and Sum of Total in Values](/assets/uploads/gridcraft/pivot-fields.webp)
+![A pivot table on a new sheet with regions down the side, products across the top, a sum of the totals in the cells and grand totals. The PivotTable Fields pane at the right has Region, Product and Total selected, with Product in Columns, Region in Rows and Sum of Total in Values](https://media.craft.wiki/gridcraft/pivot-fields-db4a0a545ec4.webp)
 
 The report gets a **Grand Total** row and column.
 
@@ -46,7 +46,7 @@ The report gets a **Grand Total** row and column.
 
 Click a field in **Values** to open its menu.
 
-![The menu of the Sum of Total field in the Values area: Move to Row Labels, Move to Column Labels and Move to Report Filter, then Summarize by Sum, Count, Distinct Count, Average, Max and Min, then Show as No Calculation, % of Grand Total, Running Total and Rank, and Remove Field](/assets/uploads/gridcraft/pivot-value-menu.webp)
+![The menu of the Sum of Total field in the Values area: Move to Row Labels, Move to Column Labels and Move to Report Filter, then Summarize by Sum, Count, Distinct Count, Average, Max and Min, then Show as No Calculation, % of Grand Total, Running Total and Rank, and Remove Field](https://media.craft.wiki/gridcraft/pivot-value-menu-30af1bff64db.webp)
 
 | Choice | Result |
 | --- | --- |

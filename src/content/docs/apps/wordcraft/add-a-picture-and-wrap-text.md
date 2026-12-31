@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Tables and pictures
 summary: Insert a picture, size it and wrap the text around it.
-cover: /assets/uploads/wordcraft/guide-picture-wrap.webp
+cover: https://media.craft.wiki/wordcraft/guide-picture-wrap-815347a70e99.webp
 parent: workflows
 ---
 
@@ -19,7 +19,7 @@ In this guide you put a picture into a document, set its size, choose how the te
 
 The picture is placed in the line of text, like a large letter, and the **Picture Format** tab appears at the end of the ribbon. The tab is there whenever a picture is selected: click the picture to get it back.
 
-![A picture of an orange sun over blue hills at the start of a paragraph of the Studio handbook sample, with the text continuing from its bottom right corner. The Picture Format tab is open, with the groups Adjust, Picture Styles, Accessibility, Arrange and Size](/assets/uploads/wordcraft/guide-picture-inline.webp)
+![A picture of an orange sun over blue hills at the start of a paragraph of the Studio handbook sample, with the text continuing from its bottom right corner. The Picture Format tab is open, with the groups Adjust, Picture Styles, Accessibility, Arrange and Size](https://media.craft.wiki/wordcraft/guide-picture-inline-d8a521841341.webp)
 
 ## Resize and crop
 
@@ -37,7 +37,7 @@ The small button in the corner of the group opens the **Size** dialog. It has th
 1. Select the picture.
 2. On **Picture Format**, click **Wrap Text** and choose an option.
 
-![The Wrap Text menu open on the Picture Format tab with Square selected. The picture sits at the right margin and the paragraphs beside it are shorter, so the text flows down its left side](/assets/uploads/wordcraft/guide-picture-wrap.webp)
+![The Wrap Text menu open on the Picture Format tab with Square selected. The picture sits at the right margin and the paragraphs beside it are shorter, so the text flows down its left side](https://media.craft.wiki/wordcraft/guide-picture-wrap-815347a70e99.webp)
 
 | Option | What the text does |
 |---|---|

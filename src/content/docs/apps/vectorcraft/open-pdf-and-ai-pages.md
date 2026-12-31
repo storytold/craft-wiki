@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Files and formats
 subcategory: Formats
-cover: /assets/uploads/vectorcraft/open-pdf-and-ai-pages-opened-artboards.webp
+cover: https://media.craft.wiki/vectorcraft/open-pdf-and-ai-pages-opened-artboards-143709fb7a61.webp
 summary: Pick the pages, page box and password when you open or place a PDF.
 parent: workflows
 ---
@@ -21,13 +21,13 @@ This guide covers the Import PDF and Place PDF dialogs, which VectorCraft shows 
 4. Choose the page box in **Crop To**. The preview shows the page cropped to that box.
 5. Press **OK**.
 
-![The Import PDF dialog over the festival program, with page 2 of 4 (the site map) in the preview, Crop To set to Trim, and Range chosen under Pages with 1-2, 4 typed in its box](/assets/uploads/vectorcraft/open-pdf-and-ai-pages-import-pdf.webp)
+![The Import PDF dialog over the festival program, with page 2 of 4 (the site map) in the preview, Crop To set to Trim, and Range chosen under Pages with 1-2, 4 typed in its box](https://media.craft.wiki/vectorcraft/open-pdf-and-ai-pages-import-pdf-390b560d990e.webp)
 
 A range lists page numbers and spans separated by commas. `3-` runs from page 3 to the last page, and `-2` runs from the first page to page 2. The pages open in the order you type them, and a page you list twice opens once. If the range names a page the file does not have, VectorCraft shows an error and the dialog stays open with what you typed.
 
 Each page you open becomes one artboard. The artboards sit in a row, 36 pt apart, and are named Artboard 1, Artboard 2 and so on in the order they open. The art of each page goes on a layer named after its page number in the file, such as **Page 4**. A PDF that has its own layers opens with those layers instead.
 
-![The festival program opened from pages 1, 2 and 4 with Crop To set to Trim: three artboards in a row, the cover, the site map and the back cover, each with its red bleed guide, and the Artboards panel listing Artboard 1, Artboard 2 and Artboard 3](/assets/uploads/vectorcraft/open-pdf-and-ai-pages-opened-artboards.webp)
+![The festival program opened from pages 1, 2 and 4 with Crop To set to Trim: three artboards in a row, the cover, the site map and the back cover, each with its red bleed guide, and the Artboards panel listing Artboard 1, Artboard 2 and Artboard 3](https://media.craft.wiki/vectorcraft/open-pdf-and-ai-pages-opened-artboards-143709fb7a61.webp)
 
 A PDF or `.ai` file with one page and no password opens without the dialog, with **Crop To** set to **Crop** (see the note under the [Crop To](#crop-to) table for `.ai` files).
 
@@ -56,7 +56,7 @@ With **Trim**, the art in the bleed area stays and shows inside the bleed guides
 2. Type the password in **Password**.
 3. Press **OK**.
 
-![The Import PDF dialog over the ticket design, with the message that ticket-proof.pdf is protected by a password, and eight masked characters in the Password field](/assets/uploads/vectorcraft/open-pdf-and-ai-pages-password.webp)
+![The Import PDF dialog over the ticket design, with the message that ticket-proof.pdf is protected by a password, and eight masked characters in the Password field](https://media.craft.wiki/vectorcraft/open-pdf-and-ai-pages-password-2e7121f4173a.webp)
 
 If the password is wrong, VectorCraft reports it and the dialog stays open, so you can type it again. When the password is right, a file with several pages then shows the page choice described in [Open some pages of a PDF](#open-some-pages-of-a-pdf), and a file with one page opens at once.
 

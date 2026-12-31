@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Design systems
 summary: Make a button once, give it variants and reuse it as instances.
-cover: /assets/uploads/figcraft/guide-component-variants.webp
+cover: https://media.craft.wiki/figcraft/guide-component-variants-5f3a5aa3f968.webp
 parent: workflows
 ---
 
@@ -32,7 +32,7 @@ Variants are components that belong together, such as the default, hover and dis
 
 FigCraft puts them in a component set, drawn with a dashed purple outline. Each variant is named after its property values, for example `Type=Primary, State=Hover`.
 
-![The Components page of the Design system starter template with the Button component set selected: nine button variants in a dashed purple outline. The Design panel shows the Properties section with the variant properties Type (Primary, Secondary, Ghost) and State (Default, Hover, Disabled), a Label text property, and an Add variant button](/assets/uploads/figcraft/guide-component-variants.webp)
+![The Components page of the Design system starter template with the Button component set selected: nine button variants in a dashed purple outline. The Design panel shows the Properties section with the variant properties Type (Primary, Secondary, Ghost) and State (Default, Hover, Disabled), a Label text property, and an Add variant button](https://media.craft.wiki/figcraft/guide-component-variants-5f3a5aa3f968.webp)
 
 Select the component set to manage its variants in the **Properties** section:
 
@@ -63,7 +63,7 @@ To connect a property to a layer, select the layer inside the component. The **C
 
 Select the instance. The **Instance** section of the Design panel shows the component's name and its properties.
 
-![The Card component's nested Button instance is selected. The Design panel shows the Instance section with the component menu set to Button, an Expose properties to instances checkbox, the Type menu set to Primary, the State menu set to Default and the Label field set to Open, then a Component property section with Visibility and Instance both Not bound](/assets/uploads/figcraft/guide-component-instance.webp)
+![The Card component's nested Button instance is selected. The Design panel shows the Instance section with the component menu set to Button, an Expose properties to instances checkbox, the Type menu set to Primary, the State menu set to Default and the Label field set to Open, then a Component property section with Visibility and Instance both Not bound](https://media.craft.wiki/figcraft/guide-component-instance-d07f2c1f4cc0.webp)
 
 - Choose another value in a variant menu, such as **State**, to switch the variant.
 - Type in a text property, such as **Label**, to change the words.

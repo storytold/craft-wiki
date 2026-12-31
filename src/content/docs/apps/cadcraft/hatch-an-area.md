@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Annotate and lay out
 summary: Fill an area with a pattern, keep islands clear, and edit the hatch.
-cover: /assets/uploads/cadcraft/guide-hatch-result.webp
+cover: https://media.craft.wiki/cadcraft/guide-hatch-result-89c65abd21e2.webp
 parent: workflows
 ---
 
@@ -35,9 +35,9 @@ circle 232,40 3
 6. Click inside more areas if you want, then press **Enter** to return to the dialog. **Boundaries picked** now shows how many areas you chose.
 7. Click **OK**.
 
-![The Hatch and Gradient dialog next to the gasket outline. The Pattern tab shows the SOLID and ANSI31 to ANSI37 swatches with ANSI31 selected, Angle 0 and Scale 1. On the right are Add: Pick points, Add: Select objects, Boundaries picked: 1, and the Associative and Island detection options](/assets/uploads/cadcraft/guide-hatch-dialog.webp)
+![The Hatch and Gradient dialog next to the gasket outline. The Pattern tab shows the SOLID and ANSI31 to ANSI37 swatches with ANSI31 selected, Angle 0 and Scale 1. On the right are Add: Pick points, Add: Select objects, Boundaries picked: 1, and the Associative and Island detection options](https://media.craft.wiki/cadcraft/guide-hatch-dialog-d7b1befe3be6.webp)
 
-![The gasket filled with diagonal hatch lines. The large center hole and the two small holes are left unfilled](/assets/uploads/cadcraft/guide-hatch-result.webp)
+![The gasket filled with diagonal hatch lines. The large center hole and the two small holes are left unfilled](https://media.craft.wiki/cadcraft/guide-hatch-result-89c65abd21e2.webp)
 
 ## Pick points or select objects
 

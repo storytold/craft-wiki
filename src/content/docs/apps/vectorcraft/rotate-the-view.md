@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: View and navigate
 subcategory: Zoom and pan
-cover: /assets/uploads/vectorcraft/rotate-the-view-tool.webp
+cover: https://media.craft.wiki/vectorcraft/rotate-the-view-tool-6b871102e544.webp
 summary: Turn the canvas to a comfortable drawing angle without rotating the artwork.
 parent: workflows
 ---
@@ -24,7 +24,7 @@ Angles are measured clockwise on screen and run from -180° to 180°. A preset o
 
 To rotate the view without changing tools, hold **Space** and **Shift**, then drag. The view turns the same way, without the 15° steps.
 
-![A drag with the Rotate View tool has turned the dusk scene of a navy heron among teal reeds 30° clockwise, with dark pasteboard at the corners. A round dial at the center of the canvas reads 30°, and the status bar shows 93.5%, 30° and Rotate View](/assets/uploads/vectorcraft/rotate-the-view-tool.webp)
+![A drag with the Rotate View tool has turned the dusk scene of a navy heron among teal reeds 30° clockwise, with dark pasteboard at the corners. A round dial at the center of the canvas reads 30°, and the status bar shows 93.5%, 30° and Rotate View](https://media.craft.wiki/vectorcraft/rotate-the-view-tool-6b871102e544.webp)
 
 Each document and each window of a document keeps its own angle. To show the same document at another angle, open a second window on it with **Window → New Window**, as [Work in several windows](/apps/vectorcraft/work-in-several-windows/) describes. **View → New View…** saves the view's position, zoom and angle in the document, so you can return to the angle later. See [Save and recall views](/apps/vectorcraft/save-and-recall-views/).
 
@@ -35,7 +35,7 @@ Each document and each window of a document keeps its own angle. To show the sam
 
 A check mark in the submenu shows the angle the view is turned to. The angle list in the status bar, to the right of the zoom list, holds the same angles.
 
-![The View menu open over the heron scene, which is turned -15°, with the Rotate View submenu listing 0°, 15°, 30°, 45°, 60°, 90°, 180°, -15°, -30°, -45°, -60° and -90°, and a check mark beside -15°. Below Rotate View, Rotate View to Selection is dimmed, and Reset Rotate View shows Ctrl+Shift+1](/assets/uploads/vectorcraft/rotate-the-view-presets.webp)
+![The View menu open over the heron scene, which is turned -15°, with the Rotate View submenu listing 0°, 15°, 30°, 45°, 60°, 90°, 180°, -15°, -30°, -45°, -60° and -90°, and a check mark beside -15°. Below Rotate View, Rotate View to Selection is dimmed, and Reset Rotate View shows Ctrl+Shift+1](https://media.craft.wiki/vectorcraft/rotate-the-view-presets-0d2974f17c0a.webp)
 
 ## Line up the view with the selection
 

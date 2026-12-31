@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Mix
 summary: Draw level, pan and plugin changes over time.
-cover: /assets/uploads/soundcraft/automation-volume.webp
+cover: https://media.craft.wiki/soundcraft/automation-volume-98cf69fb9e0b.webp
 parent: workflows
 ---
 
@@ -30,7 +30,7 @@ The clips dim, and the automation is drawn over them as a line with a breakpoint
 3. Drag a breakpoint to move it, up or down for the value and left or right in time. The **Grabber** tool (**F8**) moves breakpoints too.
 4. Press **⌘Z** to undo a breakpoint you did not want.
 
-![The Edit window with the Pencil tool chosen. The Pad track shows its volume automation as a line with four breakpoints, rising to bar 5, staying level, dipping around bar 11 and rising again. The track's automation mode menu is open and lists off, read, touch, latch, touch/latch, write and trim, with read chosen](/assets/uploads/soundcraft/automation-volume.webp)
+![The Edit window with the Pencil tool chosen. The Pad track shows its volume automation as a line with four breakpoints, rising to bar 5, staying level, dipping around bar 11 and rising again. The track's automation mode menu is open and lists off, read, touch, latch, touch/latch, write and trim, with read chosen](https://media.craft.wiki/soundcraft/automation-volume-98cf69fb9e0b.webp)
 
 ## Automate a plugin setting
 

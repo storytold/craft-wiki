@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Make beats
 summary: Add an instrument, pick a preset and shape its sound.
-cover: /assets/uploads/loopcraft/use-instruments-window.webp
+cover: https://media.craft.wiki/loopcraft/use-instruments-window-d46b6f2afc19.webp
 parent: workflows
 ---
 
@@ -17,7 +17,7 @@ Every row of the **Channel rack** is a channel that plays one instrument. This g
 1. Open the **Add** menu, or click **+** under the rows of the **Channel rack** (**F6**).
 2. Click an instrument. A new channel appears at the end of the rack and its window opens.
 
-![The Add menu open over the channel rack, listing Browse presets, Automation for last tweaked parameter and Plugin picker, then the instruments from Sampler and Triple Osc down to Drum Pads and Piano](/assets/uploads/loopcraft/use-instruments-add-menu.webp)
+![The Add menu open over the channel rack, listing Browse presets, Automation for last tweaked parameter and Plugin picker, then the instruments from Sampler and Triple Osc down to Drum Pads and Piano](https://media.craft.wiki/loopcraft/use-instruments-add-menu-522176509213.webp)
 
 **Add › Plugin picker** (**F8**) and **Add › Browse presets** are two more ways to find an instrument or a preset.
 
@@ -49,7 +49,7 @@ Every sound in the demo songs comes from these instruments. Open one with **File
 
 Click a channel's name in the rack to open its window. Each window is a window of its own, so you can keep several open side by side.
 
-![The Lead channel's Triple Osc window open beside the channel rack: a PRESETS bar that reads 6 to choose from, shape boxes and coarse, fine and level knobs for three oscillators, Attack, Decay, Sustain, Release, Cutoff and Resonance knobs, and the CHANNEL bar at the bottom](/assets/uploads/loopcraft/use-instruments-window.webp)
+![The Lead channel's Triple Osc window open beside the channel rack: a PRESETS bar that reads 6 to choose from, shape boxes and coarse, fine and level knobs for three oscillators, Attack, Decay, Sustain, Release, Cutoff and Resonance knobs, and the CHANNEL bar at the bottom](https://media.craft.wiki/loopcraft/use-instruments-window-d46b6f2afc19.webp)
 
 | Part | What it does |
 |---|---|

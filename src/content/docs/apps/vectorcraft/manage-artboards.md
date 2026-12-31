@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Documents and artboards
 subcategory: Artboards
-cover: /assets/uploads/vectorcraft/artboards-canvas-menu.webp
+cover: https://media.craft.wiki/vectorcraft/artboards-canvas-menu-b945a347e4ae.webp
 summary: Copy, rename, lock and turn artboards, and paste art onto several at once.
 parent: workflows
 ---
@@ -21,7 +21,7 @@ This page shows how to manage artboards with the Artboard tool's canvas menu: co
 
 The commands in the menu act on the selected artboards. Undo and Redo are always in the menu and are grayed out when there is nothing to undo or redo. VectorCraft leaves out any other item that cannot run on the current selection.
 
-![The Artboard tool has Postcard 2 and Postcard 3 selected among harbor postcards at sunrise, noon, sunset and night and an empty fifth card. The open canvas menu lists Cut, Copy, Paste, Undo Artboard Options, Redo grayed out, New Artboard, Duplicate Artboards, Rename, Delete Artboards, Delete Empty Artboards, Select All Artboards, Lock Artboards, Unlock Artboards, Rearrange, Fit to Artwork Bounds, Switch Orientation, Artboard Options and Export, and the Artboards panel shows rows 2 and 3 highlighted and Postcard 4 locked](/assets/uploads/vectorcraft/artboards-canvas-menu.webp)
+![The Artboard tool has Postcard 2 and Postcard 3 selected among harbor postcards at sunrise, noon, sunset and night and an empty fifth card. The open canvas menu lists Cut, Copy, Paste, Undo Artboard Options, Redo grayed out, New Artboard, Duplicate Artboards, Rename, Delete Artboards, Delete Empty Artboards, Select All Artboards, Lock Artboards, Unlock Artboards, Rearrange, Fit to Artwork Bounds, Switch Orientation, Artboard Options and Export, and the Artboards panel shows rows 2 and 3 highlighted and Postcard 4 locked](https://media.craft.wiki/vectorcraft/artboards-canvas-menu-b945a347e4ae.webp)
 
 | Item | What it does | When it is in the menu |
 |---|---|---|
@@ -63,7 +63,7 @@ VectorCraft always keeps one artboard. Cut is not in the menu when every artboar
 3. Type the name in **Name**. With one artboard, the field starts with its current name. With several artboards, the field starts empty.
 4. Click **OK**.
 
-![The Rename dialog is open over the noon and sunset postcards, with Harbor Card typed in the Name field. The Artboards panel beside it highlights Postcard 2 and Postcard 3 and shows a lock on Postcard 4](/assets/uploads/vectorcraft/artboards-rename.webp)
+![The Rename dialog is open over the noon and sunset postcards, with Harbor Card typed in the Name field. The Artboards panel beside it highlights Postcard 2 and Postcard 3 and shows a lock on Postcard 4](https://media.craft.wiki/vectorcraft/artboards-rename-5bedcc3872c2.webp)
 
 One artboard takes the name as you typed it, without spaces at the start or end. Several artboards take the name with a number, in artboard order. For example, **Harbor Card** for Postcard 2 and Postcard 3 names them **Harbor Card-1** and **Harbor Card-2**. A locked artboard is renamed too. **Edit → Undo** reverses the whole rename in one step. If you leave the field empty, the names stay as they are.
 
@@ -114,7 +114,7 @@ While the **Artboard** tool is active, VectorCraft draws everything outside the 
 | **Fade Region Outside Artboard** | Darkens the canvas and the art outside the artboards while the Artboard tool is active, with black at 40% opacity | On |
 | **Update While Dragging** | Keeps the area outside the artboards dark while you move or resize an artboard. Turn it off to see that area as usual until you release the mouse button | On |
 
-![The Artboard tool drags the right edge of the Sunset Poster artboard, and a readout shows W: 682.00 pt and H: 792.00 pt. The sky, clouds, sea and headlands that run past the artboard's edges are drawn darker than the art inside it](/assets/uploads/vectorcraft/artboards-fade-outside.webp)
+![The Artboard tool drags the right edge of the Sunset Poster artboard, and a readout shows W: 682.00 pt and H: 792.00 pt. The sky, clouds, sea and headlands that run past the artboard's edges are drawn darker than the art inside it](https://media.craft.wiki/vectorcraft/artboards-fade-outside-7e40875e01dd.webp)
 
 To change the settings:
 

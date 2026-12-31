@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Add content
 summary: Insert a chart, edit its numbers and switch it to another chart type.
-cover: /assets/uploads/deckcraft/chart-data.webp
+cover: https://media.craft.wiki/deckcraft/chart-data-29ee5e148d1d.webp
 parent: workflows
 ---
 
@@ -26,7 +26,7 @@ While a chart is selected, the **Chart Design** tab appears at the right end of 
 
 **Insert › Chart** and **Chart Design › Change Chart Type** show the same list.
 
-![The Change Chart Type menu open on the Chart Design tab beside a selected column chart. The menu lists Clustered Column, Clustered Bar, Line, Area, Pie, Doughnut, Scatter, Radar, Waterfall, Funnel, Histogram and Treemap, then Pareto, Box and Whisker and Sunburst](/assets/uploads/deckcraft/chart-type-menu.webp)
+![The Change Chart Type menu open on the Chart Design tab beside a selected column chart. The menu lists Clustered Column, Clustered Bar, Line, Area, Pie, Doughnut, Scatter, Radar, Waterfall, Funnel, Histogram and Treemap, then Pareto, Box and Whisker and Sunburst](https://media.craft.wiki/deckcraft/chart-type-menu-7091b155949b.webp)
 
 | Type | Good for |
 | --- | --- |
@@ -49,7 +49,7 @@ To change a chart you already have, select it, click **Chart Design › Change C
 3. Click a cell and type.
 4. Click **OK**. The chart redraws with the new data.
 
-![The Chart Data dialog over the sample chart: a small grid whose first row holds three place names, whose first column holds the months from Sep to Mar, and whose other cells hold numbers, with + Row and + Series buttons below it and Cancel and OK at the bottom](/assets/uploads/deckcraft/chart-data.webp)
+![The Chart Data dialog over the sample chart: a small grid whose first row holds three place names, whose first column holds the months from Sep to Mar, and whose other cells hold numbers, with + Row and + Series buttons below it and Cancel and OK at the bottom](https://media.craft.wiki/deckcraft/chart-data-29ee5e148d1d.webp)
 
 The grid is laid out this way:
 

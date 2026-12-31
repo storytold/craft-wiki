@@ -11,7 +11,7 @@ CADCraft is a computer-aided design app for 2D drafting. If you have used a desk
 CADCraft is in pre-alpha. Many commands work, but some options are still missing, and saving a drawing made in another program can drop objects CADCraft doesn't understand yet. It draws in 2D only: there is no 3D modeling yet. Keep a copy of important drawings, and tell us what breaks on [GitHub](https://github.com/storytold/cadcraft/issues) or [Discord](https://discord.gg/artcraft).
 :::
 
-![CADCraft with an apartment floor plan open: gray walls, door swings, furniture, yellow room names with areas, a room schedule table, a leader note and cyan dimensions. Tool Sets are on the left, Layers and Properties on the right, and the command line at the bottom](/assets/uploads/cadcraft/apartment.webp)
+![CADCraft with an apartment floor plan open: gray walls, door swings, furniture, yellow room names with areas, a room schedule table, a leader note and cyan dimensions. Tool Sets are on the left, Layers and Properties on the right, and the command line at the bottom](https://media.craft.wiki/cadcraft/apartment-31e09dd11c49.webp)
 
 ## What it does
 

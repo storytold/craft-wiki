@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Sound and export
 summary: Pick a format, set its options in Publish Settings, and publish several at once.
-cover: /assets/uploads/anicraft/publish-settings.webp
+cover: https://media.craft.wiki/anicraft/publish-settings-a47b375a8445.webp
 parent: workflows
 ---
 
@@ -52,7 +52,7 @@ To choose frames, scale, looping or a background, use **Publish Settings**. Your
 3. Click a format's name to see its options on the right.
 4. Set its **Output** name and options.
 
-![The Publish Settings window. HTML canvas, Animated GIF and Audio are ticked in the Formats list. Animated GIF is selected, with Output set to {name}.gif, Frames 1 to 24, Scale 50 % giving 640 × 360, and Loop ticked. The bottom row says 3 formats on, next to the Publish button](/assets/uploads/anicraft/publish-settings.webp)
+![The Publish Settings window. HTML canvas, Animated GIF and Audio are ticked in the Formats list. Animated GIF is selected, with Output set to {name}.gif, Frames 1 to 24, Scale 50 % giving 640 × 360, and Loop ticked. The bottom row says 3 formats on, next to the Publish button](https://media.craft.wiki/anicraft/publish-settings-a47b375a8445.webp)
 
 | Format | Options |
 |---|---|

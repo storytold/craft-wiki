@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Organize
 summary: Create layers, set their color and linetype, and put objects on them.
-cover: /assets/uploads/cadcraft/guide-layer-manager.webp
+cover: https://media.craft.wiki/cadcraft/guide-layer-manager-26035e0b9a6b.webp
 parent: workflows
 ---
 
@@ -21,7 +21,7 @@ Objects take their color, linetype and lineweight from their layer unless you se
 3. Type a name, such as `OUTLINE`, and press **Enter**.
 4. Repeat for the other layers.
 
-![The Layer Properties Manager listing the layers 0, CENTER, Defpoints, DIMS, HATCH, HOLES, NOTES and OUTLINE with their On, Freeze, Lock and Plot icons, colors, linetypes and lineweights. CENTER is red with the CENTER linetype, OUTLINE has a 0.50 mm lineweight and a green check mark as the current layer](/assets/uploads/cadcraft/guide-layer-manager.webp)
+![The Layer Properties Manager listing the layers 0, CENTER, Defpoints, DIMS, HATCH, HOLES, NOTES and OUTLINE with their On, Freeze, Lock and Plot icons, colors, linetypes and lineweights. CENTER is red with the CENTER linetype, OUTLINE has a 0.50 mm lineweight and a green check mark as the current layer](https://media.craft.wiki/cadcraft/guide-layer-manager-26035e0b9a6b.webp)
 
 To rename a layer later, double-click its name. Right-click a name for **Set Current**, **Rename Layer** and **Delete Layer**. The buttons next to **New Layer** are **Delete Layer** and **Set Current**.
 
@@ -70,7 +70,7 @@ The row of buttons above the list has **Layer Properties**, **Make Object's Laye
 
 The objects take the new layer's color and linetype when their own **Color** and **Linetype** are **ByLayer**, which is how new objects start.
 
-![The plate with a white outline, cyan holes and red dash-dot center lines. The Layers palette shows OUTLINE as the current layer and the open layer list, each layer with its on, freeze and lock icons and color swatch](/assets/uploads/cadcraft/guide-layers-palette.webp)
+![The plate with a white outline, cyan holes and red dash-dot center lines. The Layers palette shows OUTLINE as the current layer and the open layer list, each layer with its on, freeze and lock icons and color swatch](https://media.craft.wiki/cadcraft/guide-layers-palette-b37013cc4980.webp)
 
 ## Show, hide and lock layers from the palette
 

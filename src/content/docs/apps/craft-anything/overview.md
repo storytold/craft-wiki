@@ -20,7 +20,7 @@ You point Craft Anything at a target, say what you want ("Recreate this website"
 3. **Check**: Craft Anything compares the build with the original and lists what doesn't match yet.
 4. **Ready**: open, play or preview the result, or ask for changes and it refines it.
 
-![A website project in Craft Anything: the latest check says how alike each page is, the builder says its version is ready, a card asks before running a command, the plan shows two of four steps done, and the side panel shows the four steps done and a likeness of 93%](/assets/uploads/craft-anything/project-website.png)
+![A website project in Craft Anything: the latest check says how alike each page is, the builder says its version is ready, a card asks before running a command, the plan shows two of four steps done, and the side panel shows the four steps done and a likeness of 93%](https://media.craft.wiki/craft-anything/project-website-f28275477bb3.png)
 
 ## What the builder may do on its own
 

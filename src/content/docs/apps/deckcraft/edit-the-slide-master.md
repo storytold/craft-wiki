@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Build slides
 summary: Change every slide at once, and make your own layouts and placeholders.
-cover: /assets/uploads/deckcraft/slide-master.webp
+cover: https://media.craft.wiki/deckcraft/slide-master-fdd9da884bc5.webp
 parent: workflows
 ---
 
@@ -31,7 +31,7 @@ Use the master for things that should be the same everywhere, such as the title'
 
 The list on the left now shows the slide master at the top and its layouts below it, indented. The status bar reads **Slide Master** in place of the slide number.
 
-![Slide Master view with the Slide Master tab open. The left list shows the master above eleven layouts, and the master is selected: its title reads Click to edit Master title style and its body reads Click to edit Master text styles, with footer placeholders and a slide number along the bottom](/assets/uploads/deckcraft/slide-master.webp)
+![Slide Master view with the Slide Master tab open. The left list shows the master above eleven layouts, and the master is selected: its title reads Click to edit Master title style and its body reads Click to edit Master text styles, with footer placeholders and a slide number along the bottom](https://media.craft.wiki/deckcraft/slide-master-fdd9da884bc5.webp)
 
 ## Change the look of every slide
 
@@ -62,7 +62,7 @@ Shapes you add to the master, such as a line or a small mark in a corner, appear
 4. Move and resize the new placeholder on the layout.
 5. Repeat for each placeholder the layout needs.
 
-![The Insert Placeholder menu open on the Slide Master tab with the Title and Content layout selected. The menu lists Content, Text, Picture, Chart, Table and Media](/assets/uploads/deckcraft/slide-master-placeholder.webp)
+![The Insert Placeholder menu open on the Slide Master tab with the Title and Content layout selected. The menu lists Content, Text, Picture, Chart, Table and Media](https://media.craft.wiki/deckcraft/slide-master-placeholder-99fc0629092c.webp)
 
 | Placeholder | What it is for |
 | --- | --- |

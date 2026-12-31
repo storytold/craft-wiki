@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Adjust and finish
 summary: Crop, trim, rotate, and change the image size or the canvas size.
-cover: /assets/uploads/photocraft/guide-crop-frame.webp
+cover: https://media.craft.wiki/photocraft/guide-crop-frame-a539d1d72978.webp
 parent: workflows
 ---
 
@@ -42,7 +42,7 @@ With **Delete Cropped Pixels** off, **Image › Reveal All** makes the canvas la
 
 If you pick the **Crop Tool** while there is a selection, the frame starts on the selection and the preset menu reads **Selection**. Adjust the frame if you need to, then press **Enter**.
 
-![The harbor sample image with the Crop Tool active. A dashed crop frame with handles surrounds the boat and the sun, the preset menu in the options bar reads Selection, and Delete Cropped Pixels is checked](/assets/uploads/photocraft/guide-crop-frame.webp)
+![The harbor sample image with the Crop Tool active. A dashed crop frame with handles surrounds the boat and the sun, the preset menu in the options bar reads Selection, and Delete Cropped Pixels is checked](https://media.craft.wiki/photocraft/guide-crop-frame-a539d1d72978.webp)
 
 ## Trim empty edges
 
@@ -58,7 +58,7 @@ If you pick the **Crop Tool** while there is a selection, the frame starts on th
 2. Type a new **Width** or **Height**. With the link button on, the other value follows, so the picture keeps its proportions.
 3. Click **OK**.
 
-![The Image Size dialog over the harbor sample image. It shows Image Size 4.6 MB, Dimensions 1600 px × 1000 px, Width 1600 and Height 1000 in Pixels with the link button on, Resolution 72 Pixels/Inch, Resample checked and set to Automatic, and Scale Styles checked](/assets/uploads/photocraft/guide-image-size.webp)
+![The Image Size dialog over the harbor sample image. It shows Image Size 4.6 MB, Dimensions 1600 px × 1000 px, Width 1600 and Height 1000 in Pixels with the link button on, Resolution 72 Pixels/Inch, Resample checked and set to Automatic, and Scale Styles checked](https://media.craft.wiki/photocraft/guide-image-size-94330bd4c584.webp)
 
 | Setting | What it does |
 | --- | --- |

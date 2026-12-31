@@ -51,7 +51,7 @@ Locks aren't fully enforced yet: trim, separate and cut can still change a locke
 
 Press **Enter** to drop a marker at the playhead. **Window › Memory Locations** (**⌘5**) lists them.
 
-![Volume automation drawn as a line with a breakpoint on the Pad track. The Memory Locations window lists the Intro, Verse, Chorus and Outro markers, and the Big Counter window shows the playhead at bar 13](/assets/uploads/soundcraft/automation.webp)
+![Volume automation drawn as a line with a breakpoint on the Pad track. The Memory Locations window lists the Intro, Verse, Chorus and Outro markers, and the Big Counter window shows the playhead at bar 13](https://media.craft.wiki/soundcraft/automation-85f7e9fd7673.webp)
 
 ## Record
 
@@ -113,7 +113,7 @@ Each track header has a view menu (it starts on **waveform** for audio, **notes*
 2. Choose **Clip › New MIDI Clip**, or click on the track with the **Pencil** tool, to make an empty clip.
 3. Open **Window › MIDI Editor**, or the **MIDI Editor** tab at the bottom of the Edit window. Click to add a note, drag to move it, drag its edge to resize it, and press **Delete** to remove it. The lane below sets each note's velocity.
 
-![The MIDI editor at the bottom of the Edit window, showing the Lead melody as a piano roll with a velocity lane below it](/assets/uploads/soundcraft/midi.webp)
+![The MIDI editor at the bottom of the Edit window, showing the Lead melody as a piano roll with a velocity lane below it](https://media.craft.wiki/soundcraft/midi-9a7bd87eda3e.webp)
 
 **Event › MIDI Operations** has **Quantize** and **Transpose** (**⌥T**). **Window › Score Editor** shows a MIDI clip as notation.
 

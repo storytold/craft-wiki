@@ -64,7 +64,7 @@ Select a layer, then choose an effect from the **Effect** menu, where effects ar
 
 Change its settings in **Effect Controls** (**F3**).
 
-![A CC Particle World burst of yellow streaks in the Composition panel, with the Effect Controls panel on the left listing the particle system's settings, such as Birth Rate, Longevity, Velocity and Gravity](/assets/uploads/effectcraft/effects.webp)
+![A CC Particle World burst of yellow streaks in the Composition panel, with the Effect Controls panel on the left listing the particle system's settings, such as Birth Rate, Longevity, Velocity and Gravity](https://media.craft.wiki/effectcraft/effects-54ae896dae6c.webp)
 
 - **Effect › Last Effect** applies the effect you used last.
 - **Effect › Remove All** removes every effect from the selected layers.
@@ -81,7 +81,7 @@ For drop shadows, glows and bevels, use **Layer › Layer Styles**. It has **Dro
 
 Select **Notify** to get a notification when the queue finishes.
 
-![The Render Queue panel with two compositions queued, EffectCraft Intro and 3D Showcase, each with its Render box checked and the Render button at the top right](/assets/uploads/effectcraft/render-queue.webp)
+![The Render Queue panel with two compositions queued, EffectCraft Intro and 3D Showcase, each with its Render box checked and the Render button at the top right](https://media.craft.wiki/effectcraft/render-queue-caa9887553b4.webp)
 
 ### Formats
 

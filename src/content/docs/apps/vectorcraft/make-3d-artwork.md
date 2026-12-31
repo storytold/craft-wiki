@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Effects and appearance
 subcategory: Effects
-cover: /assets/uploads/vectorcraft/3d-panel.webp
+cover: https://media.craft.wiki/vectorcraft/3d-panel-a9b85fe42e38.webp
 summary: Extrude, revolve and light shapes and type in 3D.
 parent: workflows
 ---
@@ -45,7 +45,7 @@ To switch an object to another type, click that type. The settings that both eff
 
 The **Depth**, **Width** and **Height** fields show the document's unit. The settings of each tab are listed in [Apply effects and appearance](/apps/vectorcraft/apply-effects-and-appearance/#add-3d).
 
-![The word PIER in heavy amber letters extruded into solid blocks and turned in 3D over a violet-to-coral sky, with a setting sun, teal water and a navy pier with three lamps. PIER is selected, and the 3D and Materials panel below the Layers panel shows Extrude picked, the Object tab with Depth 40.0 pt, Twist 0.0°, Taper 100.0%, Cap Solid and Bevel Shape None](/assets/uploads/vectorcraft/3d-panel.webp)
+![The word PIER in heavy amber letters extruded into solid blocks and turned in 3D over a violet-to-coral sky, with a setting sun, teal water and a navy pier with three lamps. PIER is selected, and the 3D and Materials panel below the Layers panel shows Extrude picked, the Object tab with Depth 40.0 pt, Twist 0.0°, Taper 100.0%, Cap Solid and Bevel Shape None](https://media.craft.wiki/vectorcraft/3d-panel-a9b85fe42e38.webp)
 
 ## Turn a group or a line of type in 3D
 
@@ -59,7 +59,7 @@ The members stay editable. Select one with the Direct Selection tool or in the L
 
 A line of type also stays editable after you give it a 3D effect, so you can change its words and font later with the Type tool.
 
-![Three sky lanterns in amber, coral and yellow, rounded into puffy 3D shapes and turned together over a starry night sky with a pale moon and small distant lanterns. The Lanterns group is selected, the Layers panel shows it open with its three lantern members, and the 3D and Materials panel shows Inflate picked with the Rotation tab set to Custom, Rotation X -8.0°, Rotation Y -28.0°, Rotation Z 0.0° and Perspective 0.0°](/assets/uploads/vectorcraft/3d-group-turn.webp)
+![Three sky lanterns in amber, coral and yellow, rounded into puffy 3D shapes and turned together over a starry night sky with a pale moon and small distant lanterns. The Lanterns group is selected, the Layers panel shows it open with its three lantern members, and the 3D and Materials panel shows Inflate picked with the Rotation tab set to Custom, Rotation X -8.0°, Rotation Y -28.0°, Rotation Z 0.0° and Perspective 0.0°](https://media.craft.wiki/vectorcraft/3d-group-turn-6b5ee73d578d.webp)
 
 ## Revolve a profile, a group or type
 
@@ -83,7 +83,7 @@ Revolve spins the art around a vertical axis at one edge of its bounds. The dist
 
 A vertical straight line at the axis has no surface. Give it an **Offset** to make a cylinder. Type sweeps as the outlines of its letters and stays editable. On a group or a layer, every visible member sweeps around one shared axis at the edge of the members' combined bounds, and each member keeps its own paint.
 
-![A tabletop still life under a violet sky with a sunset window: a coral vase revolved from a profile path and the word TEA revolved into an amber ringed dish on a navy table. TEA is selected, and its bounding box marks the letters on the right half of the dish, with the axis at the box's left edge. The Appearance panel lists Characters and a Revolve effect, and the 3D and Materials panel shows Revolve picked with Revolve angle 360.0°, Axis side Left, Offset 12.0 pt, Cap checked and Rotation X -28.0°](/assets/uploads/vectorcraft/3d-revolve-type.webp)
+![A tabletop still life under a violet sky with a sunset window: a coral vase revolved from a profile path and the word TEA revolved into an amber ringed dish on a navy table. TEA is selected, and its bounding box marks the letters on the right half of the dish, with the axis at the box's left edge. The Appearance panel lists Characters and a Revolve effect, and the 3D and Materials panel shows Revolve picked with Revolve angle 360.0°, Axis side Left, Offset 12.0 pt, Cap checked and Rotation X -28.0°](https://media.craft.wiki/vectorcraft/3d-revolve-type-2b67adc84efe.webp)
 
 ## Light the object
 
@@ -139,7 +139,7 @@ The **Rotation** tab has the same **Presets**, **Rotation X**, **Rotation Y**, *
 
 The light settings, **Ambient Light**, **Blend Steps** and **Shading Color** apply to the **Diffuse** and **Plastic** surfaces only.
 
-![The Extrude & Bevel (Classic) dialog on its Lighting tab beside a teal HARBOR badge extruded over a dusk harbor. The dialog shows Surface Plastic, Light 2 selected with Light Intensity 25.0%, Rotation 0.0° and Height 90.0°, Ambient Light 50.0%, Highlight Intensity 60.0%, Highlight Size 90.0%, Blend Steps 25, Shading Color Black and Preview checked. The light handle sits on the badge with its Light, Height and Rotation labels](/assets/uploads/vectorcraft/3d-classic.webp)
+![The Extrude & Bevel (Classic) dialog on its Lighting tab beside a teal HARBOR badge extruded over a dusk harbor. The dialog shows Surface Plastic, Light 2 selected with Light Intensity 25.0%, Rotation 0.0° and Height 90.0°, Ambient Light 50.0%, Highlight Intensity 60.0%, Highlight Size 90.0%, Blend Steps 25, Shading Color Black and Preview checked. The light handle sits on the badge with its Light, Height and Rotation labels](https://media.craft.wiki/vectorcraft/3d-classic-25d14fae5a95.webp)
 
 ## If a 3D effect cannot be applied
 

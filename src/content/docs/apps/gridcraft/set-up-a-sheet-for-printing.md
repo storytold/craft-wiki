@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Files and printing
 summary: Margins, orientation, print area, page breaks and headers.
-cover: /assets/uploads/gridcraft/print-page-layout.webp
+cover: https://media.craft.wiki/gridcraft/print-page-layout-553d8762fd3e.webp
 parent: workflows
 ---
 
@@ -18,7 +18,7 @@ Page settings belong to one sheet. Set them on each sheet you want to print.
 
 Choose **View › Page Layout**. The sheet is drawn on pages, with rulers along the top and left, the margins as white space, and the header at the top of each page.
 
-![A list of orders in Page Layout view with the Page Layout tab open: the list sits on a landscape page under the centered header Quarterly orders, rulers run along the top and left, and the next page at the right reads Click to add data](/assets/uploads/gridcraft/print-page-layout.webp)
+![A list of orders in Page Layout view with the Page Layout tab open: the list sits on a landscape page under the centered header Quarterly orders, rulers run along the top and left, and the next page at the right reads Click to add data](https://media.craft.wiki/gridcraft/print-page-layout-553d8762fd3e.webp)
 
 **View › Page Break Preview** shows the whole sheet with a line where each page ends. **View › Normal** goes back to the plain grid. The three buttons at the bottom right of the window, next to the zoom slider, switch between the same views.
 
@@ -36,7 +36,7 @@ A wide list often fits on one page once you choose **Landscape**.
 
 **Custom Margins…** opens **Page Setup**.
 
-![The Page Setup dialog over a sheet in Page Layout view, with boxes for the left, right, top and bottom margins and the header and footer distances in inches, and under Page order the choices Down, then over and Over, then down beside a small diagram of four numbered pages](/assets/uploads/gridcraft/print-page-setup.webp)
+![The Page Setup dialog over a sheet in Page Layout view, with boxes for the left, right, top and bottom margins and the header and footer distances in inches, and under Page order the choices Down, then over and Over, then down beside a small diagram of four numbered pages](https://media.craft.wiki/gridcraft/print-page-setup-87491b5ad18e.webp)
 
 | Setting | What it does |
 | --- | --- |

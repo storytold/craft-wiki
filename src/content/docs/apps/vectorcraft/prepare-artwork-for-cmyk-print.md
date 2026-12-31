@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Print and color management
 subcategory: Color management
-cover: /assets/uploads/vectorcraft/prepare-artwork-for-cmyk-print-color-mode.webp
+cover: https://media.craft.wiki/vectorcraft/prepare-artwork-for-cmyk-print-color-mode-78d8ac618b84.webp
 summary: Check, convert and fix the colors of RGB artwork before it goes to a CMYK press.
 parent: workflows
 ---
@@ -32,7 +32,7 @@ Some bright RGB colors, such as saturated violets and cyans, are outside the ran
 2. In the **Color Settings** section of the Separations Preview panel, press **Gamut Check**.
 3. Read the result in the status bar: "All colors are within the CMYK gamut", or the number of colors that are out of the CMYK gamut. Each distinct color counts once, however many objects use it.
 
-![The rooftop concert flyer in RGB with the teal Stage Lights group selected. The Separations Preview panel on the right shows Proof Setup set to Working CMYK with Proof Colors checked, and Color Settings with CMYK set to VectorCraft Generic CMYK (SWOP-like). The status bar reads "1 color is out of the CMYK gamut"](/assets/uploads/vectorcraft/prepare-artwork-for-cmyk-print-gamut.webp)
+![The rooftop concert flyer in RGB with the teal Stage Lights group selected. The Separations Preview panel on the right shows Proof Setup set to Working CMYK with Proof Colors checked, and Color Settings with CMYK set to VectorCraft Generic CMYK (SWOP-like). The status bar reads "1 color is out of the CMYK gamut"](https://media.craft.wiki/vectorcraft/prepare-artwork-for-cmyk-print-gamut-425c3fb80a36.webp)
 
 To bring a color into the gamut, change it to a less saturated color with the Color panel. If you leave it, the color changes to a printable color when the document switches to CMYK, and it can look duller. The proof in the next section shows how much.
 
@@ -52,7 +52,7 @@ The proof works in RGB and in CMYK documents. For the other proof targets and **
 1. Save a copy of the RGB document if you want to keep the RGB colors, for example for a screen version.
 2. Choose **File → Document Color Mode → CMYK Color**. The checked item is the document's current mode.
 
-![The File menu open over the rooftop concert flyer, with the Document Color Mode submenu showing. CMYK Color is highlighted and RGB Color is checked. The active tab reads rooftop-concert-flyer.vectorcraft @ 89.27 % (RGB/Preview), next to a second document open in CMYK. The Separations Preview panel on the right shows the CMYK working space VectorCraft Generic CMYK (SWOP-like)](/assets/uploads/vectorcraft/prepare-artwork-for-cmyk-print-color-mode.webp)
+![The File menu open over the rooftop concert flyer, with the Document Color Mode submenu showing. CMYK Color is highlighted and RGB Color is checked. The active tab reads rooftop-concert-flyer.vectorcraft @ 89.27 % (RGB/Preview), next to a second document open in CMYK. The Separations Preview panel on the right shows the CMYK working space VectorCraft Generic CMYK (SWOP-like)](https://media.craft.wiki/vectorcraft/prepare-artwork-for-cmyk-print-color-mode-78d8ac618b84.webp)
 
 VectorCraft converts these colors through the color settings, all in one undo step named Document Color Mode:
 
@@ -96,7 +96,7 @@ The total ink of a color is the sum of its cyan, magenta, yellow and black perce
 4. Set **Ink Limit** to the total ink your print shop allows. The dialog starts at 300, and the highest value is 400.
 5. Check the other options from the following table, then press **OK**.
 
-![The Print Ink Fixes dialog with Ink Limit 300 and Overprint Black 100, and Exclude Pure Black, Remove White Overprint, Fill and Stroke checked. Text Only is unchecked](/assets/uploads/vectorcraft/prepare-artwork-for-cmyk-print-ink-fixes.webp)
+![The Print Ink Fixes dialog with Ink Limit 300 and Overprint Black 100, and Exclude Pure Black, Remove White Overprint, Fill and Stroke checked. Text Only is unchecked](https://media.craft.wiki/vectorcraft/prepare-artwork-for-cmyk-print-ink-fixes-681675bb329b.webp)
 
 | Option | What it does | Value when the dialog opens |
 |---|---|---|

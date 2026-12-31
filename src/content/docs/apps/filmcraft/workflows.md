@@ -45,7 +45,7 @@ Three-point editing puts exactly the part of a clip you want onto the timeline.
 
 The track buttons at the left of the timeline choose which tracks the clip goes onto. **;** lifts the marked range out of the sequence and leaves a gap. **'** extracts it and closes the gap.
 
-![The Assembly workspace with a black and white film in the Source monitor and a cemetery shot in the Program monitor, above a three-track timeline with dissolves on V1 and a music track on A2](/assets/uploads/filmcraft/assembly.webp)
+![The Assembly workspace with a black and white film in the Source monitor and a cemetery shot in the Program monitor, above a three-track timeline with dissolves on V1 and a music track on A2](https://media.craft.wiki/filmcraft/assembly-7ed482092901.webp)
 
 ## Trim
 
@@ -78,7 +78,7 @@ Switch to the **Color** workspace. Select a clip on the timeline, then use the *
 
 The **Video Scopes** panel shows a waveform and a vectorscope of the graded picture.
 
-![The Color workspace on a scene from Charade: the waveform and vectorscope on the left, the Program monitor in the middle, and the timeline and loudness meters below](/assets/uploads/filmcraft/color.webp)
+![The Color workspace on a scene from Charade: the waveform and vectorscope on the left, the Program monitor in the middle, and the timeline and loudness meters below](https://media.craft.wiki/filmcraft/color-ed863c87c574.webp)
 
 ### HDR and log footage
 
@@ -103,7 +103,7 @@ Open **Window › Effects** to browse the library of video effects, audio effect
 
 **Effect Controls** shows every effect on the selected clip, including **Motion** (position, scale, rotation and anchor point) and **Opacity** (with blend modes). To animate a value, click the stopwatch beside it, move the playhead, and change the value. Each change adds a keyframe. Open an animated value to see its value and velocity graphs, and drag the handles to ease the motion.
 
-![Effect Controls with the value and velocity graphs of an eased Scale keyframe on a title card; the Program monitor shows the title over a country road, and the Properties panel shows Transform and Crop settings](/assets/uploads/filmcraft/keyframes.webp)
+![Effect Controls with the value and velocity graphs of an eased Scale keyframe on a title card; the Program monitor shows the title over a country road, and the Properties panel shows Transform and Crop settings](https://media.craft.wiki/filmcraft/keyframes-7bd17178d4dd.webp)
 
 ### Keyframe limits
 

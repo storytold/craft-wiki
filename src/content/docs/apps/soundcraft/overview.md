@@ -11,7 +11,7 @@ SoundCraft is a digital audio workstation (DAW) for recording, editing and mixin
 SoundCraft is in pre-alpha. Editing, mixing, bouncing, and saving and reopening sessions work end to end, but some things a studio relies on are still missing: recording MIDI from a keyboard or controller, and swapping sessions with other DAWs (AAF and OMF). Many menu items are shown but grayed out until they are built. Keep copies of important work, and tell us what breaks on [GitHub](https://github.com/storytold/soundcraft/issues) or [Discord](https://discord.gg/artcraft).
 :::
 
-![The Edit window playing the built-in demo song, Midnight Groove: Kick, Snare, Hats, Bass and Pad audio tracks, Keys and Lead instrument tracks with MIDI notes, a Verb aux and a master fader, with Intro, Verse and Chorus markers above them](/assets/uploads/soundcraft/edit.webp)
+![The Edit window playing the built-in demo song, Midnight Groove: Kick, Snare, Hats, Bass and Pad audio tracks, Keys and Lead instrument tracks with MIDI notes, a Verb aux and a master fader, with Intro, Verse and Chorus markers above them](https://media.craft.wiki/soundcraft/edit-b2d64661ec35.webp)
 
 ## What it does
 

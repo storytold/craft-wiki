@@ -15,7 +15,7 @@ PdfCraft groups its tools in the **All tools** panel on the left: **Export a PDF
 - **F4** shows or hides the side panel, and **Shift+F4** the tools panel. **View › Side panels** opens **Comments**, **Bookmarks**, **Pages**, **Fields**, **Layers**, **Attachments** or **Signatures**.
 - **View › Display theme** chooses light, dark, or your system's setting. The moon button at the top right switches too.
 
-![PdfCraft with the dark theme: the menus, tools panel and Comments panel are dark, and the page in the middle shows a code listing and a fractal picture](/assets/uploads/pdfcraft/dark.webp)
+![PdfCraft with the dark theme: the menus, tools panel and Comments panel are dark, and the page in the middle shows a code listing and a fractal picture](https://media.craft.wiki/pdfcraft/dark-2204a05fc9a8.webp)
 
 ## Find text
 
@@ -70,7 +70,7 @@ To clean up a poor scan first, choose **Scan & OCR › Enhance scanned file**. I
 
 Press **Enhance** to run it.
 
-![The OCR screen: settings and the Run OCR, Accept and Reject buttons along the top, a scanned page in the middle with each word boxed in green or red by confidence, and the recognized words listed on the right](/assets/uploads/pdfcraft/ocr-verify.webp)
+![The OCR screen: settings and the Run OCR, Accept and Reject buttons along the top, a scanned page in the middle with each word boxed in green or red by confidence, and the recognized words listed on the right](https://media.craft.wiki/pdfcraft/ocr-verify-d49b8ff9fb20.webp)
 
 ## More tools
 

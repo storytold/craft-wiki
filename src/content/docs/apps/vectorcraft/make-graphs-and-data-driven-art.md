@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Images and data
 subcategory: Graphs and data
-cover: /assets/uploads/vectorcraft/graph-tool-drag.webp
+cover: https://media.craft.wiki/vectorcraft/graph-tool-drag-e164d5ff7234.webp
 summary: Draw graphs from data and make one design for each row of a data set.
 parent: workflows
 ---
@@ -29,7 +29,7 @@ VectorCraft has nine graph tools. They share one group in the Tools panel. The d
 | **Pie Graph** | | A circle divided into wedges |
 | **Radar Graph** | | Values on spokes around a center |
 
-![The lantern-sales scene with the Column Graph tool dragging out a graph on the cream card below its heading, the tool highlighted in the Advanced toolbar. The preview shows the sample data as black and gray columns for A to D on a 0 to 8 axis with a Series 1 and Series 2 legend, and a readout at the graph's lower-right corner gives W: 510.00 px and H: 242.00 px](/assets/uploads/vectorcraft/graph-tool-drag.webp)
+![The lantern-sales scene with the Column Graph tool dragging out a graph on the cream card below its heading, the tool highlighted in the Advanced toolbar. The preview shows the sample data as black and gray columns for A to D on a 0 to 8 axis with a Series 1 and Series 2 legend, and a readout at the graph's lower-right corner gives W: 510.00 px and H: 242.00 px](https://media.craft.wiki/vectorcraft/graph-tool-drag-e164d5ff7234.webp)
 
 1. Choose a graph tool.
 2. Drag on the canvas to draw the rectangle the graph fills. Hold Shift to make it square, or hold **Alt** (**Option** on macOS) to draw it out from the center. To type the size instead, click once: the **Graph** dialog opens with a **Width** of 200 and a **Height** of 150.
@@ -49,7 +49,7 @@ Select a graph and choose **Object → Graph → Data…** to open the **Graph D
 - The first column holds the category names, which label the columns or points.
 - The top-left cell stays blank, and every other cell holds a value.
 
-![The lantern-sales scene above the Graph Data window, with the selected column graph of amber Paper and coral Silk columns on the cream card. In the window, Sat's Paper cell, 88, is picked, and the entry box above the sheet holds the new value 92](/assets/uploads/vectorcraft/graph-data.webp)
+![The lantern-sales scene above the Graph Data window, with the selected column graph of amber Paper and coral Silk columns on the cream card. In the window, Sat's Paper cell, 88, is picked, and the entry box above the sheet holds the new value 92](https://media.craft.wiki/vectorcraft/graph-data-caae0b2b61b7.webp)
 
 1. Click a cell to pick it. Its value appears in the entry box above the sheet.
 2. Type the new value in the entry box. Press Tab to enter it and move to the next cell in the row, or Enter to move to the next cell in the column. Hold Shift with Tab or Enter to move the other way. The arrow keys also move between cells.
@@ -74,7 +74,7 @@ A graph can hold up to 10,000 categories and 256 series.
 
 Select a graph and choose **Object → Graph → Type…**. The **Graph Type** dialog lists the options for the graph's type. Change them and click **OK**.
 
-![The Graph Type dialog over the lantern-sales scene, with the night sky, lanterns and a striped stall to its left and the graph card with a coral column to its right. Axis Max is 100 and Axis Min is 0, Cluster Width and Column Width are 80, Legend and Legend Across Top are selected, Type is Stacked Column and Value Axis is On Left Side](/assets/uploads/vectorcraft/graph-type.webp)
+![The Graph Type dialog over the lantern-sales scene, with the night sky, lanterns and a striped stall to its left and the graph card with a coral column to its right. Axis Max is 100 and Axis Min is 0, Cluster Width and Column Width are 80, Legend and Legend Across Top are selected, Type is Stacked Column and Value Axis is On Left Side](https://media.craft.wiki/vectorcraft/graph-type-f03f0c81fead.webp)
 
 | Option | What it does | Default |
 |---|---|---|
@@ -109,13 +109,13 @@ Both rows then hold numbers that you can change in the dialog. To go back to a c
 
 In a pie graph, three pie options replace **Legend**. **Pie Legend** chooses **No Legend**, **Standard Legend** or **Legends in Wedges**. **Pie Position** sizes several pies by their totals (**Ratio**), at one size (**Even**) or stacked one on another (**Stacked**). **Pie Sort** orders the wedges largest first in each pie (**All**), in the first pie's order (**First**) or in data order (**None**). Line, scatter and radar graphs also have **Filled Lines**, which draws each connecting line as a 3 pt band filled with the series color.
 
-![A selected pie graph on a cream card titled Share of lanterns sold, week 24, beside the Lantern Shades title in the night-market scene. The wedges run largest first from the top, amber Paper, coral Silk, teal Rice and violet Glass, with each series name written inside its own wedge](/assets/uploads/vectorcraft/graph-pie-wedges.webp)
+![A selected pie graph on a cream card titled Share of lanterns sold, week 24, beside the Lantern Shades title in the night-market scene. The wedges run largest first from the top, amber Paper, coral Silk, teal Rice and violet Glass, with each series name written inside its own wedge](https://media.craft.wiki/vectorcraft/graph-pie-wedges-e17de3943bed.webp)
 
 To change the color of a series, select one of its columns, bars or markers with the Group Selection tool and set its fill. The graph keeps that color when it is drawn again, for example after you apply new data. The same applies to the labels: a font, size or color change to all of a label's text is kept.
 
 To combine two graph types, for example columns with a line, select the series you want to change with the Group Selection tool, then choose **Object → Graph → Type…** and pick the type for those series. The **Value Axis** setting then puts those series on the left or right axis. Column, stacked column, line and area series can be mixed, and so can bar and stacked bar series.
 
-![The whole lantern-sales artboard, with the Lanterns Sold title and the lit stalls beside the graph card. The Silk series is changed to a line: amber Paper columns for Mon to Sun, and a Silk line with a square marker on each day running across them. The Group Selection tool is active, the Silk line, its markers and its legend swatch are selected, and the Properties panel reads 9 Objects](/assets/uploads/vectorcraft/graph-combined-types.webp)
+![The whole lantern-sales artboard, with the Lanterns Sold title and the lit stalls beside the graph card. The Silk series is changed to a line: amber Paper columns for Mon to Sun, and a Silk line with a square marker on each day running across them. The Group Selection tool is active, the Silk line, its markers and its legend swatch are selected, and the Properties panel reads 9 Objects](https://media.craft.wiki/vectorcraft/graph-combined-types-8400497fa479.webp)
 
 ## Use your own art for columns and markers
 
@@ -128,7 +128,7 @@ A graph design is a piece of art that a graph draws in place of its plain column
 3. Click **New Design**. The design appears in the list as New Design.
 4. To rename it, type a name in **Name** and click **Rename**. Graphs that use the design keep using it.
 
-![The Graph Design dialog over the lantern-sales scene, with new crescent moon art selected beside the Lanterns Sold title. The list holds Lantern, Silk Lantern and Star, Lantern is picked and drawn in the preview box, Name: reads Lantern, and the New Design, Rename, Delete Design, Paste Design and Select Unused buttons sit below the preview](/assets/uploads/vectorcraft/graph-design-dialog.webp)
+![The Graph Design dialog over the lantern-sales scene, with new crescent moon art selected beside the Lanterns Sold title. The list holds Lantern, Silk Lantern and Star, Lantern is picked and drawn in the preview box, Name: reads Lantern, and the New Design, Rename, Delete Design, Paste Design and Select Unused buttons sit below the preview](https://media.craft.wiki/vectorcraft/graph-design-dialog-95b47489c744.webp)
 
 | Button | What it does |
 |---|---|
@@ -140,7 +140,7 @@ A graph design is a piece of art that a graph draws in place of its plain column
 
 ### Draw columns with a design
 
-![The Graph Column dialog over the lantern-sales scene, with the Lantern design picked in the list and an amber lantern shown in the preview box beside it. Column Type is Repeating, Each Design Represents is 10 and For Fractions is Chop Design](/assets/uploads/vectorcraft/graph-column.webp)
+![The Graph Column dialog over the lantern-sales scene, with the Lantern design picked in the list and an amber lantern shown in the preview box beside it. Column Type is Repeating, Each Design Represents is 10 and For Fractions is Chop Design](https://media.craft.wiki/vectorcraft/graph-column-a51824b014d4.webp)
 
 1. Select the series to change with the Group Selection tool. To change every series, select the whole graph.
 2. Choose **Object → Graph → Column…**. This works on column, stacked column, bar and stacked bar graphs.
@@ -155,7 +155,7 @@ A graph design is a piece of art that a graph draws in place of its plain column
 
 4. Click **OK**.
 
-![The whole lantern-sales artboard after both series get a design, with the Lanterns Sold title and the stalls beside the graph card. Each Paper column is a stack of amber lanterns, one for every 10, with the top lantern cut off where the value ends, and each Silk column is a single coral lantern stretched to the column's height. The Silk lanterns are selected with the Group Selection tool, and the legend shows a small lantern for Paper](/assets/uploads/vectorcraft/graph-column-designs.webp)
+![The whole lantern-sales artboard after both series get a design, with the Lanterns Sold title and the stalls beside the graph card. Each Paper column is a stack of amber lanterns, one for every 10, with the top lantern cut off where the value ends, and each Silk column is a single coral lantern stretched to the column's height. The Silk lanterns are selected with the Group Selection tool, and the legend shows a small lantern for Paper](https://media.craft.wiki/vectorcraft/graph-column-designs-b2aec44e1624.webp)
 
 To show each column's value in the design, add type to the design that holds `%` followed by two digits, for example `%31`. The first digit is the smallest number of places before the decimal point, and the second is the number of places after it. The graph replaces the `%` and the two digits with the value.
 
@@ -178,7 +178,7 @@ A variable is a named value that VectorCraft puts into the objects bound to it. 
 
 Choose **Window → Variables** to open the Variables panel. The **Data Set** list is at the top, the **Variables** list in the middle shows each variable with the object bound to it, and the **Data Sets** list shows each data set with the number of values it holds.
 
-![The stall-badge document with a teal badge reading Lantern Lane, a coral lantern and a round logo over a dusk market, with the name text selected. The Variables panel shows Data Set Row 3, three variables, stallName bound to Lantern Lane, stallIcon bound to Lantern icon and stallLogo bound to stall-logo-coral.png, and the data sets Row 1, Row 2 and the active Row 3](/assets/uploads/vectorcraft/variables-panel.webp)
+![The stall-badge document with a teal badge reading Lantern Lane, a coral lantern and a round logo over a dusk market, with the name text selected. The Variables panel shows Data Set Row 3, three variables, stallName bound to Lantern Lane, stallIcon bound to Lantern icon and stallLogo bound to stall-logo-coral.png, and the data sets Row 1, Row 2 and the active Row 3](https://media.craft.wiki/vectorcraft/variables-panel-ea6dc4f63bd6.webp)
 
 1. Select the object to bind.
 2. Click the button for its kind in the panel's bottom bar: **Make Text Dynamic** (one type object), **Make Image Dynamic** (one placed image), **Make Graph Dynamic** (graphs only) or **Make Visibility Dynamic** (any selection).
@@ -186,7 +186,7 @@ Choose **Window → Variables** to open the Variables panel. The **Data Set** li
 
 To define a variable that no object uses yet, click **New Variable…**, type a **Name** and choose its **Kind**.
 
-![The New Variable dialog above the stall badge, with stallHours typed in Name and Text chosen in Kind. The badge below it reads Lantern Lane beside a coral lantern and a round logo, and the docked Variables panel lists stallName, stallIcon and stallLogo and the data sets Row 1, Row 2 and the active Row 3](/assets/uploads/vectorcraft/variables-new-variable.webp)
+![The New Variable dialog above the stall badge, with stallHours typed in Name and Text chosen in Kind. The badge below it reads Lantern Lane beside a coral lantern and a round logo, and the docked Variables panel lists stallName, stallIcon and stallLogo and the data sets Row 1, Row 2 and the active Row 3](https://media.craft.wiki/vectorcraft/variables-new-variable-d468d9e91eb2.webp)
 
 | Command | Where | What it does |
 |---|---|---|
@@ -209,7 +209,7 @@ A data set is one row of values, one value for each variable. When you choose a 
 3. Change the text, image, graph data or visibility for the next version, and click **Capture Data Set** again.
 4. To step through the data sets, use the arrows beside the **Data Set** list, choose a name from the list, or click a row in **Data Sets**. The arrows wrap around from the last data set to the first.
 
-![The stall badge with data set Row 1 applied: the name reads Noodle Nook, the lantern icon is hidden and the logo has an amber ring. In the Variables panel, the Data Set list shows Row 1, Row 1 is the active row in Data Sets, and Row 2 and Row 3 are in italics](/assets/uploads/vectorcraft/variables-data-sets.webp)
+![The stall badge with data set Row 1 applied: the name reads Noodle Nook, the lantern icon is hidden and the logo has an amber ring. In the Variables panel, the Data Set list shows Row 1, Row 1 is the active row in Data Sets, and Row 2 and Row 3 are in italics](https://media.craft.wiki/vectorcraft/variables-data-sets-f86f3827dd95.webp)
 
 A data set name in italics holds values that differ from what the art shows now. To save your edits into the current data set, click **Update Data Set**. The panel menu also has **New Data Set…**, **Edit Data Set…**, **Rename Data Set…** and **Delete Data Set**, which deletes only the current data set.
 
@@ -217,7 +217,7 @@ A data set name in italics holds values that differ from what the art shows now.
 
 Choose **Import Data Sets…** in the panel menu and pick a comma- or tab-separated file (`.csv`, `.tsv` or `.txt`). The import replaces every data set in the document.
 
-![The Variables panel menu open beside the stall badge. It lists the variable commands, then Capture Data Set, Update Data Set, New Data Set…, Edit Data Set…, Rename Data Set… and Delete Data Set, then Import Data Sets…, Export Data Sets…, Load Variable Library… and Save Variable Library…, then Select Bound Object, Select All Bound Objects and Float Panel](/assets/uploads/vectorcraft/variables-panel-menu.webp)
+![The Variables panel menu open beside the stall badge. It lists the variable commands, then Capture Data Set, Update Data Set, New Data Set…, Edit Data Set…, Rename Data Set… and Delete Data Set, then Import Data Sets…, Export Data Sets…, Load Variable Library… and Save Variable Library…, then Select Bound Object, Select All Bound Objects and Float Panel](https://media.craft.wiki/vectorcraft/variables-panel-menu-165b4b68b61a.webp)
 
 - The first row names one variable in each column. Upper and lower case do not matter.
 - Each following row becomes a data set, named Data Set 1, Data Set 2 and so on in file order.
@@ -245,7 +245,7 @@ To write every version to its own file, record an action, then play it once for 
 4. Choose a **File Name**. **File + Number** names the files after the document with 001, 002 and so on added, **File + Data Set Name** adds the data set name to the document name, and **Data Set Name** uses the data set name alone.
 5. Set **Destination** to **Folder**, choose the **Destination Folder** and click **OK**. VectorCraft writes a copy for each data set and keeps the document open.
 
-![The Batch dialog for the Export Badge action over the stall badge, with Play: set to Data Sets, File Name: set to File + Data Set Name, Destination: set to Folder and a folder typed in Destination Folder:. The docked Actions panel lists the Default Actions set and a Stall Badges set holding Export Badge](/assets/uploads/vectorcraft/batch-data-sets.webp)
+![The Batch dialog for the Export Badge action over the stall badge, with Play: set to Data Sets, File Name: set to File + Data Set Name, Destination: set to Folder and a folder typed in Destination Folder:. The docked Actions panel lists the Default Actions set and a Stall Badges set holding Export Badge](https://media.craft.wiki/vectorcraft/batch-data-sets-548581509173.webp)
 
 ## Save and load a variable library
 

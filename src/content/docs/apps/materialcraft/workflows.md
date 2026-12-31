@@ -110,7 +110,7 @@ An **FX-Map** node builds an image by placing and repeating shapes.
 
 Select a **Levels** node. **Properties** shows a histogram of the node's input, with the levels curve over it. Drag the handles under the histogram to set the input range and midtones, and the handles under the gray bar to set the output range. The sliders below give exact values.
 
-![The Levels editor in the properties panel: a histogram of the input with the levels curve over it, three input handles below it and two output handles under a black-to-white bar, with the exact sliders underneath. Screenshot from MaterialCraft 0.1](/assets/uploads/materialcraft/levels-editor.webp)
+![The Levels editor in the properties panel: a histogram of the input with the levels curve over it, three input handles below it and two output handles under a black-to-white bar, with the exact sliders underneath. Screenshot from MaterialCraft 0.1](https://media.craft.wiki/materialcraft/levels-editor-627ba95aee9b.webp)
 
 ## Use images
 

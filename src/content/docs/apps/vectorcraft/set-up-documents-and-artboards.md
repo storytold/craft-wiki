@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Documents and artboards
 subcategory: Documents
-cover: /assets/uploads/vectorcraft/new-document-dialog.webp
+cover: https://media.craft.wiki/vectorcraft/new-document-dialog-d20e30e32b55.webp
 summary: Start a document at the size you need, with its units, bleed and color mode.
 parent: workflows
 ---
@@ -21,7 +21,7 @@ This page shows how to start a new document from a preset or your own size, then
 4. Under **PRESET DETAILS**, change the name, **Width**, **Height**, units, **Orientation** and number of **Artboards** as needed.
 5. Click **Create**.
 
-![The New Document dialog over a set of sunset postcards, with the Art & Illustration category open and its blank document preset cards, Postcard first. Preset Details on the right shows the name Dusk Postcard, 432 pt by 288 pt, landscape orientation, 6 artboards and a 9 pt bleed on every side](/assets/uploads/vectorcraft/new-document-dialog.webp)
+![The New Document dialog over a set of sunset postcards, with the Art & Illustration category open and its blank document preset cards, Postcard first. Preset Details on the right shows the name Dusk Postcard, 432 pt by 288 pt, landscape orientation, 6 artboards and a 9 pt bleed on every side](https://media.craft.wiki/vectorcraft/new-document-dialog-d20e30e32b55.webp)
 
 **Recent** lists the sizes you used last. To keep a size of your own as a preset:
 
@@ -30,7 +30,7 @@ This page shows how to start a new document from a preset or your own size, then
 3. Type a **Preset Name** over the suggested one (Preset 1, Preset 2 and so on). The fields under the name stay editable, and the preset stores their values.
 4. Click **Save**, or press Enter in the name field. The preset then appears under **Saved**, and the dialog switches to that category with the new preset chosen. Click **Cancel** or press Escape to leave without saving.
 
-![The New Document dialog over the harbor postcards, with the Art & Illustration category open and the Postcard card chosen. The Preset Details column is saving a preset: the Save Document Preset heading, Dusk Postcard in the name field and the Cancel and Save buttons, with 432 pt by 288 pt, landscape orientation and 1 artboard below them](/assets/uploads/vectorcraft/new-document-save-preset.webp)
+![The New Document dialog over the harbor postcards, with the Art & Illustration category open and the Postcard card chosen. The Preset Details column is saving a preset: the Save Document Preset heading, Dusk Postcard in the name field and the Cancel and Save buttons, with 432 pt by 288 pt, landscape orientation and 1 artboard below them](https://media.craft.wiki/vectorcraft/new-document-save-preset-d726b61179c2.webp)
 
 **Advanced Options** holds **Color Mode**, **Raster Effects** and **Preview Mode**. **More Settings** opens a pop-up over the dialog with **Number of Artboards** and the layout of several artboards: the four layout buttons, **Change to Right-to-Left Layout**, **Spacing** and **Columns**. The layout controls are unavailable while the number of artboards is 1, and **Columns** is unavailable with Arrange by Row and Arrange by Column. Click **Done** or press Enter to close the pop-up. A click outside it or Escape also closes it, and the fields keep the values you set in it.
 
@@ -67,7 +67,7 @@ While the Artboard tool is active, the Control bar shows **Move Artwork with Art
 
 To copy, paste, rename, lock or delete artboards from the Artboard tool's right-click menu, see [Manage artboards](/apps/vectorcraft/manage-artboards/).
 
-![Six postcard artboards in a three-by-two grid, each holding a small sunset or night scene. The Artboard tool is resizing the Lanterns artboard, the Control bar shows Move Artwork with Artboard turned on, and the Artboards panel lists the six artboards by name with Lanterns highlighted](/assets/uploads/vectorcraft/artboards-grid.webp)
+![Six postcard artboards in a three-by-two grid, each holding a small sunset or night scene. The Artboard tool is resizing the Lanterns artboard, the Control bar shows Move Artwork with Artboard turned on, and the Artboards panel lists the six artboards by name with Lanterns highlighted](https://media.craft.wiki/vectorcraft/artboards-grid-f205eb03a42f.webp)
 
 ### Use the Artboards panel
 
@@ -93,7 +93,7 @@ The **Artboard Options** dialog sets the size, position, name and screen marks o
 2. Change the options in the following table.
 3. Click **OK**. VectorCraft applies the changes as one step, which **Edit → Undo** reverses.
 
-![The Artboard tool has the Front postcard artboard selected, with its handles and the Contextual Task Bar below it, and the Artboard Options dialog is open over the Front, Back and Stamp artboards. The dialog shows Preset Postcard with the landscape button on, Name Front, Width 6 in, Height 4 in, X 3 in and Y 2 in at the center reference point, Background Color None, the three Show checkboxes off and Video Ruler Pixel Aspect Ratio 1](/assets/uploads/vectorcraft/artboard-options.webp)
+![The Artboard tool has the Front postcard artboard selected, with its handles and the Contextual Task Bar below it, and the Artboard Options dialog is open over the Front, Back and Stamp artboards. The dialog shows Preset Postcard with the landscape button on, Name Front, Width 6 in, Height 4 in, X 3 in and Y 2 in at the center reference point, Background Color None, the three Show checkboxes off and Video Ruler Pixel Aspect Ratio 1](https://media.craft.wiki/vectorcraft/artboard-options-dc239938262f.webp)
 
 | Option | What it does | Default |
 |---|---|---|
@@ -131,7 +131,7 @@ To lay out the artboards again:
 3. Type the number of **Columns** and the **Spacing** between artboards.
 4. Click **OK**. The artboards move in their panel order, as one step that **Edit → Undo** reverses.
 
-![The Rearrange All Artboards dialog over six postcard artboards set out unevenly in two staggered rows, with the Artboards panel listing Front, Back, Stamp, Inside Left, Inside Right and Envelope and Front highlighted. The dialog shows Layout set to Grid by Row, the left-to-right Layout Order, Columns 3, Spacing 0.5 in, Move Artwork with Artboard turned on and Artboards: 6](/assets/uploads/vectorcraft/rearrange-artboards.webp)
+![The Rearrange All Artboards dialog over six postcard artboards set out unevenly in two staggered rows, with the Artboards panel listing Front, Back, Stamp, Inside Left, Inside Right and Envelope and Front highlighted. The dialog shows Layout set to Grid by Row, the left-to-right Layout Order, Columns 3, Spacing 0.5 in, Move Artwork with Artboard turned on and Artboards: 6](https://media.craft.wiki/vectorcraft/rearrange-artboards-0fc101015af0.webp)
 
 | Option | What it does |
 |---|---|
@@ -168,7 +168,7 @@ Choose **File → Document Setup…** (**Ctrl+Alt+P**, or **Cmd+Option+P** on ma
 | **Type** | **Small Caps** | Sets the size of small capitals that VectorCraft makes from capitals, as a percentage of the font size: 70% by default, from 1% to 200%. |
 | **Type** | **Export** | **Preserve Text Editability** (the default) writes type to SVG as text. **Preserve Text Appearance** writes it as outlines. |
 
-![The General tab of the Document Setup dialog over the postcard artboards, with Units set to Points, a 9 pt bleed in the Top, Bottom, Left and Right fields, and the Edit Artboards button](/assets/uploads/vectorcraft/document-setup.webp)
+![The General tab of the Document Setup dialog over the postcard artboards, with Units set to Points, a 9 pt bleed in the Top, Bottom, Left and Right fields, and the Edit Artboards button](https://media.craft.wiki/vectorcraft/document-setup-e9902ff66bff.webp)
 
 To print one artboard on several sheets, see [Print a large poster](/apps/vectorcraft/print-tiling/). For the flattener presets, see [Manage color and proof for print](/apps/vectorcraft/manage-color-and-proof/#flatten-transparency-for-printing).
 
@@ -227,7 +227,7 @@ Rulers measure positions on the canvas. Guides are lines that art snaps to. The 
 3. To make a horizontal guide, drag from the top ruler onto the canvas. To make a vertical guide, drag from the left ruler. The guide is placed where you release the mouse button, and a readout shows its position.
 4. To move the zero point of the rulers, drag from the box where the rulers meet to a point on the canvas. Double-click the box to put the zero point back. Press Escape during the drag to cancel it.
 
-![A dusk mountain lake postcard named Front at 200%, with the rulers in inches counting from the artboard's top-left corner and the grid around the artboard. A vertical guide runs at the 0.5 in mark, a horizontal guide is being dragged down with a Y: 1.00 in readout beside it, and the status bar shows 200% with the navigator on 1 Front](/assets/uploads/vectorcraft/rulers-and-guides.webp)
+![A dusk mountain lake postcard named Front at 200%, with the rulers in inches counting from the artboard's top-left corner and the grid around the artboard. A vertical guide runs at the 0.5 in mark, a horizontal guide is being dragged down with a Y: 1.00 in readout beside it, and the status bar shows 200% with the navigator on 1 Front](https://media.craft.wiki/vectorcraft/rulers-and-guides-1efcae362ed6.webp)
 
 While you drag a guide out of a ruler, hold Shift to snap it to the ruler's tick marks, or hold **Alt** (**Option** on macOS) to switch between a horizontal and a vertical guide. With the Artboard tool, the new guide belongs to the active artboard.
 
@@ -235,7 +235,7 @@ With the Selection tool, click a guide to select it and drag it to move it. Hold
 
 Each ruler guide is an object on a layer. A new guide goes on the current layer, above the art in that layer, and the Layers panel lists it in that layer as **\<Horizontal Guide\>** or **\<Vertical Guide\>**. When you hide, lock or delete the layer, its guides are hidden, locked or deleted with it, and a guide on a hidden or locked layer can't be selected. To move guides to another layer, drag their rows onto that layer's row in the Layers panel. For the Layers panel, see [Organize with layers and symbols](/apps/vectorcraft/organize-with-layers-and-symbols/#work-in-the-layers-panel).
 
-![A magazine cover named DUSK with a violet sky, a coral title, a setting sun and teal hills, crossed by ruler guides. A horizontal guide is being dragged down with a Y: 248.31 pt readout beside it, the Layers panel lists two Vertical Guide rows and three Horizontal Guide rows in the Guides layer above the Type, Hills and Background layers, and the Snapping menu on the Control bar is open with Snap to Glyph off and Alignment Guides on](/assets/uploads/vectorcraft/guides-on-layers.webp)
+![A magazine cover named DUSK with a violet sky, a coral title, a setting sun and teal hills, crossed by ruler guides. A horizontal guide is being dragged down with a Y: 248.31 pt readout beside it, the Layers panel lists two Vertical Guide rows and three Horizontal Guide rows in the Guides layer above the Type, Hills and Background layers, and the Snapping menu on the Control bar is open with Snap to Glyph off and Alignment Guides on](https://media.craft.wiki/vectorcraft/guides-on-layers-60cc296d7a33.webp)
 
 **View → Rulers** has three commands:
 

@@ -11,7 +11,7 @@ A live session lets several people work in the same FigCraft file at once. Every
 Live sessions are a preview. There are no accounts or teams yet: the code or link is the access. Keep your own saved copy of anything you share.
 :::
 
-![A live session seen from one person's window: three avatars at the top right, a "Priya Nair is spotlighting" banner with a Follow button, Priya's green cursor on a card, and another person's purple cursor with a chat bubble asking about a button](/assets/uploads/figcraft/live-session.webp)
+![A live session seen from one person's window: three avatars at the top right, a "Priya Nair is spotlighting" banner with a Follow button, Priya's green cursor on a card, and another person's purple cursor with a chat bubble asking about a button](https://media.craft.wiki/figcraft/live-session-b980a056c882.webp)
 
 ## Share a file
 

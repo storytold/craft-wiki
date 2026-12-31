@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Effects and output
 summary: Cut a layer to a shape with a mask, or to another layer with a track matte.
-cover: /assets/uploads/effectcraft/masks-track-matte.webp
+cover: https://media.craft.wiki/effectcraft/masks-track-matte-adc9833628a9.webp
 parent: workflows
 ---
 
@@ -76,7 +76,7 @@ When you set a matte, EffectCraft turns off the matte layer's **Video** switch, 
 
 The **Layer › Track Matte** menu has the same four kinds, plus **No Track Matte**, **Matte with Layer Above** and **Matte with Layer Below**.
 
-![The Matte Demo composition with three layers. Gradient Fill has 1 CUTOUT in its Track Matte column, and the CUTOUT text layer above it has its Video switch off. Backdrop is twirled open to Mask 1, set to Add, with a Mask Feather of 160, Mask Opacity of 100 percent and Mask Expansion of 0. The Composition panel shows the word CUTOUT filled with an orange to red gradient on a soft-edged blue ellipse, with the mask's outline around it](/assets/uploads/effectcraft/masks-track-matte.webp)
+![The Matte Demo composition with three layers. Gradient Fill has 1 CUTOUT in its Track Matte column, and the CUTOUT text layer above it has its Video switch off. Backdrop is twirled open to Mask 1, set to Add, with a Mask Feather of 160, Mask Opacity of 100 percent and Mask Expansion of 0. The Composition panel shows the word CUTOUT filled with an orange to red gradient on a soft-edged blue ellipse, with the mask's outline around it](https://media.craft.wiki/effectcraft/masks-track-matte-adc9833628a9.webp)
 
 In the picture, **Gradient Fill** is a solid with the **Gradient Ramp** effect, and the **CUTOUT** text layer is its alpha matte, so the gradient shows only inside the letters. **Backdrop** is a blue solid with one elliptical mask and a feather of 160 pixels.
 

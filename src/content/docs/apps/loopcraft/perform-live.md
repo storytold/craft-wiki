@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Arrange and perform
 summary: Launch playlist clips like pads and record what you play.
-cover: /assets/uploads/loopcraft/perform-window.webp
+cover: https://media.craft.wiki/loopcraft/perform-window-67495f93e72a.webp
 parent: workflows
 ---
 
@@ -27,7 +27,7 @@ While you perform, the song itself does not play. The transport runs from the fi
 
 ## Read the Performance window
 
-![The Performance window over the playlist of the First Light demo song: Stop all, Launch: 1 bar, Record and MIDI pads: off at the top, scene buttons labeled by bar above the columns, and rows for Drums, Bass, Chords, Lead and Arp whose colored pads read Loop. The Drums, Bass and Chords pads of the Bar 5 column are outlined because they are playing](/assets/uploads/loopcraft/perform-window.webp)
+![The Performance window over the playlist of the First Light demo song: Stop all, Launch: 1 bar, Record and MIDI pads: off at the top, scene buttons labeled by bar above the columns, and rows for Drums, Bass, Chords, Lead and Arp whose colored pads read Loop. The Drums, Bass and Chords pads of the Bar 5 column are outlined because they are playing](https://media.craft.wiki/loopcraft/perform-window-67495f93e72a.webp)
 
 - **Rows** are the playlist tracks that hold clips.
 - **Columns** are the places in the song where clips start. Each column is labeled with its bar.

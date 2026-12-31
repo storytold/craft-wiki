@@ -27,7 +27,7 @@ Step-by-step guides for single tasks, with pictures:
 - Drag thumbnails to reorder slides. **View › Slide Sorter** shows them all at once, with each slide's transition.
 - **Slide Show › Hide Slide** keeps a slide in the file but skips it when you present.
 
-![Slide Sorter view: eight slide thumbnails in two rows, each with its number and the name of its transition, such as fade, push, wipe and morph, beneath it](/assets/uploads/deckcraft/slide-sorter.webp)
+![Slide Sorter view: eight slide thumbnails in two rows, each with its number and the name of its transition, such as fade, push, wipe and morph, beneath it](https://media.craft.wiki/deckcraft/slide-sorter-04004dfe1b32.webp)
 
 ## Change the design
 
@@ -50,7 +50,7 @@ On the **Insert** tab:
 
 Select a shape and click **Format Pane** on the **Shape Format** tab for its fill, line, shadow, glow, soft edges and reflection. **Selection Pane** lists everything on the slide, so you can pick, hide or rename it.
 
-![The Shape Format tab and the Format Shape pane: a selected shape has a blue-to-red linear gradient, and the pane shows its preset gradients, direction, angle and gradient stops](/assets/uploads/deckcraft/format-pane.webp)
+![The Shape Format tab and the Format Shape pane: a selected shape has a blue-to-red linear gradient, and the pane shows its preset gradients, direction, angle and gradient stops](https://media.craft.wiki/deckcraft/format-pane-d2739b1dd399.webp)
 
 **Home › Format** (Format Painter) copies formatting from one shape or piece of text to another.
 
@@ -102,7 +102,7 @@ On the **Review** tab:
 
 On the **View** tab: **Normal**, **Outline View**, **Slide Sorter**, **Notes Page** and **Reading View**. You can also show the **Ruler**, **Gridlines** (**Shift+F9**) and **Guides** (**Alt+F9**), and turn on **Dark Mode**. The buttons at the bottom right of the window switch views and zoom.
 
-![DeckCraft in dark mode: the ribbon and slide thumbnails are dark, and the slide shows a grouped bar chart of clear nights per month for three places](/assets/uploads/deckcraft/dark-mode.webp)
+![DeckCraft in dark mode: the ribbon and slide thumbnails are dark, and the slide shows a grouped bar chart of clear nights per month for three places](https://media.craft.wiki/deckcraft/dark-mode-8dfe7134375c.webp)
 
 ## Export and print
 

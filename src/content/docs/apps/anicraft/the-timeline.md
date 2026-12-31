@@ -5,11 +5,11 @@ description: Learn the basics of the timeline
 
 Before we animate something, let's explore the AniCraft Timeline.
 
-![](/assets/uploads/timeline.png)
+![](https://media.craft.wiki/anicraft/timeline-2cd6d20c7713.png)
 
 The numbers along the top represent time, counted in frames per second.
 
-![](/assets/uploads/24fps.png)
+![](https://media.craft.wiki/anicraft/24fps-2641329efa7b.png)
 
 The default setting is 24 fps (frames per second). At this rate, AniCraft will play through 24 frames for each second of time elapsed.
 
@@ -27,17 +27,17 @@ To add Frames to the timeline, click on one of the empty frame cells and either:
 - right-click and choose Frame
 - click the Frame button at the top of the Timeline
 
-![](/assets/uploads/frames1.png)
+![](https://media.craft.wiki/anicraft/frames1-6359c922b8a9.png)
 
-![](/assets/uploads/frames2.png)
+![](https://media.craft.wiki/anicraft/frames2-f2b5b8439f1d.png)
 
 Now, we have a solid bar extending to the frame cell we chose. It's a little hard to see. If we had any _stuff_ on the Stage, it would be a coloured bar.
 
-![](/assets/uploads/frames3.png)
+![](https://media.craft.wiki/anicraft/frames3-42b9c0072112.png)
 
 These Frames determine the length of our animation: it's 12 frames long. So at 24 frames per second, our animation will play for roughly half a second.
 
-![](/assets/uploads/roughFPS.png)
+![](https://media.craft.wiki/anicraft/roughfps-8fb8fc8e74dd.png)
 
 ## Deleting Frames
 
@@ -66,7 +66,7 @@ That red-box-and-vertical-line is called the Playhead. It shows us which frame i
 
 We can also see the current frame number next to the framerate at the top of the Timeline.
 
-![](/assets/uploads/currentFrame_corrected.png)
+![](https://media.craft.wiki/anicraft/currentframe-corrected-87328d9869b4.png)
 
 We can click and drag the Playhead to move to a different frame. If we click and drag the Playhead back and forth, we can preview our animation. This is called _scrubbing_ the Timeline.
 

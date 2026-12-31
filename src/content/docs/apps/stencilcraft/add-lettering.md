@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Draw and edit
 summary: Place text, style it, curve it and get it ready to cut.
-cover: /assets/uploads/stencilcraft/curved-lettering.webp
+cover: https://media.craft.wiki/stencilcraft/curved-lettering-b45c91fcf2ee.webp
 parent: workflows
 ---
 
@@ -54,7 +54,7 @@ The **Type** menu also has **Bold**, **Italic** and **Change Case** with **UPPER
 2. Choose **Type › Curve Text…**. In the **Text Style** panel, **Flow** changes to **Curve** and a **Diameter** field appears.
 3. Type the diameter of the circle the text should follow. A smaller diameter bends the text more. A negative diameter bends the text downwards.
 
-![The word Garden bent into an upward arc and selected on the page. The Text Style panel shows the font Liberation Sans, Style Regular, Size 72 pt, Left alignment, Line Spacing and Character Spacing at 100 percent, Kerning ticked, and Flow set to Curve with a Diameter field.](/assets/uploads/stencilcraft/curved-lettering.webp)
+![The word Garden bent into an upward arc and selected on the page. The Text Style panel shows the font Liberation Sans, Style Regular, Size 72 pt, Left alignment, Line Spacing and Character Spacing at 100 percent, Kerning ticked, and Flow set to Curve with a Diameter field.](https://media.craft.wiki/stencilcraft/curved-lettering-b45c91fcf2ee.webp)
 
 Choose **Straight** under **Flow** to make the line straight again.
 

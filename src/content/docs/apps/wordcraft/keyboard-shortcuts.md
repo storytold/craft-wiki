@@ -36,13 +36,13 @@ A dash (—) means there's no built-in shortcut on that system. You can [add you
 
 Press <kbd>Alt</kbd>+<kbd>Q</kbd>, or click **Search commands and help** on a Mac, and type what you want to do. If a command has a shortcut, it's shown at the end of the row. Press <kbd>Enter</kbd> to run the selected command.
 
-![The command search with "heading" typed in. Heading 1, 2 and 3 are listed with their shortcuts, Ctrl+Alt+1, 2 and 3](/assets/uploads/wordcraft/shortcuts-search.webp)
+![The command search with "heading" typed in. Heading 1, 2 and 3 are listed with their shortcuts, Ctrl+Alt+1, 2 and 3](https://media.craft.wiki/wordcraft/shortcuts-search-7e61c2afeb4e.webp)
 
 ### Use the ribbon from the keyboard
 
 Press <kbd>Alt</kbd> or <kbd>F10</kbd> (only <kbd>F10</kbd> on a Mac) to show KeyTips, the small letters on the ribbon. Press a tab's letter to open it, then the letters of the button you want. For example, <kbd>H</kbd> opens **Home**. Press <kbd>Esc</kbd> to leave.
 
-![The ribbon with KeyTips showing: a letter beside each tab, such as H for Home and N for Insert](/assets/uploads/wordcraft/shortcuts-keytips.webp)
+![The ribbon with KeyTips showing: a letter beside each tab, such as H for Home and N for Insert](https://media.craft.wiki/wordcraft/shortcuts-keytips-d419b5b00bcf.webp)
 
 ## All the everyday shortcuts
 
@@ -198,11 +198,11 @@ Hold <kbd>Shift</kbd> while you move to select the text you pass over.
 1. Choose **File › Options › Advanced**.
 2. Under **Customize**, click **Customize…** next to **Keyboard shortcuts**.
 
-   ![The Customize section of the Advanced options, with the Customize button next to Keyboard shortcuts outlined](/assets/uploads/wordcraft/shortcuts-options.webp)
+   ![The Customize section of the Advanced options, with the Customize button next to Keyboard shortcuts outlined](https://media.craft.wiki/wordcraft/shortcuts-options-f3cb41b25ab6.webp)
 
 3. Choose a category, such as **Home**, then select a command. **Search** looks only in the category you've chosen.
 
-   ![The Customize Keyboard dialog with the Home category and Heading 1 selected, showing its current shortcut, Ctrl+Alt+1](/assets/uploads/wordcraft/shortcuts-customize.webp)
+   ![The Customize Keyboard dialog with the Home category and Heading 1 selected, showing its current shortcut, Ctrl+Alt+1](https://media.craft.wiki/wordcraft/shortcuts-customize-d576b0c4faa7.webp)
 
 4. Click the empty box under **Current shortcuts** and press the keys you want.
 5. Click **Assign**.

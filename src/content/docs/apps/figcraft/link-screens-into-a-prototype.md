@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Prototype and export
 summary: Connect buttons to screens, choose transitions and present the flow.
-cover: /assets/uploads/figcraft/guide-prototype-interaction.webp
+cover: https://media.craft.wiki/figcraft/guide-prototype-interaction-db4ab5f5462e.webp
 parent: workflows
 ---
 
@@ -34,7 +34,7 @@ With nothing selected, the panel lists every flow under **Flow starting points**
 4. Choose a **Trigger**, an **Action** and its **Destination**.
 5. Under **Animation**, choose a transition, an easing curve and a duration.
 
-![The Mobile app template with the Prototype panel open. Green curves connect the screens. The Get started button on the Welcome screen is selected, and the Interaction window shows Trigger On click, Action Navigate to, Destination Explore, a Preserve scroll position checkbox, Add action, and an Animation of Dissolve with Ease out and 200ms above a curve preview](/assets/uploads/figcraft/guide-prototype-interaction.webp)
+![The Mobile app template with the Prototype panel open. Green curves connect the screens. The Get started button on the Welcome screen is selected, and the Interaction window shows Trigger On click, Action Navigate to, Destination Explore, a Preserve scroll position checkbox, Add action, and an Animation of Dissolve with Ease out and 200ms above a curve preview](https://media.craft.wiki/figcraft/guide-prototype-interaction-db4ab5f5462e.webp)
 
 | Trigger | When it runs |
 | --- | --- |

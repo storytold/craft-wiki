@@ -59,7 +59,7 @@ Smart materials and smart masks use mesh maps (ambient occlusion, curvature and 
 3. Choose **Bake** under the 3D view. The number on the button is how many maps will be baked.
 4. Choose **Return to Painting Mode** when it's done.
 
-![Bake mode: the texture sets and the mesh map bakers checked on the left, the common parameters below them, and the bake and return-to-painting buttons under the 3D view of the portable TV](/assets/uploads/texturecraft/bake.webp)
+![Bake mode: the texture sets and the mesh map bakers checked on the left, the common parameters below them, and the bake and return-to-painting buttons under the 3D view of the portable TV](https://media.craft.wiki/texturecraft/bake-384ad154d751.webp)
 
 ## 6. Add a material
 

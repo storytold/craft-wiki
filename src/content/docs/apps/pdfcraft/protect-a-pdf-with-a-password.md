@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Protect and share
 summary: Require a password to open a PDF, or to print, change or copy it.
-cover: /assets/uploads/pdfcraft/protect-dialog.webp
+cover: https://media.craft.wiki/pdfcraft/protect-dialog-9d3d28b34e8a.webp
 parent: workflows
 ---
 
@@ -20,7 +20,7 @@ A PDF can carry two kinds of password. One is needed to open the file at all. Th
 4. Press **Apply**. A notice says **Password protection will be applied when you save**.
 5. Save the PDF with **Ctrl+S** (**⌘S** on a Mac). The file is encrypted from then on.
 
-![The Protect Using Password window with Viewing selected. Both password boxes are filled with dots, a bar and the label Strength: Medium rate the password, and the Advanced Options section is closed. The Protect a PDF tools are listed on the left](/assets/uploads/pdfcraft/protect-dialog.webp)
+![The Protect Using Password window with Viewing selected. Both password boxes are filled with dots, a bar and the label Strength: Medium rate the password, and the Advanced Options section is closed. The Protect a PDF tools are listed on the left](https://media.craft.wiki/pdfcraft/protect-dialog-9d3d28b34e8a.webp)
 
 :::caution
 Keep the password somewhere safe. Without it the file can't be opened, and PdfCraft can't recover it for you.
@@ -57,7 +57,7 @@ These restrictions depend on the program that opens the file respecting them. Th
 
 Choose **Protect a PDF › Security properties**. It opens the **Security** tab of **Document Properties**, which lists the security method, the encryption, and what is allowed: printing, changing the document, document assembly, content copying, content copying for accessibility, commenting, and filling of form fields.
 
-![The Security tab of Document Properties after a viewing password is set: Security method is Password security, Encryption is AES, 256-bit, and every action from Printing to Filling of form fields is allowed. Change settings and Remove security buttons sit in the middle](/assets/uploads/pdfcraft/protect-security-properties.webp)
+![The Security tab of Document Properties after a viewing password is set: Security method is Password security, Encryption is AES, 256-bit, and every action from Printing to Filling of form fields is allowed. Change settings and Remove security buttons sit in the middle](https://media.craft.wiki/pdfcraft/protect-security-properties-9843a41b2321.webp)
 
 Until you save, **Opened with** reads **protection is applied when you save**. **Change settings…** opens the password window again.
 

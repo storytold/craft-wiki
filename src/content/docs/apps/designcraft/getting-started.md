@@ -17,7 +17,7 @@ DesignCraft opens on its start screen, with three buttons: **New file**, **Open*
 
 Click **Open sample magazine** to see a finished layout. It has a cover, styled feature pages, one story threaded through three columns and around a pull quote, and a page of swatches. You can open it again later from **Help › Sample Document**.
 
-![The sample magazine's cover: The Quiet Art of Layout in large white serif type over layered purple hills and a pale sun](/assets/uploads/designcraft/sample-cover.webp)
+![The sample magazine's cover: The Quiet Art of Layout in large white serif type over layered purple hills and a pale sun](https://media.craft.wiki/designcraft/sample-cover-52cdca21829a.webp)
 
 ## 3. Start a document
 

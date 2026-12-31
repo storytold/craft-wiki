@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Files and formats
 subcategory: Formats
-cover: /assets/uploads/vectorcraft/open-and-place-dxf-drawings-layers.webp
+cover: https://media.craft.wiki/vectorcraft/open-and-place-dxf-drawings-layers-42cf8bfed4d2.webp
 summary: Choose the layout, scale and layers when you open or place a DXF drawing.
 parent: workflows
 ---
@@ -22,11 +22,11 @@ This guide covers the DXF Import Options and Place DXF dialogs, which VectorCraf
 5. Under **Options**, choose **Center Artwork** and **Merge Layers** if you want them.
 6. Press **OK**.
 
-![The DXF Import Options dialog over the harbor map, with the boathouse plan in the preview, DXF 2018 · Millimeters under it, Layout set to Model, Scale to Fit Artboard off, Scale set to 1 Millimeters = 1 Units, Scale Lineweights off, Center Artwork on and Merge Layers off](/assets/uploads/vectorcraft/open-and-place-dxf-drawings-import-options.webp)
+![The DXF Import Options dialog over the harbor map, with the boathouse plan in the preview, DXF 2018 · Millimeters under it, Layout set to Model, Scale to Fit Artboard off, Scale set to 1 Millimeters = 1 Units, Scale Lineweights off, Center Artwork on and Merge Layers off](https://media.craft.wiki/vectorcraft/open-and-place-dxf-drawings-import-options-59c4c184fb31.webp)
 
 The drawing opens as a new document with one artboard. Each DXF layer that holds art becomes a layer with the same name, in the order the drawing first uses them. A layer that is off or frozen in the drawing becomes a hidden layer, a locked layer stays locked, and a layer that does not plot (such as Defpoints) becomes a non-printing layer. With **Merge Layers** on, all the art goes on one layer named **Layer 1**.
 
-![The boathouse plan opened at 1 mm = 1 Units, with its walls, slip, jetty, labels and dimension lines at fit zoom, the jetty deck selected with its bounding box, and the Layers panel listing the Dimensions, Labels, Jetty, Walls and Site layers from the drawing](/assets/uploads/vectorcraft/open-and-place-dxf-drawings-layers.webp)
+![The boathouse plan opened at 1 mm = 1 Units, with its walls, slip, jetty, labels and dimension lines at fit zoom, the jetty deck selected with its bounding box, and the Layers panel listing the Dimensions, Labels, Jetty, Walls and Site layers from the drawing](https://media.craft.wiki/vectorcraft/open-and-place-dxf-drawings-layers-42cf8bfed4d2.webp)
 
 Lines, polylines (including arc segments), circles, arcs, ellipses, splines, solid hatches and solids become paths. Text and multiline text become point type. Named blocks become symbols, and anonymous blocks, such as dimensions, become groups. VectorCraft reads colors, lineweights, linetypes and transparency through the layers and blocks that set them. When it cannot read part of the drawing, it lists that part in the warnings after the drawing opens.
 
@@ -68,7 +68,7 @@ While **Scale Lineweights** is off, a 0.25 mm line is 0.25 mm wide at every scal
 3. The Place DXF dialog opens. It has the same options as DXF Import Options.
 4. Choose the layout and the scale, and press **OK**.
 
-![The Place DXF dialog over the harbor map, with Layout set to Sheet A3, the sheet with its plan and title block in the preview, and Scale to Fit Artboard on, so the Scale row is unavailable](/assets/uploads/vectorcraft/open-and-place-dxf-drawings-place.webp)
+![The Place DXF dialog over the harbor map, with Layout set to Sheet A3, the sheet with its plan and title block in the preview, and Scale to Fit Artboard on, so the Scale row is unavailable](https://media.craft.wiki/vectorcraft/open-and-place-dxf-drawings-place-9daba6ab46fe.webp)
 
 The drawing is placed as one group, in one undo step, and the group is selected. Art on the drawing's hidden layers is left out. With **Scale to Fit Artboard** on, the drawing fills the artboard at the center of the window, or the first artboard when no artboard is there. A fitted drawing, or one placed with **Center Artwork** off, is placed on that artboard in the position it has on its own artboard when you open the drawing. Otherwise the drawing is centered in the window. For working with placed art afterward, see [Work with placed images](/apps/vectorcraft/work-with-placed-images/).
 

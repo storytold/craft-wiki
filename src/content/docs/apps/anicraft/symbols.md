@@ -19,7 +19,7 @@ We'll focus on the Graphic Symbol type for now, since it's the simplest.
 
 To convert your artwork to a symbol, first select it.
 
-![](/assets/uploads/redBox.png)
+![](https://media.craft.wiki/anicraft/redbox-9b658465b497.png)
 
 Then, either:
 
@@ -27,39 +27,39 @@ Then, either:
 - Right-click and choose Convert to Symbol from the context menu
 - Choose Modify > Convert to Symbol in the menu
 
-![](/assets/uploads/convertToSymbol.png)
+![](https://media.craft.wiki/anicraft/converttosymbol-b4810622adb7.png)
 
 AniCraft will ask you to type a name for your Symbol, choose which kind of Symbol you want it to be, and select a folder location for it in your Library. For now, let's just type a name for it and keep the other two options on their default settings. Click OK.
 
-![](/assets/uploads/nameSymbol.png)
+![](https://media.craft.wiki/anicraft/namesymbol-10cf8495bcb7.png)
 
 Now, when our Symbol overlaps Shapes of the same or different colours, it doesn't [combine with them or subtract from them](/apps/anicraft/combining-and-cutting-shapes/).
 
-![](/assets/uploads/noAutoBoolean1.png)
+![](https://media.craft.wiki/anicraft/noautoboolean1-58a180002c9a.png)
 
-![](/assets/uploads/noAutoBoolean2.png)
+![](https://media.craft.wiki/anicraft/noautoboolean2-5e9177560904.png)
 
 ## Creating Instances
 
 You can click and drag multiple copies of your Symbol from the Library to the Stage.
 
-![](/assets/uploads/library1.png)
+![](https://media.craft.wiki/anicraft/library1-9defa0e275bf.png)
 
-![](/assets/uploads/instances1.png)
+![](https://media.craft.wiki/anicraft/instances1-9e71008a8acd.png)
 
 Each one of these is called an _Instance_ of our Symbol.
 
-![](/assets/uploads/instances2.png)
+![](https://media.craft.wiki/anicraft/instances2-ee0c8ee72e4a.png)
 
 Each Symbol Instance has its own Transform. So we can change the position, rotation, scale, and colour effect of each Symbol separately.
 
 ## Modifying a Symbol
 
-![](/assets/uploads/breadcrumbs.png)
+![](https://media.craft.wiki/anicraft/breadcrumbs-b5434fdf628e.png)
 
 We can double-click a Symbol to go "inside" it. The breadcrumb trail at the top of the Stage shows us that we are now working within the Symbol.
 
-![](/assets/uploads/changes.png)
+![](https://media.craft.wiki/anicraft/changes-22b8e28ae000.png)
 
 If we make changes inside our Symbol, that change happens to all of the other Instances of the Symbol.
 

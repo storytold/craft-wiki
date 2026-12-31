@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Adjust and finish
 summary: Format text, bend it with Warp Text and give it a shadow.
-cover: /assets/uploads/photocraft/guide-text-warp.webp
+cover: https://media.craft.wiki/photocraft/guide-text-warp-71547f133baa.webp
 parent: workflows
 ---
 
@@ -43,7 +43,7 @@ For more settings, such as leading and tracking, open the **Character** and **Pa
 
 With **Preview** checked, the canvas shows the result as you change the settings. **Orientation** switches the warp between **Horizontal** and **Vertical**.
 
-![The harbor sample image with the headline HARBOR LIGHTS in cream letters bent into an arc across the sky, with a dark shadow behind the letters. The Horizontal Type Tool is active, the options bar shows Inter, Regular, 120 pt and center alignment, and in the Layers panel the HARBOR LIGHTS type layer lists Effects and Drop Shadow under it](/assets/uploads/photocraft/guide-text-warp.webp)
+![The harbor sample image with the headline HARBOR LIGHTS in cream letters bent into an arc across the sky, with a dark shadow behind the letters. The Horizontal Type Tool is active, the options bar shows Inter, Regular, 120 pt and center alignment, and in the Layers panel the HARBOR LIGHTS type layer lists Effects and Drop Shadow under it](https://media.craft.wiki/photocraft/guide-text-warp-71547f133baa.webp)
 
 Warped text is still text. You can change the words and the font, and you can open **Warp Text…** again to change the warp. To remove it, set **Style** to **None**.
 

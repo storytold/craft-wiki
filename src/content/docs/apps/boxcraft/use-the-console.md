@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Run and protect
 summary: Enter and leave a guest, send special keys, pause it and keep it running.
-cover: /assets/uploads/boxcraft/console-menu.webp
+cover: https://media.craft.wiki/boxcraft/console-menu-07c1ecf32634.webp
 parent: workflows
 ---
 
@@ -26,7 +26,7 @@ An older guest with no tablet driver, such as DOS, holds the pointer after your 
 
 ## Use the menus and the toolbar
 
-![The console of a running Ubuntu Server guest with the Console menu open, listing Manager, Send input to guest, Pause, Ctrl+Alt+Del, Screenshot, Full screen, Shut down, Reset and Power off with their shortcuts](/assets/uploads/boxcraft/console-menu.webp)
+![The console of a running Ubuntu Server guest with the Console menu open, listing Manager, Send input to guest, Pause, Ctrl+Alt+Del, Screenshot, Full screen, Shut down, Reset and Power off with their shortcuts](https://media.craft.wiki/boxcraft/console-menu-07c1ecf32634.webp)
 
 With input released, press **F10** to open the console menus. The toolbar has the same commands as the **Console** menu.
 
@@ -54,13 +54,13 @@ These shortcuts work while the console shows and input is released:
 
 In the manager, **Help › Keyboard shortcuts** lists the manager's own shortcuts with the main console keys.
 
-![The Keyboard shortcuts page with three groups: Manager, Selected machine and Console](/assets/uploads/boxcraft/keyboard-shortcuts.webp)
+![The Keyboard shortcuts page with three groups: Manager, Selected machine and Console](https://media.craft.wiki/boxcraft/keyboard-shortcuts-0fbdb40a61c9.webp)
 
 On a Mac the console calls the release keys Control and Option. To send Ctrl+Alt itself to a guest, change **Release input shortcut** to **Ctrl+Alt+Shift** in the preferences, under **Running guests › Console**.
 
 ## Pause, shut down or power off
 
-![A paused Debian installer under a dim overlay with a Resume guest button in the middle, and Resume in place of Pause in the toolbar](/assets/uploads/boxcraft/console-paused.webp)
+![A paused Debian installer under a dim overlay with a Resume guest button in the middle, and Resume in place of Pause in the toolbar](https://media.craft.wiki/boxcraft/console-paused-28d66b5c0d40.webp)
 
 | Command | What happens |
 | --- | --- |

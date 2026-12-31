@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Draw and edit
 summary: Weld or subtract overlapping shapes and add offset outlines.
-cover: /assets/uploads/stencilcraft/offset-preview.webp
+cover: https://media.craft.wiki/stencilcraft/offset-preview-f31cb480f600.webp
 parent: workflows
 ---
 
@@ -26,7 +26,7 @@ The combine buttons need two or more selected shapes. With fewer, they are greye
 
 The two shapes become one shape with a single outline. The lines inside the overlap are gone, so the cutter does not cut through the middle of the part. The **Geometry** panel now lists one shape.
 
-![A circle and a five-pointed star welded into one outline, selected on the canvas. The Modify panel shows the Combine, Pathfinder, Compound paths and Outline stroke sections, and the Geometry panel lists a single shape with a cut badge.](/assets/uploads/stencilcraft/modify-weld.webp)
+![A circle and a five-pointed star welded into one outline, selected on the canvas. The Modify panel shows the Combine, Pathfinder, Compound paths and Outline stroke sections, and the Geometry panel lists a single shape with a cut badge.](https://media.craft.wiki/stencilcraft/modify-weld-2af1ef2b36b0.webp)
 
 ## Choose a combine command
 
@@ -55,7 +55,7 @@ An offset is a new outline at a fixed distance from a shape. The original shape 
 5. Choose a **Corner** style: sharp (miter), round or clipped (bevel).
 6. Choose **Apply**. **Cancel** leaves the document as it was.
 
-![The welded circle and star with a second, larger outline around it at a distance of 4 mm and with rounded corners. The Offset panel shows Offset selected, Distance 4 mm, the round Corner button, Weld overlapping offsets, Cancel and Apply.](/assets/uploads/stencilcraft/offset-preview.webp)
+![The welded circle and star with a second, larger outline around it at a distance of 4 mm and with rounded corners. The Offset panel shows Offset selected, Distance 4 mm, the round Corner button, Weld overlapping offsets, Cancel and Apply.](https://media.craft.wiki/stencilcraft/offset-preview-f31cb480f600.webp)
 
 | Option | What it does |
 | --- | --- |

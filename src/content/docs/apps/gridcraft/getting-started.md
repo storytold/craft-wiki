@@ -15,7 +15,7 @@ GridCraft opens on a blank workbook called **Book1**. To open a file instead, pr
 
 To look around before typing anything, open a sample. Click **File**, then choose **Household Budget**, **Quarterly Sales Dashboard** or **Gradebook**. Each one uses formulas, formatting and charts you can take apart.
 
-![The Household Budget sample on the Home tab: a budget table with accounting number formats, red highlights for overspent rows, a color scale on the % Used column, and a bar chart comparing budget with actual](/assets/uploads/gridcraft/budget.webp)
+![The Household Budget sample on the Home tab: a budget table with accounting number formats, red highlights for overspent rows, a color scale on the % Used column, and a bar chart comparing budget with actual](https://media.craft.wiki/gridcraft/budget-b8cf3935ad4c.webp)
 
 ## 3. Enter data and formulas
 

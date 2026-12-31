@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Read and review
 summary: Search for text, use bookmarks and thumbnails, and change the page display.
-cover: /assets/uploads/pdfcraft/navigate-bookmarks.webp
+cover: https://media.craft.wiki/pdfcraft/navigate-bookmarks-d45803286092.webp
 parent: workflows
 ---
 
@@ -26,7 +26,7 @@ The **Find options** button in the bar has two switches:
 | **Whole words only** | Skips matches inside longer words, so `oven` no longer finds `proven`. |
 | **Case-sensitive** | Matches capitals and small letters exactly as you typed them. |
 
-![The find bar above page 2 of a sample handbook, with "oven" typed in it and the count 1 of 5. Two matches are shaded in the first line of the page, and the Bookmarks panel is open on the right](/assets/uploads/pdfcraft/navigate-find.webp)
+![The find bar above page 2 of a sample handbook, with "oven" typed in it and the count 1 of 5. Two matches are shaded in the first line of the page, and the Bookmarks panel is open on the right](https://media.craft.wiki/pdfcraft/navigate-find-aa49601702d4.webp)
 
 Text inside a scanned picture can't be found until it's recognized. See [Recognize scanned text](/apps/pdfcraft/workflows/#recognize-scanned-text).
 
@@ -37,7 +37,7 @@ Bookmarks are a table of contents stored in the PDF. Not every PDF has them.
 1. Click **Bookmarks** in the column of buttons at the right edge of the window.
 2. Click a bookmark to go to its page. The page number is shown at the end of each row.
 
-![The Bookmarks panel listing six bookmarks, from Cover to 5. Contacts and orders, each with its page number. The page in the middle shows the chapter 2. Baking schedule](/assets/uploads/pdfcraft/navigate-bookmarks.webp)
+![The Bookmarks panel listing six bookmarks, from Cover to 5. Contacts and orders, each with its page number. The page in the middle shows the chapter 2. Baking schedule](https://media.craft.wiki/pdfcraft/navigate-bookmarks-d45803286092.webp)
 
 ### Add a bookmark
 
@@ -63,7 +63,7 @@ Bookmarks are part of the file, so save the PDF to keep the ones you add.
 
 The slider at the top of the panel makes the thumbnails smaller or larger.
 
-![The Page thumbnails panel showing small pictures of pages 2, 3 and 4 with their numbers. Page 4 has a blue outline, and the same page, 3. Serving customers, fills the middle of the window](/assets/uploads/pdfcraft/navigate-thumbnails.webp)
+![The Page thumbnails panel showing small pictures of pages 2, 3 and 4 with their numbers. Page 4 has a blue outline, and the same page, 3. Serving customers, fills the middle of the window](https://media.craft.wiki/pdfcraft/navigate-thumbnails-4c521bc3c8be.webp)
 
 To rearrange, rotate or delete pages instead, see [Organize pages](/apps/pdfcraft/organize-pages/).
 

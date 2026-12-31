@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: View and navigate
 subcategory: Zoom and pan
-cover: /assets/uploads/vectorcraft/zoom-and-pan-the-canvas-zoom-tool.webp
+cover: https://media.craft.wiki/vectorcraft/zoom-and-pan-the-canvas-zoom-tool-99df22c8828b.webp
 summary: Zoom in and out and move around a document with tools, keys, the wheel and the status bar.
 parent: workflows
 ---
@@ -24,7 +24,7 @@ A document opens with its artboard fitted in the window. While **Display Print S
    - While **Animated Zoom** and **GPU Performance** are both on in **Preferences → Performance** (both are on by default), drag right to zoom in and left to zoom out. The point where you pressed stays in place, and every 100 points of drag doubles or halves the zoom. To keep zooming in, press and hold the mouse button without moving it: after 0.3 seconds the view zooms in steadily, twice as close every second. Hold **Alt** (**Option** on macOS) as you hold the button to zoom out instead.
    - While either setting is off, drag a marquee across the area you want to see. When you release the mouse button, the area fills the window. To move the marquee as you drag, hold Space; the marquee keeps its size until you release Space. A marquee 8 points or less wide or tall counts as a click.
 
-![The harbor-dusk document part way through a Zoom tool drag, at 173.23% in the tab and the status bar, with the magnifier pointer on the amber and coral lighthouse beside a lavender cottage on a navy headland under a violet and coral sky. The hint line reads Click to zoom in, Alt+Click to zoom out, Drag right or left to zoom in or out, Hold to keep zooming](/assets/uploads/vectorcraft/zoom-and-pan-the-canvas-zoom-tool.webp)
+![The harbor-dusk document part way through a Zoom tool drag, at 173.23% in the tab and the status bar, with the magnifier pointer on the amber and coral lighthouse beside a lavender cottage on a navy headland under a violet and coral sky. The hint line reads Click to zoom in, Alt+Click to zoom out, Drag right or left to zoom in or out, Hold to keep zooming](https://media.craft.wiki/vectorcraft/zoom-and-pan-the-canvas-zoom-tool-99df22c8828b.webp)
 
 To use the Zoom tool while another tool is selected, hold **Ctrl+Space** (**Cmd+Space** on macOS) before you press the mouse button, then click or drag. Add **Alt** (**Option** on macOS) to zoom out. The selected tool stays selected.
 
@@ -78,7 +78,7 @@ While **Hold a Tool Shortcut to Use the Tool Temporarily** is on (the default), 
 
 A drag with the middle mouse button pans the view whatever tool is selected. Double-click the Hand tool's button in the Tools panel to fit the active artboard in the window, the same as **View → Fit Artboard in Window**.
 
-![The harbor document at 300% part way through a Hand tool drag, with the closed-hand pointer on a coral reflection. Parts of two sailboats float on teal water below a violet hill and a coral sunset, scroll bars run along the bottom and right edges of the canvas, and the hint line reads Drag to pan the view](/assets/uploads/vectorcraft/zoom-and-pan-the-canvas-hand-tool.webp)
+![The harbor document at 300% part way through a Hand tool drag, with the closed-hand pointer on a coral reflection. Parts of two sailboats float on teal water below a violet hill and a coral sunset, scroll bars run along the bottom and right edges of the canvas, and the hint line reads Drag to pan the view](https://media.craft.wiki/vectorcraft/zoom-and-pan-the-canvas-hand-tool-1a3fabc37375.webp)
 
 The scroll bars run along the bottom and right edges of the canvas:
 
@@ -123,7 +123,7 @@ On a touch screen:
 
 The left end of the status bar holds the zoom list, the rotation list and the artboard navigator.
 
-![The zoom list open above the status bar beside the Tools panel, scrolled to its end: 8.33%, 6.25%, 4.17% and 3.13%, then Fit on Screen and Fit All, over two sailboats on teal water. The status bar below reads 66.67%, 0°, 1 Harbor and Zoom](/assets/uploads/vectorcraft/zoom-and-pan-the-canvas-status-bar-zoom.webp)
+![The zoom list open above the status bar beside the Tools panel, scrolled to its end: 8.33%, 6.25%, 4.17% and 3.13%, then Fit on Screen and Fit All, over two sailboats on teal water. The status bar below reads 66.67%, 0°, 1 Harbor and Zoom](https://media.craft.wiki/vectorcraft/zoom-and-pan-the-canvas-status-bar-zoom-ce7af776f186.webp)
 
 To zoom from the status bar:
 
@@ -139,7 +139,7 @@ The artboard navigator has **First Artboard** and **Previous Artboard** buttons,
 
 To open Preferences, choose **Edit → Preferences…** (**Ctrl+K**). On macOS, choose **VectorCraft → Settings → General…** (**Cmd+K**).
 
-![The General page of the Preferences dialog over the harbor scene, with Display Print Size at 100% Zoom and Zoom with Mouse Wheel turned off, and Scroll Sideways with Cmd/Ctrl + Wheel, Trackpad Gesture to Rotate View and Hold a Tool Shortcut to Use the Tool Temporarily turned on](/assets/uploads/vectorcraft/zoom-and-pan-the-canvas-preferences.webp)
+![The General page of the Preferences dialog over the harbor scene, with Display Print Size at 100% Zoom and Zoom with Mouse Wheel turned off, and Scroll Sideways with Cmd/Ctrl + Wheel, Trackpad Gesture to Rotate View and Hold a Tool Shortcut to Use the Tool Temporarily turned on](https://media.craft.wiki/vectorcraft/zoom-and-pan-the-canvas-preferences-18c330ffdcf6.webp)
 
 | Setting | Page | Default | What it changes |
 |---|---|---|---|

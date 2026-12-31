@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Analyze data
 summary: Insert a chart, pick its type, and set its title, elements and colors.
-cover: /assets/uploads/gridcraft/chart-format-pane.webp
+cover: https://media.craft.wiki/gridcraft/chart-format-pane-1ab31f273cb6.webp
 parent: workflows
 ---
 
@@ -23,7 +23,7 @@ Put the labels for the horizontal axis in the first column and a heading above e
 3. On the **Recommended Charts** tab, click a chart type in the list at the left. The preview at the right draws it with your data.
 4. Choose **OK**.
 
-![The Insert Chart dialog on its Recommended Charts tab beside a table of monthly revenue for three products: Clustered Column is selected in a list that also offers Clustered Bar, Stacked Column, Line with Markers and Stacked Bar, and a preview shows the column chart](/assets/uploads/gridcraft/chart-recommended.webp)
+![The Insert Chart dialog on its Recommended Charts tab beside a table of monthly revenue for three products: Clustered Column is selected in a list that also offers Clustered Bar, Stacked Column, Line with Markers and Stacked Bar, and a preview shows the column chart](https://media.craft.wiki/gridcraft/chart-recommended-2e53172cc8f3.webp)
 
 The **All Charts** tab of the dialog lists every chart type. To skip the dialog, use the small chart buttons next to **Recommended Charts**:
 
@@ -78,7 +78,7 @@ Click the chart, then open the **Chart Design** tab.
 4. In **Colors & Layout**, click a palette. **accent1** to **accent6** draw the series in shades of one color.
 5. In the same section, **Layout 1** to **Layout 6** apply a ready-made arrangement of the chart's parts.
 
-![A column chart of monthly revenue by product, selected on the sheet with its source table outlined. The Chart Design tab is open, and the Format Chart Area pane at the right has its Colors & Layout section open, with the accent1 palette chosen and the columns drawn in shades of blue](/assets/uploads/gridcraft/chart-format-pane.webp)
+![A column chart of monthly revenue by product, selected on the sheet with its source table outlined. The Chart Design tab is open, and the Format Chart Area pane at the right has its Colors & Layout section open, with the accent1 palette chosen and the columns drawn in shades of blue](https://media.craft.wiki/gridcraft/chart-format-pane-1ab31f273cb6.webp)
 
 If a new chart is drawn in grays, an accent palette is the quickest way to give it color.
 

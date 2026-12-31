@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Organize
 subcategory: Layers and symbols
-cover: /assets/uploads/vectorcraft/rearrange-and-merge-layers-drag-rows.webp
+cover: https://media.craft.wiki/vectorcraft/rearrange-and-merge-layers-drag-rows-e742e332bef0.webp
 summary: Move, copy, merge, release and flatten layers in the Layers panel.
 parent: workflows
 ---
@@ -46,7 +46,7 @@ The new layer becomes the current layer and is highlighted. You can also press *
 
 ## Move and copy rows by dragging
 
-![A harbor poster at dusk with three navy sailboats with amber sails, an amber lighthouse and a teal sea. In the Layers panel the Boats and Lighthouse layers are open. A dimmed copy of the Boat 2 row is being dragged into the Lighthouse layer, and a coral drop line shows between the Beam and Tower rows](/assets/uploads/vectorcraft/rearrange-and-merge-layers-drag-rows.webp)
+![A harbor poster at dusk with three navy sailboats with amber sails, an amber lighthouse and a teal sea. In the Layers panel the Boats and Lighthouse layers are open. A dimmed copy of the Boat 2 row is being dragged into the Lighthouse layer, and a coral drop line shows between the Beam and Tower rows](https://media.craft.wiki/vectorcraft/rearrange-and-merge-layers-drag-rows-e742e332bef0.webp)
 
 1. Drag a row up or down the panel. If the row is highlighted, every highlighted row moves with it. A dimmed copy of the row follows the pointer.
 2. Watch the marker that shows where the rows will go:
@@ -85,7 +85,7 @@ To send the selected art to the current layer without dragging, choose **Object 
 
 ## Merge layers and collect objects in a new layer
 
-![The Layers panel of a night-sky greeting card, with the Stars, Moon and Clouds rows highlighted and the panel menu open. Merge Selected is highlighted in the menu, and Flatten Artwork, Collect in New Layer, Reverse Order and the dimmed Release to Layers items show below it. Beside the panel, the card shows a pale amber moon and coral clouds on a violet sky above teal hills and the title Sweet dreams](/assets/uploads/vectorcraft/rearrange-and-merge-layers-merge.webp)
+![The Layers panel of a night-sky greeting card, with the Stars, Moon and Clouds rows highlighted and the panel menu open. Merge Selected is highlighted in the menu, and Flatten Artwork, Collect in New Layer, Reverse Order and the dimmed Release to Layers items show below it. Beside the panel, the card shows a pale amber moon and coral clouds on a violet sky above teal hills and the title Sweet dreams](https://media.craft.wiki/vectorcraft/rearrange-and-merge-layers-merge-79081e8537dc.webp)
 
 To merge layers:
 
@@ -115,7 +115,7 @@ To make export assets from the highlighted rows, use **Collect for Export** in t
 | **Release to Layers (Sequence)** | One object. |
 | **Release to Layers (Build)** | One object plus copies of every object below it, so each sublayer holds one more object than the sublayer below it. The top sublayer holds the original objects. |
 
-![Five paper lanterns rising over a navy harbor into a violet dusk sky. The Layers panel uses large rows and shows the Lanterns layer open with five new sublayers, Layer 8 down to Layer 4, highlighted. Their thumbnails show five, four, three, two and one lanterns](/assets/uploads/vectorcraft/rearrange-and-merge-layers-release-build.webp)
+![Five paper lanterns rising over a navy harbor into a violet dusk sky. The Layers panel uses large rows and shows the Lanterns layer open with five new sublayers, Layer 8 down to Layer 4, highlighted. Their thumbnails show five, four, three, two and one lanterns](https://media.craft.wiki/vectorcraft/rearrange-and-merge-layers-release-build-0d06840f091a.webp)
 
 The new sublayers follow the stacking order of the objects and take the next free layer names, such as **Layer 4** and **Layer 5**. They are highlighted after the command. When you release a group, the group is removed and its objects go into sublayers of the layer that holds the group. For a group that sits directly in a layer, the sublayers take the group's place. For a group inside another group, they go on top of the layer. Sublayers and guides already in a released layer stay as they are. Both commands are one undo step, and both need exactly one layer or group.
 

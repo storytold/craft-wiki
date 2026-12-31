@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Effects and appearance
 subcategory: Effects
-cover: /assets/uploads/vectorcraft/change-paths-with-effects-offset-path.webp
+cover: https://media.craft.wiki/vectorcraft/change-paths-with-effects-offset-path-8ec40a3fbbd7.webp
 summary: Offset, dash, reshape and combine paths with live effects.
 parent: workflows
 ---
@@ -29,7 +29,7 @@ To put a halo around a word:
 4. Choose **Effect → Path → Offset Path…**.
 5. Set **Offset**, choose **Joins**, and click **OK**. With **Preview** on, the canvas shows the halo as you type.
 
-![The Offset Path dialog with Offset 6 pt, Joins set to Round, Miter Limit 4 and Preview on. Behind it, the selected word LAKESIDE in coral letters has a thick amber outline around each letter, over a violet dusk sky, teal hills and a navy lake. The Appearance panel on the right lists Type, Characters, a selected amber Fill row and Opacity](/assets/uploads/vectorcraft/change-paths-with-effects-offset-path.webp)
+![The Offset Path dialog with Offset 6 pt, Joins set to Round, Miter Limit 4 and Preview on. Behind it, the selected word LAKESIDE in coral letters has a thick amber outline around each letter, over a violet dusk sky, teal hills and a navy lake. The Appearance panel on the right lists Type, Characters, a selected amber Fill row and Opacity](https://media.craft.wiki/vectorcraft/change-paths-with-effects-offset-path-8ec40a3fbbd7.webp)
 
 | Option | Default | What it does |
 |---|---|---|
@@ -54,7 +54,7 @@ To cut a trail on a map into separate dashes:
 3. Set **Dash 1** and **Gap 1**. For a longer pattern, set **Dash 2** and **Gap 2** (and up to **Dash 5** and **Gap 5**) to values above 0 pt.
 4. Click **OK**. The path now draws as one open piece per dash, and the stroke paints each piece with its caps and joins.
 
-![The Dashes to Geometry dialog with Dash 1 at 12 pt, Gap 1 at 6 pt, the other dashes and gaps at 0 pt, Offset 0 pt, Align to Corners and Ends off and Preview on. To the left, a selected coral trail winds in short dashes from the trailhead up teal hills to a lighthouse at dusk, beside a navy lake. The Appearance panel lists Stroke 6 pt, Fill and Dashes to Geometry](/assets/uploads/vectorcraft/change-paths-with-effects-dashes.webp)
+![The Dashes to Geometry dialog with Dash 1 at 12 pt, Gap 1 at 6 pt, the other dashes and gaps at 0 pt, Offset 0 pt, Align to Corners and Ends off and Preview on. To the left, a selected coral trail winds in short dashes from the trailhead up teal hills to a lighthouse at dusk, beside a navy lake. The Appearance panel lists Stroke 6 pt, Fill and Dashes to Geometry](https://media.craft.wiki/vectorcraft/change-paths-with-effects-dashes-d774ec5ea1b6.webp)
 
 ## Path Effects options
 
@@ -84,7 +84,7 @@ Reverse Direction has no options and applies as soon as you choose it. The other
 
 When you edit the text later, the box changes size with it. To give other labels the same box, save the appearance as a graphic style, as described in [Apply effects and appearance](/apps/vectorcraft/apply-effects-and-appearance/#save-and-reuse-a-graphic-style).
 
-![The Rounded Rectangle dialog with Relative selected, Extra W 18 pt, Extra H 18 pt, Radius 9 pt, Height 100 pt, Width 100 pt and Preview on. To the left, a teal board holds the navy labels TICKETS, MAP and FOOD, each on an amber rounded box, with FOOD selected](/assets/uploads/vectorcraft/change-paths-with-effects-convert-to-shape.webp)
+![The Rounded Rectangle dialog with Relative selected, Extra W 18 pt, Extra H 18 pt, Radius 9 pt, Height 100 pt, Width 100 pt and Preview on. To the left, a teal board holds the navy labels TICKETS, MAP and FOOD, each on an amber rounded box, with FOOD selected](https://media.craft.wiki/vectorcraft/change-paths-with-effects-convert-to-shape-c3af10a18ffd.webp)
 
 | Option | Default | What it does |
 |---|---|---|
@@ -102,7 +102,7 @@ When you edit the text later, the box changes size with it. To give other labels
 
 When two or more objects are selected and none of them is a group, VectorCraft groups them first and applies the effect to the new group.
 
-![A cloud made of four overlapping lavender circles over a coral sunset and teal hills. The group is selected, its circles show their own outlines in blue, and the dark violet stroke runs only around the outside of the merged cloud. The Appearance panel lists Group, Contents, Add and Opacity](/assets/uploads/vectorcraft/change-paths-with-effects-pathfinder-effect.webp)
+![A cloud made of four overlapping lavender circles over a coral sunset and teal hills. The group is selected, its circles show their own outlines in blue, and the dark violet stroke runs only around the outside of the merged cloud. The Appearance panel lists Group, Contents, Add and Opacity](https://media.craft.wiki/vectorcraft/change-paths-with-effects-pathfinder-effect-f5c58f3f0d8e.webp)
 
 The effect treats the group's members as a stack from back to front, as the Pathfinder panel does. In **Add**, **Subtract**, **Intersect**, **Exclude** and **Minus Back**, a group inside the group counts as one shape. **Add** is the effect version of Unite, and **Subtract** is the effect version of Minus Front. [Combine and cut shapes](/apps/vectorcraft/combine-and-cut-shapes/#use-the-pathfinder-panel) describes what each operation does.
 

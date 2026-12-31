@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Animation
 summary: Set keyframes, ease them, and shape the motion in the Graph Editor.
-cover: /assets/uploads/effectcraft/keyframes-graph-editor.webp
+cover: https://media.craft.wiki/effectcraft/keyframes-graph-editor-04281586c714.webp
 parent: workflows
 ---
 
@@ -28,7 +28,7 @@ While a property has its stopwatch on, every change you make to it records a key
 
 The Composition panel draws the layer's path as a line with a dot for each frame. Dots close together mean slow motion, and dots far apart mean fast motion.
 
-![The Planet layer selected in the Timeline with two Position keyframes and three Scale keyframes, all eased. The current time is 0:00:00:27, and the Composition panel shows the orange circle partway along its motion path, a dotted horizontal line](/assets/uploads/effectcraft/keyframes-timeline.webp)
+![The Planet layer selected in the Timeline with two Position keyframes and three Scale keyframes, all eased. The current time is 0:00:00:27, and the Composition panel shows the orange circle partway along its motion path, a dotted horizontal line](https://media.craft.wiki/effectcraft/keyframes-timeline-b5ec22be733f.webp)
 
 ## Add the pulse
 
@@ -85,7 +85,7 @@ The Graph Editor replaces the layer bars with a graph of the selected properties
 3. Select a keyframe on a curve and drag its handles to change how fast the value changes around it.
 4. Click the **Graph Editor** button again to go back to the layer bars.
 
-![The Graph Editor showing the Planet layer's Position and Scale curves. The red X position curve rises in an S shape from below 0 to above 1200 between two eased keyframes, and the Scale curves bump up and back between three keyframes. The buttons Auto, Value, Speed, Selected, Auto-zoom, Fit, Fit Selection and Snap are along the bottom](/assets/uploads/effectcraft/keyframes-graph-editor.webp)
+![The Graph Editor showing the Planet layer's Position and Scale curves. The red X position curve rises in an S shape from below 0 to above 1200 between two eased keyframes, and the Scale curves bump up and back between three keyframes. The buttons Auto, Value, Speed, Selected, Auto-zoom, Fit, Fit Selection and Snap are along the bottom](https://media.craft.wiki/effectcraft/keyframes-graph-editor-04281586c714.webp)
 
 **Value** plots the property's value over time, and **Speed** plots how fast it changes. **Auto** picks one for you. The other buttons, **Selected**, **Auto-zoom**, **Fit**, **Fit Selection** and **Snap**, set which properties are drawn, how the graph is zoomed, and snapping.
 

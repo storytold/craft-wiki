@@ -15,7 +15,7 @@ Styles keep a document consistent: change a style once and every paragraph using
 - Open the **Styles** pane to create a style, or to change one.
 - On the **Design** tab, choose a theme or style set to restyle the whole document at once. You can also set the page color, add a page border or add a watermark there.
 
-![The Design tab showing style-set previews; the document is set in a serif theme with plum headings and a pale diagonal DRAFT watermark](/assets/uploads/wordcraft/design.webp)
+![The Design tab showing style-set previews; the document is set in a serif theme with plum headings and a pale diagonal DRAFT watermark](https://media.craft.wiki/wordcraft/design-9cd5d13f17d9.webp)
 
 **Format Painter** copies formatting from one place to another. **F4** repeats your last action.
 
@@ -33,7 +33,7 @@ On the **Layout** tab, set margins, orientation, page size and columns, and add 
 
 The tab also has drop caps, automatic hyphenation and line numbers.
 
-![The Layout tab: a drop cap opens the first paragraph, text wraps around a circle and hyphenates at a line end, and every line is numbered in the margin](/assets/uploads/wordcraft/layout.webp)
+![The Layout tab: a drop cap opens the first paragraph, text wraps around a circle and hyphenates at a line end, and every line is numbered in the margin](https://media.craft.wiki/wordcraft/layout-036b84b2990f.webp)
 
 ## Add references
 
@@ -44,7 +44,7 @@ On the **References** tab:
 - **Citations and bibliography**: in APA, MLA, Chicago or IEEE style. If you keep your sources in a reference library, use the **Citations** tab instead: see [Citations](/apps/wordcraft/citations/).
 - **Captions**, a **table of figures**, **cross-references** and an **index**.
 
-![The References tab with a table of contents with page numbers on one page and a table, numbered list and link on the next](/assets/uploads/wordcraft/references.webp)
+![The References tab with a table of contents with page numbers on one page and a table, numbered list and link on the next](https://media.craft.wiki/wordcraft/references-efa2b38b7ff5.webp)
 
 ## Review and edit with others
 
@@ -57,7 +57,7 @@ On the **Review** tab:
 - **Read Aloud** reads the document to you, skipping citations and the bibliography.
 - The **accessibility checker** finds things that make a document hard to read with assistive technology, such as pictures without alt text.
 
-![The Review tab with Track Changes on: an inserted word in color and a deleted word struck through, with comment balloons in the margin](/assets/uploads/wordcraft/review.webp)
+![The Review tab with Track Changes on: an inserted word in color and a deleted word struck through, with comment balloons in the margin](https://media.craft.wiki/wordcraft/review-a983d52ce608.webp)
 
 ## Write equations
 

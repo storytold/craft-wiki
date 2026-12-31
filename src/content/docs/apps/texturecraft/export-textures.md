@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Export and delivery
 summary: Pick a template for your engine, check the file list, and export.
-cover: /assets/uploads/texturecraft/export-settings.webp
+cover: https://media.craft.wiki/texturecraft/export-settings-c71fc2fab7c4.webp
 parent: workflows
 ---
 
@@ -18,7 +18,7 @@ On a Mac, use **⌘** in place of **Ctrl**.
 
 Choose **File › Export Textures** (**Ctrl+Shift+E**). The window has three tabs: **Settings**, **Output templates** and **List of exports**.
 
-![The Export textures window on its Settings tab: Global settings and the ticked texture sets Crate, Lid and Handle on the left, and the General Export Parameters on the right with the Output directory, the Output template Document channels + Normal + AO (No Alpha), File type Based on output template, Size Based on each Texture Set's size, Padding Dilation infinite at 16, Normal map format From template / project, Color space Default, and the check boxes Export USD asset, Export MaterialX and Export shader settings. The bottom row reads 18 textures selected for export beside Cancel, Save settings and Export](/assets/uploads/texturecraft/export-settings.webp)
+![The Export textures window on its Settings tab: Global settings and the ticked texture sets Crate, Lid and Handle on the left, and the General Export Parameters on the right with the Output directory, the Output template Document channels + Normal + AO (No Alpha), File type Based on output template, Size Based on each Texture Set's size, Padding Dilation infinite at 16, Normal map format From template / project, Color space Default, and the check boxes Export USD asset, Export MaterialX and Export shader settings. The bottom row reads 18 textures selected for export beside Cancel, Save settings and Export](https://media.craft.wiki/texturecraft/export-settings-c71fc2fab7c4.webp)
 
 ## Choose what and where
 
@@ -58,7 +58,7 @@ An output template says which files are written and which channels go into each.
 
 The list in the window has more. Open the **Output templates** tab to see what a template writes:
 
-![The Output templates tab: the Presets list on the left with templates such as Blender (Principled BSDF), Godot 4 (ORM), Unity HDRP (Mask Map) and Unreal Engine (Packed); the Output maps of the current preset in the middle, each with a file name built from variables, RGB or Gr channel boxes, the format png and a bit depth; and the Input maps, Mesh maps and Converted maps on the right. Buttons after Create add Gray, RGB, R+G+B, RGB+A and R+G+B+A outputs](/assets/uploads/texturecraft/export-templates.webp)
+![The Output templates tab: the Presets list on the left with templates such as Blender (Principled BSDF), Godot 4 (ORM), Unity HDRP (Mask Map) and Unreal Engine (Packed); the Output maps of the current preset in the middle, each with a file name built from variables, RGB or Gr channel boxes, the format png and a bit depth; and the Input maps, Mesh maps and Converted maps on the right. Buttons after Create add Gray, RGB, R+G+B, RGB+A and R+G+B+A outputs](https://media.craft.wiki/texturecraft/export-templates-850d790884e9.webp)
 
 - **Presets** lists the templates. The lock beside **Current preset** marks a built-in template, which is read-only: duplicate it to edit it.
 - **Output maps** lists the files of the template. Each has a file name, its channels, a format and a bit depth.
@@ -70,7 +70,7 @@ The list in the window has more. Open the **Output templates** tab to see what a
 
 Open the **List of exports** tab before you export. It lists every file that will be written, grouped by texture set, with its size, format and bit depth.
 
-![The List of exports tab: under Crate, Lid and Handle, six files each, named like crate_Crate_baseColor.png, crate_Crate_metallic.png, crate_Crate_roughness.png, crate_Crate_height.png, crate_Crate_normal.png and crate_Crate_ambientOcclusion.png, all 1024x1024 PNG at 8 bits except the height maps at 16 bits, with an empty Console on the right and an Open output directory button](/assets/uploads/texturecraft/export-list.webp)
+![The List of exports tab: under Crate, Lid and Handle, six files each, named like crate_Crate_baseColor.png, crate_Crate_metallic.png, crate_Crate_roughness.png, crate_Crate_height.png, crate_Crate_normal.png and crate_Crate_ambientOcclusion.png, all 1024x1024 PNG at 8 bits except the height maps at 16 bits, with an empty Console on the right and an Open output directory button](https://media.craft.wiki/texturecraft/export-list-0faceedd99a3.webp)
 
 With the default template, a file is named after the mesh, the texture set and the channel: `crate_Lid_roughness.png` is the roughness of the texture set Lid of the mesh crate.
 

@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Read and review
 summary: Add notes and highlights, then reply, tick off and filter them in the Comments panel.
-cover: /assets/uploads/pdfcraft/comments-panel.webp
+cover: https://media.craft.wiki/pdfcraft/comments-panel-635190f11ed5.webp
 parent: workflows
 ---
 
@@ -33,7 +33,7 @@ The small toolbar beside the page also has the sticky note, highlight and freeha
 3. Type the note.
 4. Press **Post**. A note icon stays on the page, and the note joins the Comments panel.
 
-![The Add comments tools on the left of a sample handbook page. A Sticky note box is open on the page with the author Reviewer, a typed note about checking the float amount, and Post and Cancel buttons](/assets/uploads/pdfcraft/comments-sticky-note.webp)
+![The Add comments tools on the left of a sample handbook page. A Sticky note box is open on the page with the author Reviewer, a typed note about checking the float amount, and Post and Cancel buttons](https://media.craft.wiki/pdfcraft/comments-sticky-note-230895d8cfde.webp)
 
 The name on your comments comes from **Name on new comments** in **Edit › Preferences…**. Set it before you start a review.
 
@@ -54,7 +54,7 @@ Open the panel with the **Comments** button at the top of the column on the righ
 3. To tick a comment off, click **Mark with checkmark**, the tick at the top right of the comment.
 4. For anything else, open the comment's menu (**⋯**).
 
-![The Comments panel with two comments on page 2. The first is a highlight on the words "deck oven" with the note "Name the oven model here", a reply under it and its checkmark ticked. The second is a sticky note about the float amount. The highlight and the note icon show on the page](/assets/uploads/pdfcraft/comments-panel.webp)
+![The Comments panel with two comments on page 2. The first is a highlight on the words "deck oven" with the note "Name the oven model here", a reply under it and its checkmark ticked. The second is a sticky note about the float amount. The highlight and the note icon show on the page](https://media.craft.wiki/pdfcraft/comments-panel-635190f11ed5.webp)
 
 ### The comment menu
 

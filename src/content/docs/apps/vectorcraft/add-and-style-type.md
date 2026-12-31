@@ -6,14 +6,14 @@ sidebar:
 type: guide
 category: Type
 subcategory: Setting type
-cover: /assets/uploads/vectorcraft/type-kinds.webp
+cover: https://media.craft.wiki/vectorcraft/type-kinds-b84116aee293.webp
 summary: Make point, area and path type, and set fonts, sizes and alignment.
 parent: workflows
 ---
 
 This guide shows how to add the three kinds of type in VectorCraft, flow one story through several frames, and set the font, size, spacing and alignment of the text. It ends with turning letters into paths for artwork that no longer needs to be edited as text. The following image shows one example of each kind of type in one document.
 
-![A sunset poster with the three kinds of type: the headline Golden Hour set as point type, a paragraph wrapping inside a rectangular frame, and the line OPEN UNTIL MIDNIGHT running along an arc over the sun. The line on the arc is selected](/assets/uploads/vectorcraft/type-kinds.webp)
+![A sunset poster with the three kinds of type: the headline Golden Hour set as point type, a paragraph wrapping inside a rectangular frame, and the line OPEN UNTIL MIDNIGHT running along an arc over the sun. The line on the arc is selected](https://media.craft.wiki/vectorcraft/type-kinds-b84116aee293.webp)
 
 ## Kinds of type
 
@@ -69,7 +69,7 @@ To set up columns in a frame:
 3. Set the options from the following table, for example **Columns** 2 and **Gutter** 12 pt.
 4. Click **OK**.
 
-![A night market menu card with a coral and amber awning, string lights and the headline Night Market. The selected frame of dish names and dot-leader prices flows in two columns, and the Area Type Options dialog beside it shows Columns 2, First Baseline Ascent, Fit None, Fit Min Percent 50, Gutter 12 pt, Height 300 pt, Inset 6 pt, Row Gutter 12 pt, Rows 1, Vertical Align Top, Width 492 pt and Text Flow By Columns](/assets/uploads/vectorcraft/area-type-options.webp)
+![A night market menu card with a coral and amber awning, string lights and the headline Night Market. The selected frame of dish names and dot-leader prices flows in two columns, and the Area Type Options dialog beside it shows Columns 2, First Baseline Ascent, Fit None, Fit Min Percent 50, Gutter 12 pt, Height 300 pt, Inset 6 pt, Row Gutter 12 pt, Rows 1, Vertical Align Top, Width 492 pt and Text Flow By Columns](https://media.craft.wiki/vectorcraft/area-type-options-cae080ad9430.webp)
 
 | Option | What it sets | Default |
 |---|---|---|
@@ -119,7 +119,7 @@ The submenu shows a check mark beside the effect of the selected type. To set ev
 3. Set the options from the following table. With **Preview** on, the type on the canvas changes as you edit them.
 4. Click **OK**. **Cancel** undoes the preview.
 
-![A carousel sign at night with the words Open Until Midnight running along an arch of lit bulbs above plum and coral canopy stripes. The type on the path is selected, and the Type on a Path Options dialog beside it shows Align to Path set to Baseline, Effect set to Rainbow, Flip off, Spacing 0 pt and Preview on](/assets/uploads/vectorcraft/type-on-path-options.webp)
+![A carousel sign at night with the words Open Until Midnight running along an arch of lit bulbs above plum and coral canopy stripes. The type on the path is selected, and the Type on a Path Options dialog beside it shows Align to Path set to Baseline, Effect set to Rainbow, Flip off, Spacing 0 pt and Preview on](https://media.craft.wiki/vectorcraft/type-on-path-options-bf998cb929e4.webp)
 
 | Option | What it sets | Default |
 |---|---|---|
@@ -140,7 +140,7 @@ Threaded text is one story that flows through several frames in order. Area type
 
 VectorCraft threads the objects in stacking order. Closed paths in the selection become area-type frames. Text that does not fit in one frame continues in the next. The following image shows one story flowing through two frames, with the thread line joining them.
 
-![A night market flyer with striped awnings, string lights and two side-by-side text frames. One story flows from the first frame into the second, and a thread line joins the first frame's out port to the second frame's in port](/assets/uploads/vectorcraft/threaded-text.webp)
+![A night market flyer with striped awnings, string lights and two side-by-side text frames. One story flows from the first frame into the second, and a thread line joins the first frame's out port to the second frame's in port](https://media.craft.wiki/vectorcraft/threaded-text-ac3c8ce77b4f.webp)
 
 You can also thread from a single frame with the Selection tool:
 
@@ -161,7 +161,7 @@ To undo threading:
 
 The Character panel (**Window → Type → Character**; **Ctrl+T**, or **Cmd+T** on macOS) styles the selected type objects, or the characters you selected with the Type tool. Select a type object first; with nothing selected, the panel shows "Select a text object to edit its character attributes." The following screenshot shows the panel with the point type headline selected.
 
-![The Character panel beside the selected headline Golden Hour on a sunset poster, set to Source Serif 4 Regular at 54 pt with 64.8 pt leading, followed by the kerning, tracking, scale, baseline shift and rotation fields, the row of style buttons and the Language menu](/assets/uploads/vectorcraft/character-panel.webp)
+![The Character panel beside the selected headline Golden Hour on a sunset poster, set to Source Serif 4 Regular at 54 pt with 64.8 pt leading, followed by the kerning, tracking, scale, baseline shift and rotation fields, the row of style buttons and the Language menu](https://media.craft.wiki/vectorcraft/character-panel-a933a17d3939.webp)
 
 The panel holds these controls. Hover over the symbol beside a field to see the field's name.
 
@@ -225,7 +225,7 @@ To set the options of one paragraph:
 3. Click an alignment button, and type values in the indent and spacing fields.
 4. Turn on **Hyphenate** to break long words with a hyphen at the ends of lines.
 
-![A night market flyer with a coral and amber awning, string lights and the headline Night Market above a frame of body text in two columns. The Type tool's caret is in the second paragraph, and the Paragraph panel docked at the right shows Justify with last line aligned left selected, Left Indent 0 pt, Right Indent 0 pt, First-line Left Indent 12 pt, Space Before 0 pt, Space After 6 pt and Hyphenate on](/assets/uploads/vectorcraft/paragraph-panel.webp)
+![A night market flyer with a coral and amber awning, string lights and the headline Night Market above a frame of body text in two columns. The Type tool's caret is in the second paragraph, and the Paragraph panel docked at the right shows Justify with last line aligned left selected, Left Indent 0 pt, Right Indent 0 pt, First-line Left Indent 12 pt, Space Before 0 pt, Space After 6 pt and Hyphenate on](https://media.craft.wiki/vectorcraft/paragraph-panel-76f3035b5839.webp)
 
 | Control | What it sets |
 |---|---|

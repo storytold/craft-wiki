@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Customize and extend
 subcategory: Workspace
-cover: /assets/uploads/vectorcraft/customize-keyboard-shortcuts-assign.webp
+cover: https://media.craft.wiki/vectorcraft/customize-keyboard-shortcuts-assign-a98ec7a159eb.webp
 summary: Change, save and import your keyboard shortcuts.
 parent: workflows
 ---
@@ -32,7 +32,7 @@ Your changes stay in the dialog until you click **OK**. **Cancel** discards ever
 3. Hold the modifier keys you want, then press the key. Pressing a modifier key on its own does not record anything. To stop without a change, press Esc.
 4. Click **OK** to keep the new shortcut.
 
-![The Keyboard Shortcuts dialog beside a lighthouse on a teal cliff at dusk, on the Menu Commands tab with "outline" in the search box. The Object › Path › Outline Stroke row is selected, its shortcut cell reads Press keys… with the tooltip Click, then press the new shortcut (Esc cancels), and the Set list reads VectorCraft Defaults.](/assets/uploads/vectorcraft/customize-keyboard-shortcuts-assign.webp)
+![The Keyboard Shortcuts dialog beside a lighthouse on a teal cliff at dusk, on the Menu Commands tab with "outline" in the search box. The Object › Path › Outline Stroke row is selected, its shortcut cell reads Press keys… with the tooltip Click, then press the new shortcut (Esc cancels), and the Set list reads VectorCraft Defaults.](https://media.craft.wiki/vectorcraft/customize-keyboard-shortcuts-assign-a98ec7a159eb.webp)
 
 A tool's shortcut must be a single key, with or without Shift. VectorCraft does not accept a tool shortcut that uses Ctrl, Alt or Cmd.
 
@@ -48,7 +48,7 @@ A tool with a single-key shortcut can also be held down to use the tool for a mo
 
 If the keys you press already belong to another entry, VectorCraft moves them to the entry you are editing and removes them from the other one. A red message under the list names the other entry, for example "A was already used by Direct Selection Tool", and says that the shortcut has been removed there.
 
-![The Keyboard Shortcuts dialog beside the lighthouse scene, on the Tools tab after A was pressed for the Lasso Tool. The Set list shows Custom, Lasso Tool shows A, Direct Selection Tool shows a dash, and a red message under the Clear, Use Default and Go to Conflict buttons says A was already used by Direct Selection Tool and has been removed there.](/assets/uploads/vectorcraft/customize-keyboard-shortcuts-conflict.webp)
+![The Keyboard Shortcuts dialog beside the lighthouse scene, on the Tools tab after A was pressed for the Lasso Tool. The Set list shows Custom, Lasso Tool shows A, Direct Selection Tool shows a dash, and a red message under the Clear, Use Default and Go to Conflict buttons says A was already used by Direct Selection Tool and has been removed there.](https://media.craft.wiki/vectorcraft/customize-keyboard-shortcuts-conflict-3a399614d48d.webp)
 
 To give the other entry a new shortcut:
 
@@ -85,7 +85,7 @@ Choosing **VectorCraft Defaults** or **Classic Defaults** replaces every shortcu
 
 Both buttons save the shortcuts as the dialog shows them, including changes you have not kept with **OK** yet.
 
-![The Keyboard Shortcuts dialog over a harbor at dusk, with the Import…, Export…, Export Text… and Reset to Defaults buttons beside the Set list. The Set list reads VectorCraft Defaults, and the Tools tab lists the tools from Selection Tool to Type Tool with their shortcuts.](/assets/uploads/vectorcraft/customize-keyboard-shortcuts-export.webp)
+![The Keyboard Shortcuts dialog over a harbor at dusk, with the Import…, Export…, Export Text… and Reset to Defaults buttons beside the Set list. The Set list reads VectorCraft Defaults, and the Tools tab lists the tools from Selection Tool to Type Tool with their shortcuts.](https://media.craft.wiki/vectorcraft/customize-keyboard-shortcuts-export-81de798e190a.webp)
 
 | Button | What it saves |
 |---|---|
@@ -112,7 +112,7 @@ Another app can save its shortcuts as a `.kys` text file. VectorCraft reads thes
 
 A shortcut file in another form, such as XML, does not open, and VectorCraft shows the message "This shortcut file is in a form VectorCraft can't read." It reads the first 4 MiB of a larger file and says that only the first part is listed.
 
-![The Import Shortcut Set dialog beside a night market street, for a set named Studio Keys, with two key codes and two modifier codes in the Keys section. The Shortcuts table shows Undo and Paste in Place as Off, Studio Glow Filter as No equivalent, Studio Lantern Pass as Needs a choice and three rows as Ready, and the summary reads 3 of 7 ready.](/assets/uploads/vectorcraft/customize-keyboard-shortcuts-import-kys.webp)
+![The Import Shortcut Set dialog beside a night market street, for a set named Studio Keys, with two key codes and two modifier codes in the Keys section. The Shortcuts table shows Undo and Paste in Place as Off, Studio Glow Filter as No equivalent, Studio Lantern Pass as Needs a choice and three rows as Ready, and the summary reads 3 of 7 ready.](https://media.craft.wiki/vectorcraft/customize-keyboard-shortcuts-import-kys-d48ffe713178.webp)
 
 1. Check the **Name**. It starts as the file's name without its extension, and it becomes the set's name in **Keyboard Shortcuts**. If you clear it, the set is named **Custom**.
 2. Answer the codes in the **Keys** section that are not known yet (see below).
@@ -185,7 +185,7 @@ The commands of the plug-ins that come with VectorCraft are already listed, so y
 3. Search for the plug-in's name or for `plug-ins`.
 4. Click the shortcut cell of the filter or command and press the new keys, then click **OK**.
 
-![The Keyboard Shortcuts dialog beside a garden at night, on the Menu Commands tab with "plug-ins" in the search box and the Set list at Custom. Object › Plug-ins › Arrange Tools › Arrange in Grid is selected and shows its new shortcut, Alt+Shift+G, in the accent color.](/assets/uploads/vectorcraft/customize-keyboard-shortcuts-plugin.webp)
+![The Keyboard Shortcuts dialog beside a garden at night, on the Menu Commands tab with "plug-ins" in the search box and the Set list at Custom. Object › Plug-ins › Arrange Tools › Arrange in Grid is selected and shows its new shortcut, Alt+Shift+G, in the accent color.](https://media.craft.wiki/vectorcraft/customize-keyboard-shortcuts-plugin-1377da8ad577.webp)
 
 - An installed filter plug-in has a row under **Object → Plug-ins**. Each command that an installed plug-in adds is listed under the plug-in's own submenu of **Object → Plug-ins**. A live effect's command is listed under **Effect → Plug-ins**.
 - A plug-in cannot set its own shortcuts. You assign them here.

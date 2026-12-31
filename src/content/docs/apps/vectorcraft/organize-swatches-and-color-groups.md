@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Color and paint
 subcategory: Color
-cover: /assets/uploads/vectorcraft/organize-swatches-and-color-groups-list.webp
+cover: https://media.craft.wiki/vectorcraft/organize-swatches-and-color-groups-list-2c98123978d7.webp
 summary: Keep the Swatches panel tidy with groups, filters and sorting.
 parent: workflows
 ---
@@ -24,7 +24,7 @@ When no filter or search is on, the list starts with **[None]** and **[Registrat
 3. To search by name, choose **Show Find Field** from the panel menu and type in the **Find** field. The match ignores case. When a color group's name matches, the panel shows all of its swatches.
 4. To show one kind of swatch, click **Show Swatch Kinds** at the bottom of the panel and choose **Show All Swatches**, **Show Color Swatches**, **Show Gradient Swatches**, **Show Pattern Swatches** or **Show Color Groups**.
 
-![The street market scene in the window, with the coral stripes of the left awning selected. The Swatches panel is docked on the right in list view, coral is typed in its Find field, and the list shows only the Market color group folder with Awning Coral, highlighted, and Lantern Coral under it](/assets/uploads/vectorcraft/organize-swatches-and-color-groups-list.webp)
+![The street market scene in the window, with the coral stripes of the left awning selected. The Swatches panel is docked on the right in list view, coral is typed in its Find field, and the list shows only the Market color group folder with Awning Coral, highlighted, and Lantern Coral under it](https://media.craft.wiki/vectorcraft/organize-swatches-and-color-groups-list-2c98123978d7.webp)
 
 In list view, the icons at the right of each row show the kind of swatch: a square for a process color, a square with a filled corner for a global process color, and a dot in a ring for a spot color. Hover a row to read its name and kind, for example "Global Process Color, RGB". In thumbnail view, a global swatch has a white corner, and a spot swatch also has a dot in that corner.
 
@@ -52,7 +52,7 @@ A color group is a folder of solid colors. You can make one from swatches you al
 5. For Selected Artwork, set the two options in the following table.
 6. Click **OK**.
 
-![The New Color Group dialog over the three selected market stalls, with Market typed as the Name, Create From set to Selected Artwork, Convert Process to Global turned on and Include Swatches for Tints turned off](/assets/uploads/vectorcraft/organize-swatches-and-color-groups-new-group.webp)
+![The New Color Group dialog over the three selected market stalls, with Market typed as the Name, Create From set to Selected Artwork, Convert Process to Global turned on and Include Swatches for Tints turned off](https://media.craft.wiki/vectorcraft/organize-swatches-and-color-groups-new-group-e624614d8f18.webp)
 
 With **Selected Swatches**, the selected solid colors move into the new group. Gradients, patterns and None stay where they are.
 
@@ -80,7 +80,7 @@ To take the swatches out of a group, select the group and choose **Ungroup Color
 3. Change the settings in the following table. With **Preview** on, the canvas shows the change as you make it.
 4. Click **OK** to apply the change as one undo step, or **Cancel** to put the art back as it was.
 
-![The Swatch Options dialog for Awning Coral over the street market, with Color Type set to Process Color, Global turned on, Color Mode set to RGB at 238, 77 and 155, hex EE4D9B and Preview turned on. Every coral stripe on the three awnings and the Awning Coral row in the Swatches panel already show the new pink](/assets/uploads/vectorcraft/organize-swatches-and-color-groups-swatch-options.webp)
+![The Swatch Options dialog for Awning Coral over the street market, with Color Type set to Process Color, Global turned on, Color Mode set to RGB at 238, 77 and 155, hex EE4D9B and Preview turned on. Every coral stripe on the three awnings and the Awning Coral row in the Swatches panel already show the new pink](https://media.craft.wiki/vectorcraft/organize-swatches-and-color-groups-swatch-options-5462cfbe21ef.webp)
 
 | Setting | What it does |
 |---------|--------------|
@@ -149,7 +149,7 @@ When you paste art that uses a global or spot swatch, and the document already h
 4. To give the same answer to the remaining conflicts, turn on **Apply to All**. The checkbox is available only when more than one swatch clashes.
 5. Click **OK**. The dialog moves to the next conflict, and after the last one it pastes the art. Click **Cancel** to paste nothing.
 
-![The Swatch Conflict dialog over the street market, reading that the document already has a swatch named Lantern Coral with another color, Conflict 1 of 2. A coral Document chip sits beside a magenta Pasted chip, Merge Swatches is chosen and Apply to All is off](/assets/uploads/vectorcraft/organize-swatches-and-color-groups-conflict.webp)
+![The Swatch Conflict dialog over the street market, reading that the document already has a swatch named Lantern Coral with another color, Conflict 1 of 2. A coral Document chip sits beside a magenta Pasted chip, Merge Swatches is chosen and Apply to All is off](https://media.craft.wiki/vectorcraft/organize-swatches-and-color-groups-conflict-29de40850b45.webp)
 
 | Option | What it does |
 |--------|--------------|

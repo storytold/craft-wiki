@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Preview and export
 summary: Pick a shape, move the camera, and change the light and material settings.
-cover: /assets/uploads/materialcraft/preview-3d-environment.webp
+cover: https://media.craft.wiki/materialcraft/preview-3d-environment-4793e63d1315.webp
 parent: workflows
 ---
 
@@ -29,7 +29,7 @@ The view renders on the processor, so a large view can take a moment to sharpen 
 
 Open the **Scene** menu at the top of the 3D View and choose a shape. The tab of the view shows the name of the current shape.
 
-![The 3D View is enlarged and its Scene menu is open. It lists Cube, Cylinder, Hollow box, Inner box, Plane, Plane (hi-res), Sphere, which is selected, then Cloth, Mat ball, Rounded cube, Rounded cylinder, Sphere 2 tiles and Torus, followed by Load mesh..., Display UVs in 2D View and the state commands. A sphere covered in teal tiles shows behind the menu, and Properties shows the Material tab with the Shader, Height technique, Tiling and UV scale settings](/assets/uploads/materialcraft/preview-3d-scene-menu.webp)
+![The 3D View is enlarged and its Scene menu is open. It lists Cube, Cylinder, Hollow box, Inner box, Plane, Plane (hi-res), Sphere, which is selected, then Cloth, Mat ball, Rounded cube, Rounded cylinder, Sphere 2 tiles and Torus, followed by Load mesh..., Display UVs in 2D View and the state commands. A sphere covered in teal tiles shows behind the menu, and Properties shows the Material tab with the Shader, Height technique, Tiling and UV scale settings](https://media.craft.wiki/materialcraft/preview-3d-scene-menu-2c69263bc43b.webp)
 
 | Scene menu item | What it does |
 | --- | --- |
@@ -84,7 +84,7 @@ Choose **Environment › Edit properties** to set the light that comes from the 
 | **Rotation Angle** | Turns the environment around the shape |
 | **Environment image** | The surroundings: **Studio**, **Sunset**, **Overcast** or **Night** |
 
-![The Glazed_tiles material on a torus in the enlarged 3D View, lit by the Sunset environment, which also shows as a warm orange background. Properties shows the Environment tab with Enabled checked, the Exposure and Rotation Angle sliders, and Sunset chosen as the Environment image](/assets/uploads/materialcraft/preview-3d-environment.webp)
+![The Glazed_tiles material on a torus in the enlarged 3D View, lit by the Sunset environment, which also shows as a warm orange background. Properties shows the Environment tab with Enabled checked, the Exposure and Rotation Angle sliders, and Sunset chosen as the Environment image](https://media.craft.wiki/materialcraft/preview-3d-environment-4793e63d1315.webp)
 
 The background of a new view is a dark studio backdrop. To see the environment behind the shape, as in the picture, turn on **Show the environment behind the mesh** in the row of buttons under the menus. **Camera › Edit properties** has the **Background Type** setting as well, with the **Focal Length (mm)** and the **Projection**.
 

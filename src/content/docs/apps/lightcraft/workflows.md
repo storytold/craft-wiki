@@ -87,13 +87,13 @@ Open a photo in the **Detail View** and press **E** for the **Edit** panel.
 
 To check your work, press **\\** to switch to the original and back, or **Y** for before and after side by side. **J** shows clipped highlights and shadows.
 
-![Before and after of The Tetons and the Snake River side by side, with the Edit panel's Light sliders on the right](/assets/uploads/lightcraft/ba.webp)
+![Before and after of The Tetons and the Snake River side by side, with the Edit panel's Light sliders on the right](https://media.craft.wiki/lightcraft/ba-3b6bf31aba8a.webp)
 
 ## Crop and straighten
 
 Press **C** for **Crop & Rotate**. Drag the corners to crop, pick an **Aspect Ratio**, and drag **Straighten** to level the horizon. **Rotate Left**, **Rotate Right**, **Flip H** and **Flip V** turn and mirror the photo. **Overlay** shows thirds, a grid or golden-ratio guides. The **Geometry** sliders fix converging verticals and other perspective problems. Press **Enter** when you're done.
 
-![The Crop panel on The Tetons and the Snake River: a 16 by 9 crop rotated slightly with a rule-of-thirds overlay, and the Geometry sliders below](/assets/uploads/lightcraft/crop.webp)
+![The Crop panel on The Tetons and the Snake River: a 16 by 9 crop rotated slightly with a rule-of-thirds overlay, and the Geometry sliders below](https://media.craft.wiki/lightcraft/crop-561c8c2431d7.webp)
 
 ## Edit part of a photo with masks
 
@@ -106,7 +106,7 @@ Press **M** for **Masking**, and choose a mask under **Create New Mask**:
 
 Then move the sliders below to change only the masked area. **Add** and **Subtract** combine masks, and **Invert** flips one. **O** shows the mask as a colored overlay.
 
-![The Masking panel with a linear Sky mask and a radial Sun glow mask. The radial gradient is drawn as a red ellipse around the sun over a lake, and its Temp and Exposure sliders are raised](/assets/uploads/lightcraft/masking.webp)
+![The Masking panel with a linear Sky mask and a radial Sun glow mask. The radial gradient is drawn as a red ellipse around the sun over a lake, and its Temp and Exposure sliders are raised](https://media.craft.wiki/lightcraft/masking-420a062221f1.webp)
 
 :::note
 **Object** and **Describe** masks, which select what you click or describe in words, need an optional AI model. LightCraft offers to download it the first time you use them. The other masks need no model.

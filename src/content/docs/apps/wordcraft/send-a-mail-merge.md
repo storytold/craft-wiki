@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Review and mailings
 summary: One letter and a list of people make a personal copy for each.
-cover: /assets/uploads/wordcraft/guide-mail-merge-preview.webp
+cover: https://media.craft.wiki/wordcraft/guide-mail-merge-preview-6519848bfe54.webp
 parent: workflows
 ---
 
@@ -32,7 +32,7 @@ Click **Select Recipients**. There are two ways to give WordCraft the list.
 3. Click **New Entry** for each further person.
 4. Click **OK**.
 
-![The Recipient List dialog with the fields First Name, Last Name, Studio and Renewal and three recipients. Above the list are a Use an Existing List button and a Find in list box, and below it are New Entry, Add Field, and Filter and Sort](/assets/uploads/wordcraft/guide-mail-merge-recipients.webp)
+![The Recipient List dialog with the fields First Name, Last Name, Studio and Renewal and three recipients. Above the list are a Use an Existing List button and a Find in list box, and below it are New Entry, Add Field, and Filter and Sort](https://media.craft.wiki/wordcraft/guide-mail-merge-recipients-3144a9cdd06a.webp)
 
 **Edit Recipient List** opens the same dialog later. **Find in list** searches it, and **Filter and Sort** chooses which recipients are merged and in what order.
 
@@ -44,7 +44,7 @@ Click **Select Recipients**. There are two ways to give WordCraft the list.
 
 A field shows as its name between double angle marks, such as **«First Name»**.
 
-![A letter on the Mailings tab that begins Dear «First Name» «Last Name», and goes on with a sentence that contains the fields «Renewal» and «Studio»](/assets/uploads/wordcraft/guide-mail-merge-fields.webp)
+![A letter on the Mailings tab that begins Dear «First Name» «Last Name», and goes on with a sentence that contains the fields «Renewal» and «Studio»](https://media.craft.wiki/wordcraft/guide-mail-merge-fields-1cf6107107fb.webp)
 
 Other buttons in the **Write & Insert Fields** group:
 
@@ -61,7 +61,7 @@ Other buttons in the **Write & Insert Fields** group:
 1. Click **Preview Results**. The fields are replaced by the first person's details.
 2. Use the arrows in the **Preview Results** group to step through the list: first, previous, next and last. The box between them shows the record number.
 
-![The letter with Preview Results on and record 2 showing. It now reads Dear Theo Park, and the sentence names April and the Kiln yard](/assets/uploads/wordcraft/guide-mail-merge-preview.webp)
+![The letter with Preview Results on and record 2 showing. It now reads Dear Theo Park, and the sentence names April and the Kiln yard](https://media.craft.wiki/wordcraft/guide-mail-merge-preview-6519848bfe54.webp)
 
 **Find Recipient** jumps to the record that contains the text you type. **Check for Errors** reports the number of recipients and any merge field that is not in the list.
 

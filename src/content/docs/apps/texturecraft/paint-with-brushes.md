@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Layers and painting
 summary: Set up a brush, choose what it paints, and paint on the model.
-cover: /assets/uploads/texturecraft/paint-strokes.webp
+cover: https://media.craft.wiki/texturecraft/paint-strokes-d99cbb919ce4.webp
 parent: workflows
 ---
 
@@ -23,7 +23,7 @@ On a Mac, use **⌘** in place of **Ctrl**.
 
 **Ctrl+Z** undoes a stroke.
 
-![Painting mode with the 3D view only: two off-white strokes painted across the front of the blue crate. The Paint tool is selected in the tool bar, the bar above the view shows Size 6, Flow 100 and Stroke opacity 100, the Assets panel shows the brush presets from Airbrush to Stars, the paint layer Markings is selected at the top of the Layers panel, and the Properties panel of the Paint tool shows the Brush tab with a stroke preview, Size, Minimum Size, Spacing, Flow and Stroke opacity](/assets/uploads/texturecraft/paint-strokes.webp)
+![Painting mode with the 3D view only: two off-white strokes painted across the front of the blue crate. The Paint tool is selected in the tool bar, the bar above the view shows Size 6, Flow 100 and Stroke opacity 100, the Assets panel shows the brush presets from Airbrush to Stars, the paint layer Markings is selected at the top of the Layers panel, and the Properties panel of the Paint tool shows the Brush tab with a stroke preview, Size, Minimum Size, Spacing, Flow and Stroke opacity](https://media.craft.wiki/texturecraft/paint-strokes-d99cbb919ce4.webp)
 
 ## Set up the brush
 

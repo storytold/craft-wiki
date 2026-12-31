@@ -15,11 +15,11 @@ Until you save a default, WordCraft uses its built-in formatting. The template n
 1. Choose **File › Options › Advanced**.
 2. Under **Default formatting**, click **Reset…**.
 
-   ![The Default formatting section of the Advanced options, with the Reset button outlined](/assets/uploads/wordcraft/default-reset-option.webp)
+   ![The Default formatting section of the Advanced options, with the Reset button outlined](https://media.craft.wiki/wordcraft/default-reset-option-7273d15be97e.webp)
 
 3. Click **Reset** to confirm. Your saved defaults can't be recovered.
 
-   ![The Reset Default Formatting question, warning that saved defaults can't be recovered, with Reset and Cancel buttons](/assets/uploads/wordcraft/default-reset-confirm.webp)
+   ![The Reset Default Formatting question, warning that saved defaults can't be recovered, with Reset and Cancel buttons](https://media.craft.wiki/wordcraft/default-reset-confirm-f90aa7e096ac.webp)
 
 New documents then use WordCraft's built-in formatting again. Documents you already have aren't changed.
 
@@ -41,7 +41,7 @@ In the web version, the template is saved in your browser's storage for the site
 
 If the file is damaged, new documents use the built-in formatting and WordCraft shows a message in the status bar. The next **Set As Default** replaces the damaged file.
 
-![The status bar message: The Normal template couldn't be read, so this document uses WordCraft's built-in formatting](/assets/uploads/wordcraft/default-template-damaged.webp)
+![The status bar message: The Normal template couldn't be read, so this document uses WordCraft's built-in formatting](https://media.craft.wiki/wordcraft/default-template-damaged-526331342498.webp)
 
 If WordCraft can't read the file at all, for example because of its permissions, **Set As Default** stops with a message and leaves the file as it is, so your saved defaults aren't lost.
 

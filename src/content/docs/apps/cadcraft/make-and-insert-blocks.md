@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Organize
 summary: Define a block once, place it many times, and edit every copy at once.
-cover: /assets/uploads/cadcraft/guide-blocks-palette.webp
+cover: https://media.craft.wiki/cadcraft/guide-blocks-palette-ebd464a687e6.webp
 parent: workflows
 ---
 
@@ -36,7 +36,7 @@ Draw a block's objects on layer `0`. In this example they then take the color of
 2. Set the options at the bottom of the palette if you need them.
 3. Click a block, then click its insertion point in the drawing, or type coordinates.
 
-![The plate with a bolt head block placed in each of its four holes. The Blocks palette on the right shows the Current Drawing tab with the BOLT block, and the Scale, Rotation Angle, Explode and Repeat Placement options below](/assets/uploads/cadcraft/guide-blocks-palette.webp)
+![The plate with a bolt head block placed in each of its four holes. The Blocks palette on the right shows the Current Drawing tab with the BOLT block, and the Scale, Rotation Angle, Explode and Repeat Placement options below](https://media.craft.wiki/cadcraft/guide-blocks-palette-ebd464a687e6.webp)
 
 | Option | What it does |
 | --- | --- |
@@ -75,7 +75,7 @@ To change a value later, choose **Modify › Object › Attribute › Single...*
 3. The Block Editor shows only the block's objects, around its base point. Draw and modify them as usual.
 4. Click **Save Block** in the bar at the top, then **Close Block Editor**. You can also type `bsave` and `bclose`.
 
-![The Block Editor with the BOLT block open: a hexagon and a circle around the base point. A bar at the top reads Block Editor BOLT and has Save Block, Save Block As and Close Block Editor buttons](/assets/uploads/cadcraft/guide-block-editor.webp)
+![The Block Editor with the BOLT block open: a hexagon and a circle around the base point. A bar at the top reads Block Editor BOLT and has Save Block, Save Block As and Close Block Editor buttons](https://media.craft.wiki/cadcraft/guide-block-editor-551e97e337b6.webp)
 
 If you close the editor with unsaved changes, CADCraft asks **Save changes to block?** Answer **Yes** or **No**. **Save Block As** saves the edited objects under another name.
 

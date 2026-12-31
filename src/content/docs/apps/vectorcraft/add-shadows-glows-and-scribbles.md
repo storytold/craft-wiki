@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Effects and appearance
 subcategory: Effects
-cover: /assets/uploads/vectorcraft/add-shadows-glows-and-scribbles-feather.webp
+cover: https://media.craft.wiki/vectorcraft/add-shadows-glows-and-scribbles-feather-455bad42c6c6.webp
 summary: Feather, round, glow and scribble objects with the Stylize effects.
 parent: workflows
 ---
@@ -24,7 +24,7 @@ This guide covers the **Effect → Stylize** effects listed under **Vector Effec
 
 The effect appears as its own row in the Appearance panel. Click the effect's name, or double-click an empty part of its row, to open the dialog again with the current radius.
 
-![A pale lavender cloud in front of a coral moon in a starry violet sky over teal hills, with its edges fading into the sky. The Feather dialog shows Radius 30 pt with Preview turned on, and the Properties panel lists Feather under Appearance](/assets/uploads/vectorcraft/add-shadows-glows-and-scribbles-feather.webp)
+![A pale lavender cloud in front of a coral moon in a starry violet sky over teal hills, with its edges fading into the sky. The Feather dialog shows Radius 30 pt with Preview turned on, and the Properties panel lists Feather under Appearance](https://media.craft.wiki/vectorcraft/add-shadows-glows-and-scribbles-feather-455bad42c6c6.webp)
 
 Round Corners is a vector effect. Feather is a raster effect, like the glows and Drop Shadow. [Draw an object as an image with the Rasterize effect](#draw-an-object-as-an-image-with-the-rasterize-effect) describes the resolution that raster effects use.
 
@@ -38,11 +38,11 @@ Round Corners is a vector effect. Feather is a raster effect, like the glows and
 4. For Inner Glow, choose **Edge** to make the glow come in from the edges, or **Center** to make it spread out from the middle.
 5. Press **OK**.
 
-![A night street with a coral neon sign of a steaming coffee cup and the word COFFEE on a navy brick wall under a violet sky, beside a lit amber window. The sign is selected and has a soft amber glow around its lines and letters. The Outer Glow dialog shows Mode Screen, Opacity 100, Blur 18 pt, the color #f59e0b with an amber swatch, and Preview turned on](/assets/uploads/vectorcraft/add-shadows-glows-and-scribbles-outer-glow.webp)
+![A night street with a coral neon sign of a steaming coffee cup and the word COFFEE on a navy brick wall under a violet sky, beside a lit amber window. The sign is selected and has a soft amber glow around its lines and letters. The Outer Glow dialog shows Mode Screen, Opacity 100, Blur 18 pt, the color #f59e0b with an amber swatch, and Preview turned on](https://media.craft.wiki/vectorcraft/add-shadows-glows-and-scribbles-outer-glow-d25b1ca78bad.webp)
 
 The following screenshot shows Inner Glow on one amber pane of a lantern. The pale glow comes in from the pane's edges, and the other pane has no effect.
 
-![A teal lantern against a dusk sky, with two deep amber window panes. The right pane is selected and glows pale yellow along its inside edges, fading to amber in the middle, while the left pane stays flat amber. Beside it, the Inner Glow dialog shows Mode Screen, Opacity 100, Blur 18 pt, the color #fff7d6, Source Edge, and Preview turned on](/assets/uploads/vectorcraft/add-shadows-glows-and-scribbles-inner-glow.webp)
+![A teal lantern against a dusk sky, with two deep amber window panes. The right pane is selected and glows pale yellow along its inside edges, fading to amber in the middle, while the left pane stays flat amber. Beside it, the Inner Glow dialog shows Mode Screen, Opacity 100, Blur 18 pt, the color #fff7d6, Source Edge, and Preview turned on](https://media.craft.wiki/vectorcraft/add-shadows-glows-and-scribbles-inner-glow-c66bb6072c37.webp)
 
 To cast a shadow instead of a glow, choose **Effect → Stylize → Drop Shadow…**. It opens with Multiply mode, 75% opacity, an X and Y offset of 7 pt, a blur of 5 pt and black. Its dialog has the same Mode, Opacity, Blur and Color fields as the glows, and it also offers **Darkness**. [Apply a live effect](/apps/vectorcraft/apply-effects-and-appearance/#apply-a-live-effect) describes the Drop Shadow dialog in full.
 
@@ -69,7 +69,7 @@ The Opacity and Blur fields have arrows beside them. Click an arrow to step the 
 4. Change any value to adjust the look. When the values no longer match a setting, the **Settings** list shows **Custom**.
 5. Leave **Preview** on to see the lines on the canvas, then press **OK**.
 
-![A poster of a violet sky with stars, an amber sun, teal and coral hills, a cyan sea and a sailboat, all filled with scribbled lines. The sun is selected, and the Scribble dialog shows Settings Sketch with Angle 30, Overlap -1 pt, Variation 0.5 pt, Stroke Width 2 pt, Curviness 10, Variation 15, Spacing 6 pt, Variation 1 pt, Seed 0, and Preview turned on](/assets/uploads/vectorcraft/add-shadows-glows-and-scribbles-scribble.webp)
+![A poster of a violet sky with stars, an amber sun, teal and coral hills, a cyan sea and a sailboat, all filled with scribbled lines. The sun is selected, and the Scribble dialog shows Settings Sketch with Angle 30, Overlap -1 pt, Variation 0.5 pt, Stroke Width 2 pt, Curviness 10, Variation 15, Spacing 6 pt, Variation 1 pt, Seed 0, and Preview turned on](https://media.craft.wiki/vectorcraft/add-shadows-glows-and-scribbles-scribble-e3fce690f237.webp)
 
 :::tip
 Give neighboring shapes different **Angle** values. In the poster in the screenshot, the two hills slope their lines in opposite directions and the sea uses an Angle of 0° for horizontal lines.
@@ -93,7 +93,7 @@ The Scribble dialog lists its options in this order. Each **Variation** field se
 
 The **Settings** list holds eleven presets and **Custom**. The list shows seven rows at a time; scroll it to see the rest.
 
-![The Scribble dialog with its Settings list open below the Sketch setting. The list shows Default, Childlike, Dense, Loose, Moire, Sharp and Sketch with a scroll bar, Childlike is highlighted, and Sketch is the current setting](/assets/uploads/vectorcraft/add-shadows-glows-and-scribbles-scribble-presets.webp)
+![The Scribble dialog with its Settings list open below the Sketch setting. The list shows Default, Childlike, Dense, Loose, Moire, Sharp and Sketch with a scroll bar, Childlike is highlighted, and Sketch is the current setting](https://media.craft.wiki/vectorcraft/add-shadows-glows-and-scribbles-scribble-presets-57f1fa6c6c46.webp)
 
 | Setting | Angle | Overlap | Variation | Stroke Width | Curviness | Variation | Spacing | Variation |
 |---|---|---|---|---|---|---|---|---|

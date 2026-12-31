@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Export
 subcategory: Export
-cover: /assets/uploads/vectorcraft/export-for-screens.webp
+cover: https://media.craft.wiki/vectorcraft/export-for-screens-63725b45a668.webp
 summary: Export artboards and assets at several sizes and formats in one pass.
 parent: workflows
 ---
@@ -39,7 +39,7 @@ All of these commands are in the **File** menu.
 9. Check the line under the lists, which shows how many items are selected and how many files the export will write.
 10. Choose **Export Artboard**. On the Assets tab the button reads **Export Asset**.
 
-![The Export for Screens dialog with three artboards named Icon, Badge and Splash selected, format rows for PNG at 1x, PNG at 2x with the @2x suffix and SVG, and a line saying how many files the export will write](/assets/uploads/vectorcraft/export-for-screens.webp)
+![The Export for Screens dialog with three artboards named Icon, Badge and Splash selected, format rows for PNG at 1x, PNG at 2x with the @2x suffix and SVG, and a line saying how many files the export will write](https://media.craft.wiki/vectorcraft/export-for-screens-63725b45a668.webp)
 
 In the web version of VectorCraft, the **Export to** area reads "Your browser downloads the files (several as one .zip)." and the button reads **Download**. An export of one file downloads that file, and an export of several files downloads them as one `.zip` file.
 
@@ -121,7 +121,7 @@ An asset is a piece of art that Export for Screens exports on its own, cropped t
 5. Set the format rows under **Export Settings**. The panel shares its rows with Export for Screens.
 6. Choose **Export** to write the selected assets (or all of them when none is selected) to a folder you pick. With assets selected, the button reads **Export N Selected**. The Export for Screens button in the panel opens the dialog on its **Assets** tab instead.
 
-![A sunset city drawing with the Asset Export panel showing three collected assets, Sun, Crescent and Lantern, as thumbnails with their names. Lantern is selected and the button reads Export 1 Selected](/assets/uploads/vectorcraft/asset-export.webp)
+![A sunset city drawing with the Asset Export panel showing three collected assets, Sun, Crescent and Lantern, as thumbnails with their names. Lantern is selected and the button reads Export 1 Selected](https://media.craft.wiki/vectorcraft/asset-export-efc0ced409b9.webp)
 
 You can also drag art from the canvas into the Asset Export panel, or select it and click **+**. Each object becomes its own asset. Hold **Alt** (**Option** on macOS) to make one asset of all of them.
 
@@ -187,7 +187,7 @@ After you pick the file, this is what follows:
 
 Each options dialog has **Cancel** and **Export**. Export writes the file you picked in Export As.
 
-![The PNG Options dialog over the App Icon Set artboards, with Resolution set to High (300 ppi), Background Color set to Transparent, Anti-aliasing set to Art Optimized, Interlaced turned off and a size of 4267 × 4267 px](/assets/uploads/vectorcraft/export-png-options.webp)
+![The PNG Options dialog over the App Icon Set artboards, with Resolution set to High (300 ppi), Background Color set to Transparent, Anti-aliasing set to Art Optimized, Interlaced turned off and a size of 4267 × 4267 px](https://media.craft.wiki/vectorcraft/export-png-options-7aca6c96f6a8.webp)
 
 ### Options shared by the raster formats
 
@@ -333,7 +333,7 @@ Embed Fonts and Fewer \<tspan\> Elements are unavailable when Font is set to Con
 
 Choose **Show Code** to see the SVG markup the current settings write, and **Hide Code** to close it.
 
-![The SVG Options dialog over the badge, with styling, font, image, object ID and decimal settings, Minimal object IDs, 2 decimals and Minify turned on, and the code preview showing the SVG markup](/assets/uploads/vectorcraft/svg-options.webp)
+![The SVG Options dialog over the badge, with styling, font, image, object ID and decimal settings, Minimal object IDs, 2 decimals and Minify turned on, and the code preview showing the SVG markup](https://media.craft.wiki/vectorcraft/svg-options-9e5660c23ce2.webp)
 
 :::tip
 To write a smaller SVG, choose Minimal object IDs and a low Decimal value, and turn on Minify. Check the result with Show Code before you export.
@@ -352,7 +352,7 @@ To write a smaller SVG, choose Minimal object IDs and a low Decimal value, and t
 - **Save…** keeps the settings and writes the files.
 - **Done** keeps the settings and does not write any files.
 
-![The Save for Web dialog on its 2-Up view, with the 512 by 512 px badge artboard shown as the original and as a PNG-8 image of 26.0K with 32 colors that downloads in 4 seconds at 56.6 Kbps. The settings column shows the PNG-8 format, Selective reduction, 32 colors, Diffusion dither at 100% and the top of the color table](/assets/uploads/vectorcraft/save-for-web.webp)
+![The Save for Web dialog on its 2-Up view, with the 512 by 512 px badge artboard shown as the original and as a PNG-8 image of 26.0K with 32 colors that downloads in 4 seconds at 56.6 Kbps. The settings column shows the PNG-8 format, Selective reduction, 32 colors, Diffusion dither at 100% and the top of the color table](https://media.craft.wiki/vectorcraft/save-for-web-cf57377fec97.webp)
 
 1. Make the artboard you want to export the active artboard.
 2. Choose **File → Export → Save for Web (Legacy)…**. The dialog opens on the 2-Up view at 100%, with the active artboard and the settings you used last. With more than one artboard, the **Artboard** list under **Clip to Artboard** picks another one.

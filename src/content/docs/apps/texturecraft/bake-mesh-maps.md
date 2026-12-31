@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Projects and baking
 summary: Choose the texture sets and maps, set the output size, and bake.
-cover: /assets/uploads/texturecraft/bake-mode.webp
+cover: https://media.craft.wiki/texturecraft/bake-mode-60d9d7d4acca.webp
 parent: workflows
 ---
 
@@ -18,7 +18,7 @@ Bake once after you create a project, before you add smart materials. Bake again
 
 Choose **Mode › Bake Mesh Maps** (**F8**). The top right corner of the window reads **Baking**, and the panels change:
 
-![Bake mode: the Texture Sets panel with Crate, Lid and Handle ticked at 1024x1024, the Mesh Map Bakers panel with Normal, World Space Normal, ID, Ambient Occlusion, Curvature, Position and Thickness ticked and Height and Bent Normals not, the Common Settings panel with an Output Size of 2048, the Baking Log listing finished maps, and the gray crate in the 3D view under the Baking Visualization panel, with the Bake (21) and Return to Painting Mode buttons below it](/assets/uploads/texturecraft/bake-mode.webp)
+![Bake mode: the Texture Sets panel with Crate, Lid and Handle ticked at 1024x1024, the Mesh Map Bakers panel with Normal, World Space Normal, ID, Ambient Occlusion, Curvature, Position and Thickness ticked and Height and Bent Normals not, the Common Settings panel with an Output Size of 2048, the Baking Log listing finished maps, and the gray crate in the 3D view under the Baking Visualization panel, with the Bake (21) and Return to Painting Mode buttons below it](https://media.craft.wiki/texturecraft/bake-mode-60d9d7d4acca.webp)
 
 | Panel | What it holds |
 | --- | --- |

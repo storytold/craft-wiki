@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Type
 subcategory: Languages and spelling
-cover: /assets/uploads/vectorcraft/type-language.webp
+cover: https://media.craft.wiki/vectorcraft/type-language-d0b465df5ea0.webp
 summary: Set the language of type, the East Asian options and composite fonts.
 parent: workflows
 ---
@@ -21,7 +21,7 @@ The language of type sets the letter forms that VectorCraft draws and the rules 
 2. Open the Character panel with **Window → Type → Character** (**Ctrl+T**, or **Cmd+T** on macOS).
 3. Choose a language from the **Language** menu at the foot of the panel. If you do not see the menu, choose **Show Options** in the panel menu.
 
-![A postcard reading Greetings from the Black Sea, with a lighthouse, a setting sun and a teal sea. The Bulgarian line Поздрави от Черно море below the English one is selected with the Type tool, and the Language menu of the Character panel is open with Bulgarian highlighted between Russian and Serbian: Cyrillic](/assets/uploads/vectorcraft/type-language.webp)
+![A postcard reading Greetings from the Black Sea, with a lighthouse, a setting sun and a teal sea. The Bulgarian line Поздрави от Черно море below the English one is selected with the Type tool, and the Language menu of the Character panel is open with Bulgarian highlighted between Russian and Serbian: Cyrillic](https://media.craft.wiki/vectorcraft/type-language-d0b465df5ea0.webp)
 
 VectorCraft shapes the selected characters in that language, so the font draws the letter forms it has for the language. For example, when you set Cyrillic text to **Bulgarian**, a font that has Bulgarian letter forms draws them.
 
@@ -67,7 +67,7 @@ A composite font sets each class of character in a font of its own. Japanese tex
 6. Click **OK**. VectorCraft applies every change as one undo step. **Cancel** closes the dialog and leaves the composite fonts as they were.
 7. Select type, and choose the composite font by its name in the Character panel's font menu. The font menus list composite fonts first.
 
-![The Composite Fonts dialog with Teahouse Mix picked, over a tea-shop sign whose menu rows and vertical name are set in that composite font. Kanji, Kana and Punctuation use Shippori Mincho, Symbols uses BIZ UDPGothic at 90%, Roman uses Source Serif 4 at 110% with a -2% baseline, and Numerals uses Source Sans 3 at 105% with a 95% horizontal scale](/assets/uploads/vectorcraft/composite-fonts.webp)
+![The Composite Fonts dialog with Teahouse Mix picked, over a tea-shop sign whose menu rows and vertical name are set in that composite font. Kanji, Kana and Punctuation use Shippori Mincho, Symbols uses BIZ UDPGothic at 90%, Roman uses Source Serif 4 at 110% with a -2% baseline, and Numerals uses Source Sans 3 at 105% with a 95% horizontal scale](https://media.craft.wiki/vectorcraft/composite-fonts-70e1b754f7ed.webp)
 
 The top of the dialog holds these controls:
 

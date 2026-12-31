@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: View and navigate
 subcategory: Screen modes and windows
-cover: /assets/uploads/vectorcraft/work-in-several-windows-tile.webp
+cover: https://media.craft.wiki/vectorcraft/work-in-several-windows-tile-e098854afd65.webp
 summary: Open several views of a document and arrange your documents side by side.
 parent: workflows
 ---
@@ -41,7 +41,7 @@ To close a view, click the **×** on its tab, middle-click the tab, or choose **
 
 The **Window → Arrange** submenu lays out every open document and every extra view at once. Each command treats a view as a window of its own.
 
-![The Window menu open over the harbor scene, with New Window at the top and the Arrange submenu showing Cascade, Tile, Float in Window, Float All in Windows and a grayed-out Consolidate All Windows](/assets/uploads/vectorcraft/work-in-several-windows-arrange-menu.webp)
+![The Window menu open over the harbor scene, with New Window at the top and the Arrange submenu showing Cascade, Tile, Float in Window, Float All in Windows and a grayed-out Consolidate All Windows](https://media.craft.wiki/vectorcraft/work-in-several-windows-arrange-menu-d20de40c9b8f.webp)
 
 | Command | What it does | Available when |
 |---|---|---|
@@ -53,7 +53,7 @@ The **Window → Arrange** submenu lays out every open document and every extra 
 
 In Tile, the grid has as many columns as the square root of the number of panes, rounded up. The current pane has an outline in the accent color, and the tools work in that pane. Click in another pane to make it the current one. A document that you open while the panes are tiled joins the grid.
 
-![Four panes tiled in the VectorCraft window under four tabs: the harbor scene in harbor.vectorcraft:1 at 32.81%, a close-up of the lighthouse at 140% in harbor.vectorcraft:2 with a coral outline around its pane, the evening garden scene and the mountain lake scene](/assets/uploads/vectorcraft/work-in-several-windows-tile.webp)
+![Four panes tiled in the VectorCraft window under four tabs: the harbor scene in harbor.vectorcraft:1 at 32.81%, a close-up of the lighthouse at 140% in harbor.vectorcraft:2 with a coral outline around its pane, the evening garden scene and the mountain lake scene](https://media.craft.wiki/vectorcraft/work-in-several-windows-tile-e098854afd65.webp)
 
 VectorCraft does not save the window arrangement. When VectorCraft starts, each document it opens gets a tab in the tab strip, unless **Open Documents As Tabs** is cleared (see [Open new documents in floating windows](#open-new-documents-in-floating-windows)).
 
@@ -72,7 +72,7 @@ The tools work in the window that holds the current document. Click in another d
 
 To dock a floating window again, drag it onto the tab strip. On Windows, on macOS and on Linux without Wayland, drag the separate window by the tab at its top. On Linux with Wayland and in the web version, drag the window by its title bar. The tab strip is highlighted while the window is over it, and the document goes back under its tab when you release it. To dock every floating window at once, choose **Window → Arrange → Consolidate All Windows**.
 
-![The evening garden document in a separate window titled garden.vectorcraft @ 40.25 % (RGB/Preview), dragged by its tab over the tab strip of the main VectorCraft window. The tab strip, which holds the harbor scene's tab, has a coral outline.](/assets/uploads/vectorcraft/work-in-several-windows-float.webp)
+![The evening garden document in a separate window titled garden.vectorcraft @ 40.25 % (RGB/Preview), dragged by its tab over the tab strip of the main VectorCraft window. The tab strip, which holds the harbor scene's tab, has a coral outline.](https://media.craft.wiki/vectorcraft/work-in-several-windows-float-cdae0fdd59d2.webp)
 
 ## Open new documents in floating windows
 

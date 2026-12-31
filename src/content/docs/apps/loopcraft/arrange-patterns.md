@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Arrange and perform
 summary: Turn patterns into a song with clips, tracks, markers and a loop region.
-cover: /assets/uploads/loopcraft/arrange-patterns-playlist.webp
+cover: https://media.craft.wiki/loopcraft/arrange-patterns-playlist-d500b9706a7f.webp
 parent: workflows
 ---
 
@@ -19,7 +19,7 @@ The **Playlist** is where patterns become a song. This guide places pattern clip
 
 The list at the left holds the project's patterns, and under them its automation clips. To the right are the track headers, then the ruler with bar numbers, then the grid. The strip above the ruler is an overview of the whole song: drag its window to scroll, and drag the edges of the window to zoom.
 
-![The playlist of the First Light demo song with the Browser hidden: the pattern list at the left, tracks named Drums, Bass, Chords, Lead and Arp with colored pattern clips, three time markers named Intro, Build and Drop under the ruler, and a loop region shaded from bar 5 to bar 9](/assets/uploads/loopcraft/arrange-patterns-playlist.webp)
+![The playlist of the First Light demo song with the Browser hidden: the pattern list at the left, tracks named Drums, Bass, Chords, Lead and Arp with colored pattern clips, three time markers named Intro, Build and Drop under the ruler, and a loop region shaded from bar 5 to bar 9](https://media.craft.wiki/loopcraft/arrange-patterns-playlist-d500b9706a7f.webp)
 
 ## Place and edit clips
 
@@ -50,7 +50,7 @@ Every clip of a pattern plays that one pattern, so an edit to the pattern change
 
 Click the small triangle at the top right corner of a clip.
 
-![The clip menu open on a Bass clip in the playlist, with Mute, Duplicate, Slice at the playhead, Quantize start times, Replace with full pattern, Replace pattern and keep trim, Split selected at the playhead, Make unique, Group, Ungroup, Consolidate selected clips to audio… and three Select commands](/assets/uploads/loopcraft/arrange-patterns-clip-menu.webp)
+![The clip menu open on a Bass clip in the playlist, with Mute, Duplicate, Slice at the playhead, Quantize start times, Replace with full pattern, Replace pattern and keep trim, Split selected at the playhead, Make unique, Group, Ungroup, Consolidate selected clips to audio… and three Select commands](https://media.craft.wiki/loopcraft/arrange-patterns-clip-menu-afbaf3092e1d.webp)
 
 | Item | What it does |
 |---|---|

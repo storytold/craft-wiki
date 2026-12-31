@@ -6,7 +6,7 @@ sidebar:
 type: guide
 category: Organize
 summary: Group photos into albums and smart albums, and tag them with keywords.
-cover: /assets/uploads/lightcraft/organize-keywords-panel.webp
+cover: https://media.craft.wiki/lightcraft/organize-keywords-panel-1e3670a601d0.webp
 parent: workflows
 ---
 
@@ -27,7 +27,7 @@ The sidebar on the left lists the places a photo can show up. Open it with **Win
 
 Click a row to show its photos in the grid. **Window › Sidebar Sections** hides and shows each section, and **Reset Sidebar Sections** brings them all back.
 
-![The grid with one photo of a lavender field selected. The sidebar on the left lists All Photos, a Travel 2026 folder holding the Coastlines, Deserts and Mountains albums, the Garden, Night Sky and Portfolio albums, By Date and Keywords. The Keywords panel on the right shows the photo's keywords fields, lavender and summer, a row of suggestions, and the Keyword List with fields checked](/assets/uploads/lightcraft/organize-keywords-panel.webp)
+![The grid with one photo of a lavender field selected. The sidebar on the left lists All Photos, a Travel 2026 folder holding the Coastlines, Deserts and Mountains albums, the Garden, Night Sky and Portfolio albums, By Date and Keywords. The Keywords panel on the right shows the photo's keywords fields, lavender and summer, a row of suggestions, and the Keyword List with fields checked](https://media.craft.wiki/lightcraft/organize-keywords-panel-1e3670a601d0.webp)
 
 ## Make an album
 
